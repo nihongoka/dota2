@@ -1,6 +1,6 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE martif PUBLIC "ISO 12200:1999A//DTD MARTIF core (DXFcdV04)//EN" "TBXcdv04.dtd">
-<martif type="TBX">
+<martif type="TBX" xml:lang="en">
     <martifHeader>
         <fileDesc>
             <sourceDesc>
@@ -10,6 +10,22 @@
     </martifHeader>
     <text>
         <body>
+            <termEntry id="item potency">
+                <langSet xml:lang="en"><tig><term>item potency</term></tig></langSet>
+                <langSet xml:lang="ja"><tig><term>アイテム効力</term></tig></langSet>
+            </termEntry>
+            <termEntry id="magic damage">
+                <langSet xml:lang="en"><tig><term>magic damage</term></tig></langSet>
+                <langSet xml:lang="ja"><tig><term>魔法ダメージ</term></tig></langSet>
+            </termEntry>
+            <termEntry id="charge">
+                <langSet xml:lang="en"><tig><term>charge</term></tig></langSet>
+                <langSet xml:lang="ja"><tig><term>チャージ</term></tig></langSet>
+            </termEntry>
+            <termEntry id="Pip Health">
+                <langSet xml:lang="en"><tig><term>Pip Health</term></tig></langSet>
+                <langSet xml:lang="ja"><note from="translator">特定回数攻撃することで倒すことができるユニット (例: ワード、墓、Phoenixの卵、クーリエ)の体力を指す</note><tig><term>離散体力</term></tig></langSet>
+            </termEntry>
         </body>
     </text>
 </martif>
