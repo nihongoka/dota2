@@ -24,7 +24,7 @@
             </termEntry>
             <termEntry id="Pip Health">
                 <langSet xml:lang="en"><tig><term>Pip Health</term></tig></langSet>
-                <langSet xml:lang="ja"><note from="translator">特定回数攻撃することで倒すことができるユニット (例: ワード、墓、Phoenixの卵、クーリエ)の体力を指す</note><tig><term>離散体力</term></tig></langSet>
+                <langSet xml:lang="ja"><note from="translator">特定回数攻撃することで倒すことができるユニット (例: ワード、墓、Phoenixの卵、クーリエ)の体力を指す</note><tig><term>目盛り体力</term></tig></langSet>
             </termEntry>
         </body>
     </text>
