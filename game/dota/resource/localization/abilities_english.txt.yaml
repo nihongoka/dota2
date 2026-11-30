@@ -18974,8 +18974,6 @@ DOTA_Tooltip_ability_lycan_pack_hunter: |-
 DOTA_Tooltip_ability_lycan_pack_hunter_Description: |-
   Lycan and units under his control mark units on attack for %mark_duration% seconds. When Lycan or a unit under his control attacks a marked unit, it deals bonus damage equal to %bonus_damage%%% of its attack damage per stack, and heals the attacker for %lifesteal%%% of its attack damage per stack. Only units within %mark_range% range of Lycan can apply new marks.
 
-  DISPEL TYPE: Basic Dispel
-
 DOTA_Tooltip_ability_lycan_pack_hunter_Note0: |-
   Each unit can apply 1 mark per enemy.
 
@@ -41475,7 +41473,7 @@ DOTA_Tooltip_ability_big_thunder_lizard_slam: |-
   Slam
 
 DOTA_Tooltip_ability_big_thunder_lizard_slam_Description: |-
-  The Ancient Thunderhide slams his mammoth foot against the ground, sending %pulse_count% shockwaves, each smaller than the last. Every wave damages enemies it catches and throws them off their footing, slowing their movement and attack speed. Heroes regain their balance more quickly.
+  The Ancient Thunderhide slams his mammoth foot against the ground, sending %pulse_count% shockwaves, each smaller than the last. Every wave damages enemies it catches and throws them off their footing, slowing their movement and attack speed.
 
 DOTA_Tooltip_ability_big_thunder_lizard_slam_pulse_count: |-
   SHOCKWAVES:
@@ -41492,11 +41490,8 @@ DOTA_Tooltip_ability_big_thunder_lizard_slam_movespeed_slow: |-
 DOTA_Tooltip_ability_big_thunder_lizard_slam_attack_slow_tooltip: |-
   ATTACK SLOW:
 
-DOTA_Tooltip_ability_big_thunder_lizard_slam_non_hero_duration: |-
+DOTA_Tooltip_ability_big_thunder_lizard_slam_duration: |-
   DURATION:
-
-DOTA_Tooltip_ability_big_thunder_lizard_slam_hero_duration: |-
-  HERO DURATION:
 
 DOTA_Tooltip_modifier_big_thunder_lizard_slam: |-
   Slam
