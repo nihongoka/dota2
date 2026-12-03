@@ -67,10 +67,16 @@ jobs:
       - name: Remove unused strings
         run: python ./scripts/python/remove_unused.py
 
+      - name: Configure Git identity
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
+
       - name: Commit and Push
         run: |
-          git config user.name "Nihongoka Bot"
-          git config user.email "71134725+nihongoka-bot@users.noreply.github.com"
+          USER_ID=$(gh api "/users/${APP_SLUG}[bot]" --jq .id)
+          git config user.name "${APP_SLUG}[bot]"
+          git config user.email "${USER_ID}+${APP_SLUG}[bot]@users.noreply.github.com"
           git add ./main ./version ./addons
           if ( -not ( git diff-index --quiet HEAD ) ) { git commit -m "Client version: $( Get-Content version )" }
           git push origin main
