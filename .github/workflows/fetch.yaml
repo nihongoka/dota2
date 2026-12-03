@@ -67,12 +67,10 @@ jobs:
       - name: Remove unused strings
         run: python ./scripts/python/remove_unused.py
 
-      - name: Configure Git identity
+      - name: Commit and Push
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
           APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
-
-      - name: Commit and Push
         run: |
           USER_ID=$(gh api "/users/${APP_SLUG}[bot]" --jq .id)
           git config user.name "${APP_SLUG}[bot]"
