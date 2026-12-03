@@ -14,11 +14,20 @@ jobs:
       new_version: ${{ steps.new_version.outputs.version }}
       current_version: ${{ steps.current_version.outputs.version }}
     steps:
+      - uses: actions/create-github-app-token@v3
+        id: app-token
+        with:
+          client-id: ${{ vars.BOT_APP_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+
       - uses: actions/checkout@v7
         with:
-          ref: 'main'
+          token: ${{ steps.app-token.outputs.token }}
+          persist-credentials: true
+
       - id: new_version
         run: echo "version=`curl \"https://api.steampowered.com/IGCVersion_570/GetClientVersion/v1/?key=${{ secrets.STEAM_API_KEY }}\" | jq .result.active_version`" >> $GITHUB_OUTPUT
+
       - id: current_version
         run: echo "version=`cat version`" >> $GITHUB_OUTPUT
 
@@ -39,7 +48,16 @@ jobs:
       - name: Fetch Dota2 client data
         run: steamcmd +force_install_dir ${{ runner.temp }} +login ${{ secrets.STEAM_USERNAME }} ${{ secrets.STEAM_PASSWORD }} +app_update 570 validate +quit
 
+      - uses: actions/create-github-app-token@v3
+        id: app-token
+        with:
+          client-id: ${{ vars.BOT_APP_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+
       - uses: actions/checkout@v7
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+          persist-credentials: true
 
       - name: Extract from client data
         env:
