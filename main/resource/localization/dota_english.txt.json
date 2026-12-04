@@ -44260,5 +44260,10 @@
     "DOTA_Armory_InventoryCapacityLimit": "Your inventory is at <b>{d:backpack_filled_percent}%</b> capacity",
     "DOTA_Armory_InventoryCapacityLimit_Tooltip": "When you're over capacity, you won't be able to obtain Dota items through Steam community features like the Market or Trading. You will still be able to purchase and earn items in Dota.",
     "DOTA_ItemHistory_Title": "{s:item_name} Change History",
-    "DOTA_Tooltip_Ability_BuffPotency": "{d:buff_potency}%"
+    "DOTA_Tooltip_Ability_BuffPotency": "{d:buff_potency}%",
+    "DOTA_ServersFull_DialogText": "All servers are currently used in the regions you have selected for matchmaking. It may take a very long time to confirm your match.",
+    "DOTA_ServersFull_Button_QueueAnyway": "Queue Anyway",
+    "DOTA_ServersFull_Button_SelectRegions": "Select Regions",
+    "DOTA_ServersFull_TooltipInfo": "All servers are currently used in this region. It may take a very long time to confirm your match.",
+    "DOTA_ServersFull_MatchFormationTimeout": "No servers are currently available. Please try again in a few minutes or select alternate regions."
 }
