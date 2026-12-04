@@ -217,6 +217,12 @@ npc_dota_hero_tidehunter:n: |-
 npc_dota_hero_tidehunter__en:n: |-
   Tidehunter
 
+npc_dota_hero_tidehunter_carnival:n: |-
+  Tidehunter Automaton
+
+npc_dota_hero_tidehunter_carnival__en:n: |-
+  Tidehunter Automaton
+
 npc_dota_hero_witch_doctor:n: |-
   Witch Doctor
 
@@ -276,6 +282,12 @@ npc_dota_hero_sven:n: |-
 
 npc_dota_hero_sven__en:n: |-
   Sven
+
+npc_dota_hero_sven_carnival:n: |-
+  Sven Automaton
+
+npc_dota_hero_sven_carnival_en:n: |-
+  Sven Automaton
 
 npc_dota_hero_skeleton_king:n: |-
   Wraith King
@@ -379,6 +391,12 @@ npc_dota_hero_lich:n: |-
 npc_dota_hero_lich__en:n: |-
   Lich
 
+npc_dota_hero_lich_carnival:n: |-
+  Lich Automaton
+
+npc_dota_hero_lich_carnival_en:n: |-
+  Lich Automaton
+
 npc_dota_hero_shadow_shaman:n: |-
   Shadow Shaman
 
@@ -451,6 +469,12 @@ npc_dota_hero_pugna:n: |-
 npc_dota_hero_pugna__en:n: |-
   Pugna
 
+npc_dota_hero_pugna_carnival:n: |-
+  Pugna Automaton
+
+npc_dota_hero_pugna_carnival_en:n: |-
+  Pugna Automaton
+
 npc_dota_hero_templar_assassin:n: |-
   Templar Assassin
 
@@ -510,6 +534,12 @@ npc_dota_hero_life_stealer:n: |-
 
 npc_dota_hero_life_stealer__en:n: |-
   Lifestealer
+
+npc_dota_hero_life_stealer_carnival:n: |-
+  Lifestealer Automaton
+
+npc_dota_hero_life_stealer_carnival_en:n: |-
+  Lifestealer Automaton
 
 npc_dota_hero_dark_seer:n: |-
   Dark Seer
