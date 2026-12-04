@@ -25,7 +25,8 @@ files = [
     # ('hero_lore', format_default),
     ('leagues', format_simple('leagues')),
     ('richpresence', format_default),
-    ('teamfandom', format_default)
+    ('teamfandom', format_default),
+    ('dark_carnival_game_mode', format_default),
 ]
 
 if os.path.exists('pak01/'):
