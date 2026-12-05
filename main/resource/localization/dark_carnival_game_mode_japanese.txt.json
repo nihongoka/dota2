@@ -1088,7 +1088,7 @@
     "DarkCarnival_FinalBlowEliteNoSurname": "{s:player_name}が{s:locstring_value}にとどめを刺した!",
     "DarkCarnival_FinalBlowBoss": "{s:player_name}が{s:locstring_value}にとどめを刺した!",
     "DarkCarnival_ReceivedSouvenir": "{s:player_name}は<font color='#FF8040'>{s:locstring_value}</font>のおみやげを受け取った!",
-    "DarkCarnival_ReceivedRandomAffix": "{s:player_name}はランダムなオーグメントを受け取った!",
+    "DarkCarnival_ReceivedRandomAffix": "{s:player_name}はランダムなaugmentを受け取った!",
     "DarkCarnival_AttributeTome": "{s:player_name}はAttribute Tomeを拾って{s:locstring_value}が+{d:int_value}増えた!",
     "DarkCarnival_AttributeTomeUniversal": "{s:player_name}はAttribute Tomeを拾って全属性が+{d:int_value}増えた!",
     "DarkCarnival_GainedLife": "{s:player_name}がライフを獲得!",
