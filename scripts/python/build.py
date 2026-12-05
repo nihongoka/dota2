@@ -38,6 +38,18 @@ for file in files:
         with open('pak01/resource/localization/' + file[0] + '_japanese.txt', 'w', encoding='utf-8') as of:
             vdf.dump(data, of, pretty=True)
 
+if not os.path.exists('pak01/resource/localization/dark_carnival_game_mode_japanese.txt'):
+    with open('pak01/resource/localization/dark_carnival_game_mode_japanese.txt', 'w', encoding='utf-8') as f:
+        f.write(
+'''"lang"
+{
+	"Language"		"Japanese"
+	"Tokens"
+	{
+	}
+}'''
+)
+
 """
 for file in glob('main/resource/subtitles/*_japanese.dat.json'):
     with open(file, 'r', encoding='utf-8') as jf:
