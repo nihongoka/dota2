@@ -10883,7 +10883,7 @@
     "encounter_big_ogres": "ボグダグ ザ バッドブリンガー",
     "DOTA_Aghanim_PlayLabel_Title": "4人用協力ローグライクモード",
     "TI10_EventGame_ViewEventDetails": "詳細を表示する",
-    "DOTA_TI10_EventGame_PlayMenu_SelectDifficuly": "難易度を選択",
+    "DOTA_TI10_EventGame_PlayMenu_SelectDifficuly": "難易度を選択:",
     "encounter_unknown": "未知との遭遇",
     "encounter_baby_ogres": "ビーストリーベイビー",
     "encounter_bandits": "荒地の盗賊",
@@ -17102,5 +17102,10 @@
     "DOTA_ToolTip_Item_Effectiveness_Disclaimer": "<img class=\"InlineIcon PotencyIcon\" src=\"file://{images}/status_icons/ability_effectiveness_icon.png\" />いくつかのパラメーターはアイテム効力によって変動する",
     "DOTA_Item_Ping_OnCourierDead": "%s1%s2 %s3クーリエ内(復活まで%s4秒)",
     "DOTA_Item_Ping_InCourierBackpack": "%s1%s2 %s3クーリエのバックパック内",
-    "DOTA_Item_Ping_InCourierBackpackCooldown": "%s1%s2 %s3クーリエのバックパック内でクールダウン中(後%s4秒)"
+    "DOTA_Item_Ping_InCourierBackpackCooldown": "%s1%s2 %s3クーリエのバックパック内でクールダウン中(後%s4秒)",
+    "DOTA_ServersFull_DialogText": "この地域で使われているサーバーは現在満員です。マッチが見つかるまでに非常に長い時間がかる可能性があります。",
+    "DOTA_ServersFull_Button_QueueAnyway": "無視して検索",
+    "DOTA_ServersFull_Button_SelectRegions": "地域を選択",
+    "DOTA_ServersFull_TooltipInfo": "この地域で使われているサーバーは現在満員です。マッチが見つかるまでに非常に長い時間がかる可能性があります。",
+    "DOTA_ServersFull_MatchFormationTimeout": "現在この地域のすべてのサーバーは利用不可です。しばらく待つか、別の地域を選択してください。"
 }
