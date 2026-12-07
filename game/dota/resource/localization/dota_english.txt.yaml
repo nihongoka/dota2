@@ -128968,6 +128968,12 @@ DOTA_DarkCarnival_FortuneReward_k_eOverworldFortuneReward_BlessingsCurrencySmall
 DOTA_DarkCarnival_FortuneReward_k_eOverworldFortuneReward_BlessingsCurrencyLarge: |-
   150 Midway of Madness Cogs
 
+DOTA_DarkCarnival_FortuneReward_k_eOverworldFortuneReward_BlessingsCurrencyAct1Small: |-
+  25 Midway of Madness Cogs
+
+DOTA_DarkCarnival_FortuneReward_k_eOverworldFortuneReward_BlessingsCurrencyAct1Large: |-
+  50 Midway of Madness Cogs
+
 DOTA_DarkCarnival_FortuneTeller_BalloonChargesDescription: |-
   Gain a level for your Seasonal Carnival Balloons ability which lets you create balloons during a game.<br>Higher levels unlock additional charges, types of ballons and more!
 
