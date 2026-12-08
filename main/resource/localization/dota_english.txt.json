@@ -43820,6 +43820,7 @@
     "DOTA_ChatMessage_HudUnitSpeech": "<span class=\"{s:target_class} {s:sender_class} {s:visitor_class}\">{s:hero_icon}<span class=\"ChatPersona\">{s:persona}</span>: {g:dota_filtered_string:message}</span>",
     "DarkCarnival_Act2_Chapter1_Name": "THE FOURFOLD PATH",
     "DarkCarnival_Act2_Chapter2_Name": "THE SUMMONING",
+    "DarkCarnival_Act2_Finale_Name": "?????",
     "DarkCarnival_Act2_RoomGroupName_1": "Observatory",
     "DarkCarnival_Act2_RoomGroupName_2": "Worldhouse",
     "DarkCarnival_Act2_RoomGroupName_4": "Arena",
