@@ -15178,7 +15178,7 @@
     "DOTA_Tooltip_modifier_bex_eldritch_grasp_latch": "Eldritch Grasp",
     "DOTA_Tooltip_modifier_bex_eldritch_grasp_latch_Description": "スローを受け、看破され、ダメージと狂気度も受けている。もうすぐ根本に引き寄せられてダメージを受ける。",
     "DOTA_Tooltip_Ability_bex_howling_mass": "The Howling Mass",
-    "DOTA_Tooltip_Ability_bex_howling_mass_Description": "Bex & Bogg Shuggothは一体化し、恐ろしい肉の塊となって転がり、全ダメージバリア、地形無視、%slow_resistance%%%スロー耐性を獲得する。<br><br>この間、周囲の敵を噛みつき、継続的にダメージと狂気度を与える。<br><br>この間もBex & Shuggothの他のスキルは発動可能で、The Howling Massは発動可能な<b>Engorge</br>スキルへと置き換えられ、周囲の敵を飲み込むことができる。",
+    "DOTA_Tooltip_Ability_bex_howling_mass_Description": "BexとBogg Shuggothは一体化し、恐ろしい肉の塊となって転がり、全ダメージバリア、地形無視、%slow_resistance%%%スロー耐性を獲得する。<br><br>この間、周囲の敵に噛みつき続け、継続的にダメージと狂気度を与える。<br><br>この間もBex & Boggは他のスキルを発動可能で、The Howling Massは発動可能な<b>Engorge</br>スキルへと置き換えられ、周囲の敵を飲み込むことができるようにもなる。",
     "DOTA_Tooltip_Ability_bex_howling_mass_shard_Description": "Bex & BoggがThe Howling Massの間に%horror_release_threshold%バリア失うたびにCosmic Horrorを生み出すようになる。",
     "DOTA_Tooltip_Ability_bex_howling_mass_duration": "効果時間:",
     "DOTA_Tooltip_Ability_bex_howling_mass_shield_base": "バリア:",
