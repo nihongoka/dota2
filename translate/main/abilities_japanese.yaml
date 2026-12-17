@@ -19461,14 +19461,92 @@ DOTA_Tooltip_ability_earth_spirit_boulder_smash_abilitydraft_note: |-
 DOTA_Tooltip_ability_earth_spirit_rolling_boulder_Description: |-
   自身を丸石化させ、%delay%秒の遅延の後指定した方向に転がっていく。当たった敵に(%damage% + %damage_str%%% x STR)ダメージとスタンを与える。敵ヒーローか自身がスタンを受けるとその場に止まる。転がっている最中、Stone Remnantを轢いた場合、より速く、より遠くに転がることができ、当たった敵をより長い時間スタンさせる。
 
+DOTA_Tooltip_ability_earth_spirit_rolling_boulder_Facet_earth_spirit_stepping_stone: |-
+  Rolling BoulderはStone Remnantを破壊しなくなり、転がり終わったときにStone Remnantのクールダウンをリフレッシュさせるようになる。
+
+DOTA_Tooltip_ability_earth_spirit_rolling_boulder_Facet_earth_spirit_ready_to_roll: |-
+  味方ヒーローの上を転がると、その味方ヒーローとEarth Spiritに%allied_bonus_movespeed%%%の移動速度ボーナスを%allied_bonus_movespeed_duration%秒感与える。味方ヒーローの上を転がった場合、Earth Spiritはより遠くへ、より早く移動し、より長いスタン時間を与える。
+
+DOTA_Tooltip_ability_earth_spirit_rolling_boulder_abilitydraft_note: |-
+  MagnetizeでStone Remnantを使うにはStone Remnantもドラフトする必要がある。
+
 DOTA_Tooltip_ability_earth_spirit_rolling_boulder_rock_distance_multiplier: |-
   距離倍数 (Remnant):
+
+DOTA_Tooltip_ability_earth_spirit_rolling_boulder_Note1: |-
+  丸石は半径%radius%である。
+
+DOTA_Tooltip_ability_earth_spirit_rolling_boulder_Note2: |-
+  Earth Spiritは転がっている間、対象にすることができず、無敵となる。
+
+DOTA_Tooltip_ability_earth_spirit_geomagnetic_grip_Description: |-
+  指定したStone Remnantか味方ユニットを引き寄せる。引き寄せている物に当たった敵はサイレンスを受ける。<br><br>Stone Remnantを引き寄せた場合、ダメージも与える。<br><br>味方ユニットを引き寄せる場合、キャスト範囲は狭くなる。
+
+DOTA_Tooltip_ability_earth_spirit_geomagnetic_grip_shard_Description: |-
+  クールダウンを%AbilityCooldown%秒減らし、味方ユニットに対するキャスト範囲と引き寄せ速度を増加させる。
 
 DOTA_Tooltip_ability_earth_spirit_geomagnetic_grip_Note1: |-
   Geomagnetic Gripは味方クリープも対象として指定できる。
 
 DOTA_Tooltip_ability_earth_spirit_geomagnetic_grip_abilitydraft_note: |-
   <span class="ADWarning">Stone remnantを使用するには<b>Magnetize</b>もドラフトする必要がある。</span>
+
+DOTA_Tooltip_ability_earth_spirit_geomagnetic_grip_pull_units_per_second_heroes: |-
+  味方ユニット引き寄せ速度:
+
+DOTA_Tooltip_ability_earth_spirit_geomagnetic_grip_cast_range_heroes: |-
+  味方ユニットキャスト範囲:
+
+DOTA_Tooltip_ability_earth_spirit_stone_caller_Description: |-
+  Stone Remnantを指定地点に召喚する。  Stone Remnantは視界を持たず、無敵で、そしてEarth Spiritのアビリティに利用することができる。  1回の使用で1チャージ消費し、チャージは時間経過で回復する。Stone Remnantのチャージ数は%AbilityCharges%。<br><br>Earth Spiritは使用していないStone Remnantのチャージ数ごとに%attack_damage_per_stone%%%のボーナスダメージを得て、Stone Remnantがアビリティで対象にされると%buff_duration%秒間さらに%attack_damage_per_stone_used%%%ボーナスダメージを得る(スタックしない)。
+
+DOTA_Tooltip_ability_earth_spirit_stone_caller_Note0: |-
+  ブレイクはボーナスダメージを無効化する。
+
+DOTA_Tooltip_ability_earth_spirit_stone_caller_AbilityCharges: |-
+  チャージ数:
+
+DOTA_Tooltip_ability_earth_spirit_stone_caller_Facet_earth_spirit_stepping_stone: |-
+  チャージがなくなり、固定のクールダウンになる。
+
+DOTA_Tooltip_modifier_earth_spirit_stone_caller_innate: |-
+  Stone Remnant
+
+DOTA_Tooltip_modifier_earth_spirit_stone_caller_innate_Description: |-
+  Stone Remnantから%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%ボーナスダメージ得ている。
+
+DOTA_Tooltip_Facet_earth_spirit_resonance: |-
+  Resonance
+
+DOTA_Tooltip_Facet_earth_spirit_resonance_Description: |-
+  Stone RemnantがMagnetizingの影響を受けると、ボーナス攻撃ダメージを得る。
+
+DOTA_Tooltip_Facet_earth_spirit_stepping_stone: |-
+  Stepping Stone
+
+DOTA_Tooltip_Facet_earth_spirit_stepping_stone_Description: |-
+  Stone Remnantはチャージ式ではなくなり、{s:bonus_AbilityCooldown}秒のクールダウンになり、Rolling Boulderによって破壊されなくなる。
+
+DOTA_Tooltip_Facet_earth_spirit_ready_to_roll: |-
+  Ready to Roll
+
+DOTA_Tooltip_Facet_earth_spirit_ready_to_roll_Description: |-
+  Rolling Boulderは味方の上を転がると、ボーナスを得られる。
+
+DOTA_Tooltip_Facet_earth_spirit_earth_spirit: |-
+  Reformation
+
+DOTA_Tooltip_Facet_earth_spirit_earth_spirit_Description: |-
+  このファセットはまだ何もしない。Earth Spiritはまだ完璧な直立ができてない...
+
+DOTA_Tooltip_ability_earth_spirit_magnetize_Facet_earth_spirit_resonance: |-
+  Stone RemnantがMagnetizeの効果を受けるたびに%magnetized_rocks_buff_self_duration%秒間ボーナス攻撃ダメージを得るようになる。スタックしない。
+
+DOTA_Tooltip_ability_earth_spirit_magnetize_rock_search_radius: |-
+  REMNANT活性/爆発範囲:
+
+DOTA_Tooltip_ability_earth_spirit_magnetize_abilitydraft_note: |-
+  Stone Remnantアビリティも獲得する。セプターを所持すればEnchant Remnantアビリティも獲得する。
 
 DOTA_Tooltip_ability_earth_spirit_petrify_Description: |-
   一時的にヒーローに魔法をかけ、一定時間Stone Remnantの特性を与える。短い効果時間の後、Remnantは砕けてヒーローは解放され、周囲の敵にダメージを与える。<br><br>Stone Remnantsにキャスト可能で、その場合のクールダウンは5秒である。<br>味方ヒーローに対してはより長い射程でキャストできる。
@@ -19479,6 +19557,18 @@ DOTA_Tooltip_ability_earth_spirit_petrify_ally_cast_range: |-
 DOTA_Tooltip_ability_earth_spirit_petrify_Note0: |-
   自身がエンチャントされている場合、自身をBoulder Smashの対象にすることができる。
 
+DOTA_Tooltip_modifier_earth_spirit_magnetize_hero_self_buff: |-
+  Resonance
+
+DOTA_Tooltip_modifier_earth_spirit_magnetize_hero_self_buff_Description: |-
+  %dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%のボーナスダメージを得ている。
+
+DOTA_Tooltip_modifier_earthspirit_petrify_Description: |-
+  一時的にStone Remnantにされている。
+
+DOTA_Tooltip_ability_abyssal_underlord_firestorm: |-
+  Firestorm
+
 DOTA_Tooltip_ability_abyssal_underlord_firestorm_Description: |-
   指定範囲の敵ユニットにダメージを与える火の波を呼び出し、燃焼させて時間経過で追加ダメージを与える。
 
@@ -19488,17 +19578,41 @@ DOTA_Tooltip_ability_abyssal_underlord_firestorm_shard_description: |-
 DOTA_Tooltip_ability_abyssal_underlord_firestorm_wave_interval: |-
   ウェーブ間隔:
 
+DOTA_Tooltip_ability_abyssal_underlord_firestorm_burn_damage: |-
+  %最大体力燃焼ダメージ:
+
 DOTA_Tooltip_ability_abyssal_underlord_firestorm_shard_wave_count_bonus: |-
   ウェーブ数ボーナス:
 
 DOTA_Tooltip_ability_abyssal_underlord_firestorm_shard_wave_interval_reduction: |-
   %効果時間/間隔 減少:
 
+DOTA_Tooltip_ability_abyssal_underlord_pit_of_malice: |-
+  Pit of Malice
+
+DOTA_Tooltip_ability_abyssal_underlord_pit_of_malice_Description: |-
+  致命的なくぼみを指定した場所に作り出し、ダメージとルートを与える。くぼみの中にいる各敵ユニットは%pit_interval%秒ごとに影響を受ける。
+
+DOTA_Tooltip_ability_abyssal_underlord_pit_of_malice_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_abyssal_underlord_pit_of_malice_pit_damage: |-
+  罠ダメージ:
+
+DOTA_Tooltip_ability_abyssal_underlord_pit_of_malice_pit_interval: |-
+  無効化間隔:
+
+DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura: |-
+  Atrophy Aura
+
 DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_Description: |-
   近くにいる敵ユニットは弱体化し、基本ダメージの一部を失う。この効果を受けている間に敵が死亡した場合、Underlordは一時的にボーナスダメージを得る。
 
 DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_Facet_abyssal_underlord_demons_reach: |-
   Atrophy Auraでボーナスダメージを得ているとき、攻撃がクリーブになる。
+
+DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_Note0: |-
+  ブレイクは攻撃ダメージ減少オーラを無効化し、Underlordが新たなボーナスダメージを得るのも無効にする。
 
 DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_cleave_damage_pct: |-
   %クリーブダメージ:
@@ -19512,17 +19626,89 @@ DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_cleave_distance_per_stack: |
 DOTA_Tooltip_ability_abyssal_underlord_dark_portal: |-
   Fiend's Gate
 
+DOTA_Tooltip_ability_abyssal_underlord_dark_portal_scepter_description: |-
+  対象にした地点のポータルの周囲にPit of Maliceを配置する。クールダウンが減少する。
+
 DOTA_Tooltip_ability_abyssal_underlord_dark_portal_Facet_abyssal_underlord_summons: |-
   UnderlordはFiend's Gate通過時、近くの敵を攻撃するコントロールできないWarriorとArcherを召喚する。これらのユニットは建造物に対して%underling_building_damage_reduction_tooltip%%%のダメージを与える。
 
 DOTA_Tooltip_ability_abyssal_underlord_dark_portal_Lore: |-
   彼らは警告なしにやってきて、かつて王国が栄えた場所に火と血を残す。
 
+DOTA_Tooltip_ability_abyssal_underlord_dark_portal_Description: |-
+  自身の隣と指定した場所に、2つのポータルを生成する。ヒーローはポータルを%warp_channel_duration%秒間チャネリングすることで反対側へテレポートすることができる。2つのポータルは距離%minimum_distance%以上離れている必要がある。
+
+DOTA_Tooltip_ability_abyssal_underlord_dark_portal_Note0: |-
+  ダブルクリックすることで自チームの泉の前にテレポートできる。
+
 DOTA_Tooltip_ability_abyssal_underlord_dark_portal_duration: |-
   効果時間:
 
 DOTA_Tooltip_ability_abyssal_underlord_dark_portal_AbilityCooldown: |-
   クールダウン:
+
+DOTA_Tooltip_ability_abyssal_underlord_dark_portal_warrior_health: |-
+  WARRIOR/ARCHER体力:
+
+DOTA_Tooltip_ability_abyssal_underlord_dark_portal_warrior_damage: |-
+  WARRIORダメージ:
+
+DOTA_Tooltip_ability_abyssal_underlord_dark_portal_warrior_mana_break_tooltip: |-
+  WARRIORマナ燃焼:
+
+DOTA_Tooltip_ability_abyssal_underlord_dark_portal_explosion: |-
+  WARRIOR LAST WILLダメージ:
+
+DOTA_Tooltip_ability_abyssal_underlord_raid_boss: |-
+  Invading Force
+
+DOTA_Tooltip_ability_abyssal_underlord_raid_boss_Description: |-
+  味方ヒーローが何らかの方法でテレポートした時、一時的に最大体力の割合の物理ダメージバリアと移動速度増加を与える。Fiend's Gateによるテレポートだった場合、%dark_portal_multiplier%倍のボーナスを与える。
+
+DOTA_Tooltip_ability_abyssal_underlord_raid_boss_barrier_max_health_pct: |-
+  %最大体力バリア:
+
+DOTA_Tooltip_ability_abyssal_underlord_raid_boss_bonus_ms: |-
+  %移動速度:
+
+DOTA_Tooltip_ability_abyssal_underlord_raid_boss_buff_duration: |-
+  バフ効果時間:
+
+DOTA_Tooltip_modifier_abyssal_underlord_firestorm_burn: |-
+  Firestorm
+
+DOTA_Tooltip_modifier_abyssal_underlord_firestorm_burn_Description: |-
+  時間経過でダメージを受けている。
+
+DOTA_Tooltip_modifier_abyssal_underlord_pit_of_malice_ensare: |-
+  Pit of Malice
+
+DOTA_Tooltip_modifier_abyssal_underlord_atrophy_aura_effect: |-
+  Atrophy Aura
+
+DOTA_Tooltip_modifier_abyssal_underlord_atrophy_aura_effect_Description: |-
+  ダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_modifier_abyssal_underlord_atrophy_aura_dmg_buff_counter: |-
+  Atrophy Aura
+
+DOTA_Tooltip_modifier_abyssal_underlord_atrophy_aura_dmg_buff_counter_Description: |-
+  ボーナスダメージを%dMODIFIER_PROPERTY_TOOLTIP%受けている。
+
+DOTA_Tooltip_modifier_underlord_portal_buff: |-
+  Invading Force
+
+DOTA_Tooltip_modifier_underlord_portal_buff_description: |-
+  %dMODIFIER_PROPERTY_TOOLTIP%ダメージを吸収する物理バリアとを得ている。%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度を得ている。
+
+DOTA_Tooltip_modifier_underlord_portal_aura_effect: |-
+  Fiend's Gate
+
+DOTA_Tooltip_modifier_underlord_portal_shot_slow: |-
+  Fiend's Gate
+
+DOTA_Tooltip_modifier_underlord_portal_shot_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
 DOTA_Tooltip_modifier_abyssal_underlord_pit_of_malice_slow: |-
   Pit of Malice
@@ -19545,6 +19731,9 @@ DOTA_Tooltip_Facet_abyssal_underlord_summons_Description: |-
 DOTA_Tooltip_ability_abyssal_underlord_abyssal_horde: |-
   Abyssal Horde
 
+DOTA_Tooltip_ability_abyssal_underlord_abyssal_horde_Description: |-
+  UnderlordはFiend's Gateでテレポートした場合、ゲート効果時間中%underling_spawn_interval%秒毎に、前方に味方するWarriorとArcherを召喚する。<br><br><font color='#c04048'>Warrior</font>は攻撃するたびにマナを燃やし、Warriorを倒したユニットに魔法ダメージを与える。<font color='#0078d7'>Archer</font>はパッシブで移動速度のオーラを持つ。
+
 DOTA_Tooltip_ability_abyssal_underlord_abyssal_horde_warrior_health: |-
   WARRIOR/ARCHER 体力:
 
@@ -19553,6 +19742,9 @@ DOTA_Tooltip_ability_abyssal_underlord_abyssal_horde_warrior_damage: |-
 
 DOTA_Tooltip_ability_abyssal_underlord_abyssal_horde_warrior_mana_break_tooltip: |-
   WARRIOR マナ燃焼量:
+
+DOTA_Tooltip_ability_abyssal_underlord_abyssal_horde_explosion: |-
+  WARRIOR死亡時ダメージ:
 
 DOTA_Tooltip_ability_abyssal_underlord_abyssal_horde_archer_damage: |-
   ARCHER ダメージ:
@@ -19599,11 +19791,20 @@ DOTA_Tooltip_modifier_abyssal_underling_archer_aoe_aura: |-
 DOTA_Tooltip_modifier_abyssal_underling_archer_aoe_aura_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加している。
 
+DOTA_Tooltip_ability_phoenix_icarus_dive: |-
+  Icarus Dive
+
 DOTA_Tooltip_ability_phoenix_icarus_dive_Description: |-
   指定した方向に弧を描きながら一定距離ダイブして、接触したユニットに徐々に進行するダメージと移動速度減速を与え、元の場所に弧を描いて戻る。Supernovaをキャストすると、ダイブは終了する。
 
+DOTA_Tooltip_ability_phoenix_icarus_dive_stop: |-
+  Stop Icarus Dive
+
 DOTA_Tooltip_ability_phoenix_icarus_dive_stop_Description: |-
   すぐにダイブをキャンセルする。
+
+DOTA_Tooltip_ability_phoenix_fire_spirits: |-
+  Fire Spirits
 
 DOTA_Tooltip_ability_phoenix_fire_spirits_Description: |-
   自身の周囲に炎の精霊を4体召喚する。精霊は個別に対象エリアに射出することができる。効果を受けた敵ユニットは継続ダメージと大幅な攻撃速度減少を受ける。
@@ -19623,6 +19824,9 @@ DOTA_Tooltip_ability_phoenix_fire_spirits_spirit_duration: |-
 DOTA_Tooltip_ability_phoenix_fire_spirits_duration: |-
   燃焼効果時間:
 
+DOTA_Tooltip_ability_phoenix_launch_fire_spirit: |-
+  Launch Fire Spirit
+
 DOTA_Tooltip_ability_phoenix_launch_fire_spirit_Note0: |-
   炎の精霊は着弾エリアに1秒間残る。
 
@@ -19635,6 +19839,65 @@ DOTA_Tooltip_ability_phoenix_launch_fire_spirit_spirit_duration: |-
 DOTA_Tooltip_ability_phoenix_launch_fire_spirit_duration: |-
   燃焼効果時間:
 
+DOTA_Tooltip_ability_phoenix_sun_ray: |-
+  Sun Ray
+
+DOTA_Tooltip_ability_phoenix_sun_ray_Description: |-
+  Phoenixは自身の体力を消費して、光線を放ち続ける。光線が敵に当たるとダメージを与え、味方の場合は体力を一定量と味方の最大体力の割合に基づいた分だけ回復する。割合は光線の照射時間が長くなると増加する。
+
+DOTA_Tooltip_ability_phoenix_sun_ray_shard_description: |-
+  Supernova中にSun Rayがキャスト可能になる。
+
+DOTA_Tooltip_ability_phoenix_sun_ray_abilitydraft_note: |-
+  アビリティドラフトではSun Ray中の移動はできない。  ただし、Sun Ray中に向きを変えることはできる。
+
+DOTA_Tooltip_ability_phoenix_sun_ray_hp_cost_perc_per_second: |-
+  %毎秒体力割合コスト :
+
+DOTA_Tooltip_ability_phoenix_sun_ray_hp_perc_damage: |-
+  %最大体力ダメージ:
+
+DOTA_Tooltip_ability_phoenix_sun_ray_hp_perc_heal: |-
+  %最大体力回復:
+
+DOTA_Tooltip_ability_phoenix_sun_ray_focal_point_max_multiplier: |-
+  %最大焦点距離倍率:
+
+DOTA_Tooltip_ability_phoenix_sun_ray_Note0: |-
+  Sun Rayのビームは幅%radius%で、長さは%abilitycastrange%。
+
+DOTA_Tooltip_ability_phoenix_sun_ray_Note1: |-
+  Sun RayはPhoenixがスタンやサイレンス, サイクロン, ヘックスやスリープを受けると中断する。
+
+DOTA_Tooltip_ability_phoenix_sun_ray_stop: |-
+  Stop Sun Ray
+
+DOTA_Tooltip_ability_phoenix_sun_ray_stop_Description: |-
+  即座にSun Rayを中断する。
+
+DOTA_Tooltip_ability_phoenix_sun_ray_toggle_move: |-
+  Toggle Movement
+
+DOTA_Tooltip_ability_phoenix_sun_ray_toggle_move_Description: |-
+  Sun Ray発射中にゆっくり前方に移動するかを切り替える。
+
+DOTA_Tooltip_ability_phoenix_supernova: |-
+  Supernova
+
+DOTA_Tooltip_ability_phoenix_supernova_Description: |-
+  Phoenixは再誕のため喜んで今生を終える。広大なエリアで敵を焦がす燃える太陽に変身する。太陽は目盛り体力を持ち、クリープかイリュージョンからは25%分のダメージを受ける。%abilityduration%秒後、太陽は爆発し、周囲の敵ユニットにスタンを与えながらPhoenixは体力とマナ、通常スキルのクールダウンが全回復した状態で生まれ変わる。
+
+  ディスペルタイプ: 強化ディスペル
+
+DOTA_Tooltip_ability_phoenix_supernova_scepter_description: |-
+  Supernovaの目盛り体力を増やし、味方にキャストすることもできるようになり両者とも太陽によって生まれ変わることができるようになる。
+
+DOTA_Tooltip_ability_phoenix_supernova_max_hero_attacks: |-
+  目盛り体力:
+
+DOTA_Tooltip_ability_phoenix_supernova_max_hero_attacks_scepter: |-
+  目盛り体力:
+
 DOTA_Tooltip_ability_phoenix_supernova_cast_range_tooltip_scepter: |-
   キャスト範囲:
 
@@ -19644,8 +19907,23 @@ DOTA_Tooltip_ability_phoenix_blinding_sun: |-
 DOTA_Tooltip_ability_phoenix_blinding_sun_Description: |-
   Phoenixのアビリティによるデバフは毎秒重複する%blind_per_second%%%ミス確率を与える。%blind_duration%秒間持続する。
 
+DOTA_Tooltip_modifier_phoenix_icarus_dive_burn: |-
+  Icarus Diveによる燃焼
+
+DOTA_Tooltip_modifier_phoenix_fire_spirit_burn: |-
+  Fire Spiritによる燃焼
+
+DOTA_Tooltip_modifier_phoenix_fire_spirit_count: |-
+  Fire Spirits
+
 DOTA_Tooltip_modifier_phoenix_fire_spirit_count_Description: |-
   炎の精霊発射可能
+
+DOTA_Tooltip_modifier_phoenix_sun_ray: |-
+  Sun Ray
+
+DOTA_Tooltip_modifier_phoenix_sun_ray_Description: |-
+  Sun Rayビーム発射中。
 
 DOTA_Tooltip_modifier_phoenix_sun_ray_blind: |-
   Sun Ray
@@ -19653,10 +19931,28 @@ DOTA_Tooltip_modifier_phoenix_sun_ray_blind: |-
 DOTA_Tooltip_modifier_phoenix_sun_ray_blind_Description: |-
   攻撃がミスする確率が%dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%増加している。
 
+DOTA_Tooltip_modifier_phoenix_supernova_hiding: |-
+  Sun Form
+
+DOTA_Tooltip_modifier_phoenix_sun: |-
+  Sun Form
+
+DOTA_Tooltip_modifier_phoenix_sun_debuff: |-
+  Sun Burn
+
 DOTA_Tooltip_modifier_phoenix_sun_debuff_Description: |-
   %dMODIFIER_PROPERTY_TOOLTIP% 秒間ダメージを受けている。
 
 DOTA_Tooltip_ability_phoenix_dying_light: |-
+  Dying Light
+
+DOTA_Tooltip_ability_phoenix_dying_light_Description: |-
+  %radius%範囲内にいる全ての敵に対して、毎秒自身の失っている体力の%damage_pct%%%に相当する魔法ダメージを与える。
+
+DOTA_Tooltip_ability_phoenix_dying_light_Note0: |-
+  Dying LightはPhoenixがSupernova中でもダメージを与える。
+
+DOTA_Tooltip_modifier_phoenix_dying_light_debuff: |-
   Dying Light
 
 DOTA_Tooltip_modifier_phoenix_dying_light_debuff_Description: |-
@@ -19665,20 +19961,53 @@ DOTA_Tooltip_modifier_phoenix_dying_light_debuff_Description: |-
 DOTA_Tooltip_Facet_phoenix_hotspot: |-
   Hotspot
 
+DOTA_Tooltip_Facet_phoenix_hotspot_Description: |-
+  Sun Rayが先端ほどより高いダメージを与え、より多くのBlinding Sunスタックも与える。
+
 DOTA_Tooltip_ability_terrorblade_reflection_Description: |-
   Terrorbladeは効果範囲内の全ての敵ヒーローに無敵の鏡像を召喚する。影響を受けた敵ヒーローは移動速度と攻撃速度が減少し、鏡像に攻撃される。
+
+DOTA_Tooltip_ability_terrorblade_reflection_illusion_effectiveness: |-
+  %イリュージョンアイテム効力:
 
 DOTA_Tooltip_ability_terrorblade_reflection_attack_slow: |-
   攻撃速度減少:
 
+DOTA_Tooltip_ability_terrorblade_conjure_image_Facet_terrorblade_soul_fragment: |-
+  Conjure Imageのイリュージョンは常に最大体力でスポーンするが、マナコストの代わりに体力コストが必要になる。
+
+DOTA_Tooltip_ability_terrorblade_conjure_image_hp_cost_perc: |-
+  %消費現在体力:
+
+DOTA_Tooltip_ability_terrorblade_metamorphosis_Description: |-
+  Terrorbladeはレンジ攻撃の強力な悪魔に変身する。%metamorph_aura_tooltip%の範囲内にいるTerrorbladeのイリュージョンもMetamorphosisによって変身する。
+
 DOTA_Tooltip_ability_terrorblade_metamorphosis_base_attack_time: |-
   基本攻撃速度:
+
+DOTA_Tooltip_ability_terrorblade_metamorphosis_Note0: |-
+  レンジ攻撃とメレー攻撃で異なるアイテムのクールダウンは、Terrorbladeが使用した時の状態に基づいて設定される。
+
+DOTA_Tooltip_ability_terrorblade_sunder_Description: |-
+  Terrorbladeと対象のヒーローの両方から生命を奪い、両ユニットの現在の体力の割合を交換する。一部の体力は残る。
+
+DOTA_Tooltip_ability_terrorblade_sunder_Facet_terrorblade_condemned: |-
+  Sunderを使う際の敵への最低体力の閾値がなくなる。
 
 DOTA_Tooltip_ability_terrorblade_sunder_Note0: |-
   デバフ無効の敵とは体力を交換しない。
 
+DOTA_Tooltip_ability_terrorblade_sunder_hit_point_minimum_pct: |-
+  %スワップ最低体力:
+
 DOTA_Tooltip_ability_terrorblade_terror_wave: |-
   Terror Wave
+
+DOTA_Tooltip_ability_terrorblade_terror_wave_Description: |-
+  全方向に波動を起こし、敵ヒーローを衝撃で恐怖に陥れ、ダメージも与え、数秒間TerrorbladeにMetamorphosisを与える。
+
+DOTA_Tooltip_ability_terrorblade_terror_wave_damage: |-
+  ダメージ:
 
 DOTA_Tooltip_ability_terrorblade_terror_wave_fear_duration: |-
   恐怖効果時間:
@@ -19692,6 +20021,15 @@ DOTA_Tooltip_ability_terrorblade_terror_wave_scepter_meta_duration: |-
 DOTA_Tooltip_ability_terrorblade_demon_zeal: |-
   Demon Zeal
 
+DOTA_Tooltip_ability_terrorblade_demon_zeal_Description: |-
+  Terrorbladeの現在の体力の一部を消費して、自身と周囲のイリュージョンに移動速度、攻撃速度、体力自然回復のボーナスを与える。Reflectionによるイリュージョンは影響を受けない。Metamorphosis中にはキャストできず、MetamorphosisはDemon Zealの効果を除去する。
+
+DOTA_Tooltip_ability_terrorblade_demon_zeal_health_cost_pct: |-
+  %割合体力コスト:
+
+DOTA_Tooltip_ability_terrorblade_demon_zeal_hp_regen: |-
+  ボーナス体力自然回復:
+
 DOTA_Tooltip_ability_terrorblade_demon_zeal_berserk_bonus_movement_speed: |-
   ボーナス移動速度:
 
@@ -19701,11 +20039,53 @@ DOTA_Tooltip_ability_terrorblade_demon_zeal_berserk_bonus_attack_speed: |-
 DOTA_Tooltip_ability_terrorblade_demon_zeal_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_terrorblade_dark_unity: |-
+  Dark Unity
+
+DOTA_Tooltip_ability_terrorblade_dark_unity_Description: |-
+  Terrorbladeによって作られた周囲のイリュージョンはボーナス攻撃ダメージを持つ。
+
+DOTA_Tooltip_ability_terrorblade_dark_unity_Note0: |-
+  Reflectionによるイリュージョンも効果を受ける。
+
+DOTA_Tooltip_ability_terrorblade_dark_unity_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_terrorblade_dark_unity_inside_radius_bonus_damage_pct: |-
+  %ダメージボーナス:
+
+DOTA_Tooltip_Facet_terrorblade_soul_fragment: |-
+  Soul Fragment
+
+DOTA_Tooltip_Facet_terrorblade_soul_fragment_Description: |-
+  Conjure Imageのイリュージョンは常に最大体力でスポーンするが、マナコストの代わりに体力コストが必要になる。
+
+DOTA_Tooltip_Facet_terrorblade_condemned: |-
+  Condemned
+
+DOTA_Tooltip_Facet_terrorblade_condemned_Description: |-
+  Sunderを使う際の敵への最低体力の閾値がなくなる。
+
+DOTA_Tooltip_modifier_terrorblade_dark_unity: |-
+  Dark Unity
+
+DOTA_Tooltip_modifier_terrorblade_dark_unity_Description: |-
+  Terrorbladeの近くにいる。ダメージが増加している。
+
 DOTA_Tooltip_modifier_terrorblade_reflection_slow_Description: |-
   TerrorbladeのReflectionによって移動速度と攻撃速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_modifier_terrorblade_metamorphosis_Description: |-
+  レンジ攻撃を持つ強力な悪魔。
+
 DOTA_Tooltip_modifier_terrorblade_metamorphosis_transform_aura: |-
   Metamorphosis
+
+DOTA_Tooltip_modifier_terrorblade_metamorphosis_transform_aura_Description: |-
+  レンジ攻撃可能な強力なデーモンフォーム。
+
+DOTA_Tooltip_modifier_terrorblade_metamorphosis_transform_aura_applier: |-
+  Metamorphosisオーラ
 
 DOTA_Tooltip_modifier_terrorblade_demon_zeal: |-
   Demon Zeal
@@ -19719,11 +20099,45 @@ DOTA_Tooltip_modifier_terrorblade_demon_zeal_aura: |-
 DOTA_Tooltip_modifier_terrorblade_demon_zeal_aura_Description: |-
   Terrobladeと周囲のイリュージョンに移動速度と攻撃速度のボーナスが与えられている。
 
+DOTA_Tooltip_ability_oracle_fortunes_end: |-
+  Fortune's End
+
+DOTA_Tooltip_ability_oracle_fortunes_end_Description: |-
+  チャネリング - Oracleの力を精練エネルギーのボルトに集め、解放されると対象とその周囲の敵のバフをディスペルし、ルートとダメージを与える。味方に使用するとデバフのみディスペルする。ルートの効果時間はチャネリングした時間に比例して長くなる。
+
+  ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_oracle_fortunes_end_Note0: |-
+  無敵のユニットにも効果がある。
+
+DOTA_Tooltip_ability_oracle_fates_edict: |-
+  Fate's Edict
+
+DOTA_Tooltip_ability_oracle_fates_edict_Description: |-
+  指定した対象を魅了し、ディスアームと%magic_damage_resistance_pct_tooltip%%%の魔法耐性を与える。
+
+DOTA_Tooltip_ability_oracle_purifying_flames: |-
+  Purifying Flames
+
 DOTA_Tooltip_ability_oracle_purifying_flames_Description: |-
   不純物を燃やし、対象に大きな魔法のダメージを与えてから、時間の経過とともに体力を回復させる。総回復量は初期ダメージを上回る。敵味方両方に使用可能。
 
 DOTA_Tooltip_ability_oracle_purifying_flames_Note1: |-
   Purifying Flamesのダメージで味方が死ぬことはない。
+
+DOTA_Tooltip_ability_oracle_false_promise: |-
+  False Promise
+
+DOTA_Tooltip_ability_oracle_false_promise_Description: |-
+  効果時間中、回復と受けるダメージを完全に保留することで味方1体の運命を変える。保留された回復量は増幅される。ほとんどのデバフとディスエーブルをキャスト時に取り除く。
+
+  ディスペルタイプ: 強化ディスペル
+
+DOTA_Tooltip_ability_oracle_false_promise_Note0: |-
+  ダメージと回復の保留はアーマーと魔法耐性軽減の効果を受ける。
+
+DOTA_Tooltip_ability_oracle_false_promise_Note1: |-
+  ダメージと回復の保留効果を受けている間は不死身となる。
 
 DOTA_Tooltip_ability_oracle_false_promise_heal_amp_pct: |-
   %保留中の回復量増幅:
@@ -19734,8 +20148,29 @@ DOTA_Tooltip_modifier_oracle_fortunes_end_purge: |-
 DOTA_Tooltip_modifier_oracle_fortunes_end_purge_Description: |-
   バフがディスペルされ、ルートを受けている。
 
+DOTA_Tooltip_modifier_oracle_fates_edict: |-
+  Fate's Edict
+
 DOTA_Tooltip_modifier_oracle_fates_edict_Description: |-
   攻撃ができなくなり、%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%魔法耐性を得ている。
+
+DOTA_Tooltip_modifier_oracle_false_promise_timer: |-
+  False Promise
+
+DOTA_Tooltip_modifier_oracle_false_promise_timer_Description: |-
+  False Promise終了まで、回復とダメージを保留。保留回復効果は2倍となる。
+
+DOTA_Tooltip_ability_oracle_clairvoyant_curse: |-
+  Clairvoyant Curse
+
+DOTA_Tooltip_ability_oracle_clairvoyant_curse_Description: |-
+  ヒーローレベル1毎に%spell_amplification%%%のスペル増幅を得るようになる。
+
+DOTA_Tooltip_ability_oracle_clairvoyant_cure: |-
+  Clairvoyant Cure
+
+DOTA_Tooltip_ability_oracle_clairvoyant_cure_Description: |-
+  ヒーローレベル1毎に%heal_amplification%%%の回復増幅を得るようになる。
 
 DOTA_Tooltip_ability_oracle_rain_of_destiny: |-
   Rain of Destiny
@@ -19760,6 +20195,60 @@ DOTA_Tooltip_modifier_oracle_rain_of_destiny: |-
 
 DOTA_Tooltip_modifier_oracle_rain_of_destiny_Description: |-
   %dMODIFIER_PROPERTY_HEAL_AMPLIFY_PERCENTAGE_TARGET%%%味方の回復量を増加させ、敵の回復量を減少させている。
+
+DOTA_Tooltip_Ability_oracle_prognosticate: |-
+  Prognosticate
+
+DOTA_Tooltip_Ability_oracle_prognosticate_Description: |-
+  Oracleは次にスポーンするパワールーンの場所を予言することができ(トップかボトム)、Roshanの次の正確なスポーン時間も予知できる。
+
+DOTA_Tooltip_modifier_oracle_prognosticate: |-
+  Prognosticate
+
+DOTA_Tooltip_modifier_oracle_prognosticate_Description: |-
+  Oracleは次にスポーンするパワールーンの場所を予知することができる！Alt+クリックして、メッセージを味方に伝えよう。
+
+DOTA_Tooltip_Ability_oracle_diviners_deck: |-
+  Diviner's Deck
+
+DOTA_Tooltip_Ability_oracle_diviners_deck_Description: |-
+  Oracleは%duration%秒ごとにTarot Cardを1枚ランダムにめくり、それに応じたバフを%duration%秒間獲得する。Oracleは常に次に引くTarot Cardが何かわかる。<br><br><b>Death</b>: %spell_amplification%%%スペル増幅<br><b>The Fool</b>: %gold_bonus_pct%%%ゴールド獲得量増加<br><b>The World</b>: %int_bonus_pct%%% Intelligence増加<br><b>The Lovers</b>: %heal_amplification%%%回復増幅<br><b>The Tower</b>: %barrier_amount%全ダメージバリア(%barrier_restore_time%秒間ダメージを受けなければ再生成される)
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_death_next: |-
+  Death - 次のTarot Card
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_death_next_Description: |-
+  Oracleは次にDeathを引く。
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_death: |-
+  Death
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_death_Description: |-
+  スペル増幅が%dMODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_fool_next: |-
+  The Fool - 次のTarot Card
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_fool_next_Description: |-
+  Oracleは次にThe Foolを引く。
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_fool: |-
+  The Fool
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_fool_Description: |-
+  ゴールド獲得量が%dMODIFIER_PROPERTY_GOLD_RATE_BOOST%%%増加している。
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_world_next: |-
+  The World - 次のTarot Card
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_world_next_Description: |-
+  Oracleは次にThe Worldを引く。
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_world: |-
+  The World
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_world_Description: |-
+  Intelligenceが%dMODIFIER_PROPERTY_STATS_INTELLECT_BONUS_PERCENTAGE%%%増加している。
 
 DOTA_Tooltip_ability_techies_land_mines_radius: |-
   爆発範囲:
