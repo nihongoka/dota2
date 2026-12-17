@@ -3729,6 +3729,9 @@ DOTA_Tooltip_modifier_lion_finger_of_death: |-
 DOTA_Tooltip_modifier_lion_finger_of_death_Description: |-
   魔力によって引き裂かれそうになっている。
 
+DOTA_Tooltip_modifier_lion_finger_of_death_delay: |-
+  Finger of Death
+
 DOTA_Tooltip_modifier_lion_finger_of_death_delay_Description: |-
   殺された場合、詠唱したヒーローのFinger of Deathの威力は永続的に増加する。
 
@@ -4510,6 +4513,9 @@ DOTA_Tooltip_ability_pudge_rot_Lore: |-
 
 DOTA_Tooltip_ability_pudge_rot_Note0: |-
   Rotを使用してもPudgeのチャネリングは中断しない。
+
+DOTA_Tooltip_ability_pudge_rot_Note1: |-
+  Rotは透明状態の敵にも当たる。
 
 DOTA_Tooltip_ability_pudge_rot_Note2: |-
   Pudgeがサイレンスされている間、発動したRotは無効化できない。
