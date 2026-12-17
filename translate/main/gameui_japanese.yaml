@@ -40,11 +40,29 @@ GameUI_JoystickLookType: |-
 GameUI_JoystickNormal: |-
   ノーマル
 
+GameUI_JoystickInverted: |-
+  反転
+
 GameUI_JoystickMoveLookSticks: |-
   ジョイスティック
 
 GameUI_JoystickSouthpaw: |-
   左利き用
+
+GameUI_JoystickLookSpeedPitch: |-
+  上下感度
+
+GameUI_JoystickLookSpeedYaw: |-
+  左右感度
+
+GameUI_PasswordPrompt: |-
+  パスワードを入力して下さい
+
+GameUI_PasswordDisablePrompt: |-
+  パスワードを入力して下さい
+
+GameUI_PasswordReentryPrompt: |-
+  パスワードを再度入力して下さい
 
 GameUI_Cancel: |-
   キャンセル
@@ -85,6 +103,21 @@ GameUI_PlayerName: |-
 GameUI_NewGame: |-
   新しいゲーム
 
+GameUI_Easy: |-
+  簡単
+
+GameUI_Medium: |-
+  普通
+
+GameUI_Hard: |-
+  難しい
+
+GameUI_SelectSkill: |-
+  戦闘難易度を選択する
+
+GameUI_StartNewGame: |-
+  ゲーム開始
+
 GameUI_MusicVolume: |-
   音量
 
@@ -106,11 +139,20 @@ GameUI_UseDefaults: |-
 GameUI_Quit: |-
   ゲームを終了
 
+GameUI_SteamPassword: |-
+  Steam パスワード
+
 GameUI_Start: |-
   開始
 
 GameUI_Console: |-
   コンソール
+
+GameUI_Options: |-
+  オプション
+
+GameUI_Keyboard: |-
+  キーボード
 
 GameUI_Mouse: |-
   マウス
@@ -129,6 +171,9 @@ GameUI_Advanced: |-
 
 GameUI_Server: |-
   サーバー
+
+GameUI_KeyboardSettings: |-
+  キーボード設定
 
 GameUI_GameMenu_Matchmaker: |-
   マッチメイキング
@@ -156,6 +201,12 @@ GameUI_GameMenu_ReplayDemos: |-
 
 GameUI_GameMenu_Quit: |-
   終了
+
+GameUI_PasswordsDontMatch: |-
+  入力されたパスワードが間違っています！
+
+GameUI_MustEnterPassword: |-
+  パスワードを入力して下さい
 
 GameUI_Loading: |-
   ロード中...
@@ -199,11 +250,23 @@ GameUI_GameMenu_Disconnect: |-
 GameUI_GameMenu_PlayerList: |-
   プレイヤーをミュート
 
+GameUI_OutOfDate_Title: |-
+  ゲームが最新の状態ではありません
+
 GameUI_QuitConfirmationTitle: |-
   ゲームを退出
 
 GameUI_Disconnect: |-
   切断
+
+GameUI_MuteIngameVoice: |-
+  ゲーム内の音声をミュート
+
+GameUI_UnmuteIngameVoice: |-
+  ゲーム内の音声ミュートを解除
+
+GameUI_QuickSave: |-
+  クイックセーブ
 
 GameUI_CurrentPlayers: |-
   プレイヤーをミュート
@@ -214,8 +277,20 @@ GameUI_LoadingFilename: |-
 GameUI_EventList: |-
   イベントリスト
 
+GameUI_Add: |-
+  追加
+
+GameUI_Remove: |-
+  削除
+
+GameUI_Save: |-
+  セーブ
+
 GameUI_Time: |-
   時間
+
+GameUI_CrosshairRed: |-
+  赤
 
 GameUI_CrosshairGreen: |-
   緑

@@ -37,6 +37,9 @@ dota_ability_variable_mana_regen: |-
 dota_ability_variable_spell_amp: |-
   スペルダメージ
 
+dota_ability_variable_debuff_amp: |-
+  デバフ持続時間
+
 dota_ability_variable_move_speed: |-
   移動速度
 
@@ -9808,6 +9811,9 @@ DOTA_Tooltip_ability_tinker_laser_miss_rate: |-
 DOTA_Tooltip_ability_tinker_laser_duration: |-
   盲目効果時間:
 
+DOTA_Tooltip_ability_tinker_laser_laser_damage: |-
+  レーザーダメージ:
+
 DOTA_Tooltip_ability_tinker_laser_radius_explosion: |-
   範囲:
 
@@ -9841,8 +9847,17 @@ DOTA_Tooltip_ability_tinker_march_of_the_machines_scepter_description: |-
 DOTA_Tooltip_ability_tinker_march_of_the_machines_facet_tinker_repair_bots: |-
   March of the Machinesはスタックしない一時的な回復を味方ヒーローに与える。
 
+DOTA_Tooltip_ability_tinker_march_of_the_machines_Note0: |-
+  ロボット軍団は %machines_per_sec% 秒ごとに生成され大行進する。
+
 DOTA_Tooltip_ability_tinker_march_of_the_machines_radius: |-
   範囲:
+
+DOTA_Tooltip_ability_tinker_march_of_the_machines_duration: |-
+  持続時間:
+
+DOTA_Tooltip_ability_tinker_march_of_the_machines_damage: |-
+  ダメージ:
 
 DOTA_Tooltip_ability_tinker_march_of_the_machines_heal_per_second: |-
   毎秒回復量:
@@ -9858,6 +9873,9 @@ DOTA_Tooltip_ability_tinker_rearm_abilitydraft_note: |-
 
 DOTA_Tooltip_ability_tinker_rearm_Description: |-
   チャネリング - Tinkerのスキルのクールダウンをリセットする。
+
+DOTA_Tooltip_ability_tinker_rearm_abilitychanneltime: |-
+  リセットまでの時間:
 
 DOTA_Tooltip_ability_tinker_rearm_magic_resistance: |-
   %ボーナス魔法耐性:
@@ -9894,6 +9912,9 @@ DOTA_Tooltip_ability_tinker_keen_teleport_Description: |-
 
 DOTA_Tooltip_ability_tinker_keen_teleport_channel_time_tooltip: |-
   詠唱時間:
+
+DOTA_Tooltip_modifier_tinker_laser_blind: |-
+  レーザーブラインド
 
 DOTA_Tooltip_modifier_tinker_laser_blind_Description: |-
   攻撃が%dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%の確率でミスしている。
@@ -19449,6 +19470,9 @@ DOTA_Tooltip_ability_visage_grave_chill_Description: |-
 
 DOTA_Tooltip_ability_visage_grave_chill_Note1: |-
   対象の速度減少とは独立して速度増加効果を得る。
+
+DOTA_Tooltip_ability_visage_grave_chill_Note2: |-
+  Grave Chillを使うとVisageから%radius%以内のFamiliarも同様のボーナスを受ける。
 
 DOTA_Tooltip_ability_visage_grave_chill_movespeed_bonus: |-
   %移動速度吸収:
