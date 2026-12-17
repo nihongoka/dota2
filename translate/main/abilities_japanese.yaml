@@ -1771,19 +1771,110 @@ npc_dota_badguys_fort: |-
 npc_dota_goodguys_fillers: |-
   建造物
 
+npc_dota_badguys_fillers: |-
+  建造物
+
+npc_dota_watch_tower: |-
+  アウトポスト
+
+npc_dota_lantern: |-
+  ウォッチャー
+
+npc_dota_xp_fountain: |-
+  ウィズダムの神殿
+
+npc_dota_stone_of_recall: |-
+  Stone of Recall
+
+npc_dota_stone_of_recall_summoned: |-
+  Stone of Recall
+
+npc_dota_phantomassassin_gravestone: |-
+  Paradox Memorial
+
+DOTA_Tooltip_ValueFormatter_Value: |-
+  %s1
+
+DOTA_Tooltip_ValueFormatter_Duration: |-
+  %s1s
+
+DOTA_Tooltip_ValueFormatter_Percent: |-
+  %s1%
+
+DOTA_Tooltip_ability_fountain_glyph_Description: |-
+  - 味方の建造物とレーンクリープに無敵を付与する。<br>- タワーが複数体攻撃になる <span class="Footnote">(ティア1タワーを除く)</span>.<br>- 2チャージある。
+
 DOTA_Tooltip_ability_fountain_glyph_duration_structures: |-
   効果時間(建造物): <span class="GameplayValues">7</span>
+
+DOTA_Tooltip_ability_fountain_glyph_duration_creeps: |-
+  効果時間(クリープ): <span class="GameplayValues">3</span>
 
 DOTA_Tooltip_ability_fountain_glyph_multishot_targets: |-
   追加攻撃対象数: <span class="GameplayValues">5</span>
 
+DOTA_Tooltip_ability_fountain_glyph_use_cooldown: |-
+  クールダウン: <span class="GameplayValues">{d:glyph_use_cooldown}秒</span>
+
+DOTA_Tooltip_ability_fountain_glyph_restore_time: |-
+  チャージ回復時間: <span class="GameplayValues">{s:glyph_base_cooldown}分</span>
+
+DOTA_Tooltip_ability_fountain_buyback_Description: |-
+  ゴールドを支払い、ヒーローを即座にリスポーンさせる。
+
+DOTA_Tooltip_ability_radar_Description: |-
+  指定した範囲900の地点を8秒間スキャンする。8秒間の間、その地点に敵ヒーローがいるかどうかを表示する。
+
+DOTA_Tooltip_courier_respawn: |-
+  死亡
+  %s1秒でリスポーン
+
 DOTA_Tooltip_modifier_turbo_courier_invulnerable_Description: |-
   クーリエはあなたのスキルに恐怖しない。
+
+DOTA_Tooltip_ability_ad_scepter_grant: |-
+  セプターはアビリティを付与する: <font color="#ffffff"><b>%s1</b></font>
+
+DOTA_Tooltip_ability_ad_shard_grant: |-
+  シャードはアビリティを付与する: <font color="#ffffff"><b>%s1</b></font>
+
+DOTA_Tooltip_ability_ad_normal_grant: |-
+  追加アビリティも付与される: <font color="#ffffff"><b>%s1</b></font>
+
+DOTA_Tooltip_ability_ad_toggling_autocast_description: |-
+  <span class="ADWhite"><b>%s1</b></span>を発動するには<span class="ADWhite"><b>%s2</b></span>のオートキャストを切り替えてください。
+
+DOTA_tooltip_modifier_armor_per_barracks: |-
+  Barracks Reinforcement
+
+DOTA_tooltip_modifier_armor_per_barracks_Description: |-
+  残っているバラックから強化されている。アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%増加している。
+
+DOTA_Tooltip_ability_courier_go_to_secretshop_Description: |-
+  クーリエをあなたのチーム側のシークレットショップに向かわせる
+
+DOTA_Tooltip_ability_courier_shield_Description: |-
+  クーリエに無敵シールドを付与する
+
+DOTA_Tooltip_ability_courier_burst_Description: |-
+  クーリエは%duration%秒の間、スピードブーストを獲得する
+
+DOTA_Tooltip_ability_courier_autodeliver_Description: |-
+  アイテムの自動配達を切り替える。
+
+DOTA_Tooltip_ability_necronomicon_warrior_sight_Description: |-
+  透明ユニットを看破する。
 
 DOTA_Tooltip_ability_necronomicon_archer_purge_Description: |-
   敵の有用なバフをディスペルし、移動速度を遅くする。
 
   ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_necronomicon_archer_purge_Note0: |-
+  スローは100%%から始まり、時間経過とともに20%%まで下がる。
+
+DOTA_Tooltip_modifier_necronomicon_archer_purge: |-
+  パージ
 
 DOTA_Tooltip_ability_antimage_mana_break_Description: |-
   攻撃するたびに相手のマナを燃焼させ、燃やしたマナの割合に等しいダメージを与える。
@@ -1791,8 +1882,26 @@ DOTA_Tooltip_ability_antimage_mana_break_Description: |-
 DOTA_Tooltip_ability_antimage_mana_break_Lore: |-
   Turstarkuriの僧侶たちによって改良されたこの平和的な技は、魔法エネルギーを持ち主に向けるものである。
 
+DOTA_Tooltip_ability_antimage_mana_break_scepter_Description: |-
+  ヒット毎の最大マナ燃焼を増加させる。
+
+DOTA_Tooltip_ability_antimage_mana_break_Note0: |-
+  Mana Breakはイリュージョンに対しては%illusion_percentage%%%のマナバーンを与える。
+
+DOTA_Tooltip_ability_antimage_mana_break_mana_per_hit: |-
+  ヒット毎のマナ燃焼量:
+
+DOTA_Tooltip_ability_antimage_mana_break_mana_per_hit_pct: |-
+  ヒット毎最大マナ燃焼量:
+
+DOTA_Tooltip_ability_antimage_mana_break_percent_damage_per_burn: |-
+  ダメージごとマナ燃焼:
+
 DOTA_Tooltip_Facet_antimage_magebanes_mirror: |-
   Magebane's Mirror
+
+DOTA_Tooltip_Facet_antimage_magebanes_mirror_Description: |-
+  Counterspellがスペルをブロックすると、即座にそのスペルのマナコストの一定割合を敵が消費し、消費したマナコストに応じたダメージを与える。
 
 DOTA_Tooltip_Facet_antimage_mana_thirst: |-
   Mana Thirst
@@ -1821,6 +1930,9 @@ DOTA_Tooltip_modifier_antimage_thirst_effect_Description: |-
 DOTA_Tooltip_ability_antimage_persectur: |-
   Persecutor
 
+DOTA_Tooltip_ability_antimage_persectur_Description: |-
+  攻撃が敵のマナの不足割合に応じてスローを与えるようになる。最小スローは%mana_threshold%%%マナ、最大スローは0%%マナ。敵のマナが%mana_threshold%%%以上の場合は効果がない。
+
 DOTA_Tooltip_ability_antimage_persectur_Note0: |-
   イリュージョンに対しては最大の効果が適用される。
 
@@ -1832,6 +1944,9 @@ DOTA_Tooltip_ability_antimage_persectur_move_slow_max: |-
 
 DOTA_Tooltip_ability_antimage_persectur_slow_duration: |-
   スロー効果時間:
+
+DOTA_Tooltip_modifier_antimage_persectur_slow: |-
+  Persecutorスロー
 
 DOTA_Tooltip_modifier_antimage_persectur_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
@@ -1848,17 +1963,50 @@ DOTA_Tooltip_modifier_antimage_empowered_mana_break_debuff_Description: |-
 DOTA_Tooltip_ability_antimage_blink_Lore: |-
   死神との出会いの中で、Anti-Mageは捉えどころのない存在であることの価値を学んだ。
 
+DOTA_Tooltip_ability_antimage_blink_Note0: |-
+  Blinkを使用することで、向かってくる投射物をかわすことができる。
+
+DOTA_Tooltip_ability_antimage_blink_scepter_Description: |-
+  Blinkキャスト後%empowered_mana_break_duration%秒以内に発動したMana Breakが、追加で最大マナの%empowered_max_burn_pct_tooltip%%%を燃焼し、短時間対象のマナ回復および自然回復を阻害するデバフを与えるようになる。このデバフはディスペル不可能である。
+
 DOTA_Tooltip_ability_antimage_blink_empowered_mana_break_debuff_duration_tooltip: |-
   デバフ効果時間:
 
 DOTA_Tooltip_ability_antimage_counterspell_ally: |-
   Counterspell Ally
 
+DOTA_Tooltip_ability_antimage_counterspell_ally_Facet_antimage_magebanes_mirror: |-
+  Counterspellが防いだスペルの消費マナと同等のマナバーンを与え、その%damage_from_mana_drain_percent%%%分のダメージを与えるようになる。このダメージはスペル毎に最大%max_damage_from_mana_drain%まで与える。
+
+DOTA_Tooltip_ability_antimage_counterspell_ally_Description: |-
+  指定した味方にCounterspellのシールドを与え、対象指定スペルを即座に敵にブロックし反射する。 CounterspellまたはCounterspell Allyでスペルをブロックした敵の横にAnti-Mageのイリュージョンを生成する。
+
+DOTA_Tooltip_ability_antimage_counterspell_ally_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_antimage_counterspell_Facet_antimage_magebanes_mirror: |-
+  Counterspellが防いだスペルの消費マナと同等のマナバーンを与え、その%damage_from_mana_drain_percent%%%分のダメージを与えるようになる。このダメージはスペル毎に最大%max_damage_from_mana_drain%まで与える。
+
+DOTA_Tooltip_ability_antimage_counterspell_shard_Description: |-
+  このスキルが敵ユニットのアビリティを反射するたびに、Anti-Mageのイリュージョンを作成しその敵ユニットにBlinkさせて攻撃させるようになる。
+
+DOTA_Tooltip_ability_antimage_counterspell_Description: |-
+  永続的な魔法耐性を得る。発動すると自身を対象とするあらゆるスキルをブロックし反射するシールドを展開する。
+
 DOTA_Tooltip_ability_antimage_counterspell_Lore: |-
   適切な集中により、Anti-Mageは本来の抵抗力を計算された報復に変えることができる。
 
 DOTA_Tooltip_ability_antimage_counterspell_Note0: |-
   Breakはパッシブの魔法耐性を無効化する。
+
+DOTA_Tooltip_ability_antimage_counterspell_magic_resistance: |-
+  魔法耐性:
+
+DOTA_Tooltip_ability_antimage_counterspell_reflected_spell_amp: |-
+  反射スペル増幅:
+
+DOTA_Tooltip_ability_antimage_counterspell_reflected_debuff_duration_pct: |-
+  %反射スペルのデバフ持続時間ボーナス:
 
 DOTA_Tooltip_ability_antimage_mana_void_Description: |-
   対象のユニットが失っているマナの一定割合分のダメージを、その対象と周囲の敵に与える。<br>さらに、対象をミニスタンさせる。
@@ -1869,11 +2017,38 @@ DOTA_Tooltip_ability_antimage_mana_void_Facet_antimage_mana_thirst: |-
 DOTA_Tooltip_ability_antimage_mana_void_Lore: |-
   敵を屈服させた後、Anti-Mageは魔術を使ったことに罰を与える。
 
+DOTA_Tooltip_ability_antimage_mana_void_Note0: |-
+  ダメージは選択した対象のマナに基づいて計算されるが、効果範囲内の全ての敵にそのダメージが適用される。
+
+DOTA_Tooltip_ability_antimage_mana_void_mana_void_damage_per_mana: |-
+  失っている1マナごとのダメージ:
+
+DOTA_Tooltip_ability_antimage_mana_void_mana_void_aoe_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_antimage_mana_void_bonus_attack_damage: |-
+  MANA THIRST最大攻撃力:
+
+DOTA_Tooltip_modifier_antimage_counterspell: |-
+  Counterspell シールド
+
+DOTA_Tooltip_modifier_antimage_counterspell_Description: |-
+  自分を対象にした全ての呪文を無効化し、敵に反射させる。
+
 DOTA_Tooltip_ability_queenofpain_shadow_strike_Description: |-
   大きな初期ダメージと、時間が経つにつれて与える継続ダメージを与える毒仕込みのダガーを放つ。毒を受けたユニットは、移動速度が%duration%秒間減少する。<br>ダメージは%damage_interval%秒毎に発生する。
 
+DOTA_Tooltip_ability_queenofpain_shadow_strike_scepter_Description: |-
+  Shadow Strikeが効果範囲%aoe_radius%内の敵全体に与えるようになる。Shadow Strikeの効果終了時、または敵ヒーローに再度効果を与えた場合、対象はScream of Painを放出し近くの敵にダメージを与える。
+
 DOTA_Tooltip_ability_queenofpain_shadow_strike_Lore: |-
   Akashaは、その仇を取った短剣によって、犠牲者の苦しみを愉しむ。
+
+DOTA_Tooltip_ability_queenofpain_shadow_strike_Note0: |-
+  効果を受けたユニットは効果期間中、1秒ごとに少しずつ元の移動速度へ戻る。
+
+DOTA_Tooltip_ability_queenofpain_shadow_strike_Note1: |-
+  Shadow Strikeの効果を受けたユニットは、自分の体力が最大体力の25%以下になった時、味方からのディナイが可能になる。
 
 DOTA_Tooltip_ability_queenofpain_shadow_strike_duration_damage: |-
   チックダメージ:
@@ -1881,17 +2056,56 @@ DOTA_Tooltip_ability_queenofpain_shadow_strike_duration_damage: |-
 DOTA_Tooltip_ability_queenofpain_shadow_strike_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_queenofpain_blink_Description: |-
+  Queen of Painが戦闘への出入りを可能にする短距離テレポーテーション。
+
+DOTA_Tooltip_ability_queenofpain_blink_shard_description: |-
+  Blinkの発動地点と到着地点の両方で効果範囲%shard_aoe%の衝撃波を発生させる。衝撃波は%shard_damage%ダメージと%shard_duration%秒間のサイレンスを与える。
+
 DOTA_Tooltip_ability_queenofpain_blink_Lore: |-
   シークレットクイーンの肩書き通り、彼女の与える苦痛からは逃れられない。
+
+DOTA_Tooltip_ability_queenofpain_blink_Note0: |-
+  Blinkを使用することで、向かってくる投射物をかわすことができる。
+
+DOTA_Tooltip_ability_queenofpain_scream_of_pain_Description: |-
+  Queen of Painは突き刺すような叫び声を上げて、周囲の敵にダメージを与える。<br><br>このスキルでヒーローに与えたダメージの%damage_reflected_to_self%%%が自身に反射される。
 
 DOTA_Tooltip_ability_queenofpain_scream_of_pain_Lore: |-
   情熱的なAkashaの叫びは敵を手招き、その魂を奪う。
 
+DOTA_Tooltip_ability_queenofpain_scream_of_pain_Note0: |-
+  Scream Of Painは透明のユニットに命中する。
+
+DOTA_Tooltip_ability_queenofpain_scream_of_pain_Note1: |-
+  Scream Of Painはディスジョイントできない。
+
+DOTA_Tooltip_ability_queenofpain_scream_of_pain_Note2: |-
+  イリュージョンへのダメージは反射しない。軽減前のダメージが反射され、このダメージで死ぬことはない。
+
+DOTA_Tooltip_ability_queenofpain_scream_of_pain_Note3: |-
+  反射ダメージはライフスティールを発生させず、再反射することもない。
+
+DOTA_Tooltip_ability_queenofpain_scream_of_pain_area_of_effect: |-
+  範囲:
+
 DOTA_Tooltip_ability_queenofpain_scream_of_pain_damage: |-
   ダメージ:
 
+DOTA_Tooltip_ability_queenofpain_sonic_wave_Description: |-
+  Queen of Painの前方に巨大な音の波を発生させ、敵ユニットに大ダメージを与えてノックバックさせる。
+
 DOTA_Tooltip_ability_queenofpain_sonic_wave_Lore: |-
   彼女の責め苦の中でも最も強烈なAkashaの音波は哀れな敵を苦痛で飲み込む。
+
+DOTA_Tooltip_ability_queenofpain_sonic_wave_Note0: |-
+  Sonic Waveは、最大で1150ユニット離れたユニットに命中する。
+
+DOTA_Tooltip_ability_queenofpain_sonic_wave_final_aoe: |-
+  最終半径:
+
+DOTA_Tooltip_modifier_queenofpain_shadow_strike_Description: |-
+  定期的にダメージを受け、移動速度が%fMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%遅くなる。
 
 DOTA_Tooltip_modifier_queenofpain_sonic_wave_damage: |-
   Sonic Wave
@@ -1911,6 +2125,21 @@ DOTA_Tooltip_ability_queenofpain_masochist_spell_amplification: |-
 DOTA_Tooltip_ability_queenofpain_masochist_damage_reflected_to_self: |-
   %反射されるスペルダメージの割合:
 
+DOTA_Tooltip_ability_queenofpain_masochist_Note0: |-
+  イリュージョンへのダメージは反射しない。
+
+DOTA_Tooltip_ability_queenofpain_masochist_Note1: |-
+  ダメージ軽減する前のダメージが反射する。
+
+DOTA_Tooltip_ability_queenofpain_masochist_Note2: |-
+  反射ダメージで死ぬことはない。
+
+DOTA_Tooltip_ability_queenofpain_masochist_Note3: |-
+  アイテムによる反射ダメージも含む。
+
+DOTA_Tooltip_ability_queenofpain_masochist_Note4: |-
+  このアビリティによるダメージは反射ダメージとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
+
 DOTA_Tooltip_ability_queenofpain_succubus: |-
   Succubus
 
@@ -1920,17 +2149,32 @@ DOTA_Tooltip_ability_queenofpain_bondage: |-
 DOTA_Tooltip_ability_queenofpain_bondage_Description: |-
   Queen of Painは範囲%radius%以内にいる敵からスペルダメ―ジを受けるたびに、受けたダメージの%spell_reflect_pct%%%を反射する。
 
+DOTA_Tooltip_facet_queenofpain_facet_bondage: |-
+  Bondage
+
+DOTA_Tooltip_facet_queenofpain_facet_bondage_Description: |-
+  Queen of Painがスペルダメージを反射するようになる。Succubusのスペルライフスティールがピュアや魔法ダメージの反射でも発生するようになる。
+
+DOTA_Tooltip_facet_queenofpain_lifesteal: |-
+  Succubus Facet
+
 DOTA_Tooltip_ability_lina_dragon_slave_Description: |-
   ドラゴンブレスの呪文を詠唱し、進路上のすべての敵を焼き焦がす炎の波を放つ。
 
 DOTA_Tooltip_ability_lina_dragon_slave_Lore: |-
   Misruleの焼き焦げた不毛の地で、Linaは砂漠の竜が放つ炎の息を操る術を遊びで覚えた。
 
+DOTA_Tooltip_ability_lina_dragon_slave_Note1: |-
+  スペルブロックとスペル反射を誘発させない。
+
 DOTA_Tooltip_ability_lina_dragon_slave_dragon_slave_damage: |-
   ダメージ:
 
 DOTA_Tooltip_ability_lina_light_strike_array_Lore: |-
   Linaの特質は太陽のエネルギーを集中させることを可能にし、意のままに空気を燃やすことができる。
+
+DOTA_Tooltip_ability_lina_fiery_soul: |-
+  Fiery Soul
 
 DOTA_Tooltip_ability_lina_fiery_soul_Description: |-
   Linaがスキルを敵に当てる度に攻撃と移動速度のボーナスを付与する。この効果は重複する。持続時間は%fiery_soul_stack_duration%秒。
@@ -1944,20 +2188,38 @@ DOTA_Tooltip_ability_lina_fiery_soul_Note0: |-
 DOTA_Tooltip_ability_lina_fiery_soul_Note1: |-
   アイテムを使用してもFiery Soulは発動しない。
 
+DOTA_Tooltip_ability_lina_laguna_blade: |-
+  Laguna Blade
+
 DOTA_Tooltip_ability_lina_laguna_blade_Description: |-
   敵ユニット1体に稲妻を放ち、大ダメージを与える。
 
 DOTA_Tooltip_ability_lina_laguna_blade_Facet_lina_supercharge: |-
   Laguna Bladeを撃つと一時的にFiery Soulのスタックを得る。
 
+DOTA_Tooltip_ability_lina_laguna_blade_shard_description: |-
+  Laguna Bladeを発動するとLinaにFiery Soulのスタックを与えるようになる。
+
 DOTA_Tooltip_ability_lina_laguna_blade_Lore: |-
   Linaの周りの空気はあまりに強烈に熱くなる為、近づきすぎた敵は白熱する稲妻で焼け焦がされる。
+
+DOTA_Tooltip_ability_lina_laguna_blade_Note0: |-
+  Laguna Bladeは、スキルを使用した後ダメージを与える前に%damage_delay%の遅延を持ち、特定のアビリティでダメージを回避することができる。
+
+DOTA_Tooltip_ability_lina_laguna_blade_damage: |-
+  ダメージ:
 
 DOTA_Tooltip_ability_lina_laguna_blade_supercharge_stacks: |-
   チャージされるスタック数:
 
+DOTA_Tooltip_ability_lina_laguna_blade_supercharge_duration: |-
+  スーパーチャージ効果時間:
+
 DOTA_Tooltip_ability_lina_flame_cloak: |-
   Flame Cloak
+
+DOTA_Tooltip_ability_lina_flame_cloak_Description: |-
+  飛行ユニットになり、スペルダメージと魔法耐性が増加する。
 
 DOTA_Tooltip_ability_lina_flame_cloak_flame_cloak_duration: |-
   効果時間:
@@ -1974,8 +2236,26 @@ DOTA_Tooltip_modifier_lina_flame_cloak: |-
 DOTA_Tooltip_modifier_lina_flame_cloak_Description: |-
   障害物の上を通ることが出来る。魔法耐性が %dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%、スペルダメージが%dMODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE%%%増加している。
 
+DOTA_Tooltip_ability_lina_combustion_Description: |-
+  Linaが敵ヒーローに%damage_threshold%のダメージを与えるごとにオーバーヒートし、その敵の周囲のほかの敵にもダメージを与える。この効果は1回のダメージで複数回発動する。イリュージョンが与えるオーバーヒートダメージは少ない。
+
+DOTA_Tooltip_ability_lina_combustion_damage: |-
+  オーバーヒートダメージ:
+
+DOTA_Tooltip_ability_lina_combustion_damage_aoe: |-
+  オーバーヒート範囲:
+
+DOTA_Tooltip_ability_lina_combustion_damage_illusions: |-
+  オーバーヒートダメージ(イリュージョン):
+
+DOTA_Tooltip_modifier_lina_overheat: |-
+  Combusting
+
 DOTA_Tooltip_ability_lina_slow_burn: |-
   Slow Burn
+
+DOTA_Tooltip_ability_lina_slow_burn_Description: |-
+  Linaのアビリティのダメージは%burn_duration%秒かけて追加で%burn_damage_pct%%%分のダメージ与える。
 
 DOTA_Tooltip_modifier_lina_slow_burn: |-
   Burning
@@ -1992,11 +2272,17 @@ DOTA_Tooltip_Facet_lina_dot_Description: |-
 DOTA_Tooltip_Facet_lina_supercharge: |-
   Thermal Runaway
 
+DOTA_Tooltip_Facet_lina_supercharge_Description: |-
+  Laguna Bladeを発動するとSuperchargeが発生し、一時的にFiery Soulのスタックが大幅に貯まる。
+
 DOTA_Tooltip_modifier_lina_dragon_slave_burn: |-
   Dragon Slave
 
 DOTA_Tooltip_modifier_lina_dragon_slave_burn_Description: |-
   炎によって持続ダメージを与えられている。
+
+DOTA_Tooltip_modifier_lina_fiery_soul: |-
+  Fiery Soul
 
 DOTA_Tooltip_modifier_lina_laguna_blade: |-
   Laguna Blade
@@ -2004,11 +2290,23 @@ DOTA_Tooltip_modifier_lina_laguna_blade: |-
 DOTA_Tooltip_modifier_lina_laguna_blade_Description: |-
   エレメンタルエナジーで吹き飛ばされる。
 
+DOTA_Tooltip_modifier_lina_laguna_blade_barrier: |-
+  Laguna Blade
+
+DOTA_Tooltip_modifier_lina_laguna_blade_barrier_Description: |-
+  %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT%のダメージを吸収している。
+
 DOTA_Tooltip_modifier_lina_super_charged: |-
   Supercharged
 
 DOTA_Tooltip_modifier_lina_super_charged_Description: |-
   Fiery Soulのスタック数が増加している。
+
+DOTA_Tooltip_ability_mirana_arrow: |-
+  Sacred Arrow
+
+DOTA_Tooltip_ability_mirana_arrow_Description: |-
+  圧倒的な精密さで射程の長い矢を発射し、最初に命中した敵ユニットにスタンとダメージを与える。矢が飛翔した距離に応じて、スタン時間は%arrow_min_stun%秒から%arrow_max_stun%秒となり、最高%arrow_bonus_damage%のボーナスダメージが追加される。Ancientではないクリープに当たった場合即死させる。
 
 DOTA_Tooltip_ability_mirana_arrow_scepter_description: |-
   飛翔している最初のSacred Arrowの近くにいる敵にStarstormを放つ。また、最初のSacred Arrowに当たった敵により小さいダメージを与える第二のStarstormを放つ。
@@ -2022,17 +2320,104 @@ DOTA_Tooltip_ability_mirana_arrow_scepter_starstorm_target_pct: |-
 DOTA_Tooltip_ability_mirana_arrow_Lore: |-
   月光のエネルギーは月の姫の矢をより強力にする。
 
+DOTA_Tooltip_ability_mirana_arrow_Note0: |-
+  距離150を飛翔するたび、スタン時間は0.5秒追加され、ボーナスダメージは14追加される。
+
+DOTA_Tooltip_ability_mirana_arrow_Note1: |-
+  Sacred Arrowは透明の敵にも当たる。
+
+DOTA_Tooltip_ability_mirana_arrow_Note2: |-
+  Aghanim's ScepterによるStarstormにStarstruckは付与されない。
+
+DOTA_Tooltip_ability_mirana_arrow_arrow_range: |-
+  距離:
+
+DOTA_Tooltip_ability_mirana_arrow_arrow_min_stun: |-
+  最小スタン:
+
+DOTA_Tooltip_ability_mirana_arrow_arrow_max_stun: |-
+  最長スタン:
+
+DOTA_Tooltip_ability_mirana_arrow_arrow_bonus_damage: |-
+  最大ボーナスダメージ:
+
+DOTA_Tooltip_ability_mirana_invis: |-
+  Moonlight Shadow
+
+DOTA_Tooltip_ability_mirana_invis_Description: |-
+  Miranaとすべての味方ヒーローを透明にし、ボーナス移動速度を与える。Miranaが与えるボーナスダメージも徐々に増加させる。もしヒーローが姿を表しても、Moonlight Shadowの効果時間が切れていない限り、透明状態に戻る。
+
 DOTA_Tooltip_ability_mirana_invis_Lore: |-
   Selemeneと共にしたことで、Miranaは大地へ降り注ぐ光を遮り、味方を影で隠すことが可能となった。
+
+DOTA_Tooltip_ability_mirana_invis_Note0: |-
+  効果を受けているユニットは敵をオートアタックしない。
+
+DOTA_Tooltip_ability_mirana_invis_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_mirana_invis_bonus_movement_speed: |-
   %移動速度増加:
 
+DOTA_Tooltip_ability_mirana_invis_bonus_outgoing_damage_pct: |-
+  %自身へのダメージボーナス:
+
+DOTA_Tooltip_ability_mirana_leap: |-
+  Leap
+
+DOTA_Tooltip_ability_mirana_leap_shard_description: |-
+  Leapのチャージ数が%additional_charges%増える。
+
+DOTA_Tooltip_ability_mirana_leap_Facet_mirana_leaps_and_bounds: |-
+  Leapの着地時に周囲%root_radius%以内の対象に%root_duration%秒間ルートを与える。
+
 DOTA_Tooltip_ability_mirana_leap_Lore: |-
   戦場でMiranaの象徴である白い獣に気づかない者はいない。
 
+DOTA_Tooltip_ability_mirana_leap_leap_distance: |-
+  距離:
+
+DOTA_Tooltip_ability_mirana_leap_leap_speedbonus: |-
+  %移動速度ボーナス:
+
+DOTA_Tooltip_ability_mirana_leap_leap_speedbonus_as: |-
+  攻撃速度ボーナス:
+
+DOTA_Tooltip_ability_mirana_starfall: |-
+  Starstorm
+
+DOTA_Tooltip_ability_mirana_starfall_Description: |-
+  周囲の敵ユニット全員に隕石を落としてダメージを与える。範囲%starfall_secondary_radius%以内にいるMiranaに一番近い敵ユニットには追加の隕石が降ってくる。
+
+DOTA_Tooltip_ability_mirana_starfall_Facet_mirana_starstruck: |-
+  Starstormの追加の隕石のダメージは増加し、攻撃ミスも与える。
+
+DOTA_Tooltip_ability_mirana_starfall_Lore: |-
+  女神は姫に力を与えるために、時に雲層を破る。
+
+DOTA_Tooltip_ability_mirana_starfall_Note0: |-
+  StarstormはLinken's Sphereによってブロックされない。
+
+DOTA_Tooltip_ability_mirana_starfall_Note1: |-
+  Starstormは透明のユニットに命中しない。
+
+DOTA_Tooltip_ability_mirana_starfall_Note2: |-
+  Starstormの追加の隕石が発生する時にそのユニットが死んでいた場合、他のユニットに追加攻撃が発生する。
+
+DOTA_Tooltip_ability_mirana_starfall_starfall_radius: |-
+  範囲:
+
 DOTA_Tooltip_ability_mirana_starfall_damage: |-
   ダメージ:
+
+DOTA_Tooltip_ability_mirana_starfall_secondary_starfall_damage_percent: |-
+  %追加の隕石ダメージ:
+
+DOTA_Tooltip_ability_mirana_starfall_starstruck_blind_pct: |-
+  %攻撃ミス確率:
+
+DOTA_Tooltip_ability_mirana_starfall_starstruck_duration: |-
+  ミス効果時間:
 
 DOTA_Tooltip_ability_mirana_selemenes_faithful: |-
   Selemene's Faithful
@@ -2040,14 +2425,74 @@ DOTA_Tooltip_ability_mirana_selemenes_faithful: |-
 DOTA_Tooltip_ability_mirana_selemenes_faithful_Description: |-
   Miranaと味方に対するHealing Lotusの効果が%bonus_lotus%%%増加する。
 
+DOTA_Tooltip_ability_mirana_celestial_quiver: |-
+  Celestial Quiver
+
+DOTA_Tooltip_ability_mirana_celestial_quiver_Description: |-
+  チャージがあれば、Miranaは攻撃にボーナスアイテム効力とボーナス魔法ダメージを追加できる。
+
+DOTA_Tooltip_ability_mirana_celestial_quiver_bonus_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_mirana_celestial_quiver_bonus_potency: |-
+  %ボーナスアイテム効力:
+
+DOTA_Tooltip_ability_mirana_celestial_quiver_shard_Description: |-
+  Leapのバフが有効な間、一時的に最大チャージ数が%quiver_restore%増える。
+
+DOTA_Tooltip_modifier_mirana_celestial_quiver: |-
+  Celestial Quiver
+
+DOTA_Tooltip_ability_special_bonus_unique_mirana_quiver_damage: |-
+  +{s:bonus_bonus_damage} Celestial Quiverダメージ
+
+DOTA_Tooltip_ability_mirana_celestial_quiver_AbilityCharges: |-
+  最大チャージ数:
+
+DOTA_Tooltip_ability_mirana_celestial_quiver_AbilityChargeRestoreTime: |-
+  チャージ時間:
+
+DOTA_Tooltip_Facet_mirana_moonlight: |-
+  Moonlight Shadowファセット
+
+DOTA_Tooltip_Facet_mirana_moonlight_Description: |-
+  Miranaのアルティメットスキルで味方に透明化と移動速度を与える。
+
 DOTA_Tooltip_Facet_mirana_sunlight: |-
   Solar Flare
 
 DOTA_Tooltip_Facet_mirana_sunlight_Description: |-
   アルティメットスキルで味方に一時的に攻撃速度と攻撃力を与える。
 
+DOTA_Tooltip_Facet_mirana_starstruck: |-
+  Starstruck
+
+DOTA_Tooltip_Facet_mirana_starstruck_Description: |-
+  Starstormの追加の隕石のダメージは増加し、攻撃ミスも与える。
+
+DOTA_Tooltip_Facet_mirana_leaps_and_bounds: |-
+  Leaps and Bounds
+
+DOTA_Tooltip_Facet_mirana_leaps_and_bounds_Description: |-
+  Leapの着地時に周囲{s:bonus_root_radius}以内の対象に{s:bonus_root_duration}秒間ルートを与える。
+
+DOTA_Tooltip_modifier_mirana_leap_root: |-
+  Leaps and Bounds
+
+DOTA_Tooltip_modifier_mirana_leap_root_Description: |-
+  ルートを受けている。
+
+DOTA_Tooltip_modifier_mirana_leap_buff: |-
+  Leap
+
 DOTA_Tooltip_modifier_mirana_leap_buff_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加している
+
+DOTA_Tooltip_modifier_mirana_moonlight_shadow: |-
+  Moonlight Shadow
+
+DOTA_Tooltip_modifier_mirana_moonlight_shadow_Description: |-
+  透明状態。攻撃すると一時的に透明でなくなる。
 
 DOTA_Tooltip_modifier_mirana_leap_slow: |-
   Leap
@@ -2055,8 +2500,20 @@ DOTA_Tooltip_modifier_mirana_leap_slow: |-
 DOTA_Tooltip_modifier_mirana_leap_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_modifier_mirana_starfall_starstruck: |-
+  Starstruck
+
+DOTA_Tooltip_modifier_mirana_starfall_starstruck_Description: |-
+  攻撃が%dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%の確率でミスしている。
+
 DOTA_Tooltip_ability_mirana_solar_flare: |-
   Solar Flare
+
+DOTA_Tooltip_ability_mirana_solar_flare_Description: |-
+  Miranaと味方ヒーローの攻撃速度と攻撃力を徐々に増加させ、%max_damage_time%秒で最大となる。<br><br>味方は%ally_pct%%%のボーナスを受け取る。
+
+DOTA_Tooltip_ability_mirana_solar_flare_max_attack_speed_increase: |-
+  最大攻撃速度:
 
 DOTA_Tooltip_ability_mirana_solar_flare_duration: |-
   合計効果時間:
@@ -2070,14 +2527,27 @@ DOTA_Tooltip_modifier_mirana_solar_flare: |-
 DOTA_Tooltip_modifier_mirana_solar_flare_Description: |-
   攻撃力が%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%、昼間の視界が%dMODIFIER_PROPERTY_BONUS_DAY_VISION%増加している。
 
+DOTA_Tooltip_ability_life_stealer_rage_Description: |-
+  発狂状態になり、デバフ無効と魔法耐性と移動速度を得る。
+
+  ディスペルタイプ: 基本ディスペル
+
 DOTA_Tooltip_ability_life_stealer_rage_Lore: |-
   N'aixの狂気と残忍さは、戦闘において凶悪で容赦のない敵となる。
 
 DOTA_Tooltip_ability_life_stealer_rage_magic_resist: |-
   %魔法耐性:
 
+DOTA_Tooltip_ability_life_stealer_rage_movespeed_bonus: |-
+  %移動速度ボーナス:
+
 DOTA_Tooltip_ability_life_stealer_unfettered: |-
   Unfettered
+
+DOTA_Tooltip_ability_life_stealer_unfettered_Description: |-
+  激しい怒りに身を任せ、ステータスと魔法耐性を増加させる。発動時にディスペルを適用し、ディセーブル状態でも発動できる。
+
+  ディスペルタイプ: 強化ディスペル
 
 DOTA_Tooltip_ability_life_stealer_unfettered_duration: |-
   効果時間:
@@ -2088,17 +2558,35 @@ DOTA_Tooltip_ability_life_stealer_unfettered_magic_resist: |-
 DOTA_Tooltip_ability_life_stealer_unfettered_status_resist: |-
   %異常耐性:
 
+DOTA_Tooltip_ability_life_stealer_feast_Description: |-
+  Lifestealerの攻撃は、対象の最大体力の割合に応じたダメージを与え、同様に自身の回復もする。また、クリープを倒すたびに%bonus_hp_per_creep%、ヒーローを倒すたびに%bonus_hp_per_hero%、永続的に最大体力が増える。
+
+DOTA_Tooltip_ability_life_stealer_feast_Facet_life_stealer_fleshfeast: |-
+  Feastによるヒーローキル時の最大体力増幅が増加する。
+
 DOTA_Tooltip_ability_life_stealer_feast_Note0: |-
   味方と敵に効果あるが、Roshanには効果がない。
 
 DOTA_Tooltip_ability_life_stealer_feast_Note1: |-
   回復量はダメージに依存しない。
 
+DOTA_Tooltip_ability_life_stealer_feast_Note2: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_life_stealer_feast_Note3: |-
+  ブレイクしても既存のスタックからのボーナスを無効にしない。
+
 DOTA_Tooltip_ability_life_stealer_feast_Lore: |-
   Devarqueの牢獄から脱出したN'aixは、出会った不幸な人々の肉や骨を食べて生きてきた。
 
+DOTA_Tooltip_ability_life_stealer_feast_hp_leech_percent: |-
+  %最大体力からの回復量:
+
 DOTA_Tooltip_ability_life_stealer_feast_hp_damage_percent: |-
   %最大体力ダメージ:
+
+DOTA_Tooltip_ability_life_stealer_feast_bonus_hp_total: |-
+  永続最大体力:
 
 DOTA_Tooltip_ability_life_stealer_open_wounds_Lore: |-
   新鮮な傷と血の匂いがスカベンジャーを呼び寄せ、仕事を終わらせる。
