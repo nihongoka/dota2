@@ -2588,17 +2588,88 @@ DOTA_Tooltip_ability_life_stealer_feast_hp_damage_percent: |-
 DOTA_Tooltip_ability_life_stealer_feast_bonus_hp_total: |-
   永続最大体力:
 
+DOTA_Tooltip_ability_life_stealer_ghoul_frenzy_Description: |-
+  パッシブでLifestealerの攻撃速度が増加する。
+
+DOTA_Tooltip_ability_life_stealer_open_wounds: |-
+  Open Wounds
+
+DOTA_Tooltip_ability_life_stealer_open_wounds_Description: |-
+  敵を引き裂き、対象に移動速度減少を与える。味方がOpen Woundsの効果を受けているユニットを攻撃すると、ダメージ量の一定割合を回復する。移動速度減少の効果は徐々に無くなっていく。
+
 DOTA_Tooltip_ability_life_stealer_open_wounds_Lore: |-
   新鮮な傷と血の匂いがスカベンジャーを呼び寄せ、仕事を終わらせる。
 
+DOTA_Tooltip_ability_life_stealer_open_wounds_Note0: |-
+  Open Woundsのスロー効果は8段階にわたって変化する: 50% / 50% / 40% / 30% / 20% / 10% / 10% / 10%のようにスロー効果は1秒ごとに弱まっていく。
+
+DOTA_Tooltip_ability_life_stealer_open_wounds_Note1: |-
+  この回復はLifestealerの回復増幅によって増幅する。
+
+DOTA_Tooltip_ability_life_stealer_open_wounds_heal_percent: |-
+  %ダメージ回復割合:
+
 DOTA_Tooltip_ability_life_stealer_infest_Lore: |-
   侵入したN'aixは、宿主の生命の血を消費して、邪悪な力を完全に取り戻す。
+
+DOTA_Tooltip_ability_life_stealer_infest_Description: |-
+  対象のユニットに寄生することで、敵から感知されなくなり、宿主の内部にいる間は一定の割合ずつ体力を回復し続ける。宿主の体を破り、外に出た際には近くの敵にダメージを与える。宿主のユニットが敵クリープまたは中立クリープだった場合、そのユニットのアビリティを使うことも、自由に動くこともでき、そのクリープは最大体力の割合を時間経過で失う。このスキルは敵ヒーローには使うことができない。
+
+  ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_life_stealer_infest_Facet_life_stealer_gorestorm: |-
+  Infestでクリープから出てきたとき、周囲の敵はその血を浴びて、寄生したクリープの残り体力に応じたダメージを与える。また、Ancientクリープに対してInfestが使える。
 
 DOTA_Tooltip_ability_life_stealer_infest_Note0: |-
   Infest効果中も経験値を得ることが出来る。
 
 DOTA_Tooltip_ability_life_stealer_infest_Note1: |-
   Infestで支配されているクリープは移動速度ボーナスを得る。
+
+DOTA_Tooltip_ability_life_stealer_infest_Note2: |-
+  Infestはエンシェントクリープに使用可能。
+
+DOTA_Tooltip_ability_life_stealer_infest_self_regen: |-
+  %自身の最大体力に応じた回復量:
+
+DOTA_Tooltip_ability_life_stealer_infest_bonus_health: |-
+  体力ボーナス:
+
+DOTA_Tooltip_ability_life_stealer_infest_attack_rate_enemy: |-
+  攻撃速度倍率:
+
+DOTA_Tooltip_ability_life_stealer_infest_bonus_regen_pct: |-
+  %ボーナス自然回復:
+
+DOTA_Tooltip_ability_life_stealer_infest_infest_duration_enemy: |-
+  敵への効果時間:
+
+DOTA_Tooltip_ability_life_stealer_infest_creep_max_hp_drain_pct_per_second: |-
+  %毎秒クリープ体力減少:
+
+DOTA_Tooltip_ability_life_stealer_infest_dot_damage_as_pct_of_damage_dealt: |-
+  %体力毎の合計ダメージ:
+
+DOTA_Tooltip_ability_life_stealer_infest_dot_duration: |-
+  時間経過ごとのダメージ:
+
+DOTA_Tooltip_ability_life_stealer_infest_scepter_description: |-
+  キャスト範囲が増加し、クールダウンが%bonus_AbilityCooldown%秒減少する。Infestは敵ヒーローを指定することで短い時間、自身の回復速度上げながら、内側から攻撃する。
+
+DOTA_Tooltip_ability_life_stealer_infest_shard_description: |-
+  Infestの爆発が%dot_duration%秒間の持続時間のOpen Wounrdsをすべての敵に適用するようになる。更にInfestでクリープから出てきた場合、周囲の敵に血を撒き散らすことで、宿主の残り体力に応じた継続ダメージを与えるようになる。
+
+DOTA_Tooltip_modifier_life_stealer_feast_Description: |-
+  最大体力が%dMODIFIER_PROPERTY_HEALTH_BONUS%増加している。
+
+DOTA_Tooltip_modifier_life_stealer_feast_PostGame: |-
+  食べた敵の死体から得た永続的な追加体力。
+
+DOTA_Tooltip_modifier_life_stealer_infest_dot: |-
+  Gorestorm
+
+DOTA_Tooltip_modifier_life_stealer_infest_dot_Description: |-
+  血に染まっている。毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージを受けている。
 
 DOTA_Tooltip_modifier_life_stealer_rage_Description: |-
   デバフ無効を得ている。
@@ -2609,6 +2680,9 @@ DOTA_Tooltip_modifier_life_stealer_unfettered: |-
 DOTA_Tooltip_modifier_life_stealer_unfettered_Description: |-
   %dMODIFIER_PROPERTY_STATUS_RESISTANCE_STACKING%%%異常耐性、%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%魔法耐性を得ている。
 
+DOTA_Tooltip_modifier_life_stealer_open_wounds_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
 DOTA_Tooltip_ability_furion_sprout_Description: |-
   対象ユニットの周りを取り囲むように木を生やして囲み、ダメージを与え、範囲 %vision_range%の視界を得る。
 
@@ -2618,20 +2692,98 @@ DOTA_Tooltip_ability_furion_sprout_Lore: |-
 DOTA_Tooltip_ability_furion_sprout_sprout_damage: |-
   ダメージ:
 
+DOTA_Tooltip_ability_furion_sprout_sprout_heal_per_second: |-
+  毎秒回復:
+
+DOTA_Tooltip_ability_furion_teleportation: |-
+  Teleportation
+
+DOTA_Tooltip_ability_furion_teleportation_Description: |-
+  マップ上の任意の地点にテレポートする。
+
 DOTA_Tooltip_ability_furion_teleportation_Lore: |-
   預言者は森を見張り、必要に応じて森を保護する。
+
+DOTA_Tooltip_ability_furion_teleportation_Note0: |-
+  マナ消費とクールダウンの発生はキャストが完了した時に行われる。つまり、キャスト中に妨害された場合はマナ消費もクールダウンも発生しない。
+
+DOTA_Tooltip_ability_furion_teleportation_Note1: |-
+  キャストを開始したとき、テレポート先の場所にエフェクトが発生する。そのエフェクトは敵からも味方からも見ることができる。
+
+DOTA_Tooltip_ability_furion_teleportation_barrier: |-
+  バリア:
 
 DOTA_Tooltip_ability_furion_teleportation_buff_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_furion_force_of_nature_Description: |-
+  指定範囲内の木を、Nature's Prophetの支配下におかれたTreantに変身させる。
+
+DOTA_Tooltip_ability_furion_force_of_nature_Facet_furion_one_with_nature: |-
+  Nature's Prophetがダメージを受けるたびに、効果範囲%radius%内にいるTreantはTreantの体力を消費して、受けたダメージの%damage_transfer_pct%%%分Nature's Prophetを回復する。
+
+DOTA_Tooltip_ability_furion_force_of_nature_Facet_furion_ironwood_treant: |-
+  より攻撃力の高い強力なTreantを少ない数召喚する。
+
 DOTA_Tooltip_ability_furion_force_of_nature_Lore: |-
   Verodiciaは預言者に、神話上の野生の感覚を持った軍隊であるTreant Guardを召喚する能力を授けた。
+
+DOTA_Tooltip_ability_furion_force_of_nature_Note0: |-
+  指定エリアに生えている木の数までしかTreantを作り出すことはできない。
+
+DOTA_Tooltip_ability_furion_force_of_nature_treant_duration: |-
+  TREANT効果時間:
+
+DOTA_Tooltip_ability_furion_force_of_nature_treant_health: |-
+  TREANT体力:
+
+DOTA_Tooltip_ability_furion_force_of_nature_treant_damage: |-
+  TREANTダメージ:
+
+DOTA_Tooltip_ability_furion_force_of_nature_treant_bonus_hero_damage: |-
+  TREANTボーナスヒーローダメージ:
+
+DOTA_Tooltip_ability_furion_force_of_nature_treant_armor: |-
+  TREANTアーマー:
+
+DOTA_Tooltip_ability_furion_force_of_nature_treant_movespeed: |-
+  TREANT移動速度:
+
+DOTA_Tooltip_ability_furion_force_of_nature_max_treants: |-
+  TREANT召喚数:
+
+DOTA_Tooltip_ability_furion_force_of_nature_treant_vision_day: |-
+  TREANT視界(昼):
+
+DOTA_Tooltip_ability_furion_force_of_nature_treant_vision_night: |-
+  TREANT視界(夜):
 
 DOTA_Tooltip_ability_furion_curse_of_the_forest: |-
   Curse of the Oldgrowth
 
+DOTA_Tooltip_ability_furion_curse_of_the_forest_Description: |-
+  Nature's ProphetとそのTreant達の攻撃が対象を呪うようになり。スローと毎秒ダメージを与えるようになる。別の攻撃者からの呪いならスタックする。それぞれの攻撃者ごとに呪いの持続時間は独立しており、同じ攻撃者がさらに攻撃することで持続時間を更新することができる。
+
 DOTA_Tooltip_ability_furion_curse_of_the_forest_duration: |-
   効果時間:
+
+DOTA_Tooltip_ability_furion_curse_of_the_forest_damage_per_second: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_furion_curse_of_the_forest_slow: |-
+  %スロー:
+
+DOTA_Tooltip_ability_furion_curse_of_the_forest_treant_damage_per_second: |-
+  TREANT毎秒ダメージ:
+
+DOTA_Tooltip_ability_furion_curse_of_the_forest_treant_slow: |-
+  %TREANTスロー:
+
+DOTA_Tooltip_ability_furion_wrath_of_nature_Description: |-
+  マップ全体を飛び跳ねるエネルギーの玉で攻撃する。エネルギーの玉はキャスト地点の視界内の近くにいる敵から順番にぶつかっていく。最初の敵に当たってから、敵にぶつかるごとにダメージは増し、%max_targets%回命中した時点で最大ダメージになる。
+
+DOTA_Tooltip_ability_furion_wrath_of_nature_scepter_description: |-
+  Wraith of Natureが当たった敵ユニットはしばらく移動と攻撃ができなくなる。この効果の持続時間は弾がバウンドした回数に応じて最短%scepter_min_entangle_duration%秒から最長%scepter_max_entangle_duration%秒まで増加する。
 
 DOTA_Tooltip_ability_furion_wrath_of_nature_Lore: |-
   Nature's Prophetは、原生林を荒らす者を討つためにVerodiciaの怒りを呼び起こす。
@@ -2639,8 +2791,77 @@ DOTA_Tooltip_ability_furion_wrath_of_nature_Lore: |-
 DOTA_Tooltip_ability_furion_wrath_of_nature_Note1: |-
   ミニマップで地点を指定してキャストすることができ、指定された地点に一番近い敵が最初の対象として選ばれる。
 
+DOTA_Tooltip_ability_furion_wrath_of_nature_damage: |-
+  基本ダメージ:
+
+DOTA_Tooltip_ability_furion_wrath_of_nature_damage_percent_add: |-
+  %跳弾毎ダメージ増加:
+
 DOTA_Tooltip_ability_furion_spirit_of_the_forest: |-
   Spirit of the Forest
+
+DOTA_Tooltip_ability_furion_spirit_of_the_forest_Description: |-
+  Nature's Prophetの攻撃は攻撃対象の周囲に生えている木の本数に応じてボーナスダメージを1本につき%damage_per_tree_pct%%%獲得する。Sproutによる木も含む。更に、Treantからも倍率付きのボーナスダメージを獲得する。Treantもこのアビリティを持っている。
+
+DOTA_Tooltip_ability_furion_spirit_of_the_forest_Note0: |-
+  Treantも攻撃対象の周囲の木や自分以外のTreantからボーナスを獲得する。
+
+DOTA_Tooltip_ability_furion_spirit_of_the_forest_Note1: |-
+  Treant Protectorからボーナスは獲得できない。
+
+DOTA_Tooltip_ability_furion_spirit_of_the_forest_facet_furion_ironwood_treant: |-
+  Treantの各種属性に倍率がつく。
+
+DOTA_Tooltip_ability_furion_spirit_of_the_forest_radius_base: |-
+  木範囲:
+
+DOTA_Tooltip_ability_furion_spirit_of_the_forest_multiplier: |-
+  TREANT倍率:
+
+DOTA_Tooltip_modifier_furion_spirit_of_the_forest: |-
+  Spirit of the Forest
+
+DOTA_Tooltip_modifier_furion_spirit_of_the_forest_Description: |-
+  攻撃対象の周囲にある木により基本ダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_Facet_furion_ironwood_treant: |-
+  Ironwood Treant
+
+DOTA_Tooltip_Facet_furion_ironwood_treant_Description: |-
+  Nature's Callは最大で{s:bonus_max_treants}体のTreantしか召喚されず、体力、ダメージ、移動速度、視界が増加し、Reinforcedユニットとなる。
+
+DOTA_Tooltip_Facet_furion_ironwood_treant_Note0: |-
+  Reinforcedユニットは、ほかのReinforcedユニットや建造物に対し多くダメージを与え、ほかのユニットから受けるダメージが少なくなる。
+
+DOTA_Tooltip_Facet_furion_soothing_saplings: |-
+  Soothing Saplings
+
+DOTA_Tooltip_Facet_furion_soothing_saplings_Description: |-
+  Sproutがキャストされたとき、その周囲{s:bonus_healing_radius}にある木の近くにいる味方が回復するようになる。
+
+DOTA_Tooltip_Facet_furion_natures_profit: |-
+  Nature's Profit
+
+DOTA_Tooltip_Facet_furion_natures_profit_Description: |-
+  Nature's Prophetが敵ヒーローを殺すか、近くでヒーローが死ぬと、その場所にゴールドが産み出される木が生え、ゴールドを回収できるようになる。
+
+DOTA_Tooltip_Ability_furion_natures_profit: |-
+  Nature's Profit
+
+DOTA_Tooltip_Ability_furion_natures_profit_Description: |-
+  Nature's Prophetが敵ヒーローを倒すか、周囲%radius%以内のヒーローが死亡するたびに、そこにゴールドを産み出す木を生やす。その木は時間経過でゴールドの入った袋をいくつか落とし、近づいたヒーローは拾うことができる。ゴールドの量は倒されたヒーローのレベルの倍数。
+
+DOTA_Tooltip_Ability_furion_natures_profit_tick_interval: |-
+  ばらまき間隔:
+
+DOTA_Tooltip_Ability_furion_natures_profit_bags_per_tick: |-
+  ゴールドの袋間隔:
+
+DOTA_Tooltip_Ability_furion_natures_profit_tree_duration: |-
+  木効果時間:
+
+DOTA_Tooltip_Ability_furion_natures_profit_hero_level_gold_multiplier: |-
+  レベル毎ゴールド倍数:
 
 DOTA_Tooltip_modifier_furion_sprout_entangle: |-
   Wrath of Nature
@@ -2648,17 +2869,35 @@ DOTA_Tooltip_modifier_furion_sprout_entangle: |-
 DOTA_Tooltip_modifier_furion_sprout_entangle_Description: |-
   ルートを受けている。
 
+DOTA_Tooltip_modifier_furion_sprout_healing: |-
+  Soothing Saplings
+
+DOTA_Tooltip_modifier_furion_sprout_healing_Description: |-
+  時間経過で回復中。
+
 DOTA_Tooltip_modifier_furion_sprout_tether: |-
   Sprout Tether
 
 DOTA_Tooltip_modifier_furion_sprout_tether_Description: |-
   木に囲まれている。
 
+DOTA_Tooltip_modifier_furion_teleport_shield: |-
+  Teleportation
+
 DOTA_Tooltip_modifier_furion_teleport_shield_Description: |-
   %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT%のダメージを吸収している。
 
 DOTA_Tooltip_modifier_furion_curse_of_the_forest: |-
   Curse of the Oldgrowth
+
+DOTA_Tooltip_modifier_furion_curse_of_the_forest_Description: |-
+  %dMODIFIER_PROPERTY_TOOLTIP2%%%スローを受けており、毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージを受けている。
+
+DOTA_Tooltip_ability_windrunner_focusfire_Description: |-
+  Windrangerは風と一体になり、対象にした敵や建造物に対して追加の攻撃速度を得て攻撃できるようになるが、ダメージとアイテム効力は減ってしまう。
+
+DOTA_Tooltip_ability_windrunner_focusfire_Facet_windrunner_whirlwind: |-
+  Focus Fireが対象を必要としなくなり、攻撃範囲 + %bonus_range%内のランダムな敵に攻撃するようになる。1秒間の攻撃回数が決まっており、同じ敵に対しては4発に1発しか攻撃しない。ヒーローを優先する。
 
 DOTA_Tooltip_ability_windrunner_focusfire_Lore: |-
   Lyraleiの矢の連射能力は比類なく、たとえ命中率を犠牲にしても、相手に矢を浴びせかけることができる。
@@ -2669,8 +2908,23 @@ DOTA_Tooltip_ability_windrunner_focusfire_attacks_per_second: |-
 DOTA_Tooltip_ability_windrunner_focusfire_bonus_range: |-
   ボーナス攻撃範囲:
 
+DOTA_Tooltip_ability_windrunner_focusfire_focusfire_attack_effectiveness: |-
+  %アイテム効力:
+
+DOTA_Tooltip_ability_windrunner_powershot_Description: |-
+  チャネリング - %abilitychanneltime%秒間弓を強く引いて、強力な一撃を放つ。長くチャージすることでより大きなダメージを与えることができる。矢が通過した跡の敵全員にダメージとスローを与える。矢が敵に当たるごとに与えるダメージとスローは弱くなっていく。
+
+DOTA_Tooltip_ability_windrunner_powershot_Facet_windrunner_killshot: |-
+  命中した敵ヒーローの体力が閾値以下の場合、即死する。閾値は矢の威力に基づいている。
+
 DOTA_Tooltip_ability_windrunner_powershot_Lore: |-
   Lyraleiは修行時代、木をも切り裂く強力な矢を放つことを覚えた。
+
+DOTA_Tooltip_ability_windrunner_powershot_slow: |-
+  %スロー:
+
+DOTA_Tooltip_ability_windrunner_powershot_slow_duration: |-
+  スロー効果時間:
 
 DOTA_Tooltip_ability_windrunner_powershot_damage_reduction: |-
   %ユニット毎の減少:
@@ -2678,11 +2932,32 @@ DOTA_Tooltip_ability_windrunner_powershot_damage_reduction: |-
 DOTA_Tooltip_ability_windrunner_shackleshot_Description: |-
   対象をそのすぐ後ろの敵ユニットまたは木に束縛する。敵ユニットや木がない場合、スタン時間は%fail_stun_duration%に減少する。
 
+DOTA_Tooltip_ability_windrunner_shackleshot_Facet_windrunner_tangled: |-
+  Shackleshotは対象と対象の後ろにいる全てのユニットと全ての木に対して発動され、Shackleshotを受けたユニットと木の量に応じたボーナスダメージをWindrangerに与える。クリープと木によるボーナスダメージは少ない。
+
 DOTA_Tooltip_ability_windrunner_shackleshot_Lore: |-
   Windrangerの多彩な弓の技の一つで、太いロープ付きの矢を放ち、逃げる標的を拘束することができる。
 
+DOTA_Tooltip_ability_windrunner_shackleshot_Note2: |-
+  Shackleshotはディスジョイントすることができる。
+
+DOTA_Tooltip_ability_windrunner_shackleshot_bonus_damage_per_hero: |-
+  ヒーロー毎ボーナスダメージ:
+
+DOTA_Tooltip_ability_windrunner_shackleshot_bonus_damage_per_other_pct: |-
+  %クリープ/木毎ダメージ:
+
+DOTA_Tooltip_ability_windrunner_shackleshot_damage_buff_duration: |-
+  ダメージバフ効果時間:
+
+DOTA_Tooltip_ability_windrunner_windrun_Description: |-
+  移動速度を増加させ、すべての物理攻撃を避ける。
+
 DOTA_Tooltip_ability_windrunner_windrun_Lore: |-
   Lyraleiは突風に魔法をかけ、襲ってくる攻撃に対抗する。
+
+DOTA_Tooltip_ability_windrunner_windrun_AbilityDuration: |-
+  持続時間:
 
 DOTA_Tooltip_modifier_windrunner_windrun_Description: |-
   %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% の移動速度増加と、物理攻撃回避を得る
@@ -2702,8 +2977,17 @@ DOTA_Tooltip_modifier_windrunner_gale_force: |-
 DOTA_Tooltip_modifier_windrunner_gale_force_Description: |-
   Gale Forceの風によって押し出されている。
 
+DOTA_Tooltip_modifier_windrunner_powershot_slow: |-
+  Powershot
+
 DOTA_Tooltip_modifier_windrunner_powershot_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_modifier_windrunner_shackleshot_self_damage_buff: |-
+  Tangled
+
+DOTA_Tooltip_modifier_windrunner_shackleshot_self_damage_buff_Description: |-
+  Shackleshotの効果を受けたユニットによって%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%のボーナスダメージを得ている。
 
 DOTA_Tooltip_ability_windrunner_gale_force: |-
   Gale Force
@@ -2729,14 +3013,64 @@ DOTA_Tooltip_ability_windrunner_easy_breezy: |-
 DOTA_Tooltip_ability_windrunner_easy_breezy_Description: |-
   移動速度が%min_movespeed%を下回ることはなく、最高で%max_movespeed%に達する。
 
+DOTA_Tooltip_ability_windrunner_tailwind: |-
+  Tailwind
+
+DOTA_Tooltip_ability_windrunner_tailwind_Description: |-
+  アビリティを発動するたびにTailwindが発生し、Windrangerは短時間の移動速度ボーナスを得る。このボーナスは効果時間の半分を経過すると徐々に弱くなっていく。
+
+  パッシブでWindrangerの最大移動速度を増加させる。
+
+DOTA_Tooltip_ability_windrunner_tailwind_Note0: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_windrunner_tailwind_Note1: |-
+  ブレイクしても既存のスタックからのボーナスを無効にしない。
+
+DOTA_Tooltip_ability_windrunner_tailwind_scepter_Description: |-
+  攻撃でもTailwindが発生するようになる。また、Tailwindの持続時間が長くなり、ディスペルができなくなる。
+
+DOTA_Tooltip_ability_windrunner_tailwind_movespeed_bonus: |-
+  %スタックごと移動速度ボーナス:
+
+DOTA_Tooltip_ability_windrunner_tailwind_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_windrunner_tailwind_max_movespeed: |-
+  最大移動速度:
+
+DOTA_Tooltip_modifier_windrunner_tailwind_counter: |-
+  Tailwind
+
+DOTA_Tooltip_modifier_windrunner_tailwind_counter_Description: |-
+  風に乗っている...
+
+DOTA_Tooltip_Facet_windrunner_focusfire: |-
+  Focus Fireファセット
+
 DOTA_Tooltip_Facet_windrunner_whirlwind: |-
   Whirlwind
 
 DOTA_Tooltip_Facet_windrunner_whirlwind_Description: |-
   Focus Fireが範囲内の敵をランダムに攻撃する。
 
+DOTA_Tooltip_Facet_windrunner_killshot: |-
+  Killshot
+
+DOTA_Tooltip_Facet_windrunner_killshot_Description: |-
+  Powershotは体力の少ない敵ヒーローを即死させるようになる。
+
+DOTA_Tooltip_Facet_windrunner_tangled: |-
+  Tangled
+
+DOTA_Tooltip_Facet_windrunner_tangled_Description: |-
+  Shackleshotはより多くの敵に発動し、その数に応じたボーナスダメージももたらすようになる。
+
 DOTA_Tooltip_ability_lion_impale_Lore: |-
   Demon Witchは悪魔の契約を行使し、地獄の亀裂を開く。
+
+DOTA_Tooltip_ability_lion_impale_Note1: |-
+  スペルブロックとスペル反射を誘発させない。
 
 DOTA_Tooltip_ability_lion_impale_damage: |-
   ダメージ:
@@ -2747,17 +3081,59 @@ DOTA_Tooltip_ability_lion_voodoo_Lore: |-
 DOTA_Tooltip_ability_lion_voodoo_Note1: |-
   対象は基本移動速度%movespeed%を持つが、最大移動速度を付与するバフは無効化されない。
 
+DOTA_Tooltip_ability_lion_mana_drain_Description: |-
+  チャネリング - 敵ユニットのマナを奪い、動きを遅くする。敵ユニットのマナが無くなると、スローは%movespeed_bonus_when_empty_pct%%%増加する。<br><br>味方を対象とすると、%ally_pct%%%の速度でマナと移動速度を与える。
+
+DOTA_Tooltip_ability_lion_mana_drain_Facet_lion_essence_eater: |-
+  Mana Drainが奪ったマナの%damage_pct%%%分のダメージも与えるようになる。
+
+DOTA_Tooltip_ability_lion_mana_drain_shard_description: |-
+  Mana Drainは追加で%shard_bonus_targets%体の敵に発動するようになり、キャンセル距離が増加する。Lionはチャネリング中、デバフ無効と%magic_resist%%%の魔法耐性を得る。
+
 DOTA_Tooltip_ability_lion_mana_drain_Lore: |-
   劣等魔導士は、Demon Witchにとって魔力回復の材料に過ぎない。
 
+DOTA_Tooltip_ability_lion_mana_drain_Note0: |-
+  透明な敵を看破する。
+
 DOTA_Tooltip_ability_lion_mana_drain_movespeed: |-
   %移動速度減少/ボーナス:
+
+DOTA_Tooltip_ability_lion_finger_of_death_Description: |-
+  敵ユニットを裏返し、甚大なダメージを与える。<br><br>Finger of Deathの発動後、Lionの拳は強化され、範囲%punch_attack_range%のクリーブ付きのメレー形態となり、ボーナス移動速度も得る。<br><br>Finger of Deathのダメージや拳の強化のダメージは、これで敵ヒーローを倒すたびに永続的に強化される。<br><br>オルトキャストすることでメレー形態にならないようにできる。
+
+DOTA_Tooltip_ability_lion_finger_of_death_punch_duration: |-
+  メレー効果時間:
+
+DOTA_Tooltip_ability_lion_finger_of_death_punch_bonus_damage_base: |-
+  メレーボーナス攻撃力:
+
+DOTA_Tooltip_ability_lion_finger_of_death_punch_bonus_movespeed: |-
+  メレーボーナス移動速度:
+
+DOTA_Tooltip_ability_lion_finger_of_death_scepter_Description: |-
+  Finger of Deathの最初のダメージは範囲効果となり、その後のメレー攻撃は効果時間が上昇し、クリーブも獲得するようになる。
+
+DOTA_Tooltip_ability_lion_finger_of_death_splash_radius: |-
+  効果範囲:
+
+DOTA_Tooltip_ability_lion_finger_of_death_cleave_starting_width: |-
+  クリーブ初期幅:
+
+DOTA_Tooltip_ability_lion_finger_of_death_cleave_ending_width: |-
+  クリーブ最終幅:
+
+DOTA_Tooltip_ability_lion_finger_of_death_cleave_distance: |-
+  クリーブ距離:
 
 DOTA_Tooltip_ability_lion_finger_of_death_cleave_damage: |-
   %クリーブダメージ:
 
 DOTA_Tooltip_ability_lion_finger_of_death_Lore: |-
   Lionの手には強大な力が宿っており、獲物に悪霊の力を浴びせることができる。
+
+DOTA_Tooltip_ability_lion_finger_of_death_Note1: |-
+  Finger of Deathは敵ヒーローが %grace_period% 秒以内にFinger of Deathの影響を受けてから死んだ場合にのみダメージが増加する。
 
 DOTA_Tooltip_ability_lion_finger_of_death_cooldown_scepter: |-
   クールダウン:
@@ -2783,14 +3159,41 @@ DOTA_Tooltip_modifier_lion_finger_of_death_Description: |-
 DOTA_Tooltip_Facet_lion_fist_of_death: |-
   Fist of Death
 
+DOTA_Tooltip_Facet_lion_fist_of_death_Description: |-
+  Finger of Deathキャスト後、メレー攻撃となり、強力なクリーブを得るようになる。
+
 DOTA_Tooltip_Facet_lion_essence_eater: |-
   Essence Eater
+
+DOTA_Tooltip_Facet_lion_essence_eater_Description: |-
+  Mana Drainが奪ったマナの{s:bonus_damage_pct}%分のダメージも与えるようになる。
 
 DOTA_Tooltip_ability_lion_to_hell_and_back: |-
   To Hell and Back
 
+DOTA_Tooltip_ability_lion_to_hell_and_back_Description: |-
+  Lionが敵ヒーローをキルやアシストすると、そのヒーローがリスポーンするまで%debuff_amp%%%のデバフ増幅を得る。<br><br>また、Lionはリスポーンしてから%duration%秒経つかキルやアシストを獲得するまで、%spell_amp%%%のスペル増幅を得る。
+
 DOTA_Tooltip_modifier_lion_finger_punch: |-
   Fist of Death
+
+DOTA_Tooltip_modifier_lion_finger_punch_Description: |-
+  攻撃力が%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%増加し、メレー形態になっている。移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT%増加している。
+
+DOTA_Tooltip_modifier_lion_to_hell_and_back_buff: |-
+  To Hell
+
+DOTA_Tooltip_modifier_lion_to_hell_and_back_buff_Description: |-
+  %dMODIFIER_PROPERTY_STATUS_RESISTANCE_CASTER%%%デバフ効果時間増加している。
+
+DOTA_Tooltip_modifier_lion_to_hell_and_back_respawn_buff: |-
+  Back From Hell
+
+DOTA_Tooltip_modifier_lion_to_hell_and_back_respawn_buff_Description: |-
+  %dMODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE%%%のスペル増幅を得ている。
+
+DOTA_Tooltip_ability_vengefulspirit_magic_missile_Facet_vengefulspirit_avenging_missile: |-
+  Magic Missileが、敵がキルしたクリープ数毎に%damage_per_lasthit%ボーナスダメージ与える。
 
 DOTA_Tooltip_ability_vengefulspirit_magic_missile_shard_description: |-
   最初の対象からMagic Missileのキャスト範囲の%bounce_range_pct%%%の範囲内にいる敵 (ヒーローを優先して) に、1回だけ跳ねるようになる。
@@ -2807,11 +3210,32 @@ DOTA_Tooltip_ability_vengefulspirit_wave_of_terror_Lore: |-
 DOTA_Tooltip_ability_vengefulspirit_wave_of_terror_attack_reduction: |-
   %攻撃力減少:
 
+DOTA_Tooltip_ability_vengefulspirit_wave_of_terror_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_vengefulspirit_command_aura_Description: |-
+  Vengeful Spiritの存在は近くにいる味方ヒーローのダメージを増加させる。Vengeful Spirit自身は%self_multiplier%%%分の追加ボーナスを受け取る。
+
+DOTA_Tooltip_ability_vengefulspirit_command_aura_scepter_description: |-
+  自身への倍率が増える。死亡時、Vengeful Spiritの元々と同じのダメージを与え、全てのスペルをキャストすることができる、強力なイリュージョンを生成する。<br><br>Vengeful Spiritがリスポーンする時にイリュージョンが生きていれば、その場所に復帰する。イリュージョンが得た経験値は自身に加算される。強力なイリュージョンはスペルによる即時破壊を受けない。
+
 DOTA_Tooltip_ability_vengefulspirit_command_aura_Lore: |-
   復讐に燃える彼女の情熱を共有することはできないが、仲間は戦闘において彼女の熱狂を利用することができる。
 
 DOTA_Tooltip_ability_vengefulspirit_command_aura_bonus_base_damage: |-
   %基本ダメージボーナス:
+
+DOTA_Tooltip_ability_vengefulspirit_command_aura_self_multiplier: |-
+  %自己倍率:
+
+DOTA_Tooltip_ability_vengefulspirit_command_aura_scepter_illusion_damage_in_pct: |-
+  %イリュージョン被ダメージ:
+
+DOTA_Tooltip_ability_vengefulspirit_command_aura_scepter_illusion_effectiveness: |-
+  %イリュージョンアイテム効力:
+
+DOTA_Tooltip_ability_vengefulspirit_nether_swap_Description: |-
+  対象にしたヒーローと瞬時に場所を入れ替える。このとき、対象がチャネリングしていた場合は中断させる。敵と入れ替えた場合はダメージも与え、味方と入れ替えた場合はダメージ量と等しいバリアも短時間両方に与える。
 
 DOTA_Tooltip_ability_vengefulspirit_nether_swap_Lore: |-
   殉職は復讐のために払うべき小さな代償だ。
@@ -2819,11 +3243,23 @@ DOTA_Tooltip_ability_vengefulspirit_nether_swap_Lore: |-
 DOTA_Tooltip_ability_vengefulspirit_nether_swap_Note1: |-
   Vengeful Spiritと対象の近くの木は、スペルが唱えられると破壊される。
 
+DOTA_Tooltip_ability_vengefulspirit_nether_swap_damage_reduction_duration: |-
+  シールド効果時間:
+
+DOTA_Tooltip_ability_vengefulspirit_nether_swap_damage: |-
+  ダメージ/シールド:
+
 DOTA_Tooltip_Facet_vengefulspirit_avenging_missile: |-
   Avenging Missile
 
+DOTA_Tooltip_Facet_vengefulspirit_avenging_missile_Description: |-
+  Magic Missileはその敵が倒したクリープの数1体につき{s:bonus_damage_per_lasthit}のボーナスダメージも与える。
+
 DOTA_Tooltip_ability_vengefulspirit_soul_strike: |-
   Soul Strike
+
+DOTA_Tooltip_ability_vengefulspirit_soul_strike_Description: |-
+  Vengeful Spiritのレンジ攻撃はメレー攻撃扱いとして振る舞う。
 
 DOTA_Tooltip_ability_vengefulspirit_soul_strike_bat_tooltip: |-
   基本攻撃時間:
@@ -2831,8 +3267,20 @@ DOTA_Tooltip_ability_vengefulspirit_soul_strike_bat_tooltip: |-
 DOTA_Tooltip_ability_vengefulspirit_retribution: |-
   Retribution
 
+DOTA_Tooltip_ability_vengefulspirit_retribution_Description: |-
+  Vengeful Spiritの攻撃はレンジとメレーの両方として扱い、有用な方のボーナスを得る。<br><br>敵ヒーローに倒された場合、Vengeful Spiritがそのヒーローに与えるダメージが%bonus_damage%%%増加し、次にVengeful Spiritが倒されるまで持続するデバフを与える。このデバフは同時に1つしか存在しない。
+
+DOTA_Tooltip_ability_vengefulspirit_retribution_Note0: |-
+  離散体力のユニットを攻撃する場合、Vengeful Spiritの攻撃はレンジ扱いとなる。
+
+DOTA_Tooltip_modifier_vengefulspirit_restitution_enemydebuff: |-
+  Revenge
+
 DOTA_Tooltip_modifier_vengefulspirit_retribution_tracker: |-
   Retribution
+
+DOTA_Tooltip_modifier_vengefulspirit_retribution_tracker_Description: |-
+  Vengeful Spiritから追加でダメージ受ける。
 
 DOTA_Tooltip_modifier_vengefulspirit_wave_of_terror_Description: |-
   基本アーマーが %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%、攻撃力が%dMODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE%%%減少している。
@@ -2845,6 +3293,18 @@ DOTA_Tooltip_modifier_vengefulspirit_wave_of_terror_buff_Description: |-
 
 DOTA_Tooltip_modifier_vengefulspirit_nether_swap_damage_reduction: |-
   Nether Swap
+
+DOTA_Tooltip_modifier_vengefulspirit_nether_swap_damage_reduction_Description: |-
+  ダメージを吸収している。
+
+DOTA_Tooltip_modifier_vengefulspirit_retribution: |-
+  Retribution
+
+DOTA_Tooltip_modifier_vengefulspirit_retribution_Description: |-
+  宿敵である%s1により多くダメージを与えられる!
+
+DOTA_Tooltip_ability_witch_doctor_paralyzing_cask_Description: |-
+  痺れ粉入りの壺を投げつける。敵ユニット間を跳ね回り、命中したユニットにダメージとスタンを与える。跳ねるたびにダメージが増加する。
 
 DOTA_Tooltip_ability_witch_doctor_paralyzing_cask_Facet_witch_doctor_headhunter: |-
   Paralyzing Caskは跳ねる度に与えるダメージが増加していく。
@@ -2864,14 +3324,41 @@ DOTA_Tooltip_ability_witch_doctor_paralyzing_cask_base_damage: |-
 DOTA_Tooltip_ability_witch_doctor_paralyzing_cask_bounce_bonus_damage: |-
   跳ね返りごとの増加ダメージ:
 
+DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_Description: |-
+  Witch Doctorは魔力を集中させ、Voodoo Restorationが有効な間マナを消費し続けることで近くの味方ユニットを回復する。
+
+DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_Facet_witch_doctor_voodoo_festeration: |-
+  Voodoo Restorationが敵にダメージを与える代わりに回復するのはWitch Doctorだけになる。
+
 DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_Lore: |-
   Zharvakkoの魔術は相手を呪うだけではなく、病を治すことも可能である。
+
+DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_Note0: |-
+  回復は%heal_interval%秒ごとに行われる。
+
+DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_heal: |-
+  回復:
+
+DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_self_only_heal_percentage: |-
+  %自己回復:
+
+DOTA_Tooltip_ability_witch_doctor_maledict_Description: |-
+  小さな範囲内の敵ヒーローや操作下のユニット全てに呪いをかけ、1秒毎に一定ダメージと4秒毎にバーストダメージを与える。バーストダメージは呪いがかかった時と比べて失っていた体力に応じて増加する。
 
 DOTA_Tooltip_ability_witch_doctor_maledict_Lore: |-
   ブードゥー教の魔法は、敵にWitch Doctorとの戦いを後悔させる。
 
+DOTA_Tooltip_ability_witch_doctor_maledict_Note0: |-
+  影響を受けたヒーローの体力がMaledictがキャストされた時以上の値に回復している場合、バーストダメージは0になる。
+
+DOTA_Tooltip_ability_witch_doctor_maledict_bonus_damage: |-
+  %バーストダメージ割合:
+
 DOTA_Tooltip_ability_witch_doctor_death_ward_Description: |-
   チャネリング - 死のワードを召喚し、攻撃範囲内にいる敵ヒーローに攻撃する。最大%abilitychanneltime%秒継続する。ワードは%bonus_accuracy%%%のボーナス命中率を持つ。
+
+DOTA_Tooltip_ability_witch_doctor_death_ward_facet_witch_doctor_cleft_death: |-
+  Death Wardが同時に%initial_target_count%体の敵を攻撃するようになるが、ダメージは減少する。2番目の対象は%secondary_attack_damage_pct%%%のダメージを受ける。
 
 DOTA_Tooltip_ability_witch_doctor_death_ward_Lore: |-
   Witch Doctorは儀式の踊りを披露し、それを語るために生きている人々の夢に出没する。
