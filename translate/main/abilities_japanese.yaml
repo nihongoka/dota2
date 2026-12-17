@@ -15484,14 +15484,174 @@ DOTA_Tooltip_ability_chaos_knight_chaos_bolt_illusion_damage_reduction_pct: |-
 DOTA_Tooltip_ability_chaos_knight_chaos_bolt_illusion_effectiveness: |-
   %イリュージョンアイテム効力:
 
+DOTA_Tooltip_ability_chaos_knight_chaos_bolt_Note0: |-
+  スタンの長さとダメージ量は反比例する。
+
+DOTA_Tooltip_ability_chaos_knight_chaos_bolt_Note1: |-
+  周囲のイリュージョンもスキルを発動しているふりをする。
+
+DOTA_Tooltip_ability_chaos_knight_reality_rift: |-
+  Reality Rift
+
+DOTA_Tooltip_ability_chaos_knight_reality_rift_Description: |-
+  Chaos Knight自身とそのイリュージョン、そして対象をChaos Knightと対象がいた地点を繋ぐ直線上のどこかにテレポートさせる。敵のアーマーは%duration%間減少する。
+
+DOTA_Tooltip_ability_chaos_knight_reality_rift_facet_chaos_knight_irrationality: |-
+  Reality Riftは、デバフ効果時間の%additional_debuff_duration_percent%%%の効果時間を持つ、ブレイク、ディスアーム、またはサイレンスのうちどれか1つもランダムで与えるようになる。
+
 DOTA_Tooltip_ability_chaos_knight_reality_rift_armor_reduction: |-
   アーマー減少:
+
+DOTA_Tooltip_ability_chaos_knight_chaos_strike: |-
+  Chaos Strike
+
+DOTA_Tooltip_ability_chaos_knight_chaos_strike_Description: |-
+  自身と自身のイリュージョンは通常攻撃が様々な威力のクリティカルを発生させる確率と、ボーナスライフスティールを得る。
+
+DOTA_Tooltip_ability_chaos_knight_phantasm: |-
+  Phantasm
+
+DOTA_Tooltip_ability_chaos_knight_phantasm_Description: |-
+  並行世界より、自身の分身を召喚する。このイリュージョンは%outgoing_damage_tooltip%%%のダメージを与え、%incoming_damage_tooltip%%% のダメージを受ける。
+  ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_chaos_knight_phantasm_scepter_description: |-
+  パッシブ効果を追加する。  Chaos Knightがイリュージョンを生成したとき、%bonus_illusion_chance%%%の確率でChaos Knightの支配下のイリュージョンを更に1体多く生成するようになる。<br><br>また、Phantasmを発動したとき、味方ヒーローのイリュージョンもグローバルで生成するようになる。
+
+DOTA_Tooltip_ability_chaos_knight_phantasm_images_count: |-
+  イリュージョン数:
+
+DOTA_Tooltip_ability_chaos_knight_phantasm_incoming_damage_tooltip: |-
+  %PHANTASM被ダメージ:
+
+DOTA_Tooltip_ability_chaos_knight_phantasm_outgoing_damage_tooltip: |-
+  %PHANTASM与ダメージ:
+
+DOTA_Tooltip_ability_chaos_knight_phantasm_illusion_effectiveness: |-
+  %イリュージョンアイテム効力:
+
+DOTA_Tooltip_ability_chaos_knight_armageddon: |-
+  Ahead, Armageddon
+
+DOTA_Tooltip_ability_chaos_knight_armageddon_Description: |-
+  Chaos Knightが攻撃も停止もせず移動し続けると、1秒ごとにボーナス移動速度が上昇していく。このボーナスは停止すると徐々に失われ、攻撃をすると即座になくなる。<br><br>Chaos KnightのPhantasmsによるイリュージョンが存在しているとき、Ahead, Armageddonは発動可能となり、準備をしたあと地形を無視して最高速度で突撃することができる。  突撃中に敵ユニットにぶつかるとChaos Knightとそのイリュージョンは攻撃する。Phantasmの1回の発動に対して1度しか発動できず、Phantasmを再度発動したときにリフレッシュされる。
+
+DOTA_Tooltip_ability_chaos_knight_armageddon_speed_per_second: |-
+  毎秒速度:
+
+DOTA_Tooltip_ability_chaos_knight_armageddon_max_bonus_speed: |-
+  最大速度ボーナス:
+
+DOTA_Tooltip_ability_chaos_knight_armageddon_charge_speed_multiplier: |-
+  突進速度乗数:
+
+DOTA_Tooltip_ability_chaos_knight_armageddon_current_max_charge_speed: |-
+  最大突進速度現在値:
+
+DOTA_Tooltip_ability_chaos_knight_armageddon_max_charge_time: |-
+  最大準備時間:
+
+DOTA_Tooltip_ability_chaos_knight_armageddon_charge_accel_time: |-
+  突進加速時間:
+
+DOTA_Tooltip_ability_chaos_knight_armageddon_charge_decel_time: |-
+  突進加速秒数:
+
+DOTA_Tooltip_ability_chaos_knight_armageddon_Note0: |-
+  スタン、ヘックス、恐怖、挑発またはルートを準備中に受けると突進はキャンセルされる。
+
+DOTA_Tooltip_ability_chaos_knight_armageddon_Note1: |-
+  Ahead, Armageddonは最低でも1体のPhantasmから生成されたイリュージョンが生きていないと発動可能にならない。
+
+DOTA_Tooltip_ability_chaos_knight_armageddon_Note2: |-
+  Ahead, Armageddonを発動すると、すべての周囲%illusion_radius%内にいるChaos Knightのイリュージョンが集められ、突進に加わる。
+
+DOTA_Tooltip_modifier_chaos_knight_armageddon: |-
+  Ahead, Armageddon
+
+DOTA_Tooltip_modifier_chaos_knight_armageddon_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT%上昇している。
+
+DOTA_Tooltip_modifier_chaos_knight_armageddon_charge: |-
+  Ahead, Armageddon
+
+DOTA_Tooltip_modifier_chaos_knight_armageddon_charge_Description: |-
+  イリュージョンたちとともに突進している。
+
+DOTA_Tooltip_ability_chaos_knight_phantasmagoria: |-
+  Phantasmagoria
+
+DOTA_Tooltip_ability_chaos_knight_phantasmagoria_Description: |-
+  全てのChaos Knightのイリュージョンは強力で、自身の近くにいる間受けるダメージが減少する。
+
+DOTA_Tooltip_ability_chaos_knight_phantasmagoria_Note0: |-
+  Chaos Knightや、それが作り出したイリュージョンは強力なイリュージョンとなる。Chaos Knightのイリュージョンは範囲%aura_radius%内にいれば、受けるダメージが%damage_reduction_pct%%%減少する。
+
+DOTA_Tooltip_ability_chaos_knight_phantasmagoria_Note1: |-
+  Aghanim' ScepterのPhantasmイリュージョンにも適用される。
+
+DOTA_Tooltip_ability_chaos_knight_phantasmagoria_Note2: |-
+  強力なイリュージョンはスペルで即死させられない。
+
+DOTA_Tooltip_ability_chaos_knight_phantasmagoria_Note3: |-
+  ブレイクするとパッシブ効果のダメージ減少オーラが無効化される。
+
+DOTA_Tooltip_modifier_chaos_knight_illusions_damage_reduction: |-
+  Phantasmagoria
+
+DOTA_Tooltip_modifier_chaos_knight_illusions_damage_reduction_Description: |-
+  受けるダメージが%dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_Facet_chaos_knight_irrationality: |-
+  Irrationality
+
+DOTA_Tooltip_Facet_chaos_knight_irrationality_Description: |-
+  Reality Riftは、デバフ効果時間の{s:bonus_additional_debuff_duration_percent}%の効果時間を持つ、ブレイク、ディスアーム、またはサイレンスのうちどれか1つもランダムで与えるようになる。
+
+DOTA_Tooltip_Facet_chaos_knight_facet_fundamental_forging: |-
+  Fundamental Forging
+
+DOTA_Tooltip_Facet_chaos_knight_facet_fundamental_forging_Description: |-
+  Chaos Knightが中立アイテムをクラフトするとき、ティアが1つ高いアーティファクトをクラフトできるようになる。
+
+DOTA_Tooltip_Ability_chaos_knight_fundamental_forging: |-
+  Fundamental Forging
+
+DOTA_Tooltip_Ability_chaos_knight_fundamental_forging_Description: |-
+  Chaos Knightがクラフトした中立アイテムは追加で1つ多くのランダムなエンチャントを獲得する。
+
+DOTA_Tooltip_Ability_chaos_knight_fundamental_forging_Note0: |-
+  選ばれるランダムなエンチャントはその時のティアで有効なすべてのエンチャントの中から、ネガティブ効果を持つものとStrengthヒーローが獲得できないものを除いたものとなる。
+
+DOTA_Tooltip_Ability_chaos_knight_fundamental_forging_Note1: |-
+  選択したエンチャントとランダムなエンチャントが同じものになることはない。
+
+DOTA_Tooltip_Ability_chaos_knight_armageddons_flank: |-
+  Armageddon's Flank
+
+DOTA_Tooltip_Facet_chaos_knight_cloven_chaos: |-
+  Cloven Chaos
+
+DOTA_Tooltip_Facet_chaos_knight_cloven_chaos_Description: |-
+  Chaos Boltは対象に命中した時2つに分裂し、別の1体の敵をスタンさせ、更に別の1体の敵にダメージを与えるようになる。
+
+DOTA_Tooltip_modifier_chaos_knight_reality_rift_debuff: |-
+  不具にされた
 
 DOTA_Tooltip_modifier_chaos_knight_reality_rift_debuff_Description: |-
   アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
 
+DOTA_Tooltip_ability_chaos_knight_reins_of_chaos: |-
+  Reins of Chaos
+
+DOTA_Tooltip_ability_chaos_knight_reins_of_chaos_Description: |-
+  Chaos Knightのイリュージョンが生成されるたびに、%bonus_illusion_chance%%%の確率で追加でもう%bonus_illusion_count%体のイリュージョンを生成する。
+
 DOTA_Tooltip_ability_ogre_magi_dumb_luck: |-
   Dumb Luck
+
+DOTA_Tooltip_ability_ogre_magi_dumb_luck_description: |-
+  最大Intelligenceが0になる代わりに、Strengthから最大マナとマナ自然回復を得る。
 
 DOTA_Tooltip_ability_ogre_magi_dumb_luck_mana_per_str: |-
   Strength毎最大マナ増加:
@@ -15501,6 +15661,9 @@ DOTA_Tooltip_ability_ogre_magi_dumb_luck_mana_regen_per_str: |-
 
 DOTA_Tooltip_ability_ogre_magi_fireblast: |-
   Fireblast
+
+DOTA_Tooltip_ability_ogre_magi_fireblast_scepter: |-
+  Refined Fireblast
 
 DOTA_Tooltip_ability_ogre_magi_fireblast_Description: |-
   指定した敵ユニットを炎の波で爆破し、スタンとダメージを与える。
@@ -15514,8 +15677,14 @@ DOTA_Tooltip_ability_ogre_magi_fireblast_stun_duration: |-
 DOTA_Tooltip_ability_ogre_magi_fireblast_fireblast_damage: |-
   ダメージ:
 
+DOTA_Tooltip_ability_ogre_magi_fireblast_scepter_Description: |-
+  Fireblastが強化され、クールダウンが%bonus_AbilityCooldown%秒減少し、キャスト速度が%bonus_cast_speed%%%早くなる。
+
 DOTA_Tooltip_ability_ogre_magi_unrefined_fireblast: |-
   Unrefined Fireblast
+
+DOTA_Tooltip_ability_ogre_magi_unrefined_fireblast_Description: |-
+  指定した敵ユニットを炎の波で爆破し、スタンと(%base_damage% + 自身のStrength × %str_multiplier%)ダメージを与える。現在マナの%scepter_mana%%%を消費する。
 
 DOTA_Tooltip_ability_ogre_magi_unrefined_fireblast_Note0: |-
   Multicast発動時、Unrefined Fireblastは同じ対象に%multicast_delay%秒間隔で発動する。
@@ -15541,6 +15710,9 @@ DOTA_Tooltip_ability_ogre_magi_ignite_burn_damage: |-
 DOTA_Tooltip_ability_ogre_magi_ignite_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_ogre_magi_ignite_slow_movement_speed_pct: |-
+  %スロー:
+
 DOTA_Tooltip_ability_ogre_magi_bloodlust: |-
   Bloodlust
 
@@ -15565,8 +15737,23 @@ DOTA_Tooltip_ability_ogre_magi_bloodlust_self_bonus: |-
 DOTA_Tooltip_ability_ogre_magi_multicast: |-
   Multicast
 
+DOTA_Tooltip_ability_ogre_magi_multicast_Description: |-
+  Ogre Magiがスキルやアイテムを発動するとき、複数回発動する確率を得る。 Strengthが増えればMulticastの確率も上がる。%strength_for_one_pct% Strengthごとに%one_tooltip%%%確率が増える。
+
+DOTA_Tooltip_ability_ogre_magi_multicast_Facet_ogre_magi_fat_chance: |-
+  Ogre MagiはStrengthが1上昇する毎にMulticastの確率が%strength_mult%%%上昇するようになる。
+
 DOTA_Tooltip_ability_ogre_magi_multicast_Note0: |-
   対象指定のスキルやアイテムのみMulticastの確率を得る。
+
+DOTA_Tooltip_ability_ogre_magi_multicast_Note1: |-
+  対象指定のスキルやアイテム使用時に発動した時、対象の効果範囲の敵、中立ユニットに追加でそのスキルやアイテムが発動する。FireblastとUnrefined Fireblastは同じ対象に複数回命中する。
+
+DOTA_Tooltip_ability_ogre_magi_multicast_yes: |-
+  はい
+
+DOTA_Tooltip_ability_ogre_magi_smash_Description: |-
+  指定した味方にシールドを張り、敵ヒーローからの攻撃を%attacks%回まで割合でダメージを吸収する。ダメージ吸収時、攻撃者に対して火の玉を飛ばす。タワーにもキャストできる。
 
 DOTA_Tooltip_ability_ogre_magi_smash_damage: |-
   火の玉のダメージ:
@@ -15579,6 +15766,15 @@ DOTA_Tooltip_ability_ogre_magi_smash_damage_absorb_pct: |-
 
 DOTA_Tooltip_ability_ogre_magi_smash_Note0: |-
   Multicastが発動した場合、範囲%multicast_fireshield_aoe%内にいるランダムな味方にFire Shieldを付与する。
+
+DOTA_Tooltip_Facet_ogre_magi_fat_chance: |-
+  Fat Chance
+
+DOTA_Tooltip_Facet_ogre_magi_fat_chance_Description: |-
+  Multicastの確率がOgre MagiのStrengthが1上がる毎に{s:bonus_strength_mult}%上昇するようになる。
+
+DOTA_Tooltip_Facet_ogre_magi_learning_curve: |-
+  Learning Curve
 
 DOTA_Tooltip_modifier_ogre_magi_smash_buff_Description: |-
   割合でダメージを吸収し、攻撃してきてたユニットに火の玉を放つ。
@@ -15604,8 +15800,26 @@ DOTA_Tooltip_modifier_ogre_magi_ignite: |-
 DOTA_Tooltip_modifier_ogre_magi_ignite_description: |-
   燃えている！毎秒ダメージと移動速度%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%の減少を受けている。
 
+DOTA_Tooltip_ability_treant_natures_guise: |-
+  Nature's Guise
+
+DOTA_Tooltip_ability_treant_natures_guise_Description: |-
+  木の近くにいる間移動速度が上昇する。更に%cooldown_time%秒間ダメージを受けなければ、Treant ProtectorはTree Walkingバフを獲得する。Tree Walking中はNature's Guiseが発動可能となり、発動することで木から離れるか攻撃するまでTreant Protectorは透明状態になる。
+
 DOTA_Tooltip_ability_treant_natures_guise_Note0: |-
   Nature&#39;s Guiseの効果中、Treant Protectorは木をすり抜けて移動することができる。
+
+DOTA_Tooltip_ability_treant_natures_guise_Note1: |-
+  Nature's Graspによって植えられる木はこのアビリティが適用される木扱いとなる。
+
+DOTA_Tooltip_ability_treant_natures_guise_Note2: |-
+  木の間を移動中にダメージを受けてもこの効果やアクティブアビリティは無効化されない。
+
+DOTA_Tooltip_ability_treant_natures_guise_movement_bonus: |-
+  %移動速度ボーナス:
+
+DOTA_Tooltip_ability_treant_natures_guise_AbilityCooldown: |-
+  クールダウン:
 
 DOTA_Tooltip_ability_treant_natures_guise_shard_root_time: |-
   ルート効果時間:
@@ -15616,17 +15830,107 @@ DOTA_Tooltip_ability_treant_natures_guise_shard_by_tree_root_time: |-
 DOTA_Tooltip_ability_treant_natures_guise_shard_cooldown: |-
   ルートクールダウン:
 
+DOTA_Tooltip_Facet_treant_primeval_power: |-
+  Primeval Power
+
+DOTA_Tooltip_Facet_treant_sapling: |-
+  Sapling
+
 DOTA_Tooltip_ability_treant_natures_grasp: |-
   Nature&#39;s Grasp
+
+DOTA_Tooltip_ability_treant_natures_grasp_Description: |-
+  地点指定することでその方向に沿って茨が出現する。茨に触れた敵ユニットにダメージと移動速度減少を与える。
+
+DOTA_Tooltip_ability_treant_natures_grasp_damage_per_second: |-
+  秒間ダメージ:
+
+DOTA_Tooltip_ability_treant_leech_seed_Description: |-
+  Treant Protectorの攻撃で敵ユニットに体力を吸い取る種を植え付ける。植え付けられたユニットは追加の魔法ダメージを受け、短時間ルートとディスアームを受け、Treant Protectorの周囲%max_heal_units%以内の味方に対して攻撃ダメージの割合分の回復パルスを%healing_pulse_count%回放出する。
 
 DOTA_Tooltip_ability_treant_leech_seed_movement_slow: |-
   %移動速度減少:
 
+DOTA_Tooltip_ability_treant_leech_seed_leech_heal: |-
+  %回復化ダメージ:
+
+DOTA_Tooltip_ability_treant_leech_seed_leech_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_treant_leech_seed_radius: |-
+  回復範囲:
+
+DOTA_Tooltip_ability_treant_living_armor_Description: |-
+  ヒーローや構造物を保護膜で覆うことで、対象に体力回復効果とプレイヤー操作によるダメージをブロックする効果を付与する。ダメージブロックが発動するたびにブロック量は減少する。ブロック量が完全になくなったとき、このバフは効果時間前になくなる。
+
+DOTA_Tooltip_ability_treant_living_armor_Shard_Description: |-
+  Living Armorによるダメージブロックを増加させる。更にTreant ProtectorはLiving Armorの効果を常時獲得し、%passive_reset_cd%秒間ダメージを受けなければダメージによるブロック減少効果はリセットされる
+
+DOTA_Tooltip_ability_treant_living_armor_Note0: |-
+  %damage_block_threshold%以下のダメージはブロックせず、無視する。
+
 DOTA_Tooltip_ability_treant_living_armor_heal_per_second: |-
   毎秒回復量:
 
+DOTA_Tooltip_ability_treant_living_armor_damage_block_base: |-
+  最大ダメージブロック:
+
+DOTA_Tooltip_ability_treant_living_armor_damage_block_loss: |-
+  ダメージブロック減少:
+
+DOTA_Tooltip_ability_treant_living_armor_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_treant_overgrowth_Scepter_description: |-
+  クールダウンを%AbilityCooldown%秒に減らす。Overgrowthをキャストしたとき、Treant Protectorは大地からの力を吸い上げ、%bloom_duration%秒間バフを得て体のサイズを巨大化させる。巨大化している間はすり抜け移動ができ、移動速度が%movement_speed%に固定化され、%strength_bonus%%%のStrengthボーナスを得て、攻撃が範囲攻撃となって攻撃対象の周囲%splash_radius%以内の敵に攻撃ダメージの%splash_pct%%%分のダメージを与えるようになる。
+
 DOTA_Tooltip_ability_treant_overgrowth_Note0: |-
   デバフ無効を持つユニットにも有効だが、効果発動後にユニットがデバフ無効を得た場合、解除される。
+
+DOTA_Tooltip_ability_treant_overgrowth_damage: |-
+  秒間ダメージ:
+
+DOTA_Tooltip_ability_treant_eyes_in_the_forest_Description: |-
+  Treant Protectorは木に魔法をかけ、その周辺の視界を獲得する。この視界は%duration%秒間有効で、透明だが、魔法をかけた木が破壊されるか、直接攻撃されると効果が失われる。
+
+DOTA_Tooltip_ability_treant_eyes_in_the_forest_hits_to_kill: |-
+  目盛り体力:
+
+DOTA_Tooltip_ability_treant_super_bloom: |-
+  Super Bloom
+
+DOTA_Tooltip_modifier_treant_super_bloom: |-
+  Super Bloom
+
+DOTA_Tooltip_modifier_treant_super_bloom_description: |-
+  大木になっている! 移動速度は固定化され、Strengthは上昇し、範囲攻撃になっている。
+
+DOTA_Tooltip_modifier_treant_leech_seed_slow: |-
+  Leech Seed
+
+DOTA_Tooltip_modifier_treant_leech_seed_slow_Description: |-
+  ルートされ、ディスアームもされている。
+
+DOTA_Tooltip_modifier_treant_living_armor_Description: |-
+  回復しており、プレイヤー操作のダメージもブロックしている。
+
+DOTA_Tooltip_modifier_treant_living_armor_permanent: |-
+  Everliving Armor
+
+DOTA_Tooltip_modifier_treant_living_armor_permanent_Description: |-
+  回復し、プレイヤーからのダメージをブロックしている。
+
+DOTA_Tooltip_modifier_treant_natures_guise_damage_cooldown: |-
+  Nature's Guise
+
+DOTA_Tooltip_modifier_treant_natures_guise_damage_cooldown_Description: |-
+  最近ダメージを受けたので木の中を移動できない。
+
+DOTA_Tooltip_modifier_treant_natures_guise_invis: |-
+  Nature's Guise
+
+DOTA_Tooltip_modifier_treant_natures_guise_invis_Description: |-
+  木の近くにいる限り透明。
 
 DOTA_Tooltip_ability_meepo_earthbind_Note1: |-
   デバフ無効を持つユニットやRoshanには効果が無い。
@@ -15634,11 +15938,62 @@ DOTA_Tooltip_ability_meepo_earthbind_Note1: |-
 DOTA_Tooltip_ability_meepo_poof_abilitydraft_note: |-
   アビリティドラフトでは、範囲2000以内の味方ユニットにPoofを使用できる。
 
+DOTA_Tooltip_ability_meepo_ransack_Description: |-
+  通常攻撃の度に敵から体力を奪い、全てのMeepoを回復させる。<br><br>クリープに対しては<span class="GameplayVariable">60%</span>効果が減少する。
+
+DOTA_Tooltip_ability_meepo_ransack_Note0: |-
+  この回復は回復増幅で増幅する。
+
+DOTA_Tooltip_ability_meepo_divided_we_stand_Description: |-
+  Meepoは一緒にレベルアップし、アイテムを本体と共有する別のMeepoを召喚する。Meepo間でアビリティのクールダウンは個別だが、Teleport Scroll以外のアイテムのクールダウンは共有する。<br><br>アイテムからのダメージ、攻撃速度、体力、マナ、自然回復、マナバーン、発動確率のボーナスは、それぞれのMeepoに均等に分配するので1体のMeepoが得られるボーナスは%dps_penalty_pct%%%少なくなる。<br><br>Meepoが誰か1人でも死ぬと、残り全員も死ぬ。<br><br>どれかのMeepoが獲得した経験値は過去%xp_penalty_time%秒以内に経験値を獲得したMeepoの数に応じて減少する。
+
+DOTA_Tooltip_ability_meepo_divided_we_stand_Facet_meepo_more_meepo: |-
+  最初は%required_level%レベルと、それ以降は%bonus_levels_between_upgrades%レベル毎にアップグレードできるようになり、最大%max_level%回までアップグレードできるようになる。MeepoのクローンはMeepoの本体のボーナス属性のうち、%main_meepo_stats_pct%%%を得る。
+
+DOTA_Tooltip_ability_meepo_divided_we_stand_Facet_meepo_codependent: |-
+  全てのMeepoはスタック可能なオーラを持ち、近くのMeepoの攻撃速度を%support_group_attack_speed_pct%%%、アーマーを%support_group_armor%増加させる。範囲: %support_radius%
+
 DOTA_Tooltip_ability_meepo_divided_we_stand_Lore: |-
   お前は誰だ？
 
+DOTA_Tooltip_ability_meepo_divided_we_stand_shard_description: |-
+  Divided We Standが味方のMeepoかクリープを対象として発動可能となり、持ち上げてディスアームとディスエイブルを与えるようになる。そして、サブアビリティを発動することで持ち上げたユニットを対象地点に投げつけ、着地地点の周囲%radius_tooltip%以内にいた敵はダメージとスローを受ける。<br><br>持ち上げている対象がMeepoなら、その間、受けるダメージを均等に分配する。時間切れになると持ち上げたユニットを地面に落とす。
+
+DOTA_Tooltip_ability_meepo_geomancy: |-
+  Geomancy
+
+DOTA_Tooltip_ability_meepo_geomancy_Description: |-
+  Meepoは自身とクローンがそれぞれ現在立っている地形に応じたスタックするボーナスを獲得する。  Meepo全員が全員に対して効果を発揮する。<br><br>周囲%tree_radius%以内に木があれば、%tree_regen%体力自然回復を得る。<br><br>土の上に立っているなら、%dirt_move_speed%%%ボーナス移動速度を得る。<br><br>水の上に立っているなら、攻撃が対象の攻撃速度を%water_slow_duration%秒間、%water_move_slow%%%下げる。
+
+DOTA_Tooltip_ability_meepo_geomancy_Note0: |-
+  土とは水でない地形のことすべてを指す。
+
+DOTA_Tooltip_modifier_meepo_geostrike_debuff: |-
+  Geomancy
+
+DOTA_Tooltip_modifier_meepo_geostrike_debuff_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_ability_meepo_petrify_Description: |-
+  短い間地中に潜る。潜ると同時にディスペルされ、%duration%秒間無敵状態になり、対象指定できなくなり、地表に出るまでに最大体力の%hp_restore%%%を回復する。<br><br>ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_meepo_petrify_hp_restore: |-
+  %最大体力回復:
+
+DOTA_Tooltip_ability_meepo_petrify_damage_reduction: |-
+  %ダメージ軽減:
+
+DOTA_Tooltip_ability_meepo_cancel_dig: |-
+  Cancel Dig
+
+DOTA_Tooltip_ability_meepo_cancel_dig_Description: |-
+  Digを早めに終わらせる。
+
 DOTA_Tooltip_modifier_meepo_petrify: |-
   Dig
+
+DOTA_Tooltip_modifier_meepo_petrify_Description: |-
+  無敵であり、対象指定されず、ボーナス体力自然回復を得ている。
 
 DOTA_Tooltip_modifier_meepo_fling_slow: |-
   Divided We Stand
@@ -15649,11 +16004,19 @@ DOTA_Tooltip_modifier_meepo_fling_slow_Description: |-
 DOTA_Tooltip_ability_meepo_megameepo: |-
   MegaMeepo
 
+DOTA_Tooltip_ability_meepo_megameepo_Description: |-
+  本体のMeepoが周囲%radius%内にいるすべてのMeepoを肩に乗せる。この形態のとき、肩に乗せているMeepoのステータスの%stats_pct%%%を獲得し、敵に向かって投げつけることでダメージとスローを与えることが出来る。
+
+   また効果中、Earthbindで投げるネット数が増加し、Poofのダメージは肩に乗っているMeepoの数に応じて%poof_damage_factor%%%増加する。
+
 DOTA_Tooltip_ability_meepo_megameepo_duration: |-
   効果時間:
 
 DOTA_Tooltip_modifier_meepo_megameepo_self: |-
   MegaMeepo
+
+DOTA_Tooltip_modifier_meepo_megameepo_self_Description: |-
+  全ての属性が増加し、アビリティが強化され、他のMeepoを投げつけることが出来る。
 
 DOTA_Tooltip_modifier_meepo_megameepo: |-
   MegaMeepo
@@ -15667,11 +16030,104 @@ DOTA_Tooltip_ability_meepo_megameepo_fling: |-
 DOTA_Tooltip_ability_meepo_megameepo_fling_description: |-
   範囲%AbilityCastRange%内にいる対象に向けて一番上のMeepoを投げつけ、ダメージと移動速度減少を与える。
 
+DOTA_Tooltip_ability_meepo_megameepo_fling_Note0: |-
+  スペル反射を誘発しない。
+
 DOTA_Tooltip_ability_meepo_megameepo_fling_fling_damage: |-
   ダメージ:
 
 DOTA_Tooltip_ability_meepo_megameepo_fling_movement_slow: |-
   %移動速度減少:
+
+DOTA_Tooltip_ability_meepo_geostrike: |-
+  Geostrike
+
+DOTA_Tooltip_ability_meepo_geostrike_Description: |-
+  Meepoの攻撃は(%base_damage_per_second% + ヒーローレベル x %damage_per_second_per_level%)の持続ダメージデバフを与える。  このデバフはそれぞれのMeepoごとにスタックする。
+
+DOTA_Tooltip_ability_meepo_geostrike_duration: |-
+  持続時間:
+
+DOTA_Tooltip_ability_meepo_geostrike_current_dps: |-
+  秒間ダメージ
+
+DOTA_Tooltip_modifier_meepo_divided_we_stand_support_group: |-
+  Codependent
+
+DOTA_Tooltip_modifier_meepo_divided_we_stand_support_group_Description: |-
+  近くにいる別のMeepoによってアーマーと攻撃速度が増加するようになる。
+
+DOTA_Tooltip_ability_meepo_fling: |-
+  Fling
+
+DOTA_Tooltip_ability_meepo_fling_Note0: |-
+  スペル反射を発動させない。
+
+DOTA_Tooltip_ability_meepo_fling_fling_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_meepo_fling_movement_slow: |-
+  %移動速度スロー:
+
+DOTA_Tooltip_ability_meepo_fling_range: |-
+  投合距離:
+
+DOTA_Tooltip_ability_meepo_fling_release: |-
+  Fling
+
+DOTA_Tooltip_ability_meepo_fling_release_description: |-
+  Divided We Standによって持ち上げているMeepoかクリープを対象地点に投げつけ、落下地点の周囲%impact_radius%にいる敵にダメージとスローを与える。<br><br>持ち上げているユニットがMeepoなら持ち上げている間、受けるダメージを分散させる。%hold_duration%秒経つと持ち上げは解除される。
+
+DOTA_Tooltip_ability_meepo_fling_release_Note0: |-
+  スペル反射を誘発しない。
+
+DOTA_Tooltip_ability_meepo_fling_release_fling_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_meepo_fling_release_movement_slow: |-
+  %移動速度スロー:
+
+DOTA_Tooltip_ability_meepo_fling_release_fling_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_meepo_fling_release_range: |-
+  投げつけ距離:
+
+DOTA_Tooltip_Facet_meepo_more_meepo: |-
+  More Meepo
+
+DOTA_Tooltip_Facet_meepo_more_meepo_Description: |-
+  追加のMeepoを早く獲得でき、最大数も1増える。
+
+DOTA_Tooltip_Facet_meepo_codependent: |-
+  Codependent
+
+DOTA_Tooltip_Facet_meepo_codependent_Description: |-
+  Meepoが他のMeepoの攻撃速度とアーマーを増やしている。
+
+DOTA_Tooltip_ability_meepo_pack_rat: |-
+  Pack Rat
+
+DOTA_Tooltip_ability_meepo_pack_rat_Description: |-
+  全てのMeepoが中立アイテムスロットを使えるようになる。 
+
+DOTA_Tooltip_ability_meepo_pack_rat_Note0: |-
+  消費アイテム、Hand of Midas、Divine Rapierを除くほとんどのアイテムを中立アイテムスロットに装備することができるようになる。
+
+DOTA_Tooltip_ability_meepo_pack_rat_Note1: |-
+  どれか1対のMeepoがアイテムを使用すると、ほかの全てのMeepoのアイテムのクールダウンが本来のクールダウンの%cooldown_pct%%%になる。
+
+DOTA_Tooltip_ability_meepo_pack_rat_Note2: |-
+  一部のアイテムのパッシブや効果は、減少したり無効化される。
+
+DOTA_Tooltip_ability_meepo_sticky_fingers: |-
+  Sticky Fingers
+
+DOTA_Tooltip_ability_meepo_sticky_fingers_Description: |-
+  中立アイテムを選ぶとき、普通より多い候補が出てくるようになる。
+
+DOTA_Tooltip_ability_visage_grave_chill_Description: |-
+  Viageは対象のユニットから移動速度と攻撃速度を吸収し、自身と近くの Familiar達に付与する。
 
 DOTA_Tooltip_ability_visage_grave_chill_Note1: |-
   対象の速度減少とは独立して速度増加効果を得る。
@@ -15679,17 +16135,47 @@ DOTA_Tooltip_ability_visage_grave_chill_Note1: |-
 DOTA_Tooltip_ability_visage_grave_chill_movespeed_bonus: |-
   %移動速度吸収:
 
+DOTA_Tooltip_ability_visage_grave_chill_target_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_visage_grave_chill_penalty: |-
+  %副対象ペナルティ:
+
 DOTA_Tooltip_ability_visage_soul_assumption_Description: |-
   周囲のヒーローが%damage_limit%ダメージ受ける毎に霊魂をチャージする。霊魂を打ち出すと、基本ダメージに加えてチャージ数分のダメージを与える。
 
+DOTA_Tooltip_ability_visage_soul_assumption_Facet_visage_gold_assumption: |-
+  Soul Assumptionによるキルは魂毎に%bonus_soul_charge_gold%ゴールド獲得する。最大ゴールドは%bonus_gold_max_tooltip%。クリープから得られるゴールドが減少する。Soul Assumptionの効果を受けてから%gold_grace_period_hero%秒以内にキルされた敵ヒーローからも追加ゴールドを得られる。
+
+DOTA_Tooltip_ability_visage_soul_assumption_Note0: |-
+  チャージは%damage_min%以上で、%damage_max%以下のダメージ量かつ、Roshanかプレイヤーによるダメージの場合のみ貯まる。ただし、自傷とSoul Assumptionのダメージでは貯まらない。
+
 DOTA_Tooltip_ability_visage_soul_assumption_soul_base_damage: |-
   基本ダメージ:
+
+DOTA_Tooltip_ability_visage_soul_assumption_soul_charge_gold: |-
+  チャージ毎のキル時追加ゴールド:
+
+DOTA_Tooltip_ability_visage_soul_assumption_gold_creep_pct: |-
+  %クリープゴールド:
+
+DOTA_Tooltip_ability_visage_gravekeepers_cloak_Description: |-
+  ダメージを吸収するバリア層を展開する。  Visageがプレイヤーからダメージを受けると、バリアが1つ剥がれるが、時間経過で修復される。<br><br>Visageの周囲%radius%以内にいるFamiliar達も同じバリアで守られており、Visageが持つバリア層の数に依存する。
+
+DOTA_Tooltip_ability_visage_gravekeepers_cloak_shard_Description: |-
+  アクティブ効果を付与し、VisageがStone Formになれるようになり、周囲<span class="GameplayVariable">375</span>以内の敵を<span class="GameplayVariable">0.8 / 1.0 / 1.2</span>秒間スタンと<span class="GameplayVariable">60 / 100 / 140</span>ダメージを与え、<span class="GameplayVariable">6</span>秒間無敵になる。もとに戻ったとき、体力を%shard_hp_restoration_pct%%%回復する。
 
 DOTA_Tooltip_ability_visage_gravekeepers_cloak_shard_cooldown: |-
   クールダウン:
 
 DOTA_Tooltip_ability_visage_gravekeepers_cloak_shard_manacost: |-
   マナコスト:
+
+DOTA_Tooltip_ability_visage_gravekeepers_cloak_Note0: |-
+  Visageが自分以外のプレイヤーにより最小ダメージより大きなダメージを受けると、レイヤーが失われる。
+
+DOTA_Tooltip_ability_visage_gravekeepers_cloak_Note1: |-
+  範囲%radius%以内のFamiliarもGravekeeper's Cloakの現在のダメージ軽減を受ける。
 
 DOTA_Tooltip_ability_visage_summon_familiars_familiar_attack_damage: |-
   Familiar 攻撃力:
