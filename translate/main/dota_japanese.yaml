@@ -50323,3 +50323,486 @@ dota_settings_bind_InventoryNeutral: |-
 dota_settings_bind_Inventory1QuickCast: |-
   インベントリ1のクイックキャスト
 
+dota_settings_bind_Inventory2QuickCast: |-
+  インベントリ2のクイックキャスト
+
+dota_settings_bind_Inventory3QuickCast: |-
+  インベントリ3のクイックキャスト
+
+dota_settings_bind_Inventory4QuickCast: |-
+  インベントリ4のクイックキャスト
+
+dota_settings_bind_Inventory5QuickCast: |-
+  インベントリ5のクイックキャスト
+
+dota_settings_bind_Inventory6QuickCast: |-
+  インベントリ6のクイックキャスト
+
+dota_settings_bind_InventoryTPQuickCast: |-
+  Teleport Scrollのクイックキャスト
+
+dota_settings_bind_InventoryNeutralQuickCast: |-
+  中立アイテムのクイックキャスト
+
+dota_settings_bind_AbilityPrimary1: |-
+  アビリティ1の発動
+
+dota_settings_bind_AbilityPrimary2: |-
+  アビリティ2の発動
+
+dota_settings_bind_AbilityPrimary3: |-
+  アビリティ3の発動
+
+dota_settings_bind_AbilitySecondary1: |-
+  アビリティ4の発動
+
+dota_settings_bind_AbilitySecondary2: |-
+  アビリティ5の発動
+
+dota_settings_bind_AbilityUltimate: |-
+  ウルトアビリティの発動
+
+dota_settings_bind_AbilityPrimary1QuickCast: |-
+  アビリティ1のクイックキャスト
+
+dota_settings_bind_AbilityPrimary2QuickCast: |-
+  アビリティ2のクイックキャスト
+
+dota_settings_bind_AbilityPrimary3QuickCast: |-
+  アビリティ3のクイックキャスト
+
+dota_settings_bind_AbilitySecondary1QuickCast: |-
+  アビリティ4のクイックキャスト
+
+dota_settings_bind_AbilitySecondary2QuickCast: |-
+  アビリティ5のクイックキャスト
+
+dota_settings_bind_AbilityUltimateQuickCast: |-
+  ウルトアビリティのクイックキャスト
+
+dota_settings_bind_AbilityPrimary1AutoCastAlternate: |-
+  アビリティ1のオートキャスト
+
+dota_settings_bind_AbilityPrimary2AutoCastAlternate: |-
+  アビリティ2のオートキャスト
+
+dota_settings_bind_AbilityPrimary3AutoCastAlternate: |-
+  アビリティ3のオートキャスト
+
+dota_settings_bind_AbilitySecondary1AutoCastAlternate: |-
+  アビリティ4のオートキャスト
+
+dota_settings_bind_AbilitySecondary2AutoCastAlternate: |-
+  アビリティ5のオートキャスト
+
+dota_settings_bind_AbilityUltimateAutoCastAlternate: |-
+  ウルトアビリティのオートキャスト
+
+dota_settings_bind_SpectatorCameraUp: |-
+  カメラ上
+
+dota_settings_bind_SpectatorCameraDown: |-
+  カメラ下
+
+dota_settings_bind_SpectatorCameraLeft: |-
+  カメラ左
+
+dota_settings_bind_SpectatorCameraRight: |-
+  カメラ右
+
+dota_settings_bind_SpectatorCameraGrip: |-
+  カメラグリップ
+
+dota_settings_bind_SpectatorPause: |-
+  ポーズ
+
+dota_settings_bind_SpectatorChat: |-
+  チャット
+
+dota_settings_bind_SpectatorScoreboard: |-
+  スコアボード
+
+dota_settings_bind_SpectatorBroadcasterMenu: |-
+  配信者メニューを開く
+
+dota_settings_bind_SpectatorStatsItem: |-
+  アイテム状況
+
+dota_settings_bind_SpectatorStatsGold: |-
+  資産グラフ
+
+dota_settings_bind_SpectatorStatsXP: |-
+  経験値グラフ
+
+dota_settings_bind_SpectatorStatsWinChance: |-
+  勝機グラフ
+
+dota_settings_bind_SpectatorFOWBoth: |-
+  両チームの視界
+
+dota_settings_bind_SpectatorFOWRadient: |-
+  Radiantの視界
+
+dota_settings_bind_SpectatorFOWDire: |-
+  Direの視界
+
+dota_settings_bind_SpectatorIncreaseReplaySpeed: |-
+  リプレイ速度上昇
+
+dota_settings_bind_SpectatorDecreaseReplaySpeed: |-
+  リプレイ速度降下
+
+dota_settings_bind_SpectatorCameraSavedPosition1: |-
+  位置1
+
+dota_settings_bind_SpectatorCameraSavedPosition2: |-
+  位置2
+
+dota_settings_bind_SpectatorCameraSavedPosition3: |-
+  位置3
+
+dota_settings_bind_SpectatorCameraSavedPosition4: |-
+  位置4
+
+dota_settings_bind_SpectatorCameraSavedPosition5: |-
+  位置5
+
+dota_settings_bind_SpectatorCameraSavedPosition6: |-
+  位置6
+
+dota_settings_bind_SpectatorCameraSavedPosition7: |-
+  位置7
+
+dota_settings_bind_SpectatorCameraSavedPosition8: |-
+  位置8
+
+dota_settings_bind_SpectatorCameraSavedPosition9: |-
+  位置9
+
+dota_settings_bind_SpectatorCameraSavedPosition10: |-
+  位置10
+
+dota_settings_bind_SpectatorDropdown_Sort: |-
+  ソート切り替え
+
+dota_settings_bind_SpectatorDropdown_Close: |-
+  カテゴリ削除
+
+dota_settings_bind_SpectatorDropdown_KDA: |-
+  キル/デス/アシスト
+
+dota_settings_bind_SpectatorDropdown_Lasthits_Denies: |-
+  ラストヒット/ディナイ
+
+dota_settings_bind_SpectatorDropdown_Level: |-
+  ヒーローレベル
+
+dota_settings_bind_SpectatorDropdown_XP_Per_Min: |-
+  経験値毎分
+
+dota_settings_bind_SpectatorDropdown_Gold: |-
+  現在のゴールド
+
+dota_settings_bind_SpectatorDropdown_Networth: |-
+  総資産
+
+dota_settings_bind_SpectatorDropdown_Gold_Per_Min: |-
+  ゴールド毎分
+
+dota_settings_bind_SpectatorDropdown_Buyback: |-
+  バイバック状況
+
+dota_settings_bind_SpectatorDropdown_Fantasy: |-
+  ファンタジースコア
+
+dota_settings_bind_SpectatorCoach_ViewToggle: |-
+  コーチの生徒の視点切り替え
+
+dota_settings_bind_FilterEnemy: |-
+  敵ユニットのみにキャスト
+
+dota_settings_bind_FilterAlly: |-
+  味方ユニットのみにキャスト
+
+dota_settings_bind_FilterHero: |-
+  ヒーローのみにキャスト
+
+dota_settings_bind_FilterNonHero: |-
+  非ヒーローユニットのみにキャスト
+
+dota_settings_bind_OverlayMapToggle: |-
+  オーバーレイマップ表示
+
+dota_settings_mark_for_buy_title: |-
+  購入メモ
+
+dota_settings_dota_ability_frogrock_show_beat_indicator: |-
+  リズムレーンの表示:
+
+dota_settings_dota_ability_frogrock_show_overhead_hud: |-
+  Largo: ヒーローの上にリズムレーンを表示
+
+dota_settings_dota_ability_frogrock_show_overhead_hud_description: |-
+  Amphibian Rhapsodyの演奏中にLargoの上に曲のレーンのHUDを表示する。
+
+dota_settings_dota_ability_frogrock_show_overhead_hud_songcard: |-
+  ヒーローの上
+
+dota_settings_dota_ability_frogrock_show_fixed_hud: |-
+  Largo: アビリティバーの上にリズムレーンを表示
+
+dota_settings_dota_ability_frogrock_show_fixed_hud_description: |-
+  Amphibian Rhapsodyの演奏中にアビリティバー上に曲のレーンのHUDを表示する。
+
+dota_settings_dota_ability_frogrock_show_fixed_hud_songcard: |-
+  アビリティバーの上
+
+dota_settings_dota_ability_amphibian_rhapsody_hear_click_track: |-
+  Largo: Amphibian Rhapsodyの演奏中にメトロノームトラックを再生する
+
+dota_settings_dota_ability_amphibian_rhapsody_hear_click_track_description: |-
+  Amphibian Rhapsodyの演奏中にメトロノームトラックを再生する。
+
+dota_settings_dota_ability_amphibian_rhapsody_hear_click_track_songcard: |-
+  メトロノームトラックの再生
+
+dota_settings_bind_togglebuybackprotection: |-
+  バイバック保護の切り替え
+
+dota_settings_bind_togglebuybackprotection_new_title: |-
+  バイバック保護切り替えホットキー
+
+dota_settings_bind_togglebuybackprotection_description: |-
+  バイバック保護にホットキーを設定して簡単に切り替えする。
+
+dota_settings_neutral_item_selection_new_settings_title: |-
+  中立アイテムクラフトホットキー
+
+dota_settings_neutral_item_selection_new_settings_description: |-
+  ホットキーで中立アイテムのアーティファクトやエンチャントをクラフト
+
+dota_settings_show_range_finder_on_quickcast_down: |-
+  クイックキャストのボタンを押している間にキャスト範囲を表示
+
+dota_settings_show_range_finder_on_quickcast_down_tooltip: |-
+  手短に説明すると、"プレス時にキャスト"のクイックキャストを指定しているアイテムやアビリティのキーを押したときにキャスト範囲を表示する。
+
+dota_settings_alt_unit_movetodirection: |-
+  Altを押している間直線移動に
+
+dota_settings_alt_unit_movetodirection_tooltip: |-
+  Altを押しながら右クリックすることで地形探索無しに直線移動させる。
+
+dota_settings_healthbar_visualization_new_settings_title: |-
+  ヒーローのヘルスバーにダメージと回復を可視化
+
+dota_settings_healthbar_visualization_new_settings_description: |-
+  ヘルスバーにヒーローが受け取ったダメージや回復を可視化するエフェクトを追加できます。
+
+dota_settings_visualize_damage: |-
+  ダメージを可視化
+
+dota_settings_visualize_damage_tooltip: |-
+  ヒーローがダメージを受けたときにそのヘルスバーにエフェクトを表示する
+
+dota_settings_visualize_healing: |-
+  回復可視化
+
+dota_settings_visualize_healing_tooltip: |-
+  ヒーローが回復を受けたときにそのヘルスバーにエフェクトを表示する
+
+DOTA_EventEffect_Fountain: |-
+  泉回復エフェクト
+
+DOTA_EventEffect_Teleport: |-
+  Town Portal Scrollエフェクト
+
+DOTA_EventEffect_BlinkDagger: |-
+  Blink Daggerエフェクト
+
+DOTA_EventEffect_LevelUp: |-
+  レベルアップエフェクト
+
+DOTA_EventEffect_Bottle: |-
+  Bottleエフェクト
+
+DOTA_EventEffect_Euls: |-
+  Eul's Scepterエフェクト
+
+DOTA_EventEffect_Aghanim: |-
+  Aghanim's Scepterエフェクト
+
+DOTA_EventEffect_ForceStaff: |-
+  Force Staffエフェクト
+
+DOTA_EventEffect_Mekansm: |-
+  Mekansmエフェクト
+
+DOTA_EventEffect_Mjollnir: |-
+  Mjollnirエフェクト
+
+DOTA_EventEffect_Phase_Boots: |-
+  Phase Bootsエフェクト
+
+DOTA_EventEffect_Radiance: |-
+  Radianceエフェクト
+
+DOTA_EventEffect_Dagon: |-
+  Dagonエフェクト
+
+DOTA_EventEffect_Shivas: |-
+  Shivas Guardエフェクト
+
+DOTA_EventEffect_LotusOrb: |-
+  Lotus Orbエフェクト
+
+Notification_International25_GG_Withdraw: |-
+  Gaimin GladiatorsはThe Internationalへの出場を辞退しました。新しいチームが見つかり次第、予想は自動で更新されます。そしてプレイヤーに追加で10個のファンタジークラフトロールが配布されました。
+
+Notification_International25_YB_Entrance: |-
+  Yakutou BrothersがGaimin Gladiatorsの代わりにThe Internationalに参加することが公式に決まりました。あなたの予想を更新するときです!
+
+Notification_International25_Whitemon_Replace: |-
+  チームTundraのWhitemonがThe Internationalに出場できないことになりました。代わりにTobias "Tobi" Buchnerが出場します。
+
+Notification_International25_Fantasy_Stun_Fix: |-
+  あなたのファンタジーロースターはスタンの比重が想定より大きいバグの影響を受けていました。そのバグは修正され、影響を受けたエンブレム1つにつき3つのロールトークンが付与されました。
+
+DOTA_MonsterHunter_EventDescription: |-
+  Dotaをプレイして素材を集め、モンスターハンターテーマのアイテムを作成しよう。
+
+DOTA_MonsterHunter_SlayHero: |-
+  先に{s:hero_name}を倒す
+
+DOTA_MonsterHunter_KillHero: |-
+  先に{s:hero_name}を倒す
+
+DOTA_MonsterHunter_Quest_Title: |-
+  クエストを受注
+
+DOTA_MonsterHunter_Quest_Subtitle: |-
+  狩りの対象を決めろ。試合に勝てば素材を入手でき、対象から狩られる前に狩ればボーナスを獲得する。
+
+DOTA_MonsterHunter_Quest_HuntText: |-
+  倒される前に倒せ:
+
+DOTA_MonsterHunterMaterialTrack_NeedMore: |-
+  トラッキング中のアイテムをクラフトするのにこの素材が追加で必要。
+
+dota_settings_per_ability_channel_cancel_new_settings_title: |-
+  アビリティ毎チャネリングキャンセルカスタム
+
+dota_settings_per_ability_channel_cancel_new_settings_description: |-
+  アビリティごとにチャネリングを中断するのに中止/待機コマンドを必須にするかカスタマイズ。ホットキータブの"アビリティとアイテム"の"ヒーロー"セクションからチャネリングアビリティの右上に表示されるスイッチで挙動をカスタマイズできる。
+
+"DOTA_HeroGrid_MissingHeroes:f": |-
+  {d:missing_hero_count}体のヒーローが非表示
+
+DOTA_DarkCarnival_Lockpicking_Paused: |-
+  ポーズ
+
+DOTA_DarkCarnival_Lockpicking_LeaveGame: |-
+  ゲームを閉じる
+
+DOTA_DarkCarnival_Lockpicking_ScoringTotal: |-
+  合計スコア
+
+DOTA_DarkCarnival_Lockpicking_PlayAgain: |-
+  再プレイ
+
+DOTA_DarkCarnival_Lockpicking_Title: |-
+  ロック・ピッキング
+
+DOTA_DarkCarnival_Lockpicking_GameDesc: |-
+  Slarkが独房から脱出するのを助けよう！
+
+DOTA_DarkCarnival_Lockpicking_Leaderboard_HeaderFriends: |-
+  フレンド
+
+DOTA_DarkCarnival_Lockpicking_Leaderboard_Score: |-
+  スコア
+
+DOTA_DarkCarnival_Lockpicking_Scoring: |-
+  スコア
+
+DOTA_DarkCarnival_Lockpicking_Modes: |-
+  モード
+
+DOTA_DarkCarnival_Lockpicking_Rewards: |-
+  報酬
+
+DOTA_DarkCarnival_Lockpicking_Play: |-
+  プレイ
+
+DOTA_DarkCarnival_Lockpicking_Leave: |-
+  閉じる
+
+DOTA_DarkCarnival_Lockpicking_Pause: |-
+  ポーズ
+
+DOTA_DarkCarnival_Lockpicking_UnPause: |-
+  ポーズ解除
+
+DOTA_DarkCarnival_Lockpicking_Help: |-
+  ヘルプ
+
+DOTA_DarkCarnival_Lockpicking_Won: |-
+  クリア！
+
+DOTA_DarkCarnival_Lockpicking_Lost: |-
+  失敗...
+
+DOTA_DarkCarnival_Lockpicking_ScoringUnlocks: |-
+  ピッキング成功 ({d:unlock_count} x {d:score_per_unlock}):
+
+DOTA_DarkCarnival_Lockpicking_Help_HowToPlay: |-
+  時間切れになるまでにたくさんの錠前をピッキングしよう。
+
+DOTA_DarkCarnival_Lockpicking_Help_Pick: |-
+  ピッキング
+
+DOTA_DarkCarnival_Lockpicking_Help_Boost: |-
+  スピードブースト (長押し)
+
+DOTA_DarkCarnival_Lockpicking_Help_Pick_Details: |-
+  光ってる場所に来たときにピッキングしよう。
+
+  スルーすると無効化されるぞ。
+
+  青く光ってる場所は追加でタイムを得られるぞ。
+
+DOTA_DarkCarnival_Lockpicking_Help_Boost_Details: |-
+  長押しで速度を加速できるぞ。
+
+DOTA_DarkCarnival_Lockpicking_Scoring_SuccessfulPick: |-
+  ピッキングに成功するたび
+
+DOTA_DarkCarnival_Lockpicking_HighScores: |-
+  ハイスコア
+
+DOTA_DarkCarnival_Lockpicking_Resume: |-
+  ポーズ解除 [F9]
+
+DOTA_DarkCarnival_Lockpicking_GameOver: |-
+  ゲームオーバー
+
+DOTA_DarkCarnival_Lockpicking_Score: |-
+  スコア
+
+DOTA_DarkCarnival_Lockpicking_TimeRemaining: |-
+  残り時間
+
+DOTA_ServersFull_DialogText: |-
+  この地域で使われているサーバーは現在満員です。マッチが見つかるまでに非常に長い時間がかる可能性があります。
+
+DOTA_ServersFull_Button_QueueAnyway: |-
+  無視して検索
+
+DOTA_ServersFull_Button_SelectRegions: |-
+  地域を選択
+
+DOTA_ServersFull_TooltipInfo: |-
+  この地域で使われているサーバーは現在満員です。マッチが見つかるまでに非常に長い時間がかる可能性があります。
+
+DOTA_ServersFull_MatchFormationTimeout: |-
+  現在この地域のすべてのサーバーは利用不可です。しばらく待つか、別の地域を選択してください。

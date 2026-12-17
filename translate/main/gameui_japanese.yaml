@@ -1,3 +1,6 @@
+GameUI_MouseLook: |-
+  視点変更にマウスを使う
+
 GameUI_ReverseJoystick: |-
   コントローラーの上下軸を反転する
 
