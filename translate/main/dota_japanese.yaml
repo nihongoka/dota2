@@ -4064,6 +4064,9 @@ DOTA_Hero_Selection_TT_AllHeroQuest_Text: |-
 DOTA_Hero_Selection_Pick_InGame: |-
   ロックイン
 
+DOTA_Hero_Selection_Suggest_InGame: |-
+  推奨
+
 DOTA_Hero_Selection_WaitingForPlayer: |-
   プレイヤーを待っています...
 
