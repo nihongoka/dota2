@@ -799,11 +799,494 @@ dota_ability_variable_damage_universal_hero: |-
 "npc_dota_hero_skywrath_mage__en:n": |-
   Skywrath Mage
 
+"npc_dota_hero_abaddon:n": |-
+  Abaddon
+
+"npc_dota_hero_abaddon__en:n": |-
+  Abaddon
+
+"npc_dota_hero_elder_titan:n": |-
+  Elder Titan
+
+"npc_dota_hero_elder_titan__en:n": |-
+  Elder Titan
+
+"npc_dota_hero_legion_commander:n": |-
+  Legion Commander
+
+"npc_dota_hero_legion_commander__en:n": |-
+  Legion Commander
+
+"npc_dota_hero_legion_commander_carnival:n": |-
+  Legion Commanderオートマトン
+
+"npc_dota_hero_legion_commander_carnival_en:n": |-
+  Legion Commanderオートマトン
+
+"npc_dota_hero_ember_spirit:n": |-
+  Ember Spirit
+
+"npc_dota_hero_ember_spirit__en:n": |-
+  Ember Spirit
+
+"npc_dota_hero_earth_spirit:n": |-
+  Earth Spirit
+
+"npc_dota_hero_earth_spirit__en:n": |-
+  Earth Spirit
+
+"npc_dota_hero_abyssal_underlord:n": |-
+  Underlord
+
+"npc_dota_hero_abyssal_underlord__en:n": |-
+  Underlord
+
+"npc_dota_hero_phoenix:n": |-
+  Phoenix
+
+"npc_dota_hero_phoenix__en:n": |-
+  Phoenix
+
+"npc_dota_hero_terrorblade:n": |-
+  Terrorblade
+
+"npc_dota_hero_terrorblade__en:n": |-
+  Terrorblade
+
+"npc_dota_hero_oracle:n": |-
+  Oracle
+
+"npc_dota_hero_oracle__en:n": |-
+  Oracle
+
+"npc_dota_hero_oracle_carnival:n": |-
+  Oracleオートマトン
+
+"npc_dota_hero_oracle_carnival_en:n": |-
+  Oracleオートマトン
+
+"npc_dota_hero_techies:n": |-
+  Techies
+
+"npc_dota_hero_techies__en:n": |-
+  Techies
+
+"npc_dota_hero_target_dummy:n": |-
+  Target Dummy
+
+"npc_dota_hero_target_dummy__en:n": |-
+  Target Dummy
+
+"npc_dota_hero_winter_wyvern:n": |-
+  Winter Wyvern
+
+"npc_dota_hero_winter_wyvern__en:n": |-
+  Winter Wyvern
+
+"npc_dota_hero_arc_warden:n": |-
+  Arc Warden
+
+"npc_dota_hero_arc_warden__en:n": |-
+  Arc Warden
+
+"npc_dota_hero_monkey_king:n": |-
+  Monkey King
+
+"npc_dota_hero_monkey_king__en:n": |-
+  Monkey King
+
+"npc_dota_hero_pangolier:n": |-
+  Pangolier
+
+"npc_dota_hero_pangolier__en:n": |-
+  Pangolier
+
+"npc_dota_hero_dark_willow:n": |-
+  Dark Willow
+
+"npc_dota_hero_dark_willow__en:n": |-
+  Dark Willow
+
+"npc_dota_hero_grimstroke:n": |-
+  Grimstroke
+
+"npc_dota_hero_grimstroke__en:n": |-
+  Grimstroke
+
+"npc_dota_hero_mars:n": |-
+  Mars
+
+"npc_dota_hero_mars__en:n": |-
+  Mars
+
+"npc_dota_hero_snapfire:n": |-
+  Snapfire
+
+"npc_dota_hero_snapfire__en:n": |-
+  Snapfire
+
+"npc_dota_hero_void_spirit:n": |-
+  Void Spirit
+
+"npc_dota_hero_void_spirit__en:n": |-
+  Void Spirit
+
+"npc_dota_hero_hoodwink:n": |-
+  Hoodwink
+
+"npc_dota_hero_hoodwink__en:n": |-
+  Hoodwink
+
+"npc_dota_hero_dawnbreaker:n": |-
+  Dawnbreaker
+
+"npc_dota_hero_dawnbreaker__en:n": |-
+  Dawnbreaker
+
+"npc_dota_hero_marci:n": |-
+  Marci
+
+"npc_dota_hero_marci__en:n": |-
+  Marci
+
+"npc_dota_hero_primal_beast:n": |-
+  Primal Beast
+
+"npc_dota_hero_primal_beast__en:n": |-
+  Primal Beast
+
+"npc_dota_hero_muerta:n": |-
+  Muerta
+
+"npc_dota_hero_muerta__en:n": |-
+  Muerta
+
+"npc_dota_hero_ringmaster:n": |-
+  Ringmaster
+
+"npc_dota_hero_ringmaster__en:n": |-
+  Ringmaster
+
 "npc_dota_hero_kez:n": |-
   Kez
 
 "npc_dota_hero_kez__en:n": |-
   Kez
+
+"npc_dota_hero_largo:n": |-
+  Largo
+
+"npc_dota_hero_largo__en:n": |-
+  Largo
+
+"npc_dota_hero_bex:n": |-
+  Bex & Bogg
+
+ent_dota_halloffame: |-
+  Aegis of Champions
+
+npc_dota_creep: |-
+  クリープ
+
+npc_dota_creep_lane: |-
+  レーンクリープ
+
+npc_dota_creep_siege: |-
+  シージクリープ
+
+npc_dota_tower: |-
+  タワー
+
+npc_dota_barracks: |-
+  バラックス
+
+npc_dota_fort: |-
+  エンシェント
+
+npc_dota_roshan: |-
+  Roshan
+
+npc_dota_neutral_creep: |-
+  中立クリープ
+
+npc_dota_creep_neutral: |-
+  中立クリープ
+
+npc_dota_necronomicon_warrior: |-
+  Demonic Warrior
+
+npc_dota_necronomicon_warrior_1: |-
+  Demonic Warrior
+
+npc_dota_necronomicon_warrior_2: |-
+  Demonic Warrior
+
+npc_dota_necronomicon_warrior_3: |-
+  Demonic Warrior
+
+npc_dota_necronomicon_archer: |-
+  Demonic Archer
+
+npc_dota_necronomicon_archer_1: |-
+  Demonic Archer
+
+npc_dota_necronomicon_archer_2: |-
+  Demonic Archer
+
+npc_dota_necronomicon_archer_3: |-
+  Demonic Archer
+
+npc_dota_beastmaster_hawk: |-
+  Raptor
+
+npc_dota_beastmaster_hawk_1: |-
+  Raptor
+
+npc_dota_beastmaster_hawk_2: |-
+  Raptor
+
+npc_dota_beastmaster_hawk_3: |-
+  Raptor
+
+npc_dota_beastmaster_hawk_4: |-
+  Raptor
+
+npc_dota_beastmaster_boar: |-
+  Razorback
+
+npc_dota_beastmaster_thunderhide: |-
+  Ancient Thunderhide
+
+npc_dota_beastmaster_boar_1: |-
+  Razorback
+
+npc_dota_beastmaster_boar_2: |-
+  Razorback
+
+npc_dota_beastmaster_boar_3: |-
+  Razorback
+
+npc_dota_beastmaster_boar_4: |-
+  Razorback
+
+npc_dota_courier: |-
+  クーリエ
+
+npc_dota_miniboss: |-
+  トーメンター
+
+npc_dota_lotus_pool: |-
+  ロータスプール
+
+npc_dota_unit_twin_gate: |-
+  ツインゲート
+
+npc_dota_unit_templar_gate: |-
+  Hidden Gate
+
+npc_dota_clinkz_skeleton_archer: |-
+  Skeleton Archer
+
+npc_dota_flying_courier: |-
+  フライングクーリエ
+
+npc_dota_furion_treant: |-
+  Treant
+
+npc_dota_furion_treant_1: |-
+  Treant
+
+npc_dota_furion_treant_2: |-
+  Treant
+
+npc_dota_furion_treant_3: |-
+  Treant
+
+npc_dota_furion_treant_4: |-
+  Treant
+
+npc_dota_furion_treant_large: |-
+  Greater Treant
+
+npc_dota_invoker_forged_spirit: |-
+  Forged Spirit
+
+npc_dota_dark_troll_warlord_skeleton_warrior: |-
+  Skeleton Warrior
+
+npc_dota_enraged_wildkin_tornado: |-
+  Tornado
+
+npc_dota_warlock_golem: |-
+  Warlock Golem
+
+npc_dota_warlock_golem_1: |-
+  Warlock Golem
+
+npc_dota_warlock_golem_2: |-
+  Warlock Golem
+
+npc_dota_warlock_golem_3: |-
+  Warlock Golem
+
+npc_dota_warlock_golem_scepter: |-
+  Warlock Golem
+
+npc_dota_warlock_golem_scepter_1: |-
+  Warlock Golem
+
+npc_dota_warlock_golem_scepter_2: |-
+  Warlock Golem
+
+npc_dota_warlock_golem_scepter_3: |-
+  Warlock Golem
+
+npc_dota_warlock_minor_imp: |-
+  Minor Imp
+
+npc_dota_Warlock_major_imp: |-
+  Major Imp
+
+npc_dota_broodmother_spiderling: |-
+  Spiderling
+
+npc_dota_witch_doctor_death_ward: |-
+  Death Ward
+
+npc_dota_shadow_shaman_ward: |-
+  Serpent Ward
+
+npc_dota_shadow_shaman_ward_1: |-
+  Serpent Ward
+
+npc_dota_shadow_shaman_ward_2: |-
+  Serpent Ward
+
+npc_dota_shadow_shaman_ward_3: |-
+  Serpent Ward
+
+npc_dota_venomancer_plague_ward: |-
+  Plague Ward
+
+npc_dota_venomancer_plague_ward_1: |-
+  Plague Ward
+
+npc_dota_venomancer_plague_ward_2: |-
+  Plague Ward
+
+npc_dota_venomancer_plague_ward_3: |-
+  Plague Ward
+
+npc_dota_venomancer_plague_ward_4: |-
+  Plague Ward
+
+npc_dota_lesser_eidolon: |-
+  Eidolon
+
+npc_dota_eidolon: |-
+  Eidolon
+
+npc_dota_rattletrap_cog: |-
+  Power Cog
+
+npc_dota_juggernaut_healing_ward: |-
+  Healing Ward
+
+npc_dota_templar_assassin_psionic_trap: |-
+  Psionic Trap
+
+npc_dota_weaver_swarm: |-
+  Beetle
+
+npc_dota_pugna_nether_ward: |-
+  Nether Ward
+
+npc_dota_pugna_nether_ward_1: |-
+  Nether Ward
+
+npc_dota_pugna_nether_ward_2: |-
+  Nether Ward
+
+npc_dota_pugna_nether_ward_3: |-
+  Nether Ward
+
+npc_dota_pugna_nether_ward_4: |-
+  Nether Ward
+
+npc_dota_lycan_wolf1: |-
+  Lycan Wolf
+
+npc_dota_lycan_wolf2: |-
+  Lycan Wolf
+
+npc_dota_lycan_wolf3: |-
+  Lycan Wolf
+
+npc_dota_lycan_wolf4: |-
+  Lycan Wolf
+
+npc_dota_lycan_wolf_lane: |-
+  Lycan Wolf
+
+npc_dota_lone_druid_bear: |-
+  Spirit Bear
+
+npc_dota_lone_druid_bear1: |-
+  Spirit Bear
+
+npc_dota_lone_druid_bear2: |-
+  Spirit Bear
+
+npc_dota_lone_druid_bear3: |-
+  Spirit Bear
+
+npc_dota_lone_druid_bear4: |-
+  Spirit Bear
+
+npc_dota_brewmaster_earth: |-
+  Earth Brewling
+
+npc_dota_brewmaster_earth_1: |-
+  Earth Brewling
+
+npc_dota_brewmaster_earth_2: |-
+  Earth Brewling
+
+npc_dota_brewmaster_earth_3: |-
+  Earth Brewling
+
+npc_dota_brewmaster_earth_4: |-
+  Earth Brewling
+
+npc_dota_brewmaster_storm: |-
+  Storm Brewling
+
+npc_dota_brewmaster_storm_1: |-
+  Storm Brewling
+
+npc_dota_brewmaster_storm_2: |-
+  Storm Brewling
+
+npc_dota_brewmaster_storm_3: |-
+  Storm Brewling
+
+npc_dota_brewmaster_storm_4: |-
+  Storm Brewling
+
+npc_dota_brewmaster_fire: |-
+  Fire Brewling
+
+npc_dota_brewmaster_fire_1: |-
+  Fire Brewling
+
+npc_dota_brewmaster_fire_2: |-
+  Fire Brewling
+
+npc_dota_brewmaster_fire_3: |-
+  Fire Brewling
+
+npc_dota_brewmaster_fire_4: |-
+  Fire Brewling
 
 DOTA_Tooltip_ability_fountain_glyph_duration_structures: |-
   効果時間(建造物): <span class="GameplayValues">7</span>
