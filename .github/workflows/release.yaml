@@ -1,0 +1,109 @@
+name: Release Dota 2 Japanese localization
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # 09:00 JST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-japanese
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PREVIOUS: ${{ vars.DOTA2_LAST_RELEASE_SHA }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Build Japanese ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: ${{ runner.temp }}
+        run: |
+          asset=nihongoka-source2-kit-linux-x86_64
+          gh release download -R nihongoka/nihongoka-source2-kit -p "$asset" -p "$asset.sha256"
+          sha256sum --check "$asset.sha256"
+          install -m755 "$asset" kit
+          ./kit diff --help > /dev/null
+          stamp=$(TZ=Asia/Tokyo date +%Y-%m-%d-%H-%M-%S)
+          file="dota2jp-$stamp.zip"
+          ./kit --repo-path "$GITHUB_WORKSPACE" build -l japanese -o "$file"
+          echo "FILE=$RUNNER_TEMP/$file" >> "$GITHUB_ENV"
+          echo "STAMP=$stamp" >> "$GITHUB_ENV"
+
+      - name: Compare with the last ZIP sent to Discord
+        id: compare
+        uses: actions/github-script@v8
+        env:
+          PREVIOUS_HASH: ${{ vars.DOTA2_LAST_RELEASE_HASH }}
+        with:
+          script: |
+            const { execFileSync } = require('node:child_process')
+            const { createHash } = require('node:crypto')
+            const fs = require('node:fs')
+            const { FILE, PREVIOUS, PREVIOUS_HASH, RUNNER_TEMP } = process.env
+            const dir = fs.mkdtempSync(RUNNER_TEMP + '/release-')
+            execFileSync('unzip', ['-q', FILE, '-d', dir])
+            const files = fs.readdirSync(dir, { recursive: true })
+              .filter(name => fs.statSync(dir + '/' + name).isFile()).sort()
+            if (!files.length) throw new Error('Empty localization ZIP')
+
+            // Keep the previous hash format: path, NUL, then raw SHA-256 bytes.
+            const digest = createHash('sha256')
+            for (const name of files) {
+              digest.update(name + '\0')
+              digest.update(createHash('sha256').update(fs.readFileSync(dir + '/' + name)).digest())
+            }
+            const hash = digest.digest('hex')
+            core.setOutput('changed', hash !== PREVIOUS_HASH)
+            if (hash === PREVIOUS_HASH) return
+            core.setOutput('content_hash', hash)
+
+            const args = ['diff', '--language', 'japanese', '--json']
+            if (PREVIOUS) {
+              if (!/^[0-9a-f]{40}$/.test(PREVIOUS)) throw new Error('Invalid DOTA2_LAST_RELEASE_SHA')
+              args.push('--base', PREVIOUS)
+            }
+            const { total } = JSON.parse(execFileSync(RUNNER_TEMP + '/kit', args, { encoding: 'utf8' }))
+            const { added, modified, removed } = total
+            const fmt = n => n.toLocaleString('ja-JP')
+            core.setOutput('summary', `日本語の翻訳キー数（全ファイル合計） 追加: ${fmt(added)} 変更: ${fmt(modified)} 削除: ${fmt(removed)}`)
+
+      - uses: actions/create-github-app-token@v3
+        if: steps.compare.outputs.changed == 'true'
+        id: bot
+        with:
+          client-id: ${{ vars.BOT_APP_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+
+      - name: Upload ZIP and translation totals to Discord
+        if: steps.compare.outputs.changed == 'true'
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_UPLOAD_WEBHOOK }}
+          SUMMARY: ${{ steps.compare.outputs.summary }}
+        shell: bash
+        run: |
+          : "${DISCORD_WEBHOOK:?DISCORD_UPLOAD_WEBHOOK is not configured}"
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$GITHUB_SHA"
+          payload=$(jq -nc --arg title "Dota 2 日本語化 $STAMP" --arg url "$url" \
+            --arg summary "$SUMMARY" '{embeds:[{title:$title,url:$url,description:$summary}]}')
+          curl -fsS --form-string "payload_json=$payload" -F "files[0]=@$FILE" \
+            "${DISCORD_WEBHOOK}?wait=true" | jq -e '.id and (.attachments | length > 0)' > /dev/null
+
+      - name: Save the commit and content hash delivered to Discord
+        if: steps.compare.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ steps.bot.outputs.token }}
+          CONTENT_HASH: ${{ steps.compare.outputs.content_hash }}
+        run: |
+          gh variable set DOTA2_LAST_RELEASE_SHA --repo "$GITHUB_REPOSITORY" --body "$GITHUB_SHA"
+          gh variable set DOTA2_LAST_RELEASE_HASH --repo "$GITHUB_REPOSITORY" --body "$CONTENT_HASH"

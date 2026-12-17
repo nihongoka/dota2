@@ -17,8 +17,3 @@ https://discord.gg/kPVSKVCJsH から参加してください。
 (`game`フォルダの中に`dota_korean`,`dota_russian`などのように`dota_japanese`があれば正しい位置に展開できてます。)
 
 `Steam`から`Dota 2`を右クリックしてプロパティを開き、一般タブの中の`起動オプション`に`-language japanese`を追加してください。
-
-## ライセンス
-
-以下のファイルはMITライセンスに基づいて再配布されています。
-- `scripts/python/vdf/*.py`

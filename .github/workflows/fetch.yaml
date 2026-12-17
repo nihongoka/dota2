@@ -1,0 +1,181 @@
+name: Fetch Dota 2 localization
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fetch-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      fetch: ${{ steps.version.outputs.fetch }}
+    steps:
+      - name: Check client version
+        id: version
+        env:
+          CURRENT_VERSION: ${{ vars.DOTA2_CLIENT_VERSION }}
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch || -z "$STEAM_API_KEY" ]]; then
+            echo 'fetch=true' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          latest=$(curl -fsS --retry 3 --get --data-urlencode "key=$STEAM_API_KEY" \
+            https://api.steampowered.com/IGCVersion_570/GetClientVersion/v1/ |
+            jq -er '.result.active_version | tonumber')
+          echo "Current client $CURRENT_VERSION, latest $latest"
+          if [[ "$CURRENT_VERSION" != "$latest" ]]; then
+            echo 'fetch=true' >> "$GITHUB_OUTPUT"
+          fi
+
+  fetch:
+    needs: check
+    if: needs.check.outputs.fetch == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: .nihongoka.yaml
+          sparse-checkout-cone-mode: false
+
+      - name: Install kit and DepotDownloader
+        working-directory: ${{ runner.temp }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          asset=nihongoka-source2-kit-linux-x86_64
+          gh release download -R nihongoka/nihongoka-source2-kit -p "$asset" -p "$asset.sha256"
+          sha256sum --check "$asset.sha256"
+          install -Dm755 "$asset" bin/kit
+          bin/kit diff --help > /dev/null
+          gh release download -R SteamRE/DepotDownloader -p DepotDownloader-linux-x64.zip
+          unzip -q DepotDownloader-linux-x64.zip -d bin
+          chmod +x bin/DepotDownloader
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+
+      - name: Fetch game files
+        env:
+          NIHONGOKA_STEAM_USERNAME: ${{ secrets.STEAM_USERNAME || 'anonymous' }}
+          NIHONGOKA_STEAM_PASSWORD: ${{ secrets.STEAM_PASSWORD }}
+        run: kit fetch "$RUNNER_TEMP/steam"
+
+      - name: Bundle extracted files and kit
+        run: tar -cf fetched.tar game -C "$RUNNER_TEMP/bin" kit
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fetched
+          path: fetched.tar
+          if-no-files-found: error
+          retention-days: 1
+          overwrite: true
+
+  convert:
+    needs: fetch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: fetched
+          path: ${{ runner.temp }}
+
+      - name: Convert base translations
+        run: |
+          tar -xf "$RUNNER_TEMP/fetched.tar" game
+          tar -xf "$RUNNER_TEMP/fetched.tar" -C "$RUNNER_TEMP" kit
+          "$RUNNER_TEMP/kit" convert
+
+      - name: Stage localization changes
+        id: changes
+        run: |
+          version=$(sed -n 's/^ClientVersion=\([0-9]*\)\r*$/\1/p' game/dota/steam.inf)
+          [[ "$version" =~ ^[0-9]+$ ]]
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          git add -- game translate
+          if ! git diff --cached --quiet; then
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/create-github-app-token@v3
+        id: bot
+        with:
+          client-id: ${{ vars.BOT_APP_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+
+      - name: Commit and push to the current branch
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ steps.bot.outputs.token }}
+          APP_SLUG: ${{ steps.bot.outputs.app-slug }}
+          VERSION: ${{ steps.changes.outputs.version }}
+        run: |
+          bot="${APP_SLUG}[bot]"
+          id=$(gh api "users/$bot" --jq .id)
+          git config user.name "$bot"
+          git config user.email "$id+$bot@users.noreply.github.com"
+          git commit -m "Client version: $VERSION"
+          gh auth setup-git
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+
+      - name: Save fetched client version
+        if: steps.changes.outputs.version != vars.DOTA2_CLIENT_VERSION
+        env:
+          GH_TOKEN: ${{ steps.bot.outputs.token }}
+          VERSION: ${{ steps.changes.outputs.version }}
+        run: gh variable set DOTA2_CLIENT_VERSION --repo "$GITHUB_REPOSITORY" --body "$VERSION"
+
+      - name: Report base translation changes to Discord
+        if: steps.changes.outputs.changed == 'true'
+        uses: actions/github-script@v8
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_FETCH_WEBHOOK }}
+          VERSION: ${{ steps.changes.outputs.version }}
+        with:
+          script: |
+            const { DISCORD_WEBHOOK, VERSION, RUNNER_TEMP } = process.env
+            if (!DISCORD_WEBHOOK) {
+              core.warning('DISCORD_FETCH_WEBHOOK is not configured')
+              return
+            }
+            const { execFileSync } = require('node:child_process')
+            const run = (cmd, ...args) => execFileSync(cmd, args, { encoding: 'utf8' }).trimEnd()
+            const { files, total } = JSON.parse(run(RUNNER_TEMP + '/kit', 'diff', '--base', 'HEAD^', '--json'))
+            const names = Object.keys(files)
+            if (!names.length) return
+
+            const width = Math.max(5, ...names.map(name => name.length))
+            const row = (name, a, m, r) => [name.padEnd(width), ...[a, m, r].map(n => String(n).padStart(6))].join(' ')
+            const values = (name, { added, modified, removed }) => row(name, added, modified, removed)
+            const lines = [row('File', 'A', 'M', 'R'), ...names.map(name => values(name, files[name])), values('Total', total)]
+            const sha = run('git', 'rev-parse', 'HEAD')
+            const response = await fetch(DISCORD_WEBHOOK, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                allowed_mentions: { parse: [] },
+                embeds: [{
+                  title: 'Dota 2 Update — ' + VERSION,
+                  url: process.env.GITHUB_SERVER_URL + '/' + process.env.GITHUB_REPOSITORY + '/commit/' + sha,
+                  description: '```\n' + lines.join('\n') + '\n```',
+                  footer: { text: 'A 追加  ·  M 変更  ·  R 削除  （翻訳キー数）' }
+                }]
+              })
+            })
+            if (!response.ok) throw new Error('Discord HTTP ' + response.status)

@@ -1,0 +1,3187 @@
+DOTA_GameMode_15: |-
+  Midway of Madness
+
+DarkCarnival_KilledByCreature: |-
+  {s:player_name} was killed by {s:locstring_value}!
+
+DarkCarnival_KilledByElite: |-
+  {s:player_name} was killed by {s:locstring_value} {s:locstring_value2}!
+
+DarkCarnival_KilledByEliteNoSurname: |-
+  {s:player_name} was killed by {s:locstring_value}!
+
+DarkCarnival_KilledByCreatureNoLives: |-
+  {s:player_name} was killed by {s:locstring_value} and has no lives left!
+
+DarkCarnival_KilledByEliteNoLives: |-
+  {s:player_name} was killed by {s:locstring_value} {s:locstring_value2} and has no lives left!
+
+DarkCarnival_KilledByEliteNoSurnameNoLives: |-
+  {s:player_name} was killed by {s:locstring_value} and has no lives left!
+
+DarkCarnival_FinalBlowElite: |-
+  {s:player_name} landed the final blow on {s:locstring_value} {s:locstring_value2}!
+
+DarkCarnival_FinalBlowEliteNoSurname: |-
+  {s:player_name} landed the final blow on {s:locstring_value}!
+
+DarkCarnival_FinalBlowBoss: |-
+  {s:player_name} landed the final blow on {s:locstring_value}!
+
+DarkCarnival_TightRopeFall: |-
+  falling off a rope
+
+DarkCarnival_RollingGlobeFall: |-
+  rolling off the edge
+
+DarkCarnival_RollingGlobeBomb: |-
+  a falling bomb
+
+DarkCarnival_MysteryBoxLandmine: |-
+  a landmine
+
+DarkCarnival_ReceivedSouvenir: |-
+  {s:player_name} received a <font color='#FF8040'>{s:locstring_value}</font> souvenir!
+
+DarkCarnival_ChoseTarot: |-
+  {s:player_name} chose {s:locstring_value}
+
+DarkCarnival_ReceivedRandomAffix: |-
+  {s:player_name} received a random augment!
+
+DarkCarnival_RubickTrade: |-
+  {s:player_name} traded their {s:ability_name} to Rubick and received {s:locstring_value}!
+
+DarkCarnival_RubickTrade_Augment_1: |-
+  Common augment
+
+DarkCarnival_RubickTrade_Augment_2: |-
+  Uncommon augment
+
+DarkCarnival_RubickTrade_Augment_3: |-
+  Rare augment
+
+DarkCarnival_RubickTrade_Augment_4: |-
+  Legendary augment
+
+DarkCarnival_RubickTrade_Augment_5: |-
+  Ancient augment
+
+DarkCarnival_RubickTrade_Augment_6: |-
+  Divine augment
+
+DarkCarnival_AttributeTome: |-
+  {s:player_name} caught an Attribute Tome and gained +{d:int_value} {s:locstring_value}!
+
+DarkCarnival_AttributeTomeUniversal: |-
+  {s:player_name} caught an Attribute Tome and gained +{d:int_value} to all attributes!
+
+DarkCarnival_GainedLife: |-
+  {s:player_name} gained a life!
+
+DarkCarnival_MysteryBox_GoldForTeam: |-
+  {s:player_name} got {d:int_value} gold for the team!
+
+DarkCarnival_LifeForTeam: |-
+  {s:player_name} got a life for the team!
+
+DarkCarnival_AttributeTomeForTeam: |-
+  {s:player_name} got an Attribute Tome! The team gained +{d:int_value} to all attributes!
+
+DarkCarnival_CogliacciReviveBox: |-
+  Cogliacci boxed up {s:player_name}! Break the box to revive them!
+
+DarkCarnival_AghanimReviveCrystal: |-
+  Aghanim crystallized {s:player_name}! Break the crystal to revive them!
+
+DOTA_Hud_EventOgreMagi_SafeOption: |-
+  {s:player_name} took the safe option and received {d:int_value} <panel class='CombatEventGoldIcon'/>.
+
+DOTA_Hud_EventOgreMagi_GambleGold: |-
+  {s:player_name} rolled the dice with Fortuna and won {d:int_value} <panel class='CombatEventGoldIcon'/>!
+
+DOTA_Hud_EventOgreMagi_GambleGold_Jackpot: |-
+  {s:player_name} rolled the dice with Fortuna and won the jackpot of {d:int_value} <panel class='CombatEventGoldIcon'/>!
+
+DOTA_Hud_EventTubby_Grow: |-
+  {s:player_name} chose to grow with Tubby, gaining max health but losing movement speed!
+
+DOTA_Hud_EventTubby_Shrink: |-
+  {s:player_name} chose to shrink with Tubby, gaining movement speed but losing max health!
+
+DOTA_Hud_EventTubby_Gold: |-
+  {s:player_name} took {d:int_value} <panel class='CombatEventGoldIcon'/> from Tubby.
+
+DOTA_Hud_EventTonko_CooldownReduction: |-
+  {s:player_name} traded area of effect for cooldown reduction with Keeno!
+
+DOTA_Hud_EventTonko_AoEBonus: |-
+  {s:player_name} traded cooldown reduction for area of effect with Keeno!
+
+DOTA_Hud_EventTonko_Gold: |-
+  {s:player_name} took {d:int_value} <panel class='CombatEventGoldIcon'/> from Keeno.
+
+DOTA_Hud_EventBashy_GlassCannon: |-
+  {s:player_name} became a Glass Cannon!
+
+DOTA_Hud_EventBashy_Gold: |-
+  {s:player_name} took {d:int_value} <panel class='CombatEventGoldIcon'/> from Bashy.
+
+DOTA_Hud_EventSplashy_Plunge: |-
+  {s:player_name} took the Plunge with Splashy!
+
+DOTA_Hud_EventSplashy_Splash: |-
+  {s:player_name} made a Splash with Splashy!
+
+DOTA_Hud_EventSplashy_Gold: |-
+  {s:player_name} took {d:int_value} <panel class='CombatEventGoldIcon'/> from Splashy.
+
+DOTA_Hud_EventZappy_SpellAmp: |-
+  {s:player_name} was struck with Spell Amplification by Zappy!
+
+DOTA_Hud_EventZappy_MagicResistance: |-
+  {s:player_name} was grounded with Magic Resistance by Zappy!
+
+DOTA_Hud_EventZappy_Gold: |-
+  {s:player_name} took {d:int_value} <panel class='CombatEventGoldIcon'/> from Zappy.
+
+DOTA_Hud_EventLifeBroker_Gold: |-
+  {s:player_name} traded a life to Asmodeal for {d:int_value} <panel class='CombatEventGoldIcon'/>.
+
+DOTA_Hud_EventLifeBroker_ShopDiscount: |-
+  {s:player_name} traded a life to Asmodeal for a shop discount.
+
+DOTA_Hud_EventLifeBroker_UnwaveringCondition: |-
+  {s:player_name} traded a life to Asmodeal for Unwavering Condition.
+
+DOTA_Hud_EventEggKeeper_TakeEgg: |-
+  {s:player_name} took an egg from Eggmund.
+
+DOTA_Hud_EventEggKeeper_TurnInEgg: |-
+  {s:player_name} returned the egg to Eggmund! Everyone received {d:int_value} <panel class='CombatEventGoldIcon'/>.
+
+DOTA_Hud_EventEggKeeper_DoubleOrNothing: |-
+  {s:player_name} went Double or Nothing with Eggmund!
+
+DOTA_Hud_EventEggKeeper_DoubleOrNothingWon: |-
+  {s:player_name} won Double or Nothing! Everyone received {d:int_value} <panel class='CombatEventGoldIcon'/>.
+
+DOTA_Hud_EventAugmentSmith_Fill: |-
+  {s:player_name} left their {s:ability_name} with Shifty.
+
+DOTA_Hud_EventAugmentSmith_Collect: |-
+  {s:player_name} collected an item from Shifty.
+
+DOTA_Hud_EventAugmentTuner_Ability: |-
+  Smitty turned {s:player_name}'s augments into Ability augments!
+
+DOTA_Hud_EventAugmentTuner_Souvenir: |-
+  Smitty turned {s:player_name}'s augments into Souvenir augments!
+
+DOTA_Hud_EventAugmentTuner_Item: |-
+  Smitty turned {s:player_name}'s augments into Item augments!
+
+DOTA_Hud_EventAugmentTuner_Tuned: |-
+  Smitty tuned {s:player_name}'s augments to {s:ability_name}!
+
+DOTA_Hud_EventScrappy_Scrap: |-
+  Scrappy scrapped {s:player_name}'s {s:ability_name}!
+
+DOTA_Hud_EventDitto_Duplicate: |-
+  Ditto duplicated {s:player_name}'s {s:ability_name} augment!
+
+DarkCarnival_TopBar_Escape: |-
+  Escape!
+
+DarkCarnival_ShopButton: |-
+  Shop
+
+DarkCarnival_CarnivalTickets: |-
+  Cogs
+
+DarkCarnival_Notification_GetToTheAirLock: |-
+  Get Backstage!
+
+DarkCarnival_StageObjectives_Title: |-
+  Objectives
+
+DarkCarnival_StageObjective_TalkToEventNPC: |-
+  Talk to {s:objective_target}
+
+DarkCarnival_StageObjective_GoShopping: |-
+  Go shopping
+
+DarkCarnival_StageObjective_OpenEliteChest: |-
+  Open the treasure chest
+
+DarkCarnival_StageObjective_ClaimDoorPrize: |-
+  Claim your door prize
+
+DarkCarnival_StageObjective_StandOnPressurePlate: |-
+  Stand on a button
+
+DarkCarnival_Chat_OutstandingObjectives: |-
+  {s:player_name} has outstanding objectives.
+
+DarkCarnival_Chat_OutstandingObjective: |-
+  {s:player_name} has an outstanding objective {s:chat_wheel_icon}{s:objective}
+
+DarkCarnival_StageObjective_Survive: |-
+  Survive
+
+DarkCarnival_StageObjective_DefeatBoss: |-
+  Defeat Boss
+
+DarkCarnival_StageObjective_GetBackstage: |-
+  Get Backstage
+
+DarkCarnival_Tutorial_ClickToDismiss: |-
+  Click to dismiss
+
+DarkCarnival_Tutorial_Objectives: |-
+  All rooms have a set of required and optional objectives.
+
+DarkCarnival_Tutorial_AugmentedComponent: |-
+  Some Items have an Augment attached, altering the power of your abilities but also increasing the item's cost.
+
+DarkCarnival_Tutorial_Respawn: |-
+  Choose a location to respawn using this ability.
+
+DarkCarnival_RevivePrompt: |2-
+   to change revive location
+
+DarkCarnival_Tutorial_EventRoundAbility: |-
+  Some stages have special abilities for you to use.
+
+DarkCarnival_Tutorial_BuyLife: |-
+  Spend gold for lives to allow revival during combat stages.
+
+DarkCarnival_Tutorial_EventRoundLives: |-
+  Deaths in Sideshow stages do not count towards your lives.
+
+DarkCarnival_Tutorial_Reroll: |-
+  You can re-roll shop items. The cost escalates every re-roll and after each boss.
+
+DarkCarnival_Tutorial_Craftables: |-
+  Most items can be crafted as long as its components are owned.
+
+DarkCarnival_Tutorial_LockItem: |-
+  You can pin an item so it is not rolled away in your next shop.
+
+DarkCarnival_Tutorial_ClickStashAugment: |-
+  Click an Augment to socket it into one of your items.
+
+DarkCarnival_Tutorial_ChooseAugmentSocket: |-
+  Click an empty socket to place the Augment.
+
+DarkCarnival_Tutorial_FullInventoryView: |-
+  Click here to see all of your items and their Augments.
+
+DarkCarnival_HowToPlay_Title: |-
+  How to Play
+
+DarkCarnival_HowToPlay_Fight: |-
+  Fight
+
+DarkCarnival_HowToPlay_Fight_Description: |-
+  Earn Gold and XP by fighting enemies in each stage until the timer runs out.
+
+DarkCarnival_HowToPlay_Escape: |-
+  Escape
+
+DarkCarnival_HowToPlay_Escape_Description: |-
+  Get backstage through the exit before Roshan forces you out.
+
+DarkCarnival_HowToPlay_Shop: |-
+  Shop
+
+DarkCarnival_HowToPlay_Shop_Description: |-
+  Spend your hard earned gold on new and powerful items!
+
+DarkCarnival_HowToPlay_Close: |-
+  Let's go!
+
+DarkCarnival_FullInventoryView: |-
+  All Augments
+
+DarkCarnival_ReplaceAugment_Title: |-
+  Replace Augment?
+
+DarkCarnival_AugmentGrid_Hint_Augment: |-
+  Choose a socket to apply this augment to
+
+DarkCarnival_AugmentGrid_Hint_item_dark_carnival_socket_tool_upgrade: |-
+  Choose an augment to upgrade
+
+DarkCarnival_AugmentGrid_Hint_item_dark_carnival_socket_tool_duplicate: |-
+  Choose an augment to duplicate
+
+DarkCarnival_AugmentGrid_Hint_item_dark_carnival_socket_tool_extract: |-
+  Choose an augment to extract
+
+DarkCarnival_AugmentGrid_Hint_item_dark_carnival_socket_tool_cleanse: |-
+  Choose an Eldritch augment to cleanse
+
+DarkCarnival_AugmentTooltip_ClickToSocket: |-
+  Click to socket
+
+DarkCarnival_ReplaceAugment_Text: |-
+  The augment already in this socket will be destroyed.
+
+DarkCarnival_Notification_TimeRemaining: |-
+  {d:time_remaining} seconds remaining
+
+DarkCarnival_Notification_RoundNumber: |-
+  {s:round_number}
+
+DarkCarnival_Notification_EliteSpawned: |-
+  Eldritch Encounter
+
+DarkCarnival_Notification_EliteName: |-
+  {s:elite_name} {s:elite_surname}
+
+DarkCarnival_Notification_PlayerBattleStart: |-
+  Brawl Begin!
+
+DarkCarnival_Notification_HeroCannonballStart: |-
+  Ready, aim, FIRE!
+
+DarkCarnival_Notification_MysteryBoxStart: |-
+  BEGIN
+
+DarkCarnival_Notification_MysteryBoxRemember: |-
+  Remember...
+
+DarkCarnival_Notification_HoldoutBegin: |-
+  BEGIN
+
+DarkCarnival_Notification_UnicycleRaceOnYourMarks: |-
+  On your marks...
+
+DarkCarnival_Notification_UnicycleRaceGetSet: |-
+  Get Set...
+
+DarkCarnival_Notification_UnicycleRaceGo: |-
+  GO!
+
+DarkCarnival_Notification_UnicycleRaceRideBackstage: |-
+  RIDE BACKSTAGE!
+
+DarkCarnival_Notification_RollingGlobeReady: |-
+  Ready?
+
+DarkCarnival_Notification_RollingGlobeRoll: |-
+  Roll!
+
+DarkCarnival_Notification_TightRopeStart: |-
+  Get to the other side!
+
+DarkCarnival_Notification_Countdown: |-
+  {d:count}
+
+DarkCarnival_Notification_TimeUp: |-
+  TIME'S UP!
+
+DarkCarnival_Notification_LastLife: |-
+  LAST LIFE!
+
+DarkCarnival_Notification_TeamWipe: |-
+  TEAM WIPE!
+
+DarkCarnival_Notification_TeamWipe_Description: |-
+  Respawning backstage...
+
+DarkCarnival_Notification_OptionalObjectiveCompleted: |-
+  COMPLETE!
+
+DarkCarnival_Notification_OptionalObjectiveFailed: |-
+  FAILURE
+
+DarkCarnival_OptionalObjectiveName_Defend: |-
+  Defend
+
+DarkCarnival_OptionalObjectiveName_Escort: |-
+  Escort
+
+DarkCarnival_OptionalObjectiveName_Rescue: |-
+  Rescue
+
+DarkCarnival_OptionalObjectiveName_Retrieval: |-
+  Retrieval
+
+DarkCarnival_OptionalObjectiveName_Channel: |-
+  Channel
+
+DarkCarnival_OptionalObjectiveName_Press: |-
+  Press
+
+DarkCarnival_OptionalObjectiveName_Elite: |-
+  Eldritch
+
+DarkCarnival_OptionalObjectives_Title: |-
+  Optional Objectives
+
+DarkCarnival_OptionalObjective_DefeatElite: |-
+  Defeat {s:elite_name} {s:elite_surname}
+
+DarkCarnival_OptionalObjective_DefeatEliteNoSurname: |-
+  Defeat {s:elite_name}
+
+DarkCarnival_OptionalObjective_DefeatEliteUnnamed: |-
+  Defeat the Eldritch Enemy
+
+DarkCarnival_OptionalObjective_Defend: |-
+  Defend {s:name}
+
+DarkCarnival_OptionalObjective_Escort: |-
+  Escort {s:name} to the crystals
+
+DarkCarnival_OptionalObjective_Rescue: |-
+  Rescue {s:name}
+
+DarkCarnival_OptionalObjective_Retrieval: |-
+  Bring the crystals to {s:name}
+
+DarkCarnival_OptionalObjective_Channel: |-
+  Channel both outposts to free {s:name}
+
+DarkCarnival_OptionalObjective_Press: |-
+  Press all the buttons with {s:name}
+
+DOTA_DarkCarnival_RoundInfoNumber: |-
+  {s:round_number}
+
+DOTA_DarkCarnival_RoundInfoBackstage: |-
+  Backstage
+
+DOTA_DarkCarnival_RoundInfoIntroduction: |-
+  Intro
+
+DarkCarnival_RoundName_Stage1_1: |-
+  Stage 1-1
+
+DarkCarnival_RoundName_Stage1_2: |-
+  Stage 1-2
+
+DarkCarnival_RoundName_Stage1_3: |-
+  Stage 1-3
+
+DarkCarnival_RoundName_Stage1_Finale: |-
+  Stage 1: Finale
+
+DarkCarnival_RoundName_Sideshow1: |-
+  Sideshow 1
+
+DarkCarnival_RoundName_Stage2_1: |-
+  Stage 2-1
+
+DarkCarnival_RoundName_Stage2_2: |-
+  Stage 2-2
+
+DarkCarnival_RoundName_Stage2_3: |-
+  Stage 2-3
+
+DarkCarnival_RoundName_Stage2_Finale: |-
+  Stage 2: Finale
+
+DarkCarnival_RoundName_Sideshow2: |-
+  Sideshow 2
+
+DarkCarnival_RoundName_Stage3_1: |-
+  Stage 3-1
+
+DarkCarnival_RoundName_Stage3_2: |-
+  Stage 3-2
+
+DarkCarnival_RoundName_Stage3_3: |-
+  Stage 3-3
+
+DarkCarnival_RoundName_GrandFinale: |-
+  Grand Finale
+
+DarkCarnival_RoundName_Encore: |-
+  Encore
+
+DOTA_DarkCarnival_GoldCollected: |-
+  Gold Collected
+
+DOTA_DarkCarnival_BonusRewards: |-
+  Bonus Rewards
+
+DOTA_DarkCarnival_BonusStars: |-
+  Stars Earned
+
+DOTA_DarkCarnival_BonusNoDeaths: |-
+  No Deaths Bonus
+
+DOTA_DarkCarnival_BonusCompletion: |-
+  Completion Bonus
+
+DOTA_DarkCarnival_BonusBossDefeated: |-
+  Boss Defeated
+
+DOTA_DarkCarnival_BonusTotal: |-
+  Total Bonus
+
+DOTA_DarkCarnival_RoundTotalGold: |-
+  Stage Total
+
+DOTA_DarkCarnival_CogsTooltip: |-
+  Collect Cogs to unlock upgrades for future runs
+
+DOTA_DarkCarnival_StageComplete: |-
+  {s:stage_name} Complete
+
+DarkCarnival_UpNext: |-
+  Up Next: {s:up_next_stage_name}
+
+DarkCarnival_Ping_TimeLeft: |-
+  {s:time_left} left in {s:stage_name}
+
+DarkCarnival_Ping_BackstageTimeLeft: |-
+  {s:time_left} left backstage
+
+DarkCarnival_Ping_Backstage: |-
+  We are backstage. Coming up is {s:stage_name}
+
+DarkCarnival_Ping_InStage: |-
+  We are in {s:stage_name}
+
+DarkCarnival_Ping_LivesSelf: |-
+  I have {s:lives_count} lives.
+
+DarkCarnival_Ping_LivesOther: |-
+  {s:hero_name} has {s:lives_count} lives.
+
+DarkCarnival_Ping_RespawningSelf: |-
+  I am respawning in {s:respawn_time}
+
+DarkCarnival_Ping_RespawningOther: |-
+  {s:hero_name} is respawning in {s:respawn_time}
+
+DarkCarnival_Ping_DeadSelf: |-
+  I am dead
+
+DarkCarnival_Ping_DeadOther: |-
+  {s:hero_name} is dead
+
+DarkCarnival_Ping_Ascension: |-
+  We are playing on {s:ascension_name}
+
+DarkCarnival_Ping_BossHealth: |-
+  {s:boss_name} has {d:health_percentage_left}% health left!
+
+DarkCarnival_Ping_EventNPC: |-
+  {s:event_npc_name} is here.
+
+DarkCarnival_Ping_Button: |-
+  Someone stand on this button!
+
+DarkCarnival_Ping_Stars: |-
+  We have {s:star_count} stars.
+
+DOTA_DarkCarnival_ObjectiveTitle_PointDefense: |-
+  Defend
+
+DOTA_DarkCarnival_ObjectiveTitle_PointDefense_Subtitle: |-
+  Stand near <b>{s:name}</b> to defend them.
+
+DOTA_DarkCarnival_ObjectiveTitle_Escort: |-
+  Escort
+
+DOTA_DarkCarnival_ObjectiveTitle_Escort_Subtitle: |-
+  Escort <b>{s:name}</b> to each crystal.
+
+DOTA_DarkCarnival_ObjectiveTitle_Rescue: |-
+  Rescue
+
+DOTA_DarkCarnival_ObjectiveTitle_Rescue_Subtitle: |-
+  Rescue <b>{s:name}</b> from being encased in the crystal.
+
+DOTA_DarkCarnival_ObjectiveTitle_Retrieval: |-
+  Retrieval
+
+DOTA_DarkCarnival_ObjectiveTitle_Retrieval_Subtitle: |-
+  Bring both crystals to <b>{s:name}</b>.
+
+DOTA_DarkCarnival_ObjectiveTitle_Channel: |-
+  Channel
+
+DOTA_DarkCarnival_ObjectiveTitle_Channel_Subtitle: |-
+  Right-click both outposts to channel them and free <b>{s:name}</b>.
+
+DOTA_DarkCarnival_ObjectiveTitle_Press: |-
+  Press
+
+DOTA_DarkCarnival_ObjectiveTitle_Press_Subtitle: |-
+  Stand on every button at the same time to free <b>{s:name}</b>.
+
+"npc_dota_dark_carnival_funhouse_event_npc_funhouse_shopkeeper:n": |-
+  Automaton Bristleback
+
+"DarkCarnival_EliteName_Gregori:n": |-
+  Gregori
+
+"DarkCarnival_EliteName_Maudin:n": |-
+  Maudin
+
+"DarkCarnival_EliteName_Alfonze:n": |-
+  Alfonze
+
+"DarkCarnival_EliteName_Bartholomew:n": |-
+  Bartholomew
+
+"DarkCarnival_EliteName_Enzo:n": |-
+  Enzo
+
+"DarkCarnival_EliteName_Madeline:n": |-
+  Madeline
+
+"DarkCarnival_EliteName_Calvin:n": |-
+  Calvin
+
+"DarkCarnival_EliteName_Johann:n": |-
+  Johann
+
+"DarkCarnival_EliteName_Aurelia:n": |-
+  Aurelia
+
+"DarkCarnival_EliteName_Henrietta:n": |-
+  Henrietta
+
+"DarkCarnival_EliteName_Lysander:n": |-
+  Lysander
+
+"DarkCarnival_EliteName_Alaric:n": |-
+  Alaric
+
+"DarkCarnival_EliteName_Thornwood:n": |-
+  Thornwood
+
+"DarkCarnival_EliteName_Blackvale:n": |-
+  Blackvale
+
+"DarkCarnival_EliteName_Grimaldi:n": |-
+  Grimaldi
+
+"DarkCarnival_EliteName_Vossberg:n": |-
+  Vossberg
+
+"DarkCarnival_EliteName_Crowmantle:n": |-
+  Crowmantle
+
+"DarkCarnival_EliteName_Pallisander:n": |-
+  Pallisander
+
+"DarkCarnival_EliteName_Ashgrove:n": |-
+  Ashgrove
+
+"DarkCarnival_EliteName_Duskwither:n": |-
+  Duskwither
+
+"DarkCarnival_EliteName_Marrowgast:n": |-
+  Marrowgast
+
+"DarkCarnival_EliteName_Fenwick:n": |-
+  Fenwick
+
+"DarkCarnival_EliteName_Halloway:n": |-
+  Halloway
+
+"DarkCarnival_EliteName_Ironbray:n": |-
+  Ironbray
+
+"DarkCarnival_EliteSurname_Despicable:f": |-
+  {noun, gender, other{the Despicable}}
+
+"DarkCarnival_EliteSurname_Haunted:f": |-
+  {noun, gender, other{the Haunted}}
+
+"DarkCarnival_EliteSurname_Sinister:f": |-
+  {noun, gender, other{the Sinister}}
+
+"DarkCarnival_EliteSurname_Vengeful:f": |-
+  {noun, gender, other{the Vengeful}}
+
+"DarkCarnival_EliteSurname_Hateful:f": |-
+  {noun, gender, other{the Hateful}}
+
+"DarkCarnival_EliteSurname_Conniving:f": |-
+  {noun, gender, other{the Conniving}}
+
+"DarkCarnival_EliteSurname_Adamant:f": |-
+  {noun, gender, other{the Adamant}}
+
+"DarkCarnival_EliteSurname_Passionate:f": |-
+  {noun, gender, other{the Passionate}}
+
+"DarkCarnival_EliteSurname_Curious:f": |-
+  {noun, gender, other{the Curious}}
+
+"DarkCarnival_EliteSurname_Doomed:f": |-
+  {noun, gender, other{the Doomed}}
+
+"DarkCarnival_EliteSurname_Foul:f": |-
+  {noun, gender, other{the Foul}}
+
+"DarkCarnival_EliteSurname_Evil:f": |-
+  {noun, gender, other{the Evil}}
+
+"DarkCarnival_EliteSurname_Lost:f": |-
+  {noun, gender, other{the Lost}}
+
+"DarkCarnival_EliteSurname_Bold:f": |-
+  {noun, gender, other{the Bold}}
+
+"DarkCarnival_EliteSurname_Cruel:f": |-
+  {noun, gender, other{the Cruel}}
+
+DarkCarnival_EliteTitle_ExtraStrong: |-
+  Deadly
+
+DarkCarnival_EliteTitle_ExtraFast: |-
+  Quick
+
+DarkCarnival_EliteTitle_Shock: |-
+  Shock
+
+DarkCarnival_EliteTitle_Burning: |-
+  Burning
+
+DarkCarnival_EliteTitle_Freezing: |-
+  Freezing
+
+DarkCarnival_EliteTitle_Meteoric: |-
+  Meteoric
+
+DarkCarnival_EliteTitle_Flicker: |-
+  Flickering
+
+DarkCarnival_EliteTitle_Bulwark: |-
+  Bulwark
+
+DarkCarnival_EliteTitle_Shell: |-
+  Shell
+
+DarkCarnival_EliteTitle_Swarm: |-
+  Swarm
+
+DarkCarnival_EliteTitle_Disable: |-
+  Disabling
+
+DarkCarnival_EliteTitle_Frenzy: |-
+  Frenzied
+
+DarkCarnival_EliteTitle_Revival: |-
+  Reviving
+
+DarkCarnival_EliteTitle_Decay: |-
+  Decaying
+
+DarkCarnival_EliteTitle_Glimmer: |-
+  Glimmering
+
+DarkCarnival_EliteTitle_Clumsy: |-
+  Clumsy
+
+DarkCarnival_EliteTitle_Explosive: |-
+  Explosive
+
+DarkCarnival_EliteTitle_Drunk: |-
+  Drunk
+
+DarkCarnival_EliteTitle_Stone: |-
+  Petrifying
+
+DarkCarnival_EliteTitle_Unstable: |-
+  Unstable
+
+DarkCarnival_ItemRarity_Common: |-
+  Common
+
+DarkCarnival_ItemRarity_Uncommon: |-
+  Uncommon
+
+DarkCarnival_ItemRarity_Rare: |-
+  Rare
+
+DarkCarnival_ItemRarity_Legendary: |-
+  Legendary
+
+DarkCarnival_ItemRarity_Ancient: |-
+  Ancient
+
+DarkCarnival_ItemRarity_Divine: |-
+  Divine
+
+DarkCarnival_ItemRarity_Immortal: |-
+  Immortal
+
+DarkCarnival_ItemRarity_Eldritch: |-
+  Eldritch
+
+DarkCarnival_Tooltip_BuildsInto: |-
+  Builds Into:
+
+DarkCarnival_Tooltip_BuiltFrom: |-
+  Built From:
+
+DarkCarnival_Tooltip_Antique: |-
+  Antique
+
+DarkCarnival_Tooltip_UnknownAntique: |-
+  An undiscovered antique item
+
+DarkCarnival_Tooltip_NewSouvenir: |-
+  You have not obtained this souvenir before
+
+DarkCarnival_AugmentDetails_EldritchRarityPrefix: |-
+  <span class='EldritchRarityPrefix'>Eldritch </span>
+
+"npc_dota_dark_carnival_escort_vip:n": |-
+  Pogo
+
+"npc_dota_dark_carnival_defend_vip:n": |-
+  Pogo
+
+npc_dota_dark_carnival_rescue_prison: |-
+  Cage
+
+DarkCarnival_EventRound_HowToScore: |-
+  How to Score
+
+DarkCarnival_EventRound_Scoreboard: |-
+  Scoreboard
+
+DarkCarnival_EventRound_Header_Gold: |-
+  Gold
+
+DarkCarnival_EventRound_TeamTotal: |-
+  Team Total
+
+DarkCarnival_EventRound_SharedGold: |-
+  Gathered gold is given to all players
+
+DarkCarnival_Scoreboard_Header_Hero: |-
+  Hero
+
+DarkCarnival_Scoreboard_Header_Lives: |-
+  Lives
+
+DarkCarnival_Scoreboard_Header_Abilities: |-
+  Abilities
+
+DarkCarnival_Scoreboard_Header_Souvenirs: |-
+  Souvenirs
+
+DarkCarnival_Scoreboard_Header_Items: |-
+  Items
+
+DarkCarnival_Scoreboard_RoundType_Normal: |-
+  Combat Stage
+
+DarkCarnival_Scoreboard_RoundType_Boss: |-
+  Boss Stage
+
+DarkCarnival_Scoreboard_RoundType_Side: |-
+  Side Event
+
+DarkCarnival_Scoreboard_RoundType_FinalBoss: |-
+  Final Boss
+
+DarkCarnival_EventRound_Item_Coin: |-
+  Coin
+
+DarkCarnival_EventRound_Item_FirstPlace: |-
+  First Place (split if tied)
+
+DarkCarnival_EventRound_FirstPlaceBonus: |-
+  First Place Bonus
+
+DarkCarnival_Event_UnicycleRace_GoldCoins: |-
+  Gold Coins Collected
+
+DarkCarnival_Event_UnicycleRace_LapsCompleted: |-
+  Laps Completed
+
+DarkCarnival_Event_UnicycleRace_Objective: |-
+  Ride as many laps as you can, grabbing coins along the way. Avoid bananas.
+
+DarkCarnival_Event_UnicycleRace_Item_Lap: |-
+  One Lap
+
+DarkCarnival_Event_PlayerBattle_GoldClaimed: |-
+  Gold Claimed
+
+DarkCarnival_Event_PlayerBattle_Objective: |-
+  Fight until time runs out.
+
+DarkCarnival_Event_PlayerBattle_Item_Damage: |-
+  100 Damage Dealt
+
+DarkCarnival_Event_TightRope_LivesLeftBonus: |-
+  Lives Left
+
+DarkCarnival_Event_TightRope_GoldCoins: |-
+  Gold Coins Caught
+
+DarkCarnival_Event_TightRope_Objective: |-
+  Cross the tight rope without falling off.
+
+DarkCarnival_Event_TightRope_Item_Life: |-
+  Remaining Tries (3 total)
+
+DarkCarnival_Event_RollingGlobe_GoldCoins: |-
+  Gold Coins Caught
+
+DarkCarnival_Event_RollingGlobe_Objective: |-
+  Catch coins, dodge bombs, and beware of wind
+
+DarkCarnival_Event_HeroCannonball_NormalTargets: |-
+  Targets Hit
+
+DarkCarnival_Event_HeroCannonball_GoldenTargets: |-
+  Golden Targets Hit
+
+DarkCarnival_Event_HeroCannonball_RedTargets: |-
+  Red Targets Hit
+
+DarkCarnival_Event_HeroCannonball_Objective: |-
+  Launch yourself out of a cannon to smash the targets, but avoid the red ones.
+
+DarkCarnival_Event_HeroCannonball_Item_Normal: |-
+  Target
+
+DarkCarnival_Event_HeroCannonball_Item_Golden: |-
+  Golden Target
+
+DarkCarnival_Event_HeroCannonball_Item_Red: |-
+  Red Target
+
+DarkCarnival_Event_MysteryBox_GoldCoins: |-
+  Gold Coins Found
+
+DarkCarnival_Event_MysteryBox_Item_BigCoin: |-
+  Big Coin
+
+DarkCarnival_Event_MysteryBox_Item_SmallCoin: |-
+  Small Coin
+
+DarkCarnival_Event_MysteryBox_Objective: |-
+  Track the shuffling boxes, open three of them to get the contents.
+
+DarkCarnival_MysteryBox_BoxBusy: |-
+  That box can't be opened right now.
+
+DarkCarnival_MysteryBox_NoTriesLeft: |-
+  You have no tries left.
+
+starting_room: |-
+  Starting Room
+
+combat_1_melee_clowns: |-
+  Comedy Clubbers
+
+combat_1_bubble_frogs: |-
+  There's Bubble Brewing
+
+combat_1_cosmic_horrors: |-
+  From Beyond the Big Top
+
+combat_2_ranged_clowns: |-
+  Comedy Roast
+
+combat_2_stun_frogs: |-
+  Ribbited in Place
+
+combat_2_cosmic_siphon: |-
+  Lost Souls
+
+combat_3_giant_clowns: |-
+  Mass Hysteria
+
+combat_3_frog_shaman: |-
+  Hocus Croakus
+
+combat_3_cosmic_impale: |-
+  Painstaking Performance
+
+combat_3_cosmic_tentacle_valley: |-
+  Garden of the Cosmos
+
+combat_4_tidehunter_automaton: |-
+  Anchor Management
+
+combat_4_pugna_automaton: |-
+  Save Your Soul
+
+combat_4_life_stealer_automaton: |-
+  Devils Inside
+
+combat_6_acrobat: |-
+  Monkey See, Monkey Deux
+
+combat_6_submerge: |-
+  Jump Scares
+
+combat_6_splitting_horrors: |-
+  Multiplying Madness
+
+combat_7_pie_catapults: |-
+  Die à la Mode
+
+combat_7_broodmother: |-
+  Silk And Destroy
+
+combat_7_cosmic_ogre_seals: |-
+  The Flop House
+
+combat_8_cosmic_tusks: |-
+  Roll the Bones
+
+combat_8_jester_archers: |-
+  Bow-zos
+
+combat_8_frog_mystics: |-
+  Dark Ribbituals
+
+combat_9_lich_automaton: |-
+  Rimes with Death
+
+combat_9_sven_automaton: |-
+  Clockwork Cleaver
+
+combat_9_morphling_automaton: |-
+  Liquid Metal
+
+combat_11_undying: |-
+  Grave Mistake
+
+combat_11_snail_trebuchets: |-
+  Shell Shock
+
+combat_12_clown_confluence: |-
+  Mass Clownfusion
+
+combat_11_giga_frog: |-
+  Pondemonium
+
+combat_12_gaolers: |-
+  Jailhouse Croak
+
+combat_12_cosmic_voids: |-
+  Killing Time
+
+combat_12_smash_bashy: |-
+  Smashy and Bashy
+
+combat_1_slime_launchers: |-
+  Slime Launchers
+
+combat_2_exploding_bugs: |-
+  Crawl Space
+
+combat_3_nyx_bugs: |-
+  Painstaking Performance
+
+combat_6_bug: |-
+  Bug Encounter 6
+
+combat_7_bug: |-
+  Bug Encounter 7
+
+combat_8_bug: |-
+  Bug Encounter 8
+
+combat_11_bug: |-
+  Bug Encounter 11
+
+combat_12_sandstinger: |-
+  Sting Operation
+
+combat_11_primal_beast: |-
+  Pride and Predators
+
+combat_13_holdout_stadium: |-
+  Midway Massacre
+
+combat_15_cogliacci: |-
+  The Puppet King
+
+combat_16_cogliacci_transformed: |-
+  The Encore
+
+combat_15_aghanim: |-
+  The Apex Mage
+
+bonus_chicken: |-
+  Cluckles
+
+bonus_unicycle_race: |-
+  Unicycle Derby
+
+bonus_player_battle: |-
+  Big Top Brawl
+
+bonus_tight_rope: |-
+  Balance Act
+
+bonus_rolling_globe: |-
+  Globetrotting
+
+bonus_hero_cannonball: |-
+  Hero Cannonball
+
+bonus_mystery_box: |-
+  Mystery Shuffle
+
+npc_dota_clown_melee_creep: |-
+  Punchliners
+
+npc_dota_clown_melee_creep_resistant: |-
+  Sideshow Clown
+
+npc_dota_ranged_clown: |-
+  Crowdworker
+
+npc_dota_clown_melee_creep_medium: |-
+  Wisecracker
+
+npc_dota_cogliacci_box_clown: |-
+  Jerk-in-the-box
+
+npc_dota_cogliacci_summon_box: |-
+  Casket
+
+npc_dota_giant_melee_clown: |-
+  Buffoon
+
+npc_dota_lich_automaton: |-
+  Construct of Ethreain
+
+npc_dota_tidehunter_automaton: |-
+  Maelrawn's Fabrication
+
+npc_dota_sven_automaton: |-
+  Rogue Replica
+
+npc_dota_dark_carnival_sven_automaton_warcry_orbit_shield: |-
+  Shields of Svengeance
+
+npc_dota_axe_automaton: |-
+  Mogul Mechanism
+
+"npc_dota_life_stealer_automaton:n": |-
+  Toothy Toothums Mk2
+
+DarkCarnival_BossName_TeethyTeethums: |-
+  Teethy Teethums Mk1
+
+npc_dota_pugna_automaton: |-
+  Mechanical Messiah
+
+npc_dota_morphling_automaton: |-
+  Elemental Mimictron
+
+npc_dota_pie_catapult: |-
+  Tartillery
+
+npc_dota_snail_trebuchet: |-
+  Flingsnot
+
+npc_dota_jester_archer: |-
+  Bow-zo
+
+npc_dota_jester_jack_in_the_box: |-
+  Jack in the Box
+
+npc_dota_exploding_mech_donkey: |-
+  Exploding Jackass
+
+npc_dota_exploding_mech_donkey_large: |-
+  Big Exploding Jackass
+
+npc_dota_exploding_mech_donkey_giga: |-
+  Huge Exploding Jackass
+
+npc_dota_exploding_swarm_beetle: |-
+  Exploding Beetle
+
+"npc_dota_toothy_toothums:n": |-
+  Toothy Toothums Mk2
+
+npc_dota_ranged_clown_flamethrower: |-
+  Roastmaster
+
+npc_dota_dark_carnival_whoopie_clown: |-
+  Gasbag
+
+npc_dota_dark_carnival_shrine: |-
+  Shrine
+
+npc_dota_dark_carnival_retrieval_object: |-
+  Crystal
+
+"npc_dota_boss_cogliacci:n": |-
+  Cogliacci, The Puppet King
+
+npc_dota_cogliacci_weak_man_tonic_vessel: |-
+  Weak Man Tonic
+
+"npc_dota_boss_aghanim:n": |-
+  Aghanim, The Apex Mage
+
+npc_dota_boss_aghanim_crystal: |-
+  Spell Shard
+
+npc_dota_creature_aghanim_minion: |-
+  Shard Golem
+
+npc_dota_giga_melee_clown: |-
+  Gutbuster
+
+npc_dota_giga_melee_frog: |-
+  Bullfrog
+
+"npc_dota_cosmic_roshan:n": |-
+  R'shan the Eternal
+
+npc_dota_dark_carnival_gaoler: |-
+  Gaoler
+
+npc_dota_dark_carnival_gaoler_lamp: |-
+  Gaoler's Lantern
+
+npc_dota_dark_carnival_naga_siren: |-
+  Siren
+
+npc_dota_dark_carnival_undying_clown: |-
+  Festering Jester
+
+npc_dota_dark_carnival_undying_clown_zombie: |-
+  Groaner
+
+npc_dota_dark_carnival_undying_clown_tombstone: |-
+  Groan Room
+
+npc_dota_dark_carnival_monkey_king: |-
+  Pierrot Primate
+
+npc_dota_slime_launcher: |-
+  Slime Launcher
+
+npc_dota_sandstinger: |-
+  Sandstinger
+
+npc_dota_creature_primal_beast: |-
+  Mane Attraction
+
+npc_dota_frog_melee_creep: |-
+  Hoplite
+
+npc_dota_frog_melee_creep_medium: |-
+  Croaker
+
+npc_dota_bug_melee_creep: |-
+  Carapace Crawler
+
+npc_dota_bug_melee_creep_giant: |-
+  Hulking Crawler
+
+npc_dota_bug_swarm_creep: |-
+  Skitterbug
+
+npc_dota_dark_carnival_bubble_frog: |-
+  Amphibimage
+
+npc_dota_dark_carnival_stun_frog: |-
+  Bullwhip
+
+npc_dota_dark_carnival_frog_shaman: |-
+  Polymorph Polliwog
+
+npc_dota_dark_carnival_submerge_frog: |-
+  Murklurk
+
+"npc_dota_dark_carnival_death_prophet:n": |-
+  Soultergeist
+
+"npc_dota_dark_carnival_nyx_assassin:n": |-
+  Skewer Scarab
+
+npc_dota_dark_carnival_zealot_scarab: |-
+  Chitin Crawler
+
+npc_dota_dark_carnival_zealot_mound: |-
+  Pupa Pod
+
+npc_dota_dark_carnival_cosmic_horror: |-
+  Cosmic Horror
+
+npc_dota_dark_carnival_cosmic_jelly: |-
+  Blob Lobber
+
+npc_dota_dark_carnival_tormentor: |-
+  Tormentor
+
+npc_dota_dark_carnival_splitting_horror_large: |-
+  Bloated Horror
+
+npc_dota_dark_carnival_splitting_horror_medium: |-
+  Engorged Horror
+
+npc_dota_dark_carnival_tendril_of_beyond: |-
+  Tendril of Beyond
+
+npc_dota_dark_carnival_undead_ogre_seal: |-
+  Putriped
+
+"npc_dota_dark_carnival_undead_tusk:n": |-
+  Rolling Revenant
+
+"npc_dota_dark_carnival_faceless_void:n": |-
+  The Time Out of Space
+
+npc_dota_dark_carnival_broodmother: |-
+  Silk Spinner
+
+npc_dota_dark_carnival_broodmother_egg: |-
+  Silk Sac
+
+npc_dota_dark_carnival_broodmother_spiderling: |-
+  Silk Spawn
+
+npc_dota_dark_carnival_frog_mystic: |-
+  Amphibimancer
+
+npc_dota_dark_carnival_smashy: |-
+  Smashy
+
+npc_dota_dark_carnival_bashy: |-
+  Bashy
+
+npc_dota_warlock_golem_dc: |-
+  Golem
+
+npc_dota_hawk_dc: |-
+  Raptor
+
+npc_dota_wraith_king_skeleton_warrior_dc: |-
+  Skeleton Warrior
+
+npc_dota_clinkz_skeleton_archer_dc: |-
+  Skeleton Archer
+
+"npc_dota_creature_bonus_chicken:n": |-
+  Prize Hen
+
+npc_dota_crate: |-
+  Crate
+
+DarkCarnival_Tarot_the_fool: |-
+  The Fool
+
+DarkCarnival_Tarot_the_fool_Description: |-
+  Gain {d:TeamRewardGold}% more Gold and XP next Stage.<br>The next stage has {d:EnemyCount}% more enemies.
+
+DarkCarnival_Tarot_the_magician: |-
+  The Magician
+
+DarkCarnival_Tarot_the_magician_Description: |-
+  Gain {d:MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE}% Spell Amplification.<br>Lose {d:MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS} Armor.
+
+DarkCarnival_Tarot_the_high_priestess: |-
+  The High Priestess
+
+DarkCarnival_Tarot_the_high_priestess_Description: |-
+
+DarkCarnival_Tarot_the_empress: |-
+  The Empress
+
+DarkCarnival_Tarot_the_empress_Description: |-
+  Gain {d:MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE}% Spell Amplification and Cooldown Reduction in the next Stage.<br>Lose {d:MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE}% Move Speed in the next Stage.
+
+DarkCarnival_Tarot_the_emperor: |-
+  The Emperor
+
+DarkCarnival_Tarot_the_emperor_Description: |-
+  Gain {d:MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE}% Base Attack Damage and Attack Speed in the next Stage.<br>Lose {d:MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE}% Move Speed in the next Stage.
+
+DarkCarnival_Tarot_the_heirophant: |-
+  The Heirophant
+
+DarkCarnival_Tarot_the_heirophant_Description: |-
+
+DarkCarnival_Tarot_the_lovers: |-
+  The Lovers
+
+DarkCarnival_Tarot_the_lovers_Description: |-
+  Lose {d:gold} gold.<br>All other players gain 1 Life.
+
+DarkCarnival_Tarot_the_chariot: |-
+  The Chariot
+
+DarkCarnival_Tarot_the_chariot_Description: |-
+  Gain {d:MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE}% Movement Speed.<br>Lose {d:MODIFIER_PROPERTY_HEALTH_BONUS} Health.
+
+DarkCarnival_Tarot_strength: |-
+  Strength
+
+DarkCarnival_Tarot_strength_Description: |-
+  Gain {d:MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE}% Base Attack Damage.<br>Lose {d:MODIFIER_PROPERTY_MAGICAL_RESISTANCE_DIRECT_MODIFICATION} Magic Resistance.
+
+DarkCarnival_Tarot_the_hermit: |-
+  The Hermit
+
+DarkCarnival_Tarot_the_hermit_Description: |-
+  Take {d:MODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE}% less damage next Stage.<br>Gain {d:RewardGold}% less Gold and XP next Stage.
+
+DarkCarnival_Tarot_wheel_of_fortune: |-
+  Wheel of Fortune
+
+DarkCarnival_Tarot_wheel_of_fortune_Description: |-
+
+DarkCarnival_Tarot_justice: |-
+  Justice
+
+DarkCarnival_Tarot_justice_Description: |-
+
+DarkCarnival_Tarot_the_hanged_man: |-
+  The Hanged Man
+
+DarkCarnival_Tarot_the_hanged_man_Description: |-
+  Gain 1 life.<br>Lose {d:MODIFIER_PROPERTY_HEALTH_BONUS} Health.
+
+DarkCarnival_Tarot_death: |-
+  Death
+
+DarkCarnival_Tarot_death_Description: |-
+  Die.<br>Gain {d:gold} gold.
+
+DarkCarnival_Tarot_temperance: |-
+  Temperance
+
+DarkCarnival_Tarot_temperance_Description: |-
+  Your next shop has {d:ShopItemSlot} additional items.<br>Your next shop prices are marked up by {d:ShopDiscount}%.
+
+DarkCarnival_Tarot_the_devil: |-
+  The Devil
+
+DarkCarnival_Tarot_the_devil_Description: |-
+  Gain {d:MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT} Attack Speed.<br>Lose {d:MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS} Armor.
+
+DarkCarnival_Tarot_the_tower: |-
+  The Tower
+
+DarkCarnival_Tarot_the_tower_Description: |-
+  Gain {d:MODIFIER_PROPERTY_HEALTH_BONUS} Health and {d:MODIFIER_PROPERTY_MANA_BONUS} Mana.<br>Lose {d:MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE} Attack Damage.
+
+DarkCarnival_Tarot_the_star: |-
+  The Star
+
+DarkCarnival_Tarot_the_star_Description: |-
+  Gain {d:MODIFIER_PROPERTY_COOLDOWN_PERCENTAGE}% Cooldown Reduction.<br>Lose {d:MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE}% Attack Speed.
+
+DarkCarnival_Tarot_the_moon: |-
+  The Moon
+
+DarkCarnival_Tarot_the_moon_Description: |-
+
+DarkCarnival_Tarot_the_sun: |-
+  The Sun
+
+DarkCarnival_Tarot_the_sun_Description: |-
+
+DarkCarnival_Tarot_judgement: |-
+  Judgement
+
+DarkCarnival_Tarot_judgement_Description: |-
+  If you do not die in the next Stage, receive an additional {d:EndRoundKillsRewardGold}% of the Gold and XP value of enemies you killed at the end of the Stage.
+
+DarkCarnival_Tarot_the_world: |-
+  The World
+
+DarkCarnival_Tarot_the_world_Description: |-
+
+DarkCarnival_Eldritch_eldritch_move_speed_Description: |-
+  Lose {d:MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE}% Movement Speed.
+
+DarkCarnival_Eldritch_eldritch_attack_damage_Description: |-
+  Lose {d:MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE}% Base Attack Damage.
+
+DarkCarnival_Eldritch_eldritch_spell_amplification_Description: |-
+  Lose {d:MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE}% Spell Amplification.
+
+DarkCarnival_Eldritch_eldritch_attack_speed_Description: |-
+  Lose {d:MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE}% Attack Speed.
+
+DarkCarnival_Eldritch_eldritch_max_health_Description: |-
+  Lose {d:MODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE}% Max Health.
+
+DarkCarnival_Eldritch_eldritch_max_mana_Description: |-
+  Lose {d:MODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE}% Max Mana.
+
+DarkCarnival_Eldritch_eldritch_item_gold_cost_Description: |-
+  Shop items cost {s:ItemCostIncrease}% more Gold.
+
+DarkCarnival_Eldritch_eldritch_strength_Description: |-
+  Lose {d:MODIFIER_PROPERTY_STATS_STRENGTH_BONUS} Strength.
+
+DarkCarnival_Eldritch_eldritch_agility_Description: |-
+  Lose {d:MODIFIER_PROPERTY_STATS_AGILITY_BONUS} Agility.
+
+DarkCarnival_Eldritch_eldritch_intellect_Description: |-
+  Lose {d:MODIFIER_PROPERTY_STATS_INTELLECT_BONUS} Intelligence.
+
+DarkCarnival_Eldritch_eldritch_all_stats_Description: |-
+  Lose {d:MODIFIER_PROPERTY_STATS_STRENGTH_BONUS} All Stats.
+
+DarkCarnival_Eldritch_eldritch_augment_move_speed_Description: |-
+  MOVEMENT SPEED: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT}</span>
+
+DarkCarnival_Eldritch_eldritch_augment_attack_damage_Description: |-
+  DAMAGE: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE}</span>
+
+DarkCarnival_Eldritch_eldritch_augment_spell_amplification_Description: |-
+  SPELL AMPLIFICATION: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE}%</span>
+
+DarkCarnival_Eldritch_eldritch_augment_attack_speed_Description: |-
+  ATTACK SPEED: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT}</span>
+
+DarkCarnival_Eldritch_eldritch_augment_max_health_Description: |-
+  HEALTH: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_HEALTH_BONUS}</span>
+
+DarkCarnival_Eldritch_eldritch_augment_max_mana_Description: |-
+  MANA: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_MANA_BONUS}</span>
+
+DarkCarnival_Eldritch_eldritch_augment_item_gold_cost_Description: |-
+  SHOP ITEM COST: <span class='GameplayValues GameplayVariable'>+{s:ItemCostIncrease}%</span>
+
+DarkCarnival_Eldritch_eldritch_augment_strength_Description: |-
+  STRENGTH: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_STATS_STRENGTH_BONUS}</span>
+
+DarkCarnival_Eldritch_eldritch_augment_agility_Description: |-
+  AGILITY: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_STATS_AGILITY_BONUS}</span>
+
+DarkCarnival_Eldritch_eldritch_augment_intellect_Description: |-
+  INTELLIGENCE: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_STATS_INTELLECT_BONUS}</span>
+
+DarkCarnival_Eldritch_eldritch_augment_all_stats_Description: |-
+  ALL STATS: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_STATS_STRENGTH_BONUS}</span>
+
+"npc_dota_dark_carnival_funhouse_event_npc_door_prize:n": |-
+  Crumpy
+
+npc_dota_dark_carnival_funhouse_event_npc_door_prize_event_body_description: |-
+  Choose your free souvenir!
+
+"npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir:n": |-
+  Crumpy
+
+npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir_event_body_description: |-
+  Choose your reward!
+
+npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir_random: |-
+  Receive a random souvenir
+
+npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir_augment: |-
+  Legendary Souvenir Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir_augment_description: |-
+  A random Legendary augment for one of your souvenirs
+
+npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir_augment_rare: |-
+  Rare Souvenir Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir_augment_rare_description: |-
+  A random Rare augment for one of your souvenirs
+
+npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir_trade: |-
+  Trade your {s:ability_1_name} for {s:ability_2_name}
+
+npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir_dismiss: |-
+  Leave
+
+"npc_dota_dark_carnival_funhouse_event_npc_scroll_dealer:n": |-
+  Pogo
+
+npc_dota_dark_carnival_funhouse_event_npc_scroll_dealer_event_body_description: |-
+  Thanks for saving me!<br>One of these ought to suit you:
+
+npc_dota_dark_carnival_funhouse_event_npc_scroll_dealer_random_affix: |-
+  Random Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_scroll_dealer_random_affix_description: |-
+  Receive a random augment of a random rarity.
+
+npc_dota_dark_carnival_funhouse_event_npc_scroll_dealer_upgrade_tool: |-
+  Augment Upgrader
+
+npc_dota_dark_carnival_funhouse_event_npc_scroll_dealer_upgrade_tool_description: |-
+  Receive a tool that lets you upgrade an augment by 1 rarity.
+
+npc_dota_dark_carnival_funhouse_event_npc_scroll_dealer_cleanse_tool: |-
+  Augment Cleanser
+
+npc_dota_dark_carnival_funhouse_event_npc_scroll_dealer_cleanse_tool_description: |-
+  Receive a tool that cleanses Eldritch curses from an augment.
+
+"npc_dota_dark_carnival_funhouse_event_npc_tubby:n": |-
+  Tubby
+
+npc_dota_dark_carnival_funhouse_event_npc_tubby_event_body_description: |-
+  Thanks for saving me!<br>Here's a GIGANTIC reward:
+
+npc_dota_dark_carnival_funhouse_event_npc_tubby_grow: |-
+  Grow Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_tubby_grow_Description: |-
+  Gain 25% Max HP but lose 15 Movement Speed
+
+npc_dota_dark_carnival_funhouse_event_npc_tubby_shrink: |-
+  Shrink Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_tubby_shrink_Description: |-
+  Gain 65 Movement Speed but lose 10% Max HP
+
+npc_dota_dark_carnival_funhouse_event_npc_tubby_gold: |-
+  Take the Gold
+
+npc_dota_dark_carnival_funhouse_event_npc_tubby_gold_Description: |-
+  Receive {d:gold_reward} gold.
+
+"npc_dota_dark_carnival_funhouse_event_npc_ogre_magi:n": |-
+  Fortuna
+
+npc_dota_dark_carnival_funhouse_event_npc_ogre_magi_event_body_description: |-
+  Thanks for saving me!<br>Try your luck?
+
+npc_dota_dark_carnival_funhouse_event_npc_ogre_magi_random_gold: |-
+  Reach for the Chest
+
+npc_dota_dark_carnival_funhouse_event_npc_ogre_magi_random_gold_Description: |-
+  Receive a random amount of gold between 100 and 1000.
+
+npc_dota_dark_carnival_funhouse_event_npc_ogre_magi_gain: |-
+  Safe Option
+
+npc_dota_dark_carnival_funhouse_event_npc_ogre_magi_gain_Description: |-
+  Receive 300 gold.
+
+"npc_dota_dark_carnival_funhouse_event_npc_doozy:n": |-
+  Doozy
+
+npc_dota_dark_carnival_funhouse_event_npc_doozy_event_body_description: |-
+  Take what you lick!
+
+npc_dota_dark_carnival_funhouse_event_npc_doozy_item_extra_charge: |-
+  +1 Item Charge augment
+
+npc_dota_dark_carnival_funhouse_event_npc_doozy_universal_amplifier: |-
+  Augment Amplifier
+
+"npc_dota_dark_carnival_funhouse_event_npc_egg_keeper:n": |-
+  Eggmund
+
+npc_dota_dark_carnival_funhouse_event_npc_egg_keeper_event_body_description: |-
+  I have a quest for you
+
+npc_dota_dark_carnival_funhouse_event_npc_egg_keeper_take_egg: |-
+  Take the Egg
+
+npc_dota_dark_carnival_funhouse_event_npc_egg_keeper_take_egg_Description: |-
+  The egg reduces the healing you receive and breaks if you die. Bring it back to me after the next boss and everyone in your party receives {d:gold_reward} gold.
+
+npc_dota_dark_carnival_funhouse_event_npc_egg_keeper_decline_egg: |-
+  I have no interest in you or your egg
+
+npc_dota_dark_carnival_funhouse_event_npc_egg_keeper_turn_in_egg: |-
+  TURN IN THE EGG
+
+npc_dota_dark_carnival_funhouse_event_npc_egg_keeper_turn_in_egg_Description: |-
+  You did it! Everyone in your party receives {d:gold_reward} gold.
+
+npc_dota_dark_carnival_funhouse_event_npc_egg_keeper_double_or_nothing: |-
+  Double or Nothing
+
+npc_dota_dark_carnival_funhouse_event_npc_egg_keeper_double_or_nothing_Description: |-
+  Keep the egg until after the next boss. Bring it back to me then and everyone in your party receives {d:gold_reward} gold instead. If it breaks, you get nothing.
+
+npc_dota_dark_carnival_funhouse_event_npc_egg_keeper_no_egg_leave: |-
+  You have no egg. Leave.
+
+"npc_dota_dark_carnival_funhouse_event_npc_tonko:n": |-
+  Keeno
+
+npc_dota_dark_carnival_funhouse_event_npc_tonko_event_body_description: |-
+  Thanks for saving me!<br>Keen for a reward?
+
+npc_dota_dark_carnival_funhouse_event_npc_tonko_cooldown_reduction: |-
+  Cooldown Reduction Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_tonko_cooldown_reduction_Description: |-
+  Gain 9% Cooldown Reduction but lose 30 Area of Effect
+
+npc_dota_dark_carnival_funhouse_event_npc_tonko_aoe_bonus: |-
+  Area of Effect Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_tonko_aoe_bonus_Description: |-
+  Gain 65 Area of Effect but lose 8% Cooldown Reduction
+
+npc_dota_dark_carnival_funhouse_event_npc_tonko_gold: |-
+  Take the Gold
+
+npc_dota_dark_carnival_funhouse_event_npc_tonko_gold_Description: |-
+  Receive {d:gold_reward} gold.
+
+"npc_dota_dark_carnival_funhouse_event_npc_bashy:n": |-
+  Bashy
+
+npc_dota_dark_carnival_funhouse_event_npc_bashy_event_body_description: |-
+  Thanks for saving me!<br>Here's a smashing reward:
+
+npc_dota_dark_carnival_funhouse_event_npc_bashy_glass_cannon: |-
+  Glass Cannon Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_bashy_glass_cannon_Description: |-
+  Deal 10% more damage but take 10% more damage
+
+npc_dota_dark_carnival_funhouse_event_npc_bashy_gold: |-
+  Take the Gold
+
+npc_dota_dark_carnival_funhouse_event_npc_bashy_gold_Description: |-
+  Receive {d:gold_reward} gold.
+
+"npc_dota_dark_carnival_funhouse_event_npc_splashy:n": |-
+  Splashy
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_event_body_description: |-
+  Thanks for saving me!<br>Here's a splashing reward:
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_plunge: |-
+  Plunge Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_plunge_Description: |-
+  Gain 30 of a random attribute and lose 20 of another
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_splash: |-
+  Splash Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_splash_Description: |-
+  Gain 10 of a random attribute and lose 5 of another
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_plunge_str_agi_Description: |-
+  Gain 30 Strength and lose 20 Agility
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_plunge_str_int_Description: |-
+  Gain 30 Strength and lose 20 Intelligence
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_plunge_agi_str_Description: |-
+  Gain 30 Agility and lose 20 Strength
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_plunge_agi_int_Description: |-
+  Gain 30 Agility and lose 20 Intelligence
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_plunge_int_str_Description: |-
+  Gain 30 Intelligence and lose 20 Strength
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_plunge_int_agi_Description: |-
+  Gain 30 Intelligence and lose 20 Agility
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_splash_str_agi_Description: |-
+  Gain 10 Strength and lose 5 Agility
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_splash_str_int_Description: |-
+  Gain 10 Strength and lose 5 Intelligence
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_splash_agi_str_Description: |-
+  Gain 10 Agility and lose 5 Strength
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_splash_agi_int_Description: |-
+  Gain 10 Agility and lose 5 Intelligence
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_splash_int_str_Description: |-
+  Gain 10 Intelligence and lose 5 Strength
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_splash_int_agi_Description: |-
+  Gain 10 Intelligence and lose 5 Agility
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_gold: |-
+  Take the Gold
+
+npc_dota_dark_carnival_funhouse_event_npc_splashy_gold_Description: |-
+  Receive {d:gold_reward} gold.
+
+"npc_dota_dark_carnival_funhouse_event_npc_zappy:n": |-
+  Zappy
+
+npc_dota_dark_carnival_funhouse_event_npc_zappy_event_body_description: |-
+  Thanks for saving me!<br>Here's an electric reward:
+
+npc_dota_dark_carnival_funhouse_event_npc_zappy_spell_amp: |-
+  Spell Amplification Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_zappy_spell_amp_Description: |-
+  Gain 8% Spell Amplification
+
+npc_dota_dark_carnival_funhouse_event_npc_zappy_magic_resistance: |-
+  Magic Resistance Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_zappy_magic_resistance_Description: |-
+  Gain 15% Magic Resistance
+
+npc_dota_dark_carnival_funhouse_event_npc_zappy_gold: |-
+  Take the Gold
+
+npc_dota_dark_carnival_funhouse_event_npc_zappy_gold_Description: |-
+  Receive {d:gold_reward} gold.
+
+"npc_dota_dark_carnival_funhouse_event_npc_life_broker:n": |-
+  Asmodeal
+
+npc_dota_dark_carnival_funhouse_event_npc_life_broker_event_body_description: |-
+  Faustian Flea Market
+
+npc_dota_dark_carnival_funhouse_event_npc_life_broker_trade_gold: |-
+  Gold
+
+npc_dota_dark_carnival_funhouse_event_npc_life_broker_trade_gold_Description: |-
+  Trade 1 max life slot for {d:gold_reward} gold.
+
+npc_dota_dark_carnival_funhouse_event_npc_life_broker_trade_shop_discount: |-
+  Hexed Bargain Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_life_broker_trade_shop_discount_Description: |-
+  Trade 1 max life slot for a Hexed Bargain augment: -10% Shop Cost, -15% Max Mana.
+
+npc_dota_dark_carnival_funhouse_event_npc_life_broker_trade_unwavering_condition: |-
+  Unwavering Condition
+
+npc_dota_dark_carnival_funhouse_event_npc_life_broker_trade_unwavering_condition_Description: |-
+  Lose 1 max life, receive Unwavering Condition.
+
+"npc_dota_dark_carnival_funhouse_event_npc_augment_smith:n": |-
+  Shifty
+
+npc_dota_dark_carnival_funhouse_event_npc_augment_smith_event_body_description: |-
+  The Contrabandit
+
+npc_dota_dark_carnival_funhouse_event_npc_augment_smith_fill: |-
+  Fill Augment Slots
+
+npc_dota_dark_carnival_funhouse_event_npc_augment_smith_fill_Description: |-
+  Leave your item with me. I'll return in 2 stages with every empty augment slot filled.
+
+npc_dota_dark_carnival_funhouse_event_npc_augment_smith_collect: |-
+  Collect your {s:ability_1_name}
+
+npc_dota_dark_carnival_funhouse_event_npc_augment_smith_collect_Description: |-
+  All empty sockets now have augments
+
+npc_dota_dark_carnival_funhouse_event_npc_augment_smith_nothing_to_collect: |-
+  You left nothing with me. Leave.
+
+"npc_dota_dark_carnival_funhouse_event_npc_augment_tuner:n": |-
+  Smitty
+
+npc_dota_dark_carnival_funhouse_event_npc_augment_tuner_event_body_description: |-
+  Augment Architect
+
+npc_dota_dark_carnival_funhouse_event_npc_augment_tuner_reroll: |-
+  Tune Augments
+
+npc_dota_dark_carnival_funhouse_event_npc_augment_tuner_reroll_Description: |-
+  Transform all augments on an item to affect one random ability or souvenir. Rarities stay the same.
+
+"npc_dota_dark_carnival_funhouse_event_npc_scrappy:n": |-
+  Recycleseus
+
+npc_dota_dark_carnival_funhouse_event_npc_scrappy_event_body_description: |-
+  Got something for the scrap heap?
+
+npc_dota_dark_carnival_funhouse_event_npc_scrappy_scrap: |-
+  Scrap Item
+
+npc_dota_dark_carnival_funhouse_event_npc_scrappy_scrap_Description: |-
+  Extract all augments on your item but it is destroyed in the process.
+
+"npc_dota_dark_carnival_funhouse_event_npc_ditto:n": |-
+  Ditto
+
+npc_dota_dark_carnival_funhouse_event_npc_ditto_event_body_description: |-
+  Augment Duplicator
+
+npc_dota_dark_carnival_funhouse_event_npc_ditto_duplicate: |-
+  Duplicate Augment
+
+npc_dota_dark_carnival_funhouse_event_npc_ditto_duplicate_Description: |-
+  Duplicate a random augment on an item.
+
+DarkCarnival_EventNPC_DropItemHere: |-
+  Drag an item here
+
+DarkCarnival_EventNPC_ChooseItem: |-
+  Choose an Item
+
+dota_hud_error_in_airlock: |-
+  Can't use while Backstage
+
+dota_hud_error_holdout_not_started: |-
+  Holdout Not Started
+
+npc_dota_dark_carnival_funhouse_event_npc_oracle_tarot: |-
+  Fortune Teller
+
+npc_dota_dark_carnival_funhouse_event_npc_oracle_tarot_event_body_description: |-
+  Test test TEST!!!
+
+"npc_dota_dark_carnival_funhouse_event_npc_rubick:n": |-
+  Rubick
+
+npc_dota_dark_carnival_funhouse_event_npc_rubick_event_body_description: |-
+  The Grand Magus
+
+npc_dota_dark_carnival_funhouse_event_npc_rubick_buy_item_dark_carnival_tome_of_aghanim: |-
+  Purchase the Tome
+
+npc_dota_dark_carnival_funhouse_event_npc_rubick_buy_item_dark_carnival_scroll_of_aghanim: |-
+  Purchase the Scroll
+
+npc_dota_dark_carnival_funhouse_event_npc_rubick_give_item: |-
+  Rather.. curious?  What do you offer me?
+
+DOTA_HealthBar_Status_Summoning: |-
+  SUMMONING
+
+dota_hud_error_dc_primal_spring_not_perched: |-
+  Must be perched in a tree
+
+dota_hud_error_dc_requires_reactive_tazer: |-
+  Requires Reactive Tazer
+
+dota_hud_error_dc_no_room_in_inventory: |-
+  No room in inventory
+
+dota_hud_error_dc_no_max_lives: |-
+  No max lives to trade
+
+dota_hud_error_dc_event_npc_needs_item: |-
+  Choose an item first
+
+dota_hud_error_dc_not_enough_components: |-
+  Not enough components to craft
+
+dota_hud_error_dc_raging_rotor_frenzy: |-
+  Already in a frenzy
+
+dota_hud_error_dc_claim_door_prize_first: |-
+  Talk to Crumpy before spending ability points
+
+DOTA_EventGameName_DarkCarnivalGameMode: |-
+  Midway of Madness
+
+DOTA_EventGameName_DarkCarnivalGameMode_Desc: |-
+  A four player co-op roguelike mode.
+
+DOTA_EventPlayButtonLabel_DarkCarnivalGameMode: |-
+  Play Now
+
+DOTA_ExperimentalEvent_GamesRemaining: |-
+  Playtest games remaining: {d:experimental_event_games_remaining}
+
+DOTA_ExperimentalEvent_TimeRemaining: |-
+  Matchmaking closes in: {t:r:e:experimental_event_end_time}
+
+DOTA_ExperimentalEvent_MatchmakingClosed: |-
+  Playtest matchmaking is closed.
+
+DOTA_DarkCarnivalGameMode_AscensionName_0: |-
+  Clown
+
+DOTA_DarkCarnivalGameMode_AscensionName_1: |-
+  Joker
+
+DOTA_DarkCarnivalGameMode_AscensionName_2: |-
+  Jester
+
+DOTA_DarkCarnivalGameMode_AscensionName_3: |-
+  Harlequin
+
+DOTA_DarkCarnivalGameMode_AscensionName_4: |-
+  Puppet King
+
+DOTA_DarkCarnivalGameMode_AscensionName_Infinite_NoLevel: |-
+  Insanity
+
+DOTA_DarkCarnivalGameMode_AscensionName_Infinite: |-
+  Insanity: {d:ascension_level}
+
+DOTA_DarkCarnivalGameMode_AscensionName_Infinite_Tooltip: |-
+  Insanity
+
+DOTA_DarkCarnivalGameMode_AscensionModifier_0: |-
+  Welcome to the Midway of Madness!
+
+DOTA_DarkCarnivalGameMode_AscensionModifier_1: |-
+  Cooldowns no longer refresh after stages and Shrines don't heal to full.
+
+DOTA_DarkCarnivalGameMode_AscensionModifier_2: |-
+  Eldritch augments and souvenirs start appearing.
+
+DOTA_DarkCarnivalGameMode_AscensionModifier_3: |-
+  Cogliacci is even stronger. Bosses get Eldritch modifiers when reaching 50% health.
+
+DOTA_DarkCarnivalGameMode_AscensionModifier_4: |-
+  Eldritch enemies spawn twice as much and have harder modifiers.
+
+DOTA_DarkCarnivalGameMode_AscensionModifier_Infinite: |-
+  Every victory raises the difficulty for the next run endlessly.
+
+DOTA_DarkCarnivalGameMode_Ascension_Infinite_PartyDifficulty: |-
+  Your party max difficulty: {d:party_level}
+
+DOTA_DarkCarnivalGameMode_Ascension_Infinite_PartyDifficulty_Tooltip: |-
+  Insanity difficulty uses the lowest difficulty out of the members of your party.
+
+DOTA_DarkCarnivalGameMode_ShowTutorial: |-
+  Show Tutorial
+
+DOTA_DarkCarnival_EventGame_PlayMenu_BlessingsPartyBonus: |-
+  Earning +{d:party_bonus}% Bonus Cogs
+
+DOTA_DarkCarnival_EventGame_PlayMenu_BlessingsPartyBonus_Tooltip_Title: |-
+  Play With Friends
+
+DOTA_DarkCarnival_EventGame_PlayMenu_BlessingsPartyBonus_Tooltip: |-
+  Earn 5% bonus cogs for each other member in your party.
+
+DOTA_Dark_Carnival_Blessings_Category_1: |-
+  Shop
+
+DOTA_Dark_Carnival_Blessings_Category_2: |-
+  Resources
+
+DOTA_Dark_Carnival_Blessings_Category_3: |-
+  Power
+
+DOTA_Dark_Carnival_Blessings_Category_4: |-
+  Discounts
+
+DOTA_Dark_Carnival_Blessings_Category_5: |-
+  Fortune
+
+DOTA_Dark_Carnival_Blessings_Category_6: |-
+  Survival
+
+DOTA_Dark_Carnival_Blessings_Category_7: |-
+  Attack
+
+DOTA_Dark_Carnival_Blessings_Category_8: |-
+  Spells
+
+DOTA_DarkCarnivalBlessings_Currency_Tooltip: |-
+  <b>Cogs</b><br>Spend Cogs<img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" /> to unlock new heroes or raise your maximum upgrade points. Earn Cogs by playing The Midway of Madness.
+
+DOTA_DarkCarnivalBlessings_CurrencyPostgame_Tooltip: |-
+  Spend Cogs<img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" /> to unlock new heroes or raise your maximum hero upgrade points!<br><br><b>Earning Cogs<img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" /></b><br>+{d:cogs_per_star} per round star earned<br>+{d:cogs_cogliacci}/{d:cogs_cursed_cogliacci} for defeating Cogliacci/Cursed Cogliacci
+
+DOTA_DarkCarnivalBlessings_CurrencyPostgame_Tooltip_SecretBoss: |-
+  +{d:cogs_secret_boss} for defeating
+
+DOTA_DarkCarnivalBlessings_CurrencyPostgame_Tooltip_SecretBossName: |-
+  The Apex Mage
+
+DOTA_DarkCarnivalBlessings_CurrencyPostgame_Tooltip_Footer: |-
+  +{f:0:cogs_ascension_bonus_pct}% per Difficulty level above Clown (max 100%)<br>+{d:cogs_ascension_unlock} for beating a Difficulty for the first time<br>+{d:cogs_party_bonus_pct}% per additional party member
+
+DOTA_DarkCarnivalBlessings_CurrencyPoints_Tooltip: |-
+  Spend Cogs<img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" /> to raise your maximum upgrade points.
+
+DOTA_DarkCarnivalBlessings_Reset: |-
+  Reset
+
+DOTA_DarkCarnivalBlessings_CouponCost: |-
+  Point Cost: {d:instance_cost}
+
+DOTA_DarkCarnivalBlessings_PtsHeader: |-
+  {d:pts} PTS
+
+DOTA_DarkCarnivalBlessings_UpgradesHelp: |-
+  Spend points to unlock upgrades before each match!
+
+DOTA_DarkCarnivalBlessings_HeroSelectActionsHelp: |-
+  Spend points to unlock upgrades before each match or customize your loadout
+
+DOTA_DarkCarnivalBlessings_PtsRemaining: |-
+  of {d:blessing_level} upgrade points remaining
+
+DOTA_DarkCarnivalBlessings_IncreaseMaxHelp: |-
+  Increase maximum upgrade points:
+
+DOTA_DarkCarnivalBlessings_CurrentMax: |-
+  {d:blessing_level}
+
+DOTA_DarkCarnivalBlessings_NextMax: |-
+  {d:blessing_level_next}
+
+DOTA_DarkCarnivalBlessings_IncreaseMax: |-
+  Increase
+
+DOTA_DarkCarnivalBlessings_IncreaseMaxCostValue: |-
+  x{d:next_level_cost}
+
+DOTA_DarkCarnivalBlessings_MaxLevelReached: |-
+  Max upgrade points reached: {d:blessing_level}
+
+DOTA_DarkCarnivalBlessings_TicketsAvailable: |-
+  x{d:fragments_owned} available
+
+DOTA_DarkCarnivalBlessings_Tickets: |-
+  x{d:fragments_owned}
+
+DOTA_DarkCarnivalBlessings_CogsAvailable: |-
+  Cogs available
+
+DOTA_DarkCarnivalBlessings_Reset_Tooltip: |-
+  Reset upgrade points at anytime to apply different upgrades.
+
+DOTA_DarkCarnivalBlessings_Ascension: |-
+  Difficulty
+
+DOTA_DarkCarnival_AscensionTooltip_Title: |-
+  Difficulty
+
+DOTA_DarkCarnival_AscensionTooltip_Subtitle: |-
+  Your Highest Unlocked Difficulty
+
+DOTA_DarkCarnival_AscensionTooltip_Text1: |-
+  Defeat Cogliacci in The Midway of Madness on any Difficulty to unlock the next Difficulty.
+
+DOTA_DarkCarnival_AscensionTooltip_Text2: |-
+  Unlock maximum rewards by defeating Cogliacci on Difficulty Level 5.
+
+DOTA_DarkCarnival_AscensionTooltip_Text3: |-
+  Every higher difficulty increases the strength of enemies, the number of Eldritch enemies, and have a unique modifier that carries over to the next difficulty.
+
+DOTA_DarkCarnivalBlessings_LastMatch: |-
+  Last Match
+
+DOTA_DarkCarnivalBlessings_Win: |-
+  Win
+
+DOTA_DarkCarnivalBlessings_Loss: |-
+  Loss
+
+DOTA_DarkCarnivalBlessings_NoLastMatch: |-
+  No recent Midway of Madness games
+
+DOTA_DarkCarnivalBlessings_ViewHistory: |-
+  View History
+
+DOTA_DarkCarnivalBlessings_UnlockedHeroes: |-
+  Heroes
+
+DOTA_DarkCarnivalBlessings_HeroUnlockCost: |-
+  ({d:unlock_cost})
+
+DOTA_DarkCarnivalBlessings_Achievements: |-
+  Achievements
+
+DOTA_DarkCarnivalBlessings_AchievementComplete: |-
+  Complete!
+
+DOTA_DarkCarnivalBlessings_UnlockHeroConfirmTitle: |-
+  Unlock {s:hero_name} for <img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" />x{d:unlock_cost}?
+
+DOTA_DarkCarnivalBlessings_UnlockHeroGeneral: |-
+  Unlock heroes for <img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" /><b>x{d:unlock_cost}</b>
+
+DOTA_DarkCarnivalBlessings_UnlockHeroConfirmBody: |-
+  Spend <img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" />x{d:unlock_cost} Cogs to unlock {s:hero_name}?
+
+DOTA_DarkCarnivalBlessings_AchievementProgress: |-
+  Progress {d:achievement_progress} / {d:achievement_target}
+
+DOTA_DarkCarnivalBlessings_AchievementClaim: |-
+  Claim
+
+DOTA_DarkCarnivalBlessings_AchievementSecretReward: |-
+  <panel paneltype='DOTADarkCarnivalRuneText' runecount='12-20' vertical-align='center'>
+
+DOTA_DarkCarnivalBlessings_HideCompletedAchievements: |-
+  Hide completed
+
+DOTA_DarkCarnivalBlessings_HeroRevealedIn: |-
+  Revealed in {s:time_remaining}
+
+DOTA_DarkCarnivalBlessings_RewardCompletionistTrophy: |-
+  Midway of Madness Completionist Trophy
+
+DOTA_DarkCarnivalBlessings_Tutorial_BuyLevel: |-
+  Spend Cogs to increase your maximum upgrade points.
+
+DOTA_DarkCarnivalBlessings_Tutorial_UnlockHero: |-
+  Spend Cogs to unlock new heroes to play.
+
+DOTA_DarkCarnivalBlessings_Tutorial_SpendPoints: |-
+  Spend points on upgrades.
+
+DOTA_DarkCarnivalBlessings_Tutorial_Reset: |-
+  Reset points at any time to re-spec into different upgrade nodes.
+
+DOTA_DarkCarnivalAchievement_play_the_mode: |-
+  Play Midway of Madness
+
+DOTA_DarkCarnivalAchievement_beat_ascension_0: |-
+  Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='1'><b><font color='#FFFFFF'>Clown</font></b> Difficulty
+
+DOTA_DarkCarnivalAchievement_beat_ascension_1: |-
+  Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='2'><b><font color='#FFFFFF'>Joker</font></b> Difficulty
+
+DOTA_DarkCarnivalAchievement_beat_ascension_2: |-
+  Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='3'><b><font color='#FFFFFF'>Jester</font></b> Difficulty
+
+DOTA_DarkCarnivalAchievement_beat_ascension_3: |-
+  Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='4'><b><font color='#FFFFFF'>Harlequin</font></b> Difficulty
+
+DOTA_DarkCarnivalAchievement_beat_ascension_4: |-
+  Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='5'><b><font color='#FFFFFF'>Puppet King</font></b> Difficulty
+
+DOTA_DarkCarnivalAchievement_beat_ascension_5: |-
+  Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='6'><b><font color='#FFFFFF'>Insanity</font></b> Difficulty
+
+DOTA_DarkCarnivalAchievement_beat_ascension_3_all_heroes: |-
+  Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='5'><b><font color='#FFFFFF'>Puppet King</font></b> Difficulty or higher with every hero
+
+DOTA_DarkCarnivalAchievement_unlock_a_hero: |-
+  Unlock a hero
+
+DOTA_DarkCarnivalAchievement_unlock_all_heroes: |-
+  Unlock every hero
+
+DOTA_DarkCarnivalAchievement_upgrade_points_1: |-
+  Earn an upgrade point
+
+DOTA_DarkCarnivalAchievement_upgrade_points_40: |-
+  Earn 40 upgrade points
+
+DOTA_DarkCarnivalAchievement_upgrade_points_80: |-
+  Earn 80 upgrade points
+
+DOTA_DarkCarnivalAchievement_discover_an_antique: |-
+  Build an antique
+
+DOTA_DarkCarnivalAchievement_discover_all_antiques: |-
+  Build 22 different antiques
+
+DOTA_DarkCarnivalAchievement_win_with_all_souvenirs: |-
+  Collect every souvenir<br><span class='AchievementDescriptionNote'>(Requires defeating the first boss to count)</span>
+
+DOTA_DarkCarnivalAchievement_beat_ascension_3_no_lives: |-
+  Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='3'><b><font color='#FFFFFF'>Jester</font></b> Difficulty or higher without buying any lives
+
+DOTA_DarkCarnivalAchievement_million_damage: |-
+  Deal 1,000,000 damage in a run and defeat Cogliacci
+
+DOTA_DarkCarnivalAchievement_three_stars_all_rooms: |-
+  Earn 3 stars in every room of a run and defeat Cogliacci
+
+DOTA_DarkCarnivalAchievement_kill_10000_enemies: |-
+  Kill 10,000 enemies
+
+DOTA_DarkCarnivalAchievement_ability_level_8: |-
+  Raise a basic ability or ultimate to level 8
+
+DOTA_DarkCarnivalAchievement_heal_1000000: |-
+  Heal 1,000,000 health
+
+DOTA_DarkCarnivalAchievement_earn_1000000_gold: |-
+  Earn 1,000,000 gold
+
+DOTA_DarkCarnivalAchievement_egg_keeper_double_or_nothing: |-
+  Win Double or Nothing with Eggmund
+
+DOTA_DarkCarnivalAchievement_big_top_brawl_last_standing: |-
+  Be the last one standing in Big Top Brawl
+
+DOTA_DarkCarnivalAchievement_reach_aghanim: |-
+  Reach The Apex Mage
+
+DOTA_DarkCarnivalAchievement_reach_aghanim_secret: |-
+  <panel paneltype='DOTADarkCarnivalRuneText' runecount='18' vertical-align='center'><br><br><panel paneltype='DOTADarkCarnivalRuneText' runecount='4-8' vertical-align='center'>
+
+DOTA_DarkCarnivalAchievement_beat_aghanim: |-
+  Defeat The Apex Mage
+
+DOTA_DarkCarnivalAchievement_beat_aghanim_secret: |-
+  <panel paneltype='DOTADarkCarnivalRuneText' runecount='16' vertical-align='center'><br><br><panel paneltype='DOTADarkCarnivalRuneText' runecount='10-16' vertical-align='center'>
+
+DOTA_DarkCarnivalAchievement_all_achievements: |-
+  Complete every achievement
+
+DOTA_DarkCarnivalStat_GamesPlayed: |-
+  Runs Played
+
+DOTA_DarkCarnivalStat_GamesBeaten: |-
+  Cogliacci Defeated
+
+DOTA_DarkCarnivalStat_SecondFormDefeats: |-
+  Cogliacci's Second Form Defeated
+
+DOTA_DarkCarnivalStat_TotalKills: |-
+  Total Kills
+
+DOTA_DarkCarnivalStat_MostKillsInRun: |-
+  Most Kills in a Run
+
+DOTA_DarkCarnivalStat_TotalDamage: |-
+  Total Damage Done
+
+DOTA_DarkCarnivalStat_MostDamageInRun: |-
+  Most Damage in a Run
+
+DOTA_DarkCarnivalStat_MostDamageInBeatenRun: |-
+  Most Damage in a Winning Run
+
+DOTA_DarkCarnivalStat_HighestAbilityLevel: |-
+  Highest Ability Level
+
+DOTA_DarkCarnivalStat_TotalHealing: |-
+  Total Healing
+
+DOTA_DarkCarnivalStat_TotalGoldEarned: |-
+  Total Gold Earned
+
+DOTA_DarkCarnivalBlessingLevelError_Title: |-
+  Failed to Raise Admission Pass Level (Error {d:error_code})
+
+DOTA_DarkCarnivalBlessingLevelError_NotEnoughCurrency: |-
+  You don't have enough Cogs
+
+DOTA_DarkCarnivalBlessingLevelError_MaxLevel: |-
+  You are already at the max Admission Pass Level
+
+DOTA_DarkCarnivalBlessingLevelError_LevelMismatch: |-
+  Your Admission Pass Level changed. Please try again.
+
+DOTA_DarkCarnivalBlessingSaveError_Title: |-
+  Failed to Save Upgrades (Error {d:error_code})
+
+DOTA_DarkCarnivalBlessingSaveError_InvalidTree: |-
+  These Upgrades aren't connected or cost more Admission Points than you have
+
+DOTA_DarkCarnivalBlessingError_NotAllowed: |-
+  Upgrades can't be changed right now
+
+DOTA_DarkCarnivalHeroUnlockError_Title: |-
+  Failed to Unlock Hero (Error {d:error_code})
+
+DOTA_DarkCarnivalHeroUnlockError_AlreadyUnlocked: |-
+  You have already unlocked this hero
+
+DOTA_DarkCarnivalHeroUnlockError_InvalidHero: |-
+  This hero doesn't need to be unlocked
+
+DOTA_DarkCarnivalHeroUnlockError_NotAllowed: |-
+  Heroes can't be unlocked right now
+
+DOTA_Hero_Selection_BlessingsTab: |-
+  Strange Exchange
+
+DOTA_DarkCarnivalBlessing_NodeCostTotal: |-
+  Point Cost
+
+"DOTA_LabyrinthBlessing_bonus_starting_gold_Name:f": |-
+  Starting Gold
+
+"DOTA_LabyrinthBlessing_bonus_starting_gold_Desc:f": |-
+  Start each run with {s:instance_amount} additional gold.
+
+"DOTA_LabyrinthBlessing_shop_reroll_cost_Name:f": |-
+  Cheaper Rerolls
+
+"DOTA_LabyrinthBlessing_shop_reroll_cost_Desc:f": |-
+  Shop rerolls cost {s:instance_amount}% less.
+
+"DOTA_LabyrinthBlessing_shop_free_reroll_Name:f": |-
+  Free Reroll
+
+"DOTA_LabyrinthBlessing_shop_free_reroll_Desc:f": |-
+  Gain {s:instance_amount} free shop {instance_amount_count, plural, one{reroll} other{rerolls}} per run.
+
+"DOTA_LabyrinthBlessing_shop_discount_amount_Name:f": |-
+  Bigger Discounts
+
+"DOTA_LabyrinthBlessing_shop_discount_amount_Desc:f": |-
+  Discounted shop items are an additional {s:instance_amount}% off.
+
+"DOTA_LabyrinthBlessing_shop_discount_item_Name:f": |-
+  More Discounts
+
+"DOTA_LabyrinthBlessing_shop_discount_item_Desc:f": |-
+  {s:instance_amount}% chance for each shop roll to discount an additional item.
+
+"DOTA_LabyrinthBlessing_life_cost_Name:f": |-
+  Cheaper Lives
+
+"DOTA_LabyrinthBlessing_life_cost_Desc:f": |-
+  Lives cost {s:instance_amount}% less.
+
+"DOTA_LabyrinthBlessing_augment_cost_Name:f": |-
+  Cheaper Augments
+
+"DOTA_LabyrinthBlessing_augment_cost_Desc:f": |-
+  Augments in the shop cost {s:instance_amount}% less gold.
+
+"DOTA_LabyrinthBlessing_augment_frequency_Name:f": |-
+  Extra Augments
+
+"DOTA_LabyrinthBlessing_augment_frequency_Desc:f": |-
+  Shop rolls {s:instance_amount} additional {instance_amount_count, plural, one{item component} other{item components}} with an Augment.
+
+"DOTA_LabyrinthBlessing_legendary_augment_chance_Name:f": |-
+  Legendary Augments
+
+"DOTA_LabyrinthBlessing_legendary_augment_chance_Desc:f": |-
+  Doubles chance for Augments to be Legendary.
+
+"DOTA_LabyrinthBlessing_luck_increase_Name:f": |-
+  Lucky Charm
+
+"DOTA_LabyrinthBlessing_luck_increase_Desc:f": |-
+  {instance_cost, plural, =1{More luck.} other{Even more luck.}}
+
+"DOTA_LabyrinthBlessing_limited_time_offer_slot_Name:f": |-
+  Extra Limited Offer
+
+"DOTA_LabyrinthBlessing_limited_time_offer_slot_Desc:f": |-
+  The shop offers one additional Limited Offer.
+
+"DOTA_LabyrinthBlessing_shop_item_slot_Name:f": |-
+  Extra Shop Slot
+
+"DOTA_LabyrinthBlessing_shop_item_slot_Desc:f": |-
+  The shop offers one additional item.
+
+"DOTA_LabyrinthBlessing_max_health_per_level_Name:f": |-
+  Vitality
+
+"DOTA_LabyrinthBlessing_max_health_per_level_Desc:f": |-
+  +{s:instance_amount} max health per level.
+
+"DOTA_LabyrinthBlessing_max_mana_per_level_Name:f": |-
+  Energy
+
+"DOTA_LabyrinthBlessing_max_mana_per_level_Desc:f": |-
+  +{s:instance_amount} max mana per level.
+
+"DOTA_LabyrinthBlessing_potion_effectiveness_Name:f": |-
+  Potent Potions
+
+"DOTA_LabyrinthBlessing_potion_effectiveness_Desc:f": |-
+  Potions are {s:instance_amount}% more effective.
+
+"DOTA_LabyrinthBlessing_bonus_armor_Name:f": |-
+  Armor
+
+"DOTA_LabyrinthBlessing_bonus_armor_Desc:f": |-
+  +{s:instance_amount} armor.
+
+"DOTA_LabyrinthBlessing_bonus_magic_resistance_Name:f": |-
+  Magic Resistance
+
+"DOTA_LabyrinthBlessing_bonus_magic_resistance_Desc:f": |-
+  +{s:instance_amount}% magic resistance.
+
+"DOTA_LabyrinthBlessing_revive_invulnerability_Name:f": |-
+  Safe Revival
+
+"DOTA_LabyrinthBlessing_revive_invulnerability_Desc:f": |-
+  Stay invulnerable for {s:instance_amount} additional {instance_amount_count, plural, one{second} other{seconds}} after reviving.
+
+"DOTA_LabyrinthBlessing_revive_knockback_Name:f": |-
+  Repelling Revival
+
+"DOTA_LabyrinthBlessing_revive_knockback_Desc:f": |-
+  Knock back nearby enemies when you revive.
+
+"DOTA_LabyrinthBlessing_starting_life_Name:f": |-
+  Extra Life
+
+"DOTA_LabyrinthBlessing_starting_life_Desc:f": |-
+  Start each run with {s:instance_amount} additional {instance_amount_count, plural, one{life} other{lives}}.
+
+"DOTA_LabyrinthBlessing_bonus_movement_speed_Name:f": |-
+  Swiftness
+
+"DOTA_LabyrinthBlessing_bonus_movement_speed_Desc:f": |-
+  +{s:instance_amount} movement speed.
+
+"DOTA_LabyrinthBlessing_bonus_movement_speed_pct_Name:f": |-
+  Greater Swiftness
+
+"DOTA_LabyrinthBlessing_bonus_movement_speed_pct_Desc:f": |-
+  +{s:instance_amount}% movement speed.
+
+"DOTA_LabyrinthBlessing_max_life_Name:f": |-
+  Max Life
+
+"DOTA_LabyrinthBlessing_max_life_Desc:f": |-
+  +{s:instance_amount} max {instance_amount_count, plural, one{life} other{lives}}.
+
+"DOTA_LabyrinthBlessing_bonus_primary_stat_Name:f": |-
+  Attributes
+
+"DOTA_LabyrinthBlessing_bonus_primary_stat_Desc:f": |-
+  +{s:instance_amount} to your primary attribute, or a third as much to all attributes for Universal heroes.
+
+"DOTA_LabyrinthBlessing_bonus_primary_stat_per_level_Name:f": |-
+  Growing Attributes
+
+"DOTA_LabyrinthBlessing_bonus_primary_stat_per_level_Desc:f": |-
+  +{s:instance_amount} to your primary attribute per level, or a third as much to all attributes for Universal heroes.
+
+"DOTA_LabyrinthBlessing_bonus_attack_speed_Name:f": |-
+  Attack Speed
+
+"DOTA_LabyrinthBlessing_bonus_attack_speed_Desc:f": |-
+  +{s:instance_amount} attack speed.
+
+"DOTA_LabyrinthBlessing_bonus_attack_speed_pct_Name:f": |-
+  Greater Attack Speed
+
+"DOTA_LabyrinthBlessing_bonus_attack_speed_pct_Desc:f": |-
+  +{s:instance_amount}% attack speed.
+
+"DOTA_LabyrinthBlessing_bonus_cast_range_Name:f": |-
+  Cast Range
+
+"DOTA_LabyrinthBlessing_bonus_cast_range_Desc:f": |-
+  +{s:instance_amount} cast range.
+
+"DOTA_LabyrinthBlessing_bonus_attack_range_Name:f": |-
+  Attack Range
+
+"DOTA_LabyrinthBlessing_bonus_attack_range_Desc:f": |-
+  +{s:instance_amount} attack range. Melee heroes gain half.
+
+"DOTA_LabyrinthBlessing_starting_enchantment_scroll_Name:f": |-
+  Starting Augment
+
+"DOTA_LabyrinthBlessing_starting_enchantment_scroll_Desc:f": |-
+  Start each run with a random common Augment for your hero.
+
+"DOTA_LabyrinthBlessing_starting_enchantment_scroll_upgrade_Name:f": |-
+  Starting Augment Upgrade
+
+"DOTA_LabyrinthBlessing_starting_enchantment_scroll_upgrade_Desc:f": |-
+  Your random starting Augment is upgraded one rarity.
+
+"DOTA_LabyrinthBlessing_bonus_spell_amp_Name:f": |-
+  Spell Amplification
+
+"DOTA_LabyrinthBlessing_bonus_spell_amp_Desc:f": |-
+  +{s:instance_amount}% spell amplification.
+
+"DOTA_LabyrinthBlessing_bonus_lifesteal_Name:f": |-
+  Lifesteal
+
+"DOTA_LabyrinthBlessing_bonus_lifesteal_Desc:f": |-
+  +{s:instance_amount}% lifesteal.
+
+"DOTA_LabyrinthBlessing_revive_damage_Name:f": |-
+  Explosive Revival
+
+"DOTA_LabyrinthBlessing_revive_damage_Desc:f": |-
+  Deal {s:instance_amount} damage to nearby enemies when you revive.
+
+"DOTA_LabyrinthBlessing_bonus_aoe_Name:f": |-
+  Area of Effect
+
+"DOTA_LabyrinthBlessing_bonus_aoe_Desc:f": |-
+  +{s:instance_amount} AoE bonus.
+
+"DOTA_LabyrinthBlessing_bonus_spell_lifesteal_Name:f": |-
+  Spell Lifesteal
+
+"DOTA_LabyrinthBlessing_bonus_spell_lifesteal_Desc:f": |-
+  +{s:instance_amount}% spell lifesteal.
+
+"DOTA_LabyrinthBlessing_cooldown_reduction_Name:f": |-
+  Cooldown Reduction
+
+"DOTA_LabyrinthBlessing_cooldown_reduction_Desc:f": |-
+  +{s:instance_amount}% cooldown reduction.
+
+"DOTA_LabyrinthBlessing_max_life_starting_life_Name:f": |-
+  Extra Max Life
+
+"DOTA_LabyrinthBlessing_max_life_starting_life_Desc:f": |-
+  +{s:instance_amount} max {instance_amount_count, plural, one{life} other{lives}}, and start each run with {s:instance_amount} additional {instance_amount_count, plural, one{life} other{lives}}.
+
+"DOTA_LabyrinthBlessing_bonus_all_stat_Name:f": |-
+  All Attributes
+
+"DOTA_LabyrinthBlessing_bonus_all_stat_Desc:f": |-
+  +{s:instance_amount} to all attributes.
+
+"DOTA_LabyrinthBlessing_bonus_armor_magic_resistance_Name:f": |-
+  Fortitude
+
+"DOTA_LabyrinthBlessing_bonus_armor_magic_resistance_Desc:f": |-
+  +{s:instance_amount} armor, plus 2% magic resistance per point of armor.
+
+"DOTA_LabyrinthBlessing_bonus_attack_damage_Name:f": |-
+  Attack Damage
+
+"DOTA_LabyrinthBlessing_bonus_attack_damage_Desc:f": |-
+  +{s:instance_amount} attack damage.
+
+"DOTA_LabyrinthBlessing_bonus_evasion_Name:f": |-
+  Evasion
+
+"DOTA_LabyrinthBlessing_bonus_evasion_Desc:f": |-
+  +{s:instance_amount}% evasion.
+
+DarkCarnival_PostGame_Victory: |-
+  Victory
+
+DarkCarnival_PostGame_VictoryFirstForm: |-
+  Victory?
+
+DarkCarnival_PostGame_Defeat: |-
+  Defeat
+
+"DarkCarnival_PostGame_TicketsEarned:f": |-
+  <b>x{d:tickets_earned}</b> {tickets_earned, plural, one{Cog} other{Cogs}} Earned
+
+DarkCarnival_PostGame_Duration: |-
+  Duration
+
+DarkCarnival_PostGame_DurationValue: |-
+  {t:d:game_duration}
+
+DarkCarnival_PostGame_Ascension: |-
+  Ascension
+
+DarkCarnival_PostGame_AscensionValue: |-
+  {d:ascension_level}
+
+DarkCarnival_PostGame_Waiting: |-
+  Waiting for post game results...
+
+DarkCarnival_PostGame_HeroSummary: |-
+  Hero Summary
+
+DarkCarnival_PostGame_RoundSummary: |-
+  Stage Summary
+
+DarkCarnival_PostGame_RoundColumn: |-
+  Stage
+
+DarkCarnival_PostGame_EncounterColumn: |-
+  Encounter
+
+DarkCarnival_PostGame_StarsColumn: |-
+  Stars
+
+DarkCarnival_PostGame_GoldColumn: |-
+  Gold
+
+DarkCarnival_PostGame_ObjectiveColumn: |-
+  Objective
+
+DarkCarnival_PostGame_ObjectiveName: |-
+  {s:objective_goal} {s:objective_event_npc}
+
+DarkCarnival_PostGame_DamageDealt: |-
+  Damage
+
+DarkCarnival_PostGame_Kills: |-
+  Kills
+
+DarkCarnival_PostGame_CreepKills: |-
+  Creep Kills
+
+DarkCarnival_PostGame_CaptainKills: |-
+  Captain Kills
+
+DarkCarnival_PostGame_EliteKills: |-
+  Eldritch Kills
+
+DarkCarnival_PostGame_BossDamage: |-
+  Boss Damage
+
+DarkCarnival_PostGame_HealingDealt: |-
+  Healing
+
+DarkCarnival_PostGame_DamageTaken: |-
+  Damage Taken
+
+DarkCarnival_PostGame_GoldEarned: |-
+  Gold Earned
+
+DarkCarnival_PostGame_Deaths: |-
+  Deaths
+
+DarkCarnival_PostGame_Abilities: |-
+  Abilities
+
+DarkCarnival_PostGame_Items: |-
+  Items
+
+DarkCarnival_PostGame_NoItems: |-
+  No items
+
+DarkCarnival_PostGame_Souvenirs: |-
+  Souvenirs
+
+DarkCarnival_PostGame_NoSouvenirs: |-
+  No souvenirs
+
+DarkCarnival_PostGame_PermanentBuffs: |-
+  Buffs
+
+DarkCarnival_SouvenirTooltip_Augments: |-
+  Augments
+
+DarkCarnival_SouvenirTooltip_Eldritch: |-
+  Eldritch
+
+DarkCarnival_PostGame_MatchID: |-
+  Match ID: {s:match_id}
+
+DarkCarnival_PostGame_MatchIDPending: |-
+  Match ID: Pending...
+
+DarkCarnival_PostGame_MatchDate: |-
+  {t:l:match_date} {t:t:match_date}
+
+DarkCarnival_PostGame_DamageBreakdown: |-
+  Damage Breakdown
+
+DarkCarnival_PostGame_DamageAttack: |-
+  Attack
+
+DarkCarnival_PostGame_HealingBreakdown: |-
+  Healing Breakdown
+
+DarkCarnival_PostGame_BossDamageBreakdown: |-
+  Boss Damage Breakdown
+
+DarkCarnival_PostGame_KillsBreakdown: |-
+  Kills Breakdown
+
+DarkCarnival_PostGame_HealthRegen: |-
+  Health Regen
+
+DarkCarnival_PostGame_Accolade_most_creep_kills: |-
+  Most Creep Kills
+
+DarkCarnival_PostGame_Accolade_most_captain_elite_kills: |-
+  Most Captain/Eldritch Kills
+
+DarkCarnival_PostGame_Accolade_most_healing: |-
+  Most Healing
+
+DarkCarnival_PostGame_Accolade_most_damage: |-
+  Most Damage
+
+DarkCarnival_PostGame_Accolade_most_boss_damage: |-
+  Most Boss Damage
+
+DarkCarnival_PostGame_Accolade_least_deaths: |-
+  Fewest Deaths
+
+DarkCarnival_PostGame_Accolade_most_augments: |-
+  Most Augments
+
+DarkCarnival_PostGame_Accolade_event_round_gold: |-
+  Most Sideshow Gold
+
+DarkCarnival_PostGame_Accolade_most_optional_objectives: |-
+  Most Objectives
+
+DarkCarnival_PostGame_Accolade_most_boxes_broken: |-
+  Most Broken Boxes
+
+DarkCarnival_PostGame_Accolade_most_distance_travelled: |-
+  Most Distance Travelled
+
+DarkCarnival_PostGame_Accolade_least_distance_travelled: |-
+  Least Distance Travelled
+
+DarkCarnival_PostGame_Accolade_most_time_shopping: |-
+  Most Time Shopping
+
+DarkCarnival_PostGame_Accolade_least_time_shopping: |-
+  Least Time Shopping
+
+DarkCarnival_PostGame_Accolade_most_souvenirs: |-
+  Most Souvenirs
+
+DarkCarnival_PostGame_Accolade_longest_in_room_with_roshan: |-
+  Most Daring
+
+DarkCarnival_PostGame_Accolade_participation: |-
+  Participation Reward
+
+DarkCarnival_HeroSelect_LockInHero: |-
+  LOCK IN {s:inspected_hero_name}
+
+DarkCarnival_HeroSelect_UnlockTitle: |-
+  Unlock {s:unlock_hero_name}?
+
+DarkCarnival_HeroSelect_UnlockCost: |-
+  x{d:unlock_cost}
+
+DarkCarnival_HeroSelect_UnlockBalance: |-
+  <img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" /> <b>x{d:unlock_currency}</b> available
+
+DarkCarnival_HeroSelect_UnlockConfirm: |-
+  Unlock
+
+DarkCarnival_HeroSelect_PostPickTitle: |-
+  {s:inspected_hero_name} Locked In
+
+DarkCarnival_HeroSelect_ReadyUp: |-
+  Ready Up
+
+DarkCarnival_HeroSelect_ReadyCheck: |-
+  Ready <img class="ReadyCheck" src="file://{images}/control_icons/24px/check_fancy.svg"/>
+
+DarkCarnival_Hud_OptionalObjectiveTitle: |-
+  Optional Objective
+
+DarkCarnival_Hud_Stagger: |-
+  Stagger
+
+DarkCarnival_Hud_Rage: |-
+  Rage
+
+DarkCarnival_RoundReward_StageComplete: |-
+  Stage Complete!
+
+DarkCarnival_RoundReward_EnemiesDefeated: |-
+  Enemies Defeated: {d:enemies_defeated_pct}%
+
+DarkCarnival_RoundReward_XPReward: |-
+  End Stage XP Reward:{d:xp_reward}
+
+DarkCarnival_RoundReward_GoldReward: |-
+  End Stage Gold Reward:{d:gold_reward}
+
+DarkCarnival_RoundReward_XPRewardPct: |-
+  XP Reward Pct: {d:xp_reward_round_pct}%
+
+DarkCarnival_RoundReward_GoldRewardPct: |-
+  Gold Reward Pct: {d:gold_reward_round_pct}%
+
+DarkCarnival_Hud_Souvenirs: |-
+  Souvenirs
+
+DarkCarnival_Hud_SouvenirsTooltip: |-
+  Souvenirs give your hero additional unique powers. There is no limit to how many you can hold.
+
+DarkCarnival_AutoRevive_Title: |-
+  Out of lives
+
+DarkCarnival_AutoRevive_Description: |-
+  {d:auto_revive_gold} gold was automatically deducted to buy a life when you respawned.
+
+DarkCarnival_AutoRevive_Dismiss: |-
+  OK
+
+DarkCarnival_EventNPC_StockCount: |-
+  {d:stock_count} in stock
+
+DarkCarnival_OptionalObjective_EscortLeader: |-
+  {s:escort_leader_name} is escorting {s:name}
+
+DarkCarnival_OptionalObjective_EscortNoLeader: |-
+  Right-click {s:name} to escort
+
+DarkCarnival_OptionalObjective_EscortMining: |-
+  {s:name} is hitting the crystal
+
+DarkCarnival_OptionalObjective_RetrievalProgress: |-
+  {d:retrieval_delivered}/{d:retrieval_total} crystals delivered
+
+DarkCarnival_OptionalObjective_RetrievalCarrier: |-
+  Bringing crystals to {s:name}
+
+DarkCarnival_OptionalObjective_RetrievalNoCarrier: |-
+  Right-click a crystal to pick it up
+
+DarkCarnival_OptionalObjective_PressProgress: |-
+  {d:press_pressed}/{d:press_total} buttons held
+
+DarkCarnival_OptionalObjective_Success: |-
+  COMPLETE!
+
+DarkCarnival_OptionalObjective_Failure: |-
+  FAILURE!
+
+DarkCarnival_ItemAffixViewer_EmptySocket: |-
+  Empty
+
+DarkCarnival_ItemAffixViewer_Augments: |-
+  Augments
+
+DarkCarnival_Shop_TreeCostTotal: |-
+  Total:
+
+DarkCarnival_Shop_Discount: |-
+  -{d:discount_pct}% OFF
+
+DarkCarnival_Shop_Craft: |-
+  Craft
+
+DarkCarnival_Shop_Owned: |-
+  Owned
+
+DarkCarnival_Shop_CraftableFromInventory: |-
+  Craftable from Inventory:
+
+DarkCarnival_Shop_Augments: |-
+  Augments
+
+DarkCarnival_Shop_AugmentsTooltip: |-
+  Augments can be bought separately but has a higher cost.
+
+DarkCarnival_Shop_LimitedTimeOffer: |-
+  Limited Time Offer
+
+DarkCarnival_Shop_LimitedTimeOfferTooltip: |-
+  Limited Time Offer items are always discounted and cannot be pinned.
+
+DarkCarnival_Shop_Lives: |-
+  Lives
+
+DarkCarnival_Shop_AtMaxLives: |-
+  At Max Lives
+
+DarkCarnival_Shop_Reroll: |-
+  Re-roll Shop
+
+DarkCarnival_Shop_FreeRerolls: |-
+  FREE ({d:free_rerolls})
+
+DarkCarnival_HeroSelect_Title: |-
+  Choose Your Hero
+
+DarkCarnival_HeroSelect_RecentChanges: |-
+  Recent Changes
+
+DarkCarnival_HeroSelect_RecentChanges_Tooltip: |-
+  See what's new in the Midway of Madness!
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_Header: |-
+  December 10th, 2026
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_1: |-
+  Added Harlequin and The Puppet King difficulties
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_2: |-
+  Added Insanity mode, an infinite scaling difficulty after finishing The Puppet King
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_3: |-
+  Added new unlockable heroes: Arc Warden,Bex & Bogg, Dawnbreaker, Dazzle, Invoker, Keeper of the Light, Mars, Oracle, Spirit Breaker, Ursa, and Windranger
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_4: |-
+  Added several new stage layouts and enemies
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_5: |-
+  Now grants Dota+ Hero XP: 5 per stage completed, and an additional 50 for winning
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_6: |-
+  Unearthed additional antique items
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_7: |-
+  Numerous souvenir and augment power adjustments; generally basic ability augments have been increased in power, and souvenir augments have been decreased in power
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_8: |-
+  Souvenirs that extend duration or have infinitely scaling mechanics now have caps per stage/use
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_9: |-
+  Numerous enemy balance adjustments
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_10: |-
+  Bosses now have stronger magic resistance scaling with difficulty
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_11: |-
+  Some Hero-specific souvenir behaviors have been revised or improved
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_12: |-
+  Roshan now gains flying movement and uncapped movement speed after chasing heroes for too long
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_13: |-
+  Re-roll base cost changed from flat 75 to 75 + 75 after each boss.
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_14: |-
+  The final boss will never randomly choose to move to the middle of the arena
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_15: |-
+  The final boss's unicycle attack now deals physical damage instead of pure
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_16: |-
+  The final boss has smoother escalation on its attacks per cast
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_17: |-
+  The final boss's 'Spotlight' attack now deals 2x damage to illusions and summoned units
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_18: |-
+  The final boss will now always finish his current attack when a phase change is triggered before changing action.
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_19: |-
+  The final boss's 'Wheel' attack will now destroy non-Hero player controlled units without stopping
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_20: |-
+  The final boss will never use its 'Wheel' attack from the bottom of the arena
+
+DarkCarnival_HeroSelect_RecentChanges_Notes_1_21: |-
+  Shifty now comes back with your item in 2 rounds rather than 3. He also was given a stern warning about running away with your items and never coming back.
+
+DarkCarnival_HeroSelect_BlessingsButton: |-
+  Upgrades
+
+DarkCarnival_InventoryAugmentViewer_EmptySocket: |-
+  Empty
+
+DarkCarnival_InventoryAugmentViewer_Title: |-
+  Inventory
+
+DarkCarnival_InventoryAugmentViewer_StashTitle: |-
+  Augments and Tools
+
+DarkCarnival_InventoryAugmentViewer_StashSubtitle: |-
+  Drag into a socket to slot it in
+
+DarkCarnival_InventoryAugmentViewer_EldritchTitle: |-
+  Eldritch
+
+DarkCarnival_InventoryAugmentViewer_AugmentTotalsTitle: |-
+  Augment Totals
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE: |-
+  Attack Damage
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE_Value: |-
+  {s:value}
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE: |-
+  Base Attack Damage
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE_Value: |-
+  {s:value}%
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT: |-
+  Attack Speed
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT_Value: |-
+  {s:value}
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE: |-
+  Attack Speed
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE_Value: |-
+  {s:value}%
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT: |-
+  Movement Speed
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT_Value: |-
+  {s:value}
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE: |-
+  Movement Speed
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE_Value: |-
+  {s:value}%
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE: |-
+  Spell Amplification
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE_Value: |-
+  {s:value}%
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_HEALTH_BONUS: |-
+  Max Health
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_HEALTH_BONUS_Value: |-
+  {s:value}
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE: |-
+  Max Health
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE_Value: |-
+  {s:value}%
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MANA_BONUS: |-
+  Max Mana
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MANA_BONUS_Value: |-
+  {s:value}
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE: |-
+  Max Mana
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE_Value: |-
+  {s:value}%
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_STATS_STRENGTH_BONUS: |-
+  Strength
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_STATS_STRENGTH_BONUS_Value: |-
+  {s:value}
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_STATS_AGILITY_BONUS: |-
+  Agility
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_STATS_AGILITY_BONUS_Value: |-
+  {s:value}
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_STATS_INTELLECT_BONUS: |-
+  Intelligence
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_STATS_INTELLECT_BONUS_Value: |-
+  {s:value}
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_ItemCostIncrease: |-
+  Item Cost
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_ItemCostIncrease_Value: |-
+  {s:value}%
+
+DarkCarnival_SouvenirTooltip_Subtitle: |-
+  SOUVENIR
+
+DarkCarnival_PinShopItemDescription: |-
+  <b>Pin item</b><br>Pinned items and their augments will appear next stage or when re-rolling the shop.
+
+DOTA_RP_PLAYING_DARK_CARNIVAL_MATCH: |-
+  Midway of Madness: %s1
+
+DOTA_RP_PLAYING_DARK_CARNIVAL_MATCH_STAGE: |-
+  Midway of Madness: %s1 - %s2
+
+DOTA_RP_PLAYING_DARK_CARNIVAL_MATCH_INSANITY: |-
+  Midway of Madness: Insanity %s1
+
+DOTA_RP_PLAYING_DARK_CARNIVAL_MATCH_INSANITY_STAGE: |-
+  Midway of Madness: Insanity %s1 - %s2
+
+DOTA_RP_DarkCarnival_Difficulty_0: |-
+  Clown
+
+DOTA_RP_DarkCarnival_Difficulty_1: |-
+  Joker
+
+DOTA_RP_DarkCarnival_Difficulty_2: |-
+  Jester
+
+DOTA_RP_DarkCarnival_Difficulty_3: |-
+  Harlequin
+
+DOTA_RP_DarkCarnival_Difficulty_4: |-
+  Puppet King

@@ -1,3 +1,4 @@
 /steam
 *.zip
 *.vpk
+.env
