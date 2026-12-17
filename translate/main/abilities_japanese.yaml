@@ -29375,8 +29375,35 @@ DOTA_Tooltip_ability_special_bonus_unique_wisp_relocate_delay: |-
 DOTA_Tooltip_ability_special_bonus_unique_techies: |-
   +{s:bonus_damage} Blast Off!ダメージ
 
+DOTA_Tooltip_ability_special_bonus_unique_techies_2: |-
+  +{s:bonus_damage} Sticky Bombダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_techies_3: |-
+  +{s:bonus_damage} Reactive Tazerダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_techies_4: |-
+  Sticky Bomb爆発時{s:bonus_explosion_stun_duration}秒スタン
+
+DOTA_Tooltip_ability_special_bonus_unique_techies_5: |-
+  -{s:bonus_AbilityCooldown}秒 Blast Off! クールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_techies_6: |-
+  +{s:bonus_AbilityCharges} Proximity Mines Maxチャージ数
+
+DOTA_Tooltip_ability_special_bonus_unique_techies_tazer_duration: |-
+  +{s:bonus_duration}% Reactive Tazerバフ/ディスアーム持続時間
+
+DOTA_Tooltip_ability_special_bonus_unique_arc_warden: |-
+  +{s:bonus_spark_damage_base} Spark Wraith ダメージ
+
 DOTA_Tooltip_ability_special_bonus_unique_arc_warden_2: |-
   +{s:bonus_damage_per_second} Flux ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_arc_warden_3: |-
+  +{s:bonus_attack_speed_bonus} Magnetic Field 攻撃速度
+
+DOTA_Tooltip_ability_special_bonus_unique_arc_warden_4: |-
+  +{s:bonus_move_speed_slow_pct}% Fluxスロー
 
 DOTA_Tooltip_ability_special_bonus_unique_arc_warden_5: |-
   +{s:bonus_AbilityCastRange} Flux キャスト範囲
@@ -29384,8 +29411,20 @@ DOTA_Tooltip_ability_special_bonus_unique_arc_warden_5: |-
 DOTA_Tooltip_ability_special_bonus_unique_arc_warden_6: |-
   +{s:bonus_duration}秒 Tempest Double 効果時間
 
+DOTA_Tooltip_ability_special_bonus_unique_arc_warden_7: |-
+  +{s:bonus_duration}s Spark Wraith効果時間
+
+DOTA_Tooltip_ability_special_bonus_unique_arc_warden_8: |-
+  +{s:bonus_all_attribute_bonus_per_stack} Runic Infusion全属性ボーナス
+
+DOTA_Tooltip_ability_special_bonus_unique_arc_warden_8_Description: |-
+  過去のボーナスにも適用される
+
 DOTA_Tooltip_ability_special_bonus_unique_arc_warden_9: |-
   -{s:bonus_AbilityCooldown}秒 Magnetic Field クールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_arc_warden_flux_silences: |-
+  Flux孤独な対象にサイレンス
 
 DOTA_Tooltip_ability_special_bonus_unique_meepo: |-
   +{s:bonus_slow}% Poof スロー
@@ -29393,11 +29432,17 @@ DOTA_Tooltip_ability_special_bonus_unique_meepo: |-
 DOTA_Tooltip_ability_special_bonus_unique_meepo_2: |-
   +{s:bonus_poof_damage} Poof ダメージ
 
+DOTA_Tooltip_ability_special_bonus_unique_meepo_3: |-
+  -{s:bonus_AbilityCooldown}秒Earthbindクールダウン
+
 DOTA_Tooltip_ability_special_bonus_unique_meepo_4: |-
   Earthbindが対象へのトゥルーストライクを与える
 
 DOTA_Tooltip_ability_special_bonus_unique_meepo_5: |-
   Divided We Stand クローン+{s:value}
+
+DOTA_Tooltip_ability_special_bonus_unique_meepo_6: |-
+  +{s:bonus_health_steal_heroes} Ransack盗む体力
 
 DOTA_Tooltip_ability_special_bonus_unique_meepo_7: |-
   パックラット
@@ -29408,20 +29453,131 @@ DOTA_Tooltip_ability_special_bonus_unique_meepo_7_Description: |-
 DOTA_Tooltip_ability_special_bonus_unique_meepo_8: |-
   +{s:bonus_slow_duration}秒 Poof スロー効果時間
 
+DOTA_Tooltip_ability_special_bonus_unique_meepo_poof_cast_point: |-
+  -{s:bonus_cast_duration}秒Poofキャスト時間
+
+DOTA_Tooltip_ability_special_bonus_unique_monkey_king: |-
+  +{s:value}% Boundless Strikeクリティカル率
+
+DOTA_Tooltip_ability_special_bonus_unique_monkey_king_2: |-
+  +{s:bonus_bonus_damage} Jingu Masteryダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_monkey_king_3: |-
+  Jingu Masteryディスペル不可
+
+DOTA_Tooltip_ability_special_bonus_unique_monkey_king_4: |-
+  +{s:value} Wukong's Command中のアーマー
+
+DOTA_Tooltip_ability_special_bonus_unique_monkey_king_5: |-
+  +{s:value}% Tree Dance視界効果範囲
+
+DOTA_Tooltip_ability_special_bonus_unique_monkey_king_6: |-
+  Wukong's Commandのリングを1周追加する
+
+DOTA_Tooltip_ability_special_bonus_unique_monkey_king_6_Description: |-
+  {s:bonus_num_third_soldiers}体の戦士からなる追加のリングを中心から{s:bonus_third_radius}の範囲に作り出す。
+
+DOTA_Tooltip_ability_special_bonus_unique_monkey_king_7: |-
+  +{s:bonus_ground_jump_distance} Tree Danceキャスト範囲
+
+DOTA_Tooltip_ability_special_bonus_unique_monkey_king_8: |-
+  0秒Primal Springクールダウン
+
 DOTA_Tooltip_ability_special_bonus_unique_monkey_king_9: |-
   +{s:bonus_stun_duration}秒 Boundless Strike スタン効果時間
+
+DOTA_Tooltip_ability_special_bonus_unique_monkey_king_10: |-
+  +{s:bonus_strike_crit_mult}% Boundless Strikeクリティカルダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_monkey_king_11: |-
+  -{s:bonus_required_hits} Jingu Mastery発動までの攻撃回数
+
+DOTA_Tooltip_ability_special_bonus_unique_monkey_king_12: |-
+  +{s:bonus_invul_duration}秒Mischief 無敵時間
+
+DOTA_Tooltip_ability_special_bonus_unique_dark_willow_1: |-
+  +{s:bonus_duration}秒Shadow Realm効果時間
+
+DOTA_Tooltip_ability_special_bonus_unique_dark_willow_2: |-
+  {s:bonus_impact_damage} Terrorize爆発ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_dark_willow_3: |-
+  -{s:bonus_AbilityCooldown}秒Bramble Mazeクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_dark_willow_4: |-
+  +{s:bonus_attack_damage} Bedlamダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_dark_willow_5: |-
+  -{s:bonus_AbilityCooldown}秒Shadow Realmクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_dark_willow_6: |-
+  +{s:bonus_roaming_duration}秒Bedlam効果時間
+
+DOTA_Tooltip_ability_special_bonus_unique_dark_willow_7: |-
+  -{s:bonus_AbilityCooldown}s Terrorizeクールダウン
 
 DOTA_Tooltip_ability_special_bonus_unique_dark_willow_bedlam_targets: |-
   +{s:bonus_target_count} Bedlam 攻撃対象数
 
+DOTA_Tooltip_ability_special_bonus_unique_pangolier: |-
+  +{s:bonus_range} Swashbuckleスラッシュ範囲
+
 DOTA_Tooltip_ability_special_bonus_unique_pangolier_2: |-
   Rolling Thunder中Shield CrashCD{s:bonus_rolling_thunder_cooldown}秒
+
+DOTA_Tooltip_ability_special_bonus_unique_pangolier_3: |-
+  +{s:bonus_attack_damage}% Swashbuckle通常攻撃追加
+
+DOTA_Tooltip_ability_special_bonus_unique_pangolier_4: |-
+  -{s:bonus_AbilityCooldown}秒 Swashbuckleクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_pangolier_5: |-
+  -{s:bonus_AbilityCooldown}秒Rolling Thunderクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_pangolier_6: |-
+  +{s:bonus_duration}秒Rolling Thunder時間
+
+DOTA_Tooltip_ability_special_bonus_unique_pangolier_7: |-
+  +{s:bonus_strikes} Swashbuckleヒット数
 
 DOTA_Tooltip_ability_special_bonus_unique_pangolier_luckyshot_armor: |-
   +{s:bonus_armor} Lucky Shot アーマー減少
 
+DOTA_Tooltip_ability_special_bonus_unique_pangolier_shield_crash_herostacks: |-
+  +{s:bonus_hero_shield} Shield Crashバリア
+
+DOTA_Tooltip_ability_special_bonus_unique_pangolier_shield_crash_cooldown: |-
+  -{s:bonus_AbilityCooldown}秒Shield Crashクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_grimstroke_1: |-
+  +{s:bonus_radius} Ink Swell範囲
+
+DOTA_Tooltip_ability_special_bonus_unique_grimstroke_2: |-
+  +{s:bonus_damage}% Stroke of Fateダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_grimstroke_3: |-
+  +{s:bonus_AbilityCastRange}% Stroke of Fate速度/移動距離
+
+DOTA_Tooltip_ability_special_bonus_unique_grimstroke_4: |-
+  +{s:bonus_destroy_attacks} Phantom目盛り体力
+
+DOTA_Tooltip_ability_special_bonus_unique_grimstroke_6: |-
+  +{s:bonus_movespeed_bonus_pct}% Ink Swell移動速度
+
+DOTA_Tooltip_ability_special_bonus_unique_grimstroke_7: |-
+  -{s:bonus_AbilityCooldown}秒Ink Swellクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_grimstroke_8: |-
+  +{s:bonus_damage_per_second} Phantom's Embrace秒間ダメージ
+
 DOTA_Tooltip_ability_special_bonus_unique_grimstroke_soul_chain_reflect_damage: |-
   +{s:bonus_bonus_reflected_spell_damage}% Soulbind スペルダメージ
+
+DOTA_Tooltip_Ability_item_bottle_double_damage: |-
+  ルーン: アンプダメージ
+
+DOTA_Tooltip_Ability_item_bottle_haste: |-
+  ルーン: ヘイスト
 
 DOTA_Tooltip_Ability_item_bottle_xp: |-
   ルーン: ウィズダム
@@ -29432,8 +29588,35 @@ DOTA_Tooltip_Ability_item_bottle_shield: |-
 DOTA_Tooltip_Ability_item_bottle_water: |-
   ルーン: ウォーター
 
+DOTA_Tooltip_Ability_item_shawl: |-
+  Shawl
+
+DOTA_Tooltip_Ability_item_blight_stone: |-
+  Orb of Blight
+
+DOTA_Tooltip_Ability_item_starforge: |-
+  Starforge
+
+DOTA_Tooltip_Ability_item_recipe_trident: |-
+  Tridentレシピ
+
+DOTA_Tooltip_Ability_item_recipe_essence_distiller: |-
+  Essence Distillerレシピ
+
+DOTA_Tooltip_Ability_item_essence_distiller: |-
+  Essence Distiller
+
+DOTA_Tooltip_Ability_item_consecrated_wraps: |-
+  Consecrated Wraps
+
+DOTA_Tooltip_Ability_item_crellas_crozier: |-
+  Crella's Crozier
+
 DOTA_Tooltip_Ability_item_helm_of_the_overlord: |-
   Helm of the Overlord
+
+"DOTA_Tooltip_Ability_item_iron_talon:n": |-
+  Iron Talon
 
 DOTA_Tooltip_Ability_item_famango: |-
   Healing Lotus
@@ -29444,11 +29627,32 @@ DOTA_Tooltip_Ability_item_great_famango: |-
 DOTA_Tooltip_Ability_item_greater_famango: |-
   Greater Healing Lotus
 
+"DOTA_Tooltip_Ability_item_poor_mans_shield:n": |-
+  Poor Man's Shield
+
+DOTA_Tooltip_Ability_item_recipe_rapier: |-
+  Divine Rapierレシピ
+
+DOTA_Tooltip_Ability_item_splintmail: |-
+  Splintmail
+
 DOTA_Tooltip_Ability_item_recipe_ring_of_basilius: |-
   Ring of Basilius Recipe
 
 DOTA_Tooltip_Ability_item_heavens_halberd: |-
   Heaven's Halberd
+
+DOTA_Tooltip_Ability_item_skypiercer: |-
+  Skypiercer
+
+DOTA_Tooltip_Ability_item_recipe_sheepstick: |-
+  Scythe of Vyse レシピ
+
+DOTA_Tooltip_Ability_item_recipe_skadi: |-
+  Eye of Skadi レシピ
+
+DOTA_Tooltip_Ability_item_tango_single: |-
+  Tango (共有)
 
 DOTA_Tooltip_Ability_item_boots_of_bearing: |-
   Boots of Bearing
@@ -29456,20 +29660,98 @@ DOTA_Tooltip_Ability_item_boots_of_bearing: |-
 DOTA_Tooltip_Ability_item_ultimate_scepter_roshan: |-
   Aghanim's Blessing - Roshan
 
+DOTA_Tooltip_Ability_item_aghanims_shard_roshan: |-
+  Aghanim's Shard - 消費アイテム
+
+DOTA_Tooltip_Ability_item_recipe_urn_of_shadows: |-
+  Urn of Shadowsレシピ
+
 DOTA_Tooltip_Ability_item_recipe_boots_of_bearing: |-
   Boots of Bearing Recipe
 
 DOTA_Tooltip_Ability_item_recipe_ethereal_blade: |-
   Ethereal Blade Recipe
 
+DOTA_Tooltip_Ability_item_recipe_crellas_crozier: |-
+  Crella's Crozierレシピ
+
+DOTA_Tooltip_Ability_item_wizard_hat: |-
+  Wizard Hat
+
+DOTA_Tooltip_Ability_item_ristuls_devotion: |-
+  Ristul's Devotion
+
+DOTA_Tooltip_Ability_item_recipe_ristuls_devotion: |-
+  Ristul's Devotionレシピ
+
 DOTA_Tooltip_Ability_item_wraith_pact: |-
   Wraith Pact
+
+DOTA_Tooltip_Ability_item_tiara_of_selemene: |-
+  Tiara of Selemene
+
+"DOTA_Tooltip_Ability_item_medallion_of_courage:n": |-
+  Medallion of Courage
+
+DOTA_Tooltip_Ability_item_devastator: |-
+  Parasma
+
+"DOTA_Tooltip_Ability_item_stygian_desolator:n": |-
+  Stygian Desolator
+
+DOTA_Tooltip_Ability_item_elixer: |-
+  Elixir
+
+"DOTA_Tooltip_Ability_item_mind_breaker:n": |-
+  Mind Breaker
+
+DOTA_Tooltip_Ability_item_fusion_rune: |-
+  Fusion Rune
 
 DOTA_Tooltip_Ability_item_princes_knife: |-
   Prince's Knife
 
+"DOTA_Tooltip_Ability_item_spider_legs:n": |-
+  Spider Legs
+
+"DOTA_Tooltip_Ability_item_helm_of_the_undying:n": |-
+  Helm of the Undying
+
+"DOTA_Tooltip_Ability_item_trusty_shovel:n": |-
+  Trusty Shovel
+
+"DOTA_Tooltip_Ability_item_essence_ring:n": |-
+  Essence Ring
+
+"DOTA_Tooltip_Ability_item_ninja_gear:n": |-
+  Ninja Gear
+
 DOTA_Tooltip_Ability_item_illusionsts_cape: |-
   Illusionist's Cape
+
+"DOTA_Tooltip_Ability_item_panic_button:n": |-
+  Magic Lamp
+
+"DOTA_Tooltip_Ability_item_demonicon:n": |-
+  Book of the Dead
+
+"DOTA_Tooltip_Ability_item_fallen_sky:n": |-
+  Fallen Sky
+
+"DOTA_Tooltip_Ability_item_pirate_hat:n": |-
+  Pirate Hat
+
+"DOTA_Tooltip_Ability_item_minotaur_horn:n": |-
+  Minotaur Horn
+
+"DOTA_Tooltip_Ability_item_orb_of_destruction:n": |-
+  Orb of Destruction
+
+"DOTA_Tooltip_Ability_item_chipped_vest:n": |-
+  Chipped Vest
+
+DOTA_Tooltip_Ability_item_orb_of_frost: |-
+  Orb of Frost
 
 DOTA_Tooltip_Ability_item_force_field: |-
   Arcanist's Armor
@@ -29480,11 +29762,26 @@ DOTA_Tooltip_Ability_item_black_powder_bag: |-
 DOTA_Tooltip_Ability_item_ascetic_cap: |-
   Ascetic's Cap
 
+"DOTA_Tooltip_Ability_item_pogo_stick:n": |-
+  Tumbler's Toy
+
 DOTA_Tooltip_Ability_item_paintball: |-
   Fae Grenade
 
 DOTA_Tooltip_Ability_item_heavy_blade: |-
   Witchbane
+
+"DOTA_Tooltip_Ability_item_unstable_wand:n": |-
+  Pig Pole
+
+"DOTA_Tooltip_Ability_item_misericorde:n": |-
+  Brigand's Blade
+
+"DOTA_Tooltip_Ability_item_psychic_headband:n": |-
+  Psychic Headband
+
+"DOTA_Tooltip_Ability_item_ceremonial_robe:n": |-
+  Ceremonial Robe
 
 DOTA_Tooltip_Ability_item_seeds_of_serenity: |-
   Seeds of Serenity
@@ -29492,11 +29789,20 @@ DOTA_Tooltip_Ability_item_seeds_of_serenity: |-
 DOTA_Tooltip_Ability_item_lance_of_pursuit: |-
   Lance of Pursuit
 
+"DOTA_Tooltip_Ability_item_occult_bracelet:n": |-
+  Occult Bracelet
+
+"DOTA_Tooltip_Ability_item_ogre_seal_totem:n": |-
+  Ogre Seal Totem
+
 DOTA_Tooltip_Ability_item_eye_of_the_vizier: |-
   Eye of the Vizier
 
 DOTA_Tooltip_Ability_item_specialists_array: |-
   Specialist's Array
+
+"DOTA_Tooltip_Ability_item_dagger_of_ristul:n": |-
+  Dagger of Ristul
 
 DOTA_Tooltip_Ability_item_disperser: |-
   Disperser
@@ -29507,14 +29813,44 @@ DOTA_Tooltip_Ability_item_harpoon: |-
 DOTA_Tooltip_Ability_item_phylactery: |-
   Phylactery
 
+DOTA_Tooltip_Ability_item_angels_demise: |-
+  Khanda
+
 DOTA_Tooltip_Ability_item_diadem: |-
   Diadem
+
+"DOTA_Tooltip_Ability_item_defiant_shell:n": |-
+  Defiant Shell
 
 DOTA_Tooltip_Ability_item_blood_grenade: |-
   Blood Grenade
 
+"DOTA_Tooltip_ability_item_spark_of_courage:n": |-
+  Spark of Courage
+
+"DOTA_Tooltip_ability_item_duelist_gloves:n": |-
+  Duelist Gloves
+
+DOTA_Tooltip_ability_item_ancient_guardian: |-
+  Ancient Guardian
+
 DOTA_Tooltip_ability_item_dandelion_amulet: |-
   Dandelion Amulet
+
+DOTA_Tooltip_ability_item_safety_bubble: |-
+  Safety Bubble
+
+"DOTA_Tooltip_ability_item_whisper_of_the_dread:n": |-
+  Whisper of the Dread
+
+"DOTA_Tooltip_ability_item_nemesis_curse:n": |-
+  Nemesis Curse
+
+DOTA_Tooltip_ability_item_avianas_feather: |-
+  Aviana's Feather
+
+DOTA_Tooltip_ability_item_unwavering_condition: |-
+  Unwavering Condition
 
 DOTA_Tooltip_ability_item_vindicators_axe: |-
   Vindicator's Axe
@@ -29542,6 +29878,153 @@ DOTA_Tooltip_ability_item_tier5_token: |-
 
 DOTA_Tooltip_ability_item_pavise: |-
   Pavise
+
+"DOTA_Tooltip_ability_item_gossamer_cape:n": |-
+  Gossamer Cape
+
+DOTA_Tooltip_ability_item_light_collector: |-
+  Light Collector
+
+"DOTA_Tooltip_ability_item_rattlecage:n": |-
+  Rattlecage
+
+DOTA_Tooltip_ability_item_doubloon: |-
+  Doubloon
+
+DOTA_Tooltip_ability_item_roshans_banner: |-
+  Roshan's Banner
+
+DOTA_Tooltip_ability_item_stone_of_recall: |-
+  Stone of Recall
+
+DOTA_Tooltip_Ability_item_enhancement_mystical: |-
+  Mystical
+
+DOTA_Tooltip_Ability_item_enhancement_brawny: |-
+  Brawny
+
+DOTA_Tooltip_Ability_item_enhancement_alert: |-
+  Alert
+
+DOTA_Tooltip_Ability_item_enhancement_tough: |-
+  Tough
+
+DOTA_Tooltip_Ability_item_enhancement_quickened: |-
+  Quickened
+
+DOTA_Tooltip_Ability_item_enhancement_keen_eyed: |-
+  Keen-eyed
+
+DOTA_Tooltip_Ability_item_enhancement_vast: |-
+  Vast
+
+DOTA_Tooltip_Ability_item_enhancement_greedy: |-
+  Greedy
+
+DOTA_Tooltip_Ability_item_enhancement_vampiric: |-
+  Vampiric
+
+DOTA_Tooltip_Ability_item_enhancement_timeless: |-
+  Timeless
+
+DOTA_Tooltip_Ability_item_enhancement_titanic: |-
+  Titanic
+
+DOTA_Tooltip_Ability_item_enhancement_crude: |-
+  Crude
+
+DOTA_Tooltip_Ability_item_enhancement_feverish: |-
+  Feverish
+
+DOTA_Tooltip_Ability_item_enhancement_fleetfooted: |-
+  Fleetfooted
+
+DOTA_Tooltip_Ability_item_enhancement_audacious: |-
+  Audacious
+
+DOTA_Tooltip_Ability_item_enhancement_evolved: |-
+  Evolved
+
+DOTA_Tooltip_Ability_item_enhancement_boundless: |-
+  Boundless
+
+DOTA_Tooltip_Ability_item_enhancement_wise: |-
+  Wise
+
+"DOTA_Tooltip_Ability_item_enhancement_mystical_Bound:f": |-
+  {noun, gender, other{Mystical}}
+
+"DOTA_Tooltip_Ability_item_enhancement_brawny_Bound:f": |-
+  {noun, gender, other{Brawny}}
+
+"DOTA_Tooltip_Ability_item_enhancement_alert_Bound:f": |-
+  {noun, gender, other{Alert}}
+
+"DOTA_Tooltip_Ability_item_enhancement_tough_Bound:f": |-
+  {noun, gender, other{Tough}}
+
+"DOTA_Tooltip_Ability_item_enhancement_quickened_Bound:f": |-
+  {noun, gender, other{Quickened}}
+
+"DOTA_Tooltip_Ability_item_enhancement_keen_eyed_Bound:f": |-
+  {noun, gender, other{Keen-eyed}}
+
+"DOTA_Tooltip_Ability_item_enhancement_vast_Bound:f": |-
+  {noun, gender, other{Vast}}
+
+"DOTA_Tooltip_Ability_item_enhancement_greedy_Bound:f": |-
+  {noun, gender, other{Greedy}}
+
+"DOTA_Tooltip_Ability_item_enhancement_vampiric_Bound:f": |-
+  {noun, gender, other{Vampiric}}
+
+"DOTA_Tooltip_Ability_item_enhancement_timeless_Bound:f": |-
+  {noun, gender, other{Timeless}}
+
+"DOTA_Tooltip_Ability_item_enhancement_titanic_Bound:f": |-
+  {noun, gender, other{Titanic}}
+
+"DOTA_Tooltip_Ability_item_enhancement_crude_Bound:f": |-
+  {noun, gender, other{Crude}}
+
+"DOTA_Tooltip_Ability_item_enhancement_feverish_Bound:f": |-
+  {noun, gender, other{Feverish}}
+
+"DOTA_Tooltip_Ability_item_enhancement_fleetfooted_Bound:f": |-
+  {noun, gender, other{Fleetfooted}}
+
+"DOTA_Tooltip_Ability_item_enhancement_audacious_Bound:f": |-
+  {noun, gender, other{Audacious}}
+
+"DOTA_Tooltip_Ability_item_enhancement_evolved_Bound:f": |-
+  {noun, gender, other{Evolved}}
+
+"DOTA_Tooltip_Ability_item_enhancement_boundless_Bound:f": |-
+  {noun, gender, other{Boundless}}
+
+"DOTA_Tooltip_Ability_item_enhancement_wise_Bound:f": |-
+  {noun, gender, other{Wise}}
+
+"DOTA_Tooltip_Ability_item_mana_draught:n": |-
+  Mana Draught
+
+"DOTA_Tooltip_Ability_item_rippers_lash:n": |-
+  Ripper's Lash
+
+"DOTA_Tooltip_Ability_item_crippling_crossbow:n": |-
+  Crippling Crossbow
+
+"DOTA_Tooltip_Ability_item_gale_guard:n": |-
+  Gale Guard
+
+"DOTA_Tooltip_Ability_item_gunpowder_gauntlets:n": |-
+  Gunpowder Gauntlet
+
+"DOTA_Tooltip_Ability_item_searing_signet:n": |-
+  Searing Signet
+
+"DOTA_Tooltip_Ability_item_serrated_shiv:n": |-
+  Serrated Shiv
 
 DOTA_Tooltip_Ability_item_recipe_solar_crest: |-
   Solar Crest Recipe
