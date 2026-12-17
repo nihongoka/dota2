@@ -14898,28 +14898,265 @@ DOTA_Tooltip_ability_brewmaster_drunken_brawler_bonus_armor: |-
 DOTA_Tooltip_ability_brewmaster_drunken_brawler_dodge_chance: |-
   %<font color="#87ceeb">回避</font>:
 
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_bonus_move_speed: |-
+  %<font color="#87ceeb">移動速度</font>:
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_attack_speed: |-
+  <font color="#FF0000">攻撃速度</font>:
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_crit_chance: |-
+  %<font color="#FF0000">クリティカル確率</font>:
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_crit_multiplier: |-
+  %<font color="#FF0000">クリティカルダメージ</font>:
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_Note0: |-
+  回避は他のものと重なる。
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_brew_up: |-
+  Drunken Brawler - Brew Up
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_brew_up_Description: |-
+  BrewmasterがなにかアビリティをキャストするたびにBrewed Up状態となり、状態によるボーナスが強化される。  追加で別のアビリティをキャストすると、Brewed Upは延長される。  効果が切れたときにクールダウンが開始される。
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_brew_up_brewed_up_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_brew_up_brewed_up_duration_extend: |-
+  効果時間延長:
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_brew_up_brewed_up_bonus: |-
+  %状態ボーナス:
+
+DOTA_Tooltip_modifier_brewmaster_drunken_brawler_brewed_up: |-
+  Brewed Up!
+
+DOTA_Tooltip_modifier_brewmaster_drunken_brawler_brewed_up_Description: |-
+  選択した状態のボーナスが強化されている。
+
+DOTA_Tooltip_modifier_brewmaster_drunken_brawler_brewed_up_hangover: |-
+  二日酔い
+
+DOTA_Tooltip_modifier_brewmaster_drunken_brawler_brewed_up_hangoverDescription: |-
+  Brewed Up状態になれない!
+
+DOTA_Tooltip_ability_special_bonus_unique_brewmaster_drunken_brawler_stance_bonus: |-
+  {s:bonus_stance_multiplier_tooltip}x Drunken Brawler状態ボーナス
+
+DOTA_Tooltip_ability_special_bonus_unique_brewmaster_brewed_up_duration: |-
+  +{s:bonus_brewed_up_duration}/{s:bonus_brewed_up_duration_extend}秒 Drunken Brawler Brewed Up / 延長時間
+
+DOTA_Tooltip_ability_brewmaster_liquid_courage: |-
+  Liquid Courage
+
+DOTA_Tooltip_ability_brewmaster_liquid_courage_Description: |-
+  プレイヤーの操作下のユニットから%damage_threshold%ダメージ受けるたびにBrewmasterは異常耐性のバフを%trigger_duration%秒間獲得し、さらに移動速度が%speed_toggle_time%秒おきに速くなったり遅くなったりするようになる。この効果はBrewmasterが%damage_reset_interval%秒間ダメージを受けずにいるとリセットされる。%trigger_cooldown%秒に1回までしか発動しない。
+
+DOTA_Tooltip_ability_brewmaster_liquid_courage_Note0: |-
+  Roshanからのダメージはカウントされる。
+
+DOTA_Tooltip_ability_brewmaster_liquid_courage_status_resist: |-
+  %異常耐性:
+
+DOTA_Tooltip_ability_brewmaster_liquid_courage_min_speed: |-
+  %移動速度低下:
+
+DOTA_Tooltip_ability_brewmaster_liquid_courage_max_speed: |-
+  %移動速度上昇:
+
+DOTA_Tooltip_ability_brewmaster_liquid_courage_shard_Description: |-
+  Liquid Courageが発動可能となり、強い酒を味方に投げるか自分で飲み、Liquid Courageの効果と%max_hp_regen%%%の割合体力自然回復を得る。移動速度の上昇効果も強化される。<br><br>%drink_duration%秒間持続する。
+
+DOTA_Tooltip_modifier_brewmaster_liquid_courage_passive: |-
+  Liquid Courage
+
+DOTA_Tooltip_modifier_brewmaster_liquid_courage_passive_Description: |-
+  %dMODIFIER_PROPERTY_STATUS_RESISTANCE_STACKING%%%のボーナス異常耐性と移動速度変化を受けている。
+
+DOTA_Tooltip_modifier_brewmaster_liquid_courage_cooldown: |-
+  Liquid Courageクールダウン
+
+DOTA_Tooltip_modifier_brewmaster_liquid_courage_cooldown_Description: |-
+  受けたダメージからLiquid Courageは発動しない。
+
+DOTA_Tooltip_ability_brewmaster_primal_split: |-
+  Primal Split
+
+DOTA_Tooltip_ability_brewmaster_primal_split_Description: |-
+  Brewmasterの属性を分割し、生存能力に長けた、それぞれ独自のアビリティを持つ、3人の特化した戦士にする。時間切れになるまでに誰かが生き残っていた場合、Brewmasterは復活する。  それぞれの戦士はDrunken Brawlerのそれぞれの状態の効果も獲得する。
+
+DOTA_Tooltip_ability_brewmaster_primal_split_scepter_Description: |-
+  Primal Splitの現在のレベルと最大レベルを%scepter_bonus_levels%増加させ、Brewling達自身とそれらのアビリティも強化する。<br><br>更に、Primal Splitをいつでも中断できるようになり、Brewling達を開始時にBrewed Up状態にする。
+
+DOTA_HUD_BrewmasterScepterItems_Header: |-
+  Brewlingアイテム
+
+DOTA_HUD_BrewmasterScepterItems_Earth: |-
+  Earth
+
+DOTA_HUD_BrewmasterScepterItems_Storm: |-
+  Storm
+
+DOTA_HUD_BrewmasterScepterItems_Fire: |-
+  Fire
+
+DOTA_Tooltip_ability_brewmaster_primal_split_Note0: |-
+  EarthはTrue Sightを含む全てのBrewmasterのオーラを持つ。
+
+DOTA_Tooltip_ability_brewmaster_primal_split_Note1: |-
+  Fireは移動のすり抜けを持っている。
+
+DOTA_Tooltip_ability_brewmaster_primal_split_Note2: |-
+  スペルの終了時、Brewmasterは次の優先順位で生き残っている分身の場所に出てくる: Earth、Storm、Fire。
+
+DOTA_Tooltip_ability_brewmaster_primal_split_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_brewmaster_primal_split_tooltip_earth_brewling_hp: |-
   <font color="#9acd32">Earth Brewling 体力</font>:
+
+DOTA_Tooltip_ability_brewmaster_primal_split_tooltip_earth_brewling_damage: |-
+  <font color="#9acd32">EARTH BREWLINGダメージ</font>:
 
 DOTA_Tooltip_ability_brewmaster_primal_split_tooltip_storm_brewling_hp: |-
   <font color="#87ceeb">Storm Brewling 体力</font>:
 
+DOTA_Tooltip_ability_brewmaster_primal_split_tooltip_storm_brewling_damage: |-
+  <font color="#87ceeb">STORM BREWLINGダメージ</font>:
+
 DOTA_Tooltip_ability_brewmaster_primal_split_tooltip_fire_brewling_hp: |-
   <font color="#FF0000">Fire Brewling 体力</font>:
 
+DOTA_Tooltip_ability_brewmaster_primal_split_tooltip_fire_brewling_damage: |-
+  <font color="#FF0000">FIRE BREWLINGダメージ</font>:
+
+DOTA_Tooltip_ability_brewmaster_primal_split_current_earth_hp: |-
+  <font color="#9acd32">EARTH体力</font>:
+
+DOTA_Tooltip_ability_brewmaster_primal_split_current_earth_damage: |-
+  <font color="#9acd32">EARTHダメージ</font>:
+
+DOTA_Tooltip_ability_brewmaster_primal_split_current_storm_hp: |-
+  <font color="#87ceeb">STORM体力</font>:
+
+DOTA_Tooltip_ability_brewmaster_primal_split_current_storm_damage: |-
+  <font color="#87ceeb">STORMダメージ</font>:
+
+DOTA_Tooltip_ability_brewmaster_primal_split_current_fire_hp: |-
+  <font color="#FF0000">FIRE体力</font>:
+
+DOTA_Tooltip_ability_brewmaster_primal_split_current_fire_damage: |-
+  <font color="#FF0000">FIREダメージ</font>:
+
+DOTA_Tooltip_ability_brewmaster_primal_split_earth_brewling: |-
+  Earth Brewling
+
+DOTA_Tooltip_ability_brewmaster_primal_split_earth_brewling_subability_Description: |-
+  基本体力: %tooltip_earth_base_hp%<br>基本ダメージ: %tooltip_earth_base_damage%<br>STR毎体力: %earth_hp_per_str%<br>STR毎ダメージ: %earth_damage_per_str%
+
+DOTA_Tooltip_ability_brewmaster_primal_split_storm_brewling: |-
+  Storm Brewling
+
+DOTA_Tooltip_ability_brewmaster_primal_split_storm_brewling_subability_Description: |-
+  基本体力: %tooltip_storm_base_hp%<br>基本ダメージ: %tooltip_storm_base_damage%<br>INT毎体力: %storm_hp_per_int%<br>INT毎ダメージ: %storm_damage_per_int%
+
+DOTA_Tooltip_ability_brewmaster_primal_split_fire_brewling: |-
+  Fire Brewling
+
+DOTA_Tooltip_ability_brewmaster_primal_split_fire_brewling_subability_Description: |-
+  基本体力: %tooltip_fire_base_hp%<br>基本ダメージ: %tooltip_fire_base_damage%<br>AGI毎体力: %fire_hp_per_agi%<br>AGI毎ダメージ: %fire_damage_per_agi%
+
 DOTA_Tooltip_ability_brewmaster_primal_companion: |-
   Primal Companion
+
+DOTA_Tooltip_ability_brewmaster_primal_companion_Description: |-
+  現在のDrunken Brawlerのスタンスに応じたBrewlingを生成する。<br><br>また、Brewlingが敵ヒーローまたは敵ヒーローのコントロール下にあるユニットに攻撃されている場合、%cooldown_on_take_damage%秒間新しいBrewlingを生成できなくなる。もし、Brewlingが死亡した場合、クールダウンは%cooldown_on_death%となる。<br><br>Brewlingは同時に1体しか生成できない。もし、Primal Splitを使用した場合、既存のBrewlingは消滅する。
+
+DOTA_Tooltip_ability_brewmaster_earth_hurl_boulder: |-
+  Hurl Boulder
+
+DOTA_Tooltip_ability_brewmaster_earth_hurl_boulder_Description: |-
+  ユニットに丸石を投げて、ダメージを与えスタンさせる。
+
+DOTA_Tooltip_ability_brewmaster_earth_hurl_boulder_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_brewmaster_earth_hurl_boulder_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_brewmaster_earth_spell_immunity: |-
+  Earth Element
+
+DOTA_Tooltip_ability_brewmaster_earth_spell_immunity_Description: |-
+  魔法耐性、異常耐性、スロー耐性が増加している。
+
+DOTA_Tooltip_ability_brewmaster_earth_spell_immunity_magic_resist: |-
+  %魔法耐性:
+
+DOTA_Tooltip_ability_brewmaster_earth_spell_immunity_status_resist: |-
+  %異常耐性:
+
+DOTA_Tooltip_ability_brewmaster_earth_spell_immunity_slow_resist: |-
+  %スロー耐性:
+
+DOTA_Tooltip_ability_brewmaster_earth_pulverize: |-
+  Demolish
+
+DOTA_Tooltip_ability_brewmaster_earth_pulverize_Description: |-
+  建造物にボーナスダメージを与える。
+
+DOTA_Tooltip_ability_brewmaster_earth_pulverize_bonus_building_damage: |-
+  ボーナス建造物ダメージ:
+
+DOTA_Tooltip_ability_brewmaster_storm_dispel_magic: |-
+  Dispel Magic
 
 DOTA_Tooltip_ability_brewmaster_storm_dispel_magic_Description: |-
   範囲内のユニットのほとんどのバフとデバフをディスペルする。召喚ユニットだった場合はダメージも与える。
 
   ディスペルタイプ: 基本ディスペル
 
+DOTA_Tooltip_ability_brewmaster_storm_dispel_magic_damage: |-
+  召喚ユニットへのダメージ:
+
+DOTA_Tooltip_ability_brewmaster_storm_dispel_magic_radius: |-
+  範囲:
+
 DOTA_Tooltip_ability_brewmaster_storm_dispel_magic_Note0: |-
   無敵ユニットにもキャストできる。
 
+DOTA_Tooltip_ability_brewmaster_storm_cyclone: |-
+  Cyclone
+
+DOTA_Tooltip_ability_brewmaster_storm_cyclone_duration_hero: |-
+  ヒーロー効果時間:
+
+DOTA_Tooltip_ability_brewmaster_storm_cyclone_duration_unit: |-
+  非ヒーロー効果時間:
+
+DOTA_Tooltip_ability_brewmaster_storm_wind_walk: |-
+  Wind Walk
+
 DOTA_Tooltip_ability_brewmaster_storm_wind_walk_Description: |-
   一時的に透明になる。  ボーナス移動速度と透明中の攻撃力が増加する。
+
+DOTA_Tooltip_ability_brewmaster_storm_wind_walk_bonus_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_brewmaster_storm_wind_walk_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_brewmaster_fire_permanent_immolation: |-
+  Permanent Immolation
+
+DOTA_Tooltip_ability_brewmaster_fire_permanent_immolation_Description: |-
+  周囲のユニットを燃やす。
+
+DOTA_Tooltip_ability_brewmaster_fire_permanent_immolation_damage: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_brewmaster_fire_permanent_immolation_radius: |-
+  範囲:
 
 DOTA_Tooltip_ability_brewmaster_fire_phase: |-
   永続的にユニットをすり抜けられる。
@@ -14930,11 +15167,86 @@ DOTA_Tooltip_ability_brewmaster_fire_phase_Description: |-
 DOTA_Tooltip_ability_brewmaster_fire_phase_status_resistance: |-
   %異常耐性:
 
+DOTA_Tooltip_ability_brewmaster_fire_pull: |-
+  Cinder Dash
+
+DOTA_Tooltip_ability_brewmaster_fire_pull_Description: |-
+  対象とFire Brewlingを指定した方向に引っ張る。到着時、ダメージも与える。
+
+DOTA_Tooltip_ability_brewmaster_fire_pull_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_brewmaster_fire_pull_pull_distance: |-
+  距離:
+
+DOTA_Tooltip_ability_brewmaster_fire_pull_pull_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_brewmaster_belligerent: |-
+  Belligerent
+
+DOTA_Tooltip_ability_brewmaster_belligerent_Description: |-
+  BrewmasterはPrimal Splitの効果が終わったときから%damage_duration_split%秒の間と、リスポーンした時から%damage_duration_respawn%秒の間、%damage_pct%%%のボーナス攻撃ダメージを得る。
+
+DOTA_Tooltip_modifier_brewmaster_belligerent_damage: |-
+  Belligerent
+
+DOTA_Tooltip_modifier_brewmaster_belligerent_damage_Description: |-
+  リスポーンしたかPrimal Splitが終わったので攻撃ダメージが%dMODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_Facet_brewmaster_roll_out_the_barrel: |-
+  Roll Out the Barrel
+
+DOTA_Tooltip_Facet_brewmaster_roll_out_the_barrel_Description: |-
+  敵に樽を投げつけるようになり、ダメージを与え、Cider Brewの効果も与えるようになる。
+
+DOTA_Tooltip_Facet_brewmaster_drunken_master: |-
+  Drunken Master
+
+DOTA_Tooltip_Facet_brewmaster_drunken_master_Description: |-
+  酒につかると、Brewmasterの移動速度が変化するようになり、{s:bonus_min_movement}%遅くなったり{s:bonus_max_movement}%早くなったりが交互に発生する。
+
+DOTA_Tooltip_Facet_brewmaster_brewmaster: |-
+  Hungover
+
+DOTA_Tooltip_Facet_brewmaster_brewmaster_Description: |-
+  このファセットはまだ何もしない。Brewmasterの酔いはまだ醒めていない...
+
+DOTA_Tooltip_ability_special_bonus_unique_brewmaster_primal_split_duration: |-
+  +{s:bonus_duration}s Primal Split効果時間
+
+DOTA_Tooltip_modifier_brewmaster_thunder_clap: |-
+  Thunder Clap
+
+DOTA_Tooltip_modifier_brewmaster_thunder_clap_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
+
+DOTA_Tooltip_modifier_brewmaster_drunken_brawler: |-
+  Drunken Brawler
+
 DOTA_Tooltip_modifier_brewmaster_drunken_brawler_Description: |-
   クリティカル確率や回避率を得ている。移動速度が変化する。
 
+DOTA_Tooltip_modifier_brewmaster_storm_wind_walk: |-
+  Wind Walk
+
 DOTA_Tooltip_modifier_brewmaster_storm_wind_walk_Description: |-
   透明で、移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_modifier_brewmaster_storm_cyclone: |-
+  Cyclone
+
+DOTA_Tooltip_modifier_brewmaster_storm_cyclone_Description: |-
+  無敵だが何もできない。
+
+DOTA_Tooltip_modifier_brewmaster_fire_permanent_immolation: |-
+  Permanent Immolation
+
+DOTA_Tooltip_modifier_brewmaster_fire_permanent_immolation_Description: |-
+  燃焼し毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージを受けている。
+
+DOTA_Tooltip_modifier_brewmaster_primal_split_duration: |-
+  Primal Split
 
 DOTA_Tooltip_modifier_brewmaster_void_brawler_slow: |-
   Void Brawler スロー
@@ -14942,11 +15254,23 @@ DOTA_Tooltip_modifier_brewmaster_void_brawler_slow: |-
 DOTA_Tooltip_modifier_brewmaster_void_brawler_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_modifier_brewmaster_cinder_brew: |-
+  Cinder Brew
+
+DOTA_Tooltip_modifier_brewmaster_cinder_brew_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%スローしている。スペルダメージを受けると発火する。
+
 DOTA_Tooltip_modifier_brewmaster_brew_up: |-
   Brewed Up
 
 DOTA_Tooltip_modifier_brewmaster_brew_up_Description: |-
   Drunken Brawlerのスタンスは強い酒によって強化される。
+
+DOTA_Tooltip_modifier_brewmaster_cinder_brew_active: |-
+  Cinder Brew燃焼
+
+DOTA_Tooltip_modifier_brewmaster_cinder_brew_active_Description: |-
+  時間経過でダメージを受けている。
 
 DOTA_Tooltip_modifier_brewmaster_fear: |-
   Cinder Brew Fear
@@ -14960,17 +15284,91 @@ DOTA_Tooltip_modifier_brewmaster_void_astral_pull_movement: |-
 DOTA_Tooltip_modifier_brewmaster_void_astral_pull_movement_Description: |-
   Void Brewlingに引っ張られている
 
+DOTA_Tooltip_ability_shadow_demon_disruption: |-
+  Disruption
+
+DOTA_Tooltip_ability_shadow_demon_disruption_Description: |-
+  対象のユニットを短時間戦場から追放する。  戻ってきた時、追放したユニットのイリュージョン2体をShadow Demonの支配下で召喚する。
+
+DOTA_Tooltip_ability_shadow_demon_disruption_disruption_duration: |-
+  追放時間:
+
+DOTA_Tooltip_ability_shadow_demon_disruption_illusion_duration: |-
+  イリュージョン生存期間:
+
+DOTA_Tooltip_ability_shadow_demon_disruption_illusion_outgoing_tooltip: |-
+  %イリュージョンダメージ:
+
+DOTA_Tooltip_ability_shadow_demon_disruption_illusion_flat_damage: |-
+  ボーナス基礎ダメージ:
+
+DOTA_Tooltip_ability_shadow_demon_disruption_tooltip_total_illusion_incoming_damage: |-
+  %イリュージョン受ダメージ:
+
+DOTA_Tooltip_ability_shadow_demon_shadow_poison: |-
+  Shadow Poison
+
 DOTA_Tooltip_ability_shadow_demon_shadow_poison_Description: |-
   直線上にダメージを与え、敵ユニットを毒で苦しめる。毒は対象のスタック数に基づいて、1/2/4/8/16倍のダメージを与える。最大スタック数は%max_multiply_stacks%である。さらに追加でスタックしても%bonus_stack_damage%ダメージの追加しかしない。<br>この遅延ダメージはShadow Poisonの効果が切れるか、Shadow Poison Releaseを発動したときに与えられる。
 
+DOTA_Tooltip_ability_shadow_demon_shadow_poison_Note0: |-
+  Shadow PoisonはDisruptionの効果を受けているユニットにも効果がある。
+
+DOTA_Tooltip_ability_shadow_demon_shadow_poison_stack_damage: |-
+  スタックダメージ:
+
+DOTA_Tooltip_ability_shadow_demon_shadow_poison_abilityduration: |-
+  デバフ効果時間:
+
+DOTA_Tooltip_ability_shadow_demon_shadow_poison_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_shadow_demon_shadow_poison_max_multiply_stacks: |-
+  最大スタック乗数:
+
+DOTA_Tooltip_ability_shadow_demon_shadow_poison_hit_damage: |-
+  命中ダメージ:
+
+DOTA_Tooltip_ability_shadow_demon_shadow_poison_release: |-
+  Shadow Poison Release
+
+DOTA_Tooltip_ability_shadow_demon_shadow_poison_release_Description: |-
+  毒を開放し全ての効果を受けた敵ユニットにダメージを与える。Disruption の影響下のユニットもShadow Poisonの影響を受ける。
+
+DOTA_Tooltip_ability_shadow_demon_demonic_purge: |-
+  Demonic Purge
+
+DOTA_Tooltip_ability_shadow_demon_demonic_purge_Description: |-
+  対象の敵のユニットをパージしてバフを取り除き、一定時間の移動速度減少を与える。<br>対象のユニットは効果時間終了まで徐々に移動速度を取り戻し、効果時間終了時にダメージを受ける。<br>Disrupitionを受けているユニットもDemonic Purgeの対象となりうる。
+
+  ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_shadow_demon_demonic_purge_scepter_description: |-
+  Demonic Purgeがブレイクを与えるようになり、%max_charges%チャージになる。
+
 DOTA_Tooltip_ability_shadow_demon_demonic_purge_Note0: |-
   スローは%max_slow%%%で始まり、徐々に%min_slow%%%まで減少する。
+
+DOTA_Tooltip_ability_shadow_demon_demonic_purge_Note1: |-
+  有用なバフはPurgeの期間中対象から継続的に削除される。
+
+DOTA_Tooltip_ability_shadow_demon_demonic_purge_abilityduration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_shadow_demon_demonic_purge_purge_damage: |-
+  パージダメージ:
+
+DOTA_Tooltip_ability_shadow_demon_demonic_purge_charge_restore_time: |-
+  基本チャージ回復秒数:
 
 DOTA_Tooltip_ability_shadow_demon_demonic_cleanse: |-
   Demonic Cleanse
 
 DOTA_Tooltip_ability_shadow_demon_demonic_cleanse_Description: |-
   対象の味方ユニットを浄化し、効果時間中デバフを除去し続ける。 効果終了時、そのユニットは回復する。Disruptionの効果を受けているユニットはDemonic Cleanseの効果を受けることができる。<br><br>ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_shadow_demon_demonic_cleanse_Note0: |-
+  Demonic Cleanseの効果中は、対象からデバフを継続的に取り除き続ける。
 
 DOTA_Tooltip_ability_shadow_demon_demonic_cleanse_abilityduration: |-
   効果時間:
@@ -14984,6 +15382,12 @@ DOTA_Tooltip_ability_shadow_demon_disseminate: |-
 DOTA_Tooltip_ability_shadow_demon_disseminate_Description: |-
   対象がダメージを受けるたび、対象の周囲%radius%内にいるすべての敵 (対象も含む) はダメージの一部を共有して受ける。敵、味方ユニットを対象とすることができる。Disruptionによって対象が隠れている場合、効果は停止する。
 
+DOTA_Tooltip_ability_shadow_demon_disseminate_Note0: |-
+  このアビリティによるダメージは反射ダメージとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
+
+DOTA_Tooltip_ability_shadow_demon_disseminate_Facet_shadow_demon_promulgate: |-
+  対象が敵だった場合、体力の%health_lost%%%を失い、効果が解除されたときにその半分が元に戻る。対象が味方だった場合、代わりにその分の体力を増加させる。
+
 DOTA_Tooltip_ability_shadow_demon_disseminate_duration: |-
   効果時間:
 
@@ -14996,8 +15400,89 @@ DOTA_Tooltip_modifier_shadow_demon_disseminate: |-
 DOTA_Tooltip_modifier_shadow_demon_disseminate_Description: |-
   このユニットが受けたダメージは周囲にいるShadow Demonの敵に割合で共有される。
 
+DOTA_Tooltip_ability_shadow_demon_shadow_servant: |-
+  Soul Catcher
+
+DOTA_Tooltip_ability_shadow_demon_shadow_servant_Description: |-
+  Shadow Demonやそのイリュージョンの攻撃は対象の現在体力をスタックごとに%health_lost%%%減らす。  この効果が時間切れとなったとき、この効果で減った体力の%health_regain_pct%%%がもとに戻る。<br><br>敵ヒーローがこの効果を受けているときに死ぬかShadow Demonが死んだとき、Shadow Demonはそのヒーローがリスポーンするまで持続するイリュージョンを生成する。
+
+DOTA_Tooltip_ability_shadow_demon_shadow_servant_Note0: |-
+  Shadow Demonによってキルされた場合、距離に関係なくイリュージョンを作り出す。
+
+DOTA_Tooltip_ability_shadow_demon_shadow_servant_Note1: |-
+  敵ヒーローがリスポーンするかShadow Daemonが死ぬとイリュージョンは消える。
+
+DOTA_Tooltip_ability_shadow_demon_shadow_servant_illusion_outgoing_damage_tooltip: |-
+  %イリュージョン与ダメージ:
+
+DOTA_Tooltip_modifier_shadow_demon_innate_soul_catcher_hploss: |-
+  Soul Catcher
+
+DOTA_Tooltip_modifier_shadow_demon_innate_soul_catcher_hploss_Description: |-
+  現在体力の%dMODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE%%%を失っている。
+
+DOTA_Tooltip_ability_shadow_demon_menace: |-
+  Menace
+
+DOTA_Tooltip_ability_shadow_demon_menace_Description: |-
+  Shadow Demonが敵に攻撃するたびに、受けるダメージが増加するスタックするデバフを%duration%秒与える。
+
+DOTA_Tooltip_ability_shadow_demon_menace_stack: |-
+  %ダメージ増幅:
+
+DOTA_Tooltip_ability_shadow_demon_menace_Note0: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_shadow_demon_menace_Note1: |-
+  ブレイクしても既存のスタックからの効果を無効にしない。
+
+DOTA_Tooltip_Facet_shadow_demon_promulgate: |-
+  Promulgate
+
+DOTA_Tooltip_Facet_shadow_demon_promulgate_Description: |-
+  Disseminateは効果中に相手の体力の一定割合を即座に削る。
+
+DOTA_Tooltip_modifier_shadow_demon_disruption: |-
+  Disruption
+
+DOTA_Tooltip_modifier_shadow_demon_disruption_Description: |-
+  追放された。
+
+DOTA_Tooltip_modifier_shadow_demon_shadow_poison: |-
+  Shadow Poison
+
+DOTA_Tooltip_modifier_shadow_demon_shadow_poison_Description: |-
+  もうすぐ%dMODIFIER_PROPERTY_TOOLTIP%ダメージ受ける。
+
+DOTA_Tooltip_modifier_shadow_demon_purge_slow: |-
+  Demonic Purge
+
 DOTA_Tooltip_modifier_shadow_demon_purge_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。効果中、ディスペルを受け続ける。
+
+DOTA_Tooltip_modifier_shadow_demon_menace_crushed: |-
+  Menace
+
+DOTA_Tooltip_modifier_shadow_demon_menace_crushed_Description: |-
+  %dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%%多くダメージを受けている。
+
+DOTA_Tooltip_modifier_shadow_demon_disseminate_hploss: |-
+  Promulgate
+
+DOTA_Tooltip_modifier_shadow_demon_disseminate_hploss_Description: |-
+  Shadow Demonによって一時的に体力を変化されている。
+
+DOTA_Tooltip_ability_chaos_knight_chaos_bolt: |-
+  Chaos Bolt
+
+DOTA_Tooltip_ability_chaos_knight_chaos_bolt_illusion_duration: |-
+  イリュージョン効果時間:
+
+DOTA_Tooltip_ability_chaos_knight_chaos_bolt_illusion_damage_reduction_pct: |-
+  %イリュージョンダメージ減少:
+
+DOTA_Tooltip_ability_chaos_knight_chaos_bolt_illusion_effectiveness: |-
+  %イリュージョンアイテム効力:
 
 DOTA_Tooltip_ability_chaos_knight_reality_rift_armor_reduction: |-
   アーマー減少:
