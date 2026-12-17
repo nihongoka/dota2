@@ -39643,6 +39643,9 @@ winter2022_game_info_score_candy_header: |-
 winter2022_game_info_score_candy: |-
   グリーヴィル達がRoshanのキャンディを盗んだ！彼らを攻撃してキャンディを取返し、<b>敵</b>の井戸に投げ込もう。
 
+DOTA_Tooltip_ability_aghsfort_juggernaut_blade_fury: |-
+  Blade Fury
+
 DOTA_Tooltip_ability_aghsfort_juggernaut_blade_fury_Description: |-
   Juggernautの周囲に破壊の嵐を巻き起こし、魔法を受け付けなくさせ、近くの敵ユニットにダメージを与える。
 
@@ -39651,11 +39654,50 @@ DOTA_Tooltip_ability_aghsfort_juggernaut_blade_fury_Description: |-
 DOTA_Tooltip_ability_aghsfort_juggernaut_blade_fury_Note0: |-
   Blade Fury中にアイテムを使用することができる。
 
+DOTA_Tooltip_ability_aghsfort_juggernaut_blade_fury_Note1: |-
+  JuggernautはBlade Fury状態でも攻撃を行うことができます。ただし、ワードや建造物などBlade Furyの影響を受けないユニットのみ、この攻撃によるダメージを受けることになります。
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_blade_fury_blade_fury_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_blade_fury_blade_fury_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_blade_fury_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_healing_ward: |-
+  Healing Ward
+
 DOTA_Tooltip_ability_aghsfort_juggernaut_healing_ward_Description: |-
   近くのすべての味方ユニットを最大体力に基づいて回復させるHealing Wardを召喚する。  Healing Wardは召喚された後、 %healing_ward_movespeed_tooltip%の移動速度で移動する。移動速度は%healing_ward_movespeed_tooltip%。味方への効果は半減する。
 
+DOTA_Tooltip_ability_aghsfort_juggernaut_healing_ward_Note0: |-
+  ヒーリングワードを制御することができる。
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_healing_ward_healing_ward_aura_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_healing_ward_healing_ward_heal_amount: |-
+  %MAX HEALTH PER PULSE:
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_healing_ward_healing_ward_pulse_count: |-
+  パルス回数:
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_zen_ward: |-
+  Zen Ward
+
 DOTA_Tooltip_ability_aghsfort_juggernaut_zen_ward_Description: |-
   近くの味方ユニットのマナを回復させ、近くの味方ヒーローにアーマーを付与するZen Wardを召喚する。半径、リジェネ量、パルス数はHealing Wardと共通である。アーマーはHealing Wardのパルス毎体力回復割合の2倍に相当する。味方への効果は半減する。
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_zen_ward_Note0: |-
+  Zen Wardをコントロールすることができる。
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_blade_dance: |-
+  Blade Dance
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_blade_dance_Description: |-
+  各攻撃時に確率でクリティカルダメージを与える。
 
 DOTA_Tooltip_ability_aghsfort_juggernaut_blade_dance_blade_dance_crit_mult: |-
   %クリティカルダメージ:
@@ -39663,47 +39705,155 @@ DOTA_Tooltip_ability_aghsfort_juggernaut_blade_dance_blade_dance_crit_mult: |-
 DOTA_Tooltip_ability_aghsfort_juggernaut_blade_dance_blade_dance_crit_chance: |-
   %クリティカル確率:
 
+DOTA_Tooltip_ability_aghsfort_juggernaut_omni_slash: |-
+  Omnislash
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_omni_slash_Description: |-
+  対象の敵ユニットに向かって跳躍し、対象および周囲の敵ユニットを攻撃速度アップで斬りつける。Juggernautは持続的に無敵になる。
+
 DOTA_Tooltip_ability_aghsfort_juggernaut_omni_slash_Note0: |-
   Omnislash中にアイテムを使用することができる。
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_omni_slash_Note1: |-
+  Spell Immuneのユニットを対象とすることができる。
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_omni_slash_Note2: |-
+  Juggernautに基本的なディスペルを適用する。
 
 DOTA_Tooltip_ability_aghsfort_juggernaut_omni_slash_attack_rate_multiplier: |-
   スラッシュ速度倍率:
 
+DOTA_Tooltip_ability_aghsfort_juggernaut_omni_slash_bonus_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_omni_slash_bonus_attack_speed: |-
+  ボーナス攻撃速度:
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_omni_slash_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_aghsfort_juggernaut_omni_slash_omni_slash_radius: |-
   ジャンプ範囲:
+
+DOTA_Tooltip_ability_aghsfort_juggernaut_swift_slash: |-
+  Swiftslash
 
 DOTA_Tooltip_ability_aghsfort_juggernaut_swift_slash_Description: |-
   短時間のミニOmnislashを行う。
 
+DOTA_Tooltip_ability_aghsfort_juggernaut_swift_slash_duration: |-
+  効果時間:
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_blade_fury: |-
+  Blade Fury
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_blade_fury_Description: |-
+  呪文耐性を付与し、毎秒ダメージを与える
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_healing_ward_primed: |-
+  Healing Ward Primed
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_zen_ward: |-
+  Zen Ward
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_zen_ward_Description: |-
+  マナを回復し、味方にアーマーを提供する。
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_zen_ward_armor: |-
+  Zen Ward Armor
+
 DOTA_Tooltip_modifier_aghsfort_juggernaut_zen_ward_armor_Description: |-
   アーマーが %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%増加している。
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_blade_dance: |-
+  Blade Dance
 
 DOTA_Tooltip_modifier_aghsfort_juggernaut_blade_dance_Description: |-
   %dMODIFIER_PROPERTY_PREATTACK_CRITICALSTRIKE%%%の確率でクリティカルダメージを与える
 
+DOTA_Tooltip_modifier_aghsfort_juggernaut_double_attack: |-
+  Double Attack
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_double_attack_Description: |-
+  次の攻撃は、ダブルアタックになる
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_omnislash: |-
+  Omnislash
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_omnislash_Description: |-
+  不死身になる。エリア内の敵ユニットを攻撃する。
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_blade_dance_buff: |-
+  Flashing Steel
+
 DOTA_Tooltip_modifier_aghsfort_juggernaut_blade_dance_buff_Description: |-
   %dMODIFIER_PROPERTY_EVASION_CONSTANT%%%回避と%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度を獲得する。最大移動速度のロックを解除する。
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_omnislash_ignite: |-
+  Burning
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_omnislash_ignite_Description: |-
+  白熱のカタナからスロウをかけられ、ダメージを受ける。
+
+DOTA_Tooltip_modifier_aghsfort_juggernaut_omnislash_ignite_invuln: |-
+  Cooling Down
 
 DOTA_Tooltip_modifier_aghsfort_juggernaut_omnislash_ignite_disarm_Description: |-
   剣が冷えている間は武装解除される。
 
+DOTA_Tooltip_modifier_aghsfort_juggernaut_blade_fury_force_pull: |-
+  Fury Force Suction
+
 DOTA_Tooltip_modifier_aghsfort_juggernaut_blade_fury_force_pull_Description: |-
   Blade Furyに向かって引っ張られている。
+
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_fury_sparks: |-
+  Fury Sparks
 
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_fury_sparks_Description: |-
   Juggernautから遠い敵ほど、Blade Furyの与えるダメージが増加する。Juggernautから%spark_radius%離れるごとに、Blade Furyは %spark_damage_percent%%%増加したダメージを与える。
 
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_fury_force: |-
+  Fury Force
+
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_fury_force_Description: |-
   キャスト地点にもう一つのBlade Furyを生み出し、敵を優しく引き寄せ、 %fury_damage_percent%%%のダメージを与える。
+
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_fury_shared: |-
+  Shared Fury
+
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_fury_shared_Description: |-
+  Blade Furyは最初のキャスト内で最も近い味方のヒーローに適用される。Blade Furyの攻撃制限は解除される。
+
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_fury_lifesteal_hit: |-
+  Sudden Fury
 
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_fury_lifesteal_hit_Description: |-
   JuggernautはBlade Furyの開始時に範囲内の全ての敵に%lifesteal_percent%%%のライフスティールを持つ攻撃を行う。
 
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_healing_ward_blade_fury: |-
+  Swords on a Ward
+
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_healing_ward_blade_fury_Description: |-
   発動時にBlade Furyを発動する。
 
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_healing_ward_crit: |-
+  Sharp Heals
+
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_healing_ward_crit_Description: |-
+  Healing WardはBlade Danceの恩恵を受ける。
+
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_healing_ward_detonate: |-
+  Detonate Ward
+
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_healing_ward_detonate_Description: |-
   Healing Wardの効果範囲を%bonus_radius%増加する。回復効果終了後、自動的に敵を追いかけ爆発し、回復した総量の%damage_percent%%%に相当するダメージを与える。
+
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_zen_ward: |-
+  Zen Ward
+
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_zen_ward_Description: |-
+  JuggernautはHealing Wardのヘルス回復量と同じ割合でマナを回復し、ヘルス割合の2倍に相当するアーマーバフを与えるZen Wardを召喚する能力を得る。
 
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_dance_cooldown: |-
   Up-Tempo
@@ -39717,41 +39867,122 @@ DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_dance_buff: |-
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_dance_buff_Description: |-
   Blade Danceのクリティカルは%movespeed_per_stack%%%の移動速度上昇と%evasion_per_stack%%%回避率を乗算で与え、 %buff_duration%秒間持続させる。最大で%max_stacks%スタックする。有効時、Juggernautの最大移動速度が解除される。
 
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_dance_launches_blade_fury: |-
+  Flourishing Sweep
+
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_dance_launches_blade_fury_Description: |-
   Blade DanceのクリティカルはBlade Furyを飛ばし、%blade_fury_speed%の速度で距離%blade_fury_distance%まで移動する。飛翔するBlade Furyは一度に1つのみ存在することができる。
+
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_dance_shared: |-
+  Dance Partner
 
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_dance_shared_Description: |-
   クリティカル発生時で範囲%range%内にいるランダムな味方1人にBlade Danceを効果時間%duration%秒間付与する。Blade Danceを持つ味方が範囲%range%内でクリティカルヒットした場合、Juggernautにダブルアタックを付与する。
 
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_dance_teleport: |-
+  Double Time
+
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_blade_dance_teleport_Description: |-
   Blade Danceはチャージ数%charges%の短距離テレポートを得る。テレポート後の%bonus_attack_count%回の攻撃は急速かつ遠距離となる。テレポートとボーナスアタックの範囲は%range%である。チャージは%recharge_time%秒ごとにリチャージする。
+
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_omni_slash_range: |-
+  Omniomnislash
 
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_omni_slash_range_Description: |-
   Omnislashは射程が無制限で、Juggernautは元のキャストの場所に戻るようになる。
 
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_omni_slash_illusion: |-
+  Reflective Slashes
+
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_omni_slash_illusion_Description: |-
   斬撃はイリュージョンを生み出し、%outgoing_damage%%%のダメージを与え、Omnislashの持続時間の%duration_percent%%%を持続する。
+
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_omni_slash_crit_extend: |-
+  Omnomnomnislash
 
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_omni_slash_crit_extend_Description: |-
   Omnislash中のクリティカルが発生すると、攻撃が1回分延長される。
 
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_omni_slash_shared: |-
+  Omnislash Duet
+
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_omni_slash_shared_Description: |-
   味方にキャストすることで、味方と一緒にOmnislashを行うことができる。
+
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_omni_slash_spin: |-
+  Dizzyslash
 
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_omni_slash_spin_Description: |-
   JuggernautはOmnislashの効果中、Blade Furyを発動する。さらに、Omnislashの終了時にBlade Furyを自動で発動する。
 
+DOTA_Tooltip_Ability_aghsfort_special_juggernaut_omni_slash_ignite: |-
+  White-Hot Katana
+
 DOTA_Tooltip_Ability_aghsfort_special_juggernaut_omni_slash_ignite_Description: |-
   JuggernautはOmnislash中、刃をオーバーヒートさせ、当たった全ての敵を秒間 %ignite_damage_percent%%%の攻撃ダメージを与え、 %slow_movement_speed_pct%%%のスローダウンさせる。Omnislash終了時、刃が冷めるまで %invuln_duration% 秒間、無敵、フェイズ、ディスアーム状態になる。
+
+aghsfort_juggernaut_blade_fury_radius: |-
+  +{s:value} {s:ability_name} 範囲
+
+aghsfort_juggernaut_blade_fury_damage: |-
+  +{s:value} {s:ability_name} ダメージ
 
 aghsfort_juggernaut_blade_fury_duration: |-
   +{s:value}秒 {s:ability_name} 効果時間
 
+aghsfort_juggernaut_blade_fury_mana_cost_cooldown: |-
+  {s:value1}% {s:ability_name} クールダウン/マナコスト減少
+
+aghsfort_juggernaut_blade_fury_force_pull: |-
+  +{s:value}% {s:ability_name} 引く強さ
+
+aghsfort_juggernaut_blade_fury_lifesteal_hit_lifesteal: |-
+  +{s:value}% {s:ability_name} ライフスティール
+
+aghsfort_juggernaut_healing_ward_heal_amount: |-
+  +{s:value}% {s:ability_name} 1パルスあたりの最大ヘルス
+
+aghsfort_juggernaut_healing_ward_aura_radius: |-
+  +{s:value} {s:ability_name} 範囲
+
+aghsfort_juggernaut_healing_ward_pulse_count: |-
+  +{s:value} {s:ability_name} パルス回数
+
+aghsfort_juggernaut_healing_ward_mana_cost_cooldown: |-
+  {s:value1}% {s:ability_name} クールダウン/マナコスト減少
+
+aghsfort_juggernaut_healing_ward_detonate_damage_percent: |-
+  +{s:value}% {s:ability_name} ダメージ
+
+aghsfort_juggernaut_zen_ward_damage_reduction: |-
+  +{s:value}% {s:ability_name} ダメージ軽減
+
 aghsfort_juggernaut_blade_dance_crit_chance: |-
   +{s:value}% {s:ability_name} クリティカル確率
 
+aghsfort_juggernaut_blade_dance_crit_mult: |-
+  +{s:value}% {s:ability_name} クリティカルダメージ
+
+aghsfort_juggernaut_blade_dance_teleport_charges: |-
+  +{s:value} {s:ability_name} チャージ数
+
+aghsfort_juggernaut_blade_dance_teleport_attacks: |-
+  +{s:value} {s:ability_name} ボーナスアタック
+
+aghsfort_juggernaut_omni_slash_bonus_damage: |-
+  +{s:value} {s:ability_name} ボーナスダメージ
+
 aghsfort_juggernaut_omni_slash_bonus_attack_speed: |-
   +{s:value} {s:ability_name} ボーナスアタックスピード
+
+aghsfort_juggernaut_omni_slash_duration: |-
+  +{s:value} {s:ability_name} 効果時間
+
+aghsfort_juggernaut_omni_slash_mana_cost_cooldown: |-
+  {s:value1}% {s:ability_name} クールダウン/マナコスト減少
+
+npc_aghsfort_juggernaut_healing_ward: |-
+  Healing Ward
 
 DOTA_Tooltip_ability_aghsfort2_drow_ranger_frost_arrows: |-
   Frost Arrows
@@ -39821,6 +40052,9 @@ DOTA_Tooltip_ability_aghsfort2_drow_ranger_multishot_arrow_damage_pct: |-
 
 DOTA_Tooltip_ability_aghsfort2_drow_ranger_multishot_range: |-
   矢の射程:
+
+DOTA_Tooltip_ability_aghsfort2_drow_ranger_marksmanship: |-
+  Marksmanship
 
 DOTA_Tooltip_ability_aghsfort2_drow_ranger_marksmanship_Description: |-
   スローダウンとフォーカスを行って、攻撃の範囲とダメージを増加させる。<br><br><b>パッシブ:</b> Drow Rangerとその周囲のレンジヒーローに、現在のAgilityに応じたボーナスAgilityを付与する。このオーラは範囲%aura_disable_range%内に敵ヒーローがいる場合無効化される。
@@ -40386,6 +40620,9 @@ DOTA_Tooltip_ability_aghsfort_special_luna_eclipse_lunar_focus_frequency: |-
 DOTA_Tooltip_ability_aghsfort_special_luna_lucent_beam_glaives: |-
   Crescent Moon
 
+DOTA_Tooltip_ability_aghsfort_special_luna_lucent_beam_glaives_Description: |-
+  Lucent Beamが地点指定可能になる。Lucent Beamの最初の対象の周囲Moon Glaiveの範囲内にいる敵に攻撃を放つ。
+
 DOTA_Tooltip_ability_aghsfort_special_luna_lunar_blessing_leap_Description: |-
   Lunar Blessingのクールダウンが%cooldown_reduction%%%減少し、キャストは即座に行われ、前方射程%leap_distance%まで跳躍し、跨いだ対象にLunar Blessingのダメージボーナスの%damage_multiplier%倍と同じ威力のLucent Beamを叩き込むようになる。
 
@@ -40473,47 +40710,320 @@ aghsfort_luna_eclipse_percent_cooldown_mana_cost: |-
 aghsfort_luna_eclipse_radius: |-
   +{s:value} {s:ability_name} 範囲
 
+DOTA_Tooltip_ability_aghsfort_lich_frost_nova: |-
+  Frost Blast
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_nova_Description: |-
+  対象の敵ユニットにダメージを与える霜を吹き付け、エリアダメージを与え、移動速度と攻撃速度を %abilityduration% 秒間低下させる。 主な対象は基本ダメージと範囲ダメージの両方を受ける。
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_nova_aoe_damage: |-
+  エリアダメージ:
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_nova_target_damage: |-
+  対象ダメージ:
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_nova_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_nova_slow_movement_speed: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_nova_slow_attack_speed: |-
+  攻撃速度減少:
+
+DOTA_Tooltip_ability_aghsfort_lich_sinister_gaze: |-
+  Sinister Gaze
+
+DOTA_Tooltip_ability_aghsfort_lich_sinister_gaze_Description: |-
+  チャネリング - ターゲット地点の半径 %aoe% の敵ユニットに催眠術をかけ、自分と敵ユニットの間の地点に移動させ、自分の最大マナの割合分を回復させる。チャネリング中は他のアビリティを使用することができる。
+
+DOTA_Tooltip_ability_aghsfort_lich_sinister_gaze_Lore: |-
+  Mind the cold...
+
+DOTA_Tooltip_ability_aghsfort_lich_sinister_gaze_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_aghsfort_lich_sinister_gaze_destination: |-
+  %移動距離:
+
+DOTA_Tooltip_ability_aghsfort_lich_sinister_gaze_mana_drain: |-
+  %最大マナ回復:
+
+DOTA_Tooltip_ability_aghsfort_lich_sinister_gaze_abilitycastrange: |-
+  キャスト範囲:
+
+DOTA_Tooltip_ability_aghsfort_lich_sinister_gaze_aoe: |-
+  範囲:
+
+DOTA_Tooltip_ability_aghsfort_lich_ice_spire: |-
+  Ice Spire
+
+DOTA_Tooltip_ability_aghsfort_lich_ice_spire_Description: |-
+  持続時間%秒の間、ターゲット地点に氷柱を作り、%aura_radius%の範囲内にいる敵を%bonus_movespeed%%減速させる。<br><br>Chain Frostは範囲内に他の敵がいなければ氷柱にバウンスすることができる。
+
+DOTA_Tooltip_ability_aghsfort_lich_ice_spire_impact_damage: |-
+  衝撃ダメージ:
+
+DOTA_Tooltip_ability_aghsfort_lich_ice_spire_impact_radius: |-
+  衝撃範囲:
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_shield: |-
+  Frost Shield
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_shield_Description: |-
+  対象の周囲に魔法の霜の盾を張り、自分に対する攻撃によるダメージを軽減する。シールドが有効な間、氷の魔法が近くの敵ユニットに%interval%秒ごとに影響を与え、小ダメージを与え、スローにする。
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_shield_attack_count: |-
+  攻撃回数:
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_shield_damage_reduction: |-
+  %ダメージ軽減:
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_shield_damage: |-
+  ダメージ:
+
 DOTA_Tooltip_ability_aghsfort_lich_frost_shield_movement_slow: |-
   %スロー:
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_shield_range: |-
+  範囲:
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_shield_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_shield_duration: |-
+  バフ効果時間:
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_shield_Note0: |-
+  スペル耐性のある敵は、ダメージやスローの影響を受けない。
+
+DOTA_Tooltip_ability_aghsfort_lich_frost_shield_Note1: |-
+  Frost Shieldは建物にかけることができる。
+
+DOTA_Tooltip_ability_aghsfort_lich_chain_frost: |-
+  Chain Frost
+
+DOTA_Tooltip_ability_aghsfort_lich_chain_frost_Description: |-
+  霜の球体を放ち、近くの敵ユニット間で最大%jumps%回跳ね、当たるたびにスローとダメージを与える。バウンドするたびに後続のバウンドのダメージが増加する。
+
+DOTA_Tooltip_ability_aghsfort_lich_chain_frost_Note0: |-
+  Chain Frostはディスジョイントできない。
+
+DOTA_Tooltip_ability_aghsfort_lich_chain_frost_Note1: |-
+  Chain Frostの移動速度は%projectile_speed%。
+
+DOTA_Tooltip_ability_aghsfort_lich_chain_frost_Note2: |-
+  Chain Frostはゾンビには跳ねない。
+
+DOTA_Tooltip_ability_aghsfort_lich_chain_frost_damage: |-
+  跳ねる毎のダメージ:
+
+DOTA_Tooltip_ability_aghsfort_lich_chain_frost_jumps: |-
+  跳ね返り回数:
+
+DOTA_Tooltip_ability_aghsfort_lich_chain_frost_jump_range: |-
+  跳ねる範囲:
+
+DOTA_Tooltip_ability_aghsfort_lich_chain_frost_slow_movement_speed: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_aghsfort_lich_chain_frost_slow_attack_speed: |-
+  攻撃速度減少:
+
+DOTA_Tooltip_ability_aghsfort_lich_chain_frost_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_aghsfort_lich_chain_frost_bonus_jump_damage: |-
+  増加ダメージ:
+
+DOTA_Tooltip_ability_aghsfort_special_lich_frost_nova_root_disarm: |-
+  Frozen Solid
 
 DOTA_Tooltip_ability_aghsfort_special_lich_frost_nova_root_disarm_Description: |-
   Frost Novaの爆風は敵を氷に包み込み、ルートとディスアーム状態にする。
 
+DOTA_Tooltip_ability_aghsfort_special_lich_frost_nova_applies_frost_shield: |-
+  Friendly Frosting
+
+DOTA_Tooltip_ability_aghsfort_special_lich_frost_nova_applies_frost_shield_Description: |-
+  Frost Novaは近くの味方ヒーローにFrost Shieldを適用する。
+
+DOTA_Tooltip_ability_aghsfort_special_lich_frost_nova_execute_refund: |-
+  Death Dealer's Discount
+
 DOTA_Tooltip_ability_aghsfort_special_lich_frost_nova_execute_refund_Description: |-
   指定した対象に与える基本ダメージと範囲ダメージを%primary_target_damage_pct%%%増加させる。指定した対象を殺した場合、マナコストの%mana_cost_pct%%%が払い戻され、クールダウンが%cooldown_pct%%%短縮される。
+
+DOTA_Tooltip_ability_aghsfort_special_lich_frost_nova_aoe_attacks: |-
+  Frost Splinters
 
 DOTA_Tooltip_ability_aghsfort_special_lich_frost_nova_aoe_attacks_Description: |-
   Frost Novaでスローになった敵に対する物理攻撃は、その攻撃ダメージの%splash_damage_pct%%%を近くの敵に魔法ダメージとして与える。ダメージ範囲はFrost Blastと同じ。
 
+DOTA_Tooltip_ability_aghsfort_special_lich_frost_shield_magic_resist_debuff_and_stun: |-
+  Shiver Shield
+
+DOTA_Tooltip_ability_aghsfort_special_lich_frost_shield_magic_resist_debuff_and_stun_Description: |-
+  Frost Shieldの各パルスは敵に%magic_resist_reduction%スタッキング魔法抵抗減少を適用し、ミニスタン状態にする。最大で%max_stacks%回まで積み重ねることができる。
+
+DOTA_Tooltip_ability_aghsfort_special_lich_frost_shield_heal: |-
+  Cold Comfort
+
+DOTA_Tooltip_ability_aghsfort_special_lich_frost_shield_heal_Description: |-
+  Frost Shieldの効果を受けた味方は周囲の生命エネルギーを吸収し、各パルスで与えたダメージの%heal_percent%%を回復する。
+
+DOTA_Tooltip_ability_aghsfort_special_lich_frost_shield_frost_giant: |-
+  Frost Giant
+
 DOTA_Tooltip_ability_aghsfort_special_lich_frost_shield_frost_giant_Description: |-
   Frost Shieldの効果を受けた味方は巨大化し、%movement_speed%の移動速度を得て、あらゆる地形の上を通ることができ、立っている敵に毎秒LichのIntellectの%pct_int_damage_per_second%%%のダメージを与える。
+
+DOTA_Tooltip_ability_aghsfort_special_lich_frost_shield_dispels: |-
+  Anti-Magic Shield
+
+DOTA_Tooltip_ability_aghsfort_special_lich_frost_shield_dispels_Description: |-
+  Frost Shieldを味方にかけると、強力なディスペルをかけ、%immunity_duration%秒間スペル耐性を付与する。
+
+DOTA_Tooltip_ability_aghsfort_special_lich_sinister_gaze_spawns_ice_spire: |-
+  Sinister Spire
 
 DOTA_Tooltip_ability_aghsfort_special_lich_sinister_gaze_spawns_ice_spire_Description: |-
   Sinister Gazeは効果の中心にIce Spireを作り、敵をLichではなく、Ice Spireに引き寄せる。Ice Spireは%duration%秒間続き、近くの敵の移動速度を%bonus_movespeed%%%減少させる。
 
+DOTA_Tooltip_ability_aghsfort_special_lich_sinister_gaze_drains_life: |-
+  Life Leech
+
 DOTA_Tooltip_ability_aghsfort_special_lich_sinister_gaze_drains_life_Description: |-
   Sinister Gazeは回復したマナの%mana_burn_pct%%%をダメージとして与え、同じだけLichを回復させる。
+
+DOTA_Tooltip_ability_aghsfort_special_lich_sinister_gaze_raises_skeletons: |-
+  Skeletal Summoning
+
+DOTA_Tooltip_ability_aghsfort_special_lich_sinister_gaze_raises_skeletons_Description: |-
+  LichはSinister Gazeの効果を受けた各敵の横に骸骨戦士を召喚する。骸骨の基本攻撃力は、Sinister Gazeのマナ回復率と同じ割合で上昇する。 Skeletonsの持続時間は%skeleton_duration%秒。
+
+DOTA_Tooltip_ability_aghsfort_special_lich_chain_frost_split: |-
+  Splitting Cold
+
+DOTA_Tooltip_ability_aghsfort_special_lich_chain_frost_split_Description: |-
+  Chain Frostの各バウンスは、少なくとも2つの可能なターゲットがある場合、2つのボルトに分割される。残りのバウンスの合計の半分がそれぞれのボルトに転送される。
+
+DOTA_Tooltip_ability_aghsfort_special_lich_chain_frost_applies_frost_shield: |-
+  Friendship Chain
 
 DOTA_Tooltip_ability_aghsfort_special_lich_chain_frost_applies_frost_shield_Description: |-
   Chain Frostは味方ヒーローを対象にしてバウンスし、Frost Shieldを付与することができる。Chain Frostに%extra_jumps%の追加バウンスを追加する。
 
+DOTA_Tooltip_ability_aghsfort_special_lich_chain_frost_applies_frost_nova: |-
+  Blast Chain
+
 DOTA_Tooltip_ability_aghsfort_special_lich_chain_frost_applies_frost_nova_Description: |-
   Chain Frostのバウンドは、敵の周りにFrost Blastのバーストを発生させる。
+
+DOTA_Tooltip_modifier_aghsfort_lich_frost_shield_magic_resist_debuff: |-
+  Shiver Shield
+
+DOTA_Tooltip_modifier_aghsfort_lich_frost_shield_magic_resist_debuff_Description: |-
+  魔法耐性が %dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%% で低下する。
 
 DOTA_Tooltip_modifier_aghsfort_lich_frost_giant_Description: |-
   %dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT% 移動速度を得て、あらゆる地形を撫で、足下のユニットに秒間%dMODIFIER_PROPERTY_TOOLTIP% ダメージを与える。
 
+DOTA_Tooltip_modifier_aghsfort_lich_frostnova_slow: |-
+  Frost Blast Slow
+
+DOTA_Tooltip_modifier_aghsfort_lich_frostnova_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し, 攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少
+
+DOTA_Tooltip_modifier_aghsfort_lich_chainfrost_slow: |-
+  Chain Frostによるスロー
+
+DOTA_Tooltip_modifier_aghsfort_lich_chainfrost_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し, 攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少
+
+DOTA_Tooltip_modifier_aghsfort_lich_frostarmor_slow: |-
+  Freezingによるスロー
+
 DOTA_Tooltip_modifier_aghsfort_lich_frostarmor_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
+
+DOTA_Tooltip_modifier_aghsfort_lich_attack_slow_debuff: |-
+  Freezingによるスロー
 
 DOTA_Tooltip_modifier_aghsfort_lich_attack_slow_debuff_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
 
+DOTA_Tooltip_modifier_aghsfort_lich_frost_shield: |-
+  Frost Shield
+
+DOTA_Tooltip_modifier_aghsfort_lich_frost_shield_Description: |-
+  あなたに対する物理ダメージを軽減する。
+
+DOTA_Tooltip_modifier_aghsfort_lich_frost_shield_slow: |-
+  Frost Shield
+
 DOTA_Tooltip_modifier_aghsfort_lich_frost_shield_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_modifier_aghsfort_lich_sinister_gaze: |-
+  Sinister Gaze
+
+DOTA_Tooltip_modifier_aghsfort_lich_sinister_gaze_Description: |-
+  あなたはLichのSinister Gazeに対して無力！
+
+DOTA_Tooltip_modifier_aghsfort_lich_sinister_gaze_self: |-
+  Sinister Gaze
+
+DOTA_Tooltip_modifier_aghsfort_lich_sinister_gaze_self_Description: |-
+  敵を自分に引き寄せ、マナを獲得する。
+
+DOTA_Tooltip_modifier_aghsfort_lich_sinister_gaze_summon: |-
+  Summoned with Sinister Gaze
+
+DOTA_Tooltip_modifier_aghsfort_lich_ice_spire_debuff: |-
+  Ice Spire
+
 DOTA_Tooltip_modifier_aghsfort_lich_ice_spire_debuff_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+aghsfort_lich_frost_nova_mana_cost_cooldown: |-
+  {s:value1}% {s:ability_name} クールダウン/マナコスト減少
+
+aghsfort_lich_frost_nova_damage_upgrade: |-
+  +{s:value} {s:ability_name} エリアダメージ
+
+aghsfort_lich_frost_nova_radius_upgrade: |-
+  +{s:value} {s:ability_name}範囲
+
+aghsfort_lich_frost_shield_mana_cost_cooldown: |-
+  {s:value1}% {s:ability_name} クールダウン/マナコスト減少
+
+aghsfort_lich_frost_shield_damage_upgrade: |-
+  +{s:value} {s:ability_name} パルス毎のダメージ
+
+aghsfort_lich_frost_shield_duration_upgrade: |-
+  +{s:value}s {s:ability_name} 効果時間
+
+aghsfort_lich_frost_shield_damage_reduction_upgrade: |-
+  +{s:value}% {s:ability_name} ダメージ軽減
+
+aghsfort_lich_sinister_gaze_mana_cost_cooldown: |-
+  {s:value1}% {s:ability_name} クールダウン/マナコスト減少
+
+aghsfort_lich_sinister_gaze_radius_upgrade: |-
+  +{s:value} {s:ability_name}範囲
+
+aghsfort_lich_sinister_gaze_mana_drained_upgrade: |-
+  +{s:value}% {s:ability_name} マナ吸収
+
+aghsfort_lich_chain_frost_mana_cost_cooldown: |-
+  {s:value1}% {s:ability_name} クールダウン/マナコスト減少
+
+aghsfort_lich_chain_frost_jump_range_upgrade: |-
+  +{s:value} {s:ability_name} バウンス範囲
+
+aghsfort_lich_chain_frost_damage_upgrade: |-
+  +{s:value} {s:ability_name} バウンス毎のダメージ
 
 aghsfort_lich_chain_frost_jumps_upgrade: |-
   +{s:value} {s:ability_name} 跳ねる回数
@@ -42221,6 +42731,9 @@ DOTA_Tooltip_modifier_item_ambient_sorcery_effect: |-
 DOTA_Tooltip_modifier_item_ambient_sorcery_effect_Description: |-
   このユニットは魔法ダメージに弱くなっている。
 
+DOTA_Tooltip_Ability_item_bear_cloak: |-
+  Cloak of the Bear
+
 DOTA_Tooltip_Ability_item_bear_cloak_Description: |-
   <h1>オーラ: Rough Bearskin</h1>近くの味方に%aura_bonus_magic_resist%%ボーナス魔法耐性を与える。
 
@@ -42296,11 +42809,21 @@ DOTA_Tooltip_ability_item_cursed_item_slot: |-
 DOTA_Tooltip_ability_item_cursed_item_slot_Description: |-
   <h1>パッシブ: Continuum Curse</h1>このアイテムスロットは、アイテムには使用できません。 ボスを倒すか、コンティニュアムキーを見つけると呪いが解けます。
 
+DOTA_Tooltip_ability_item_cursed_key: |-
+  Continuum Key
+
 DOTA_Tooltip_ability_item_cursed_key_Description: |-
   <h1>アクティブ: Unlock</h1>インベントリにかかっているコンティニュアムの呪いを取り除き、使用可能にする。
 
 DOTA_Tooltip_Ability_item_aghsfort_bloodstone: |-
   Vault Bloodstone
+
+DOTA_Tooltip_ability_item_aghsfort_bloodstone_Description: |-
+  <h1>アクティブ: Bloodpact</h1> 最大マナの%mana_cost_percentage%%を%restore_duration%秒間のHP自然回復に回す。
+  <h1>パッシブ: Mana Battery</h1>チャージごとに、%regen_per_charge%マナ回復と %amp_per_charge%%%スペル増幅を得る。近くでキャプテンまたはボスがキルされると%kill_charges%チャージを得る。自分が死亡した場合、%death_charges%チャージを失う。購入時のチャージは%initial_charges_tooltip%。<br><br>1回のエンカウントで<font color='#F40000'>最大2チャージ</font>まで獲得可能。
+
+DOTA_Tooltip_ability_item_aghsfort_bloodstone_Lore: |-
+  Bloodstoneの鮮やかなルビー色は、戦場では紛れもなく、持ち主は無限の活力と精神力を持つように見える。
 
 DOTA_Tooltip_ability_item_aghsfort_bloodstone_bonus_health: |-
   +$health
