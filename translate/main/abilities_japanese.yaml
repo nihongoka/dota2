@@ -8156,6 +8156,9 @@ DOTA_Tooltip_ability_zuus_lightning_bolt_damage: |-
 DOTA_Tooltip_ability_zuus_lightning_bolt_Note0: |-
   このスキルを使って、スペルやアイテムの詠唱を中断できる。
 
+DOTA_Tooltip_ability_zuus_static_field: |-
+  Static Field
+
 DOTA_Tooltip_ability_zuus_static_field_Description: |-
   Zeusの攻撃またはアビリティが命中したすべての敵を感電させ、敵の現在の体力の割合分のダメージを与える。
 
@@ -8189,6 +8192,9 @@ DOTA_Tooltip_Facet_zuus_divine_rampage: |-
 DOTA_Tooltip_Facet_zuus_divine_rampage_Description: |-
   Thundergod's Wrathが敵をキルした場合、ほかの敵にさらにダメージを与える。
 
+DOTA_Tooltip_ability_zuus_thundergods_wrath: |-
+  Thundergod's Wrath
+
 DOTA_Tooltip_ability_zuus_thundergods_wrath_Description: |-
   あらゆる場所にいる全ての敵ヒーローに稲妻を打ち込み、ダメージを与える。打ち込んだとき、ダメージを与える前に各ヒーローの周囲の看破付きの視界を得る。
 
@@ -8213,8 +8219,14 @@ DOTA_Tooltip_Ability_zuus_thundergods_wrath_grow_kill_amp: |-
 DOTA_Tooltip_ability_zuus_thundergods_wrath_abilitydraft_note: |-
   <span class="ADWarning">Numbusでダメージを与えるには<b>Lightning Bolt</b>をドラフトする必要がある。</span>
 
+DOTA_Tooltip_ability_zuus_cloud: |-
+  Nimbus
+
 DOTA_Tooltip_ability_zuus_cloud_Description: |-
   マップ上の任意の場所に嵐の雲を作成し、近くにいる敵へ自動的にLightning Boltを打ち込む。
+
+DOTA_Tooltip_ability_zuus_cloud_cloud_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_zuus_cloud_cloud_bolt_interval: |-
   Lightning Bolt 基本クールダウン:
@@ -8224,6 +8236,9 @@ DOTA_Tooltip_ability_zuus_cloud_cloud_radius: |-
 
 DOTA_Tooltip_ability_zuus_cloud_tooltip_fragile_pips: |-
   離散体力:
+
+DOTA_Tooltip_ability_zuus_cloud_Note0: |-
+  敵ヒーローが壊した場合、%cloud_bounty_tooltip% ゴールドを与える。
 
 DOTA_Tooltip_ability_zuus_cloud_Note1: |-
   Zeusの現在のレベルのLightning Boltを最も近い敵ユニットにキャストする。
