@@ -157,6 +157,9 @@ scenario_warding_task_buy_sentry_ward: |-
 scenario_warding_task_do_not_die: |-
   死ぬな!
 
+scenario_items_task_buy_tango: |-
+  Tangoを購入
+
 scenario_mechanics_task_buy_tango: |-
   Tangoを購入
 
