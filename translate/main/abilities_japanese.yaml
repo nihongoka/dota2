@@ -34660,8 +34660,23 @@ DOTA_Tooltip_ability_item_satanic_lifesteal_percent: |-
 DOTA_Tooltip_modifier_item_satanic_unholy: |-
   Unholy Rage
 
+DOTA_Tooltip_ability_item_sheepstick_Description: |-
+  <h1>アクティブ: Hex</h1>対象を%sheep_duration%秒間無害な生物に変身させる。 対象の基本移動速度は%sheep_movement_speed%となり、サイレンス、ミュート、ディスアームの効果を受ける。<br>対象がイリュージョンの場合、即座に破壊する。
+
 DOTA_Tooltip_ability_item_sheepstick_Note0: |-
   対象の基本移動速度は%sheep_movement_speed%となるが、移動速度を最大にするバフは解除されない。
+
+DOTA_Tooltip_ability_item_sheepstick_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_sheepstick_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_sheepstick_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_sheepstick_bonus_mana_regen: |-
+  +$mana_regen
 
 DOTA_Tooltip_ability_item_sheepstick_bonus_mana: |-
   +$mana
@@ -34669,8 +34684,31 @@ DOTA_Tooltip_ability_item_sheepstick_bonus_mana: |-
 DOTA_Tooltip_ability_item_sheepstick_cast_range_bonus: |-
   +$cast_range
 
+DOTA_Tooltip_ability_item_shivas_guard_Description: |-
+  <h1>アクティブ: Arctic Blast</h1>凍てつく波動を放出し、周囲の敵に%blast_damage%の魔法ダメージと、%blast_debuff_duration%秒間の%blast_movement_speed%%%移動速度減少を与える。<br><br>範囲: %blast_radius%
+
+  <h1>パッシブ: Freezing Aura</h1> 敵ユニットの攻撃速度を%aura_attack_speed%減少させる。<br><br>効果範囲: %aura_radius%
+
+DOTA_Tooltip_ability_item_shivas_guard_Note0: |-
+  息吹は%blast_speed%のスピードで最大範囲である%blast_radius%まで広がる。
+
+DOTA_Tooltip_ability_item_shivas_guard_Note3: |-
+  複数のChasm Stoneやその派生アイテムによる効果範囲ボーナスはスタックしない。
+
+DOTA_Tooltip_ability_item_shivas_guard_bonus_aoe: |-
+  +$aoe_bonus
+
+DOTA_Tooltip_ability_item_shivas_guard_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_shivas_guard_bonus_hp_regen: |-
+  +$hp_regen
+
 DOTA_Tooltip_modifier_item_shivas_guard_aura: |-
   Freezing Aura
+
+DOTA_Tooltip_modifier_item_shivas_guard_aura_Description: |-
+  攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
 
 DOTA_Tooltip_modifier_item_shivas_guard_blast: |-
   Arctic Blast
@@ -34678,14 +34716,83 @@ DOTA_Tooltip_modifier_item_shivas_guard_blast: |-
 DOTA_Tooltip_modifier_item_shivas_guard_blast_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_ability_item_skadi_Description: |-
+  <h1>パッシブ: Cold Attack</h1>装備者の通常攻撃が相手がメレーなら%cold_slow_melee%%%、相手がレンジなら%cold_slow_ranged%%%分、移動速度を減少させる。また、攻撃速度も%cold_attack_slow_melee%%%減少させ、全ての体力回復を%restoration_reduction%%%阻害する効果が%cold_duration%秒続く。
+
+DOTA_Tooltip_ability_item_skadi_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_ability_item_skadi_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_skadi_bonus_mana: |-
+  +$mana
+
 DOTA_Tooltip_modifier_item_skadi_slow: |-
   Eye of Skadi Cold Attack
+
+DOTA_Tooltip_ability_item_slippers_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_sobi_mask_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_soul_booster_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_soul_booster_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_soul_ring_Description: |-
+  <h1>アクティブ: Sacrifice</h1>  %AbilityHealthCost%体力を消費することで%mana_gain%のマナを得る。効果は %duration% 秒間継続する.<br><br>もしマナ増加がマナプールを超えてしまう場合、マナプールを使用するより先に消費されるマナを作り出す。
+
+DOTA_Tooltip_ability_item_soul_ring_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_soul_ring_bonus_armor: |-
+  +$armor
 
 DOTA_Tooltip_modifier_item_soul_ring_buff: |-
   Sacrifice
 
+DOTA_Tooltip_ability_item_staff_of_wizardry_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_stout_shield_Description: |-
+  <h1>パッシブ: Damage Block</h1>%block_chance%%%の確率で、メレーヒーローには%damage_block_melee%、レンジヒーローには%damage_block_ranged% のダメージをブロックする効果を付与する。
+
+DOTA_Tooltip_ability_item_talisman_of_evasion_bonus_evasion: |-
+  %+$evasion
+
+DOTA_Tooltip_ability_item_tango_Description: |-
+  <h1>使用: Devour</h1> 対象の木を消費し%health_regen%の体力自然回復を%buff_duration%秒間得る。Ironwood Treeの木を消費した場合、倍の効果時間を得る。<br><br>%tooltip_charges%個ずつセットで売っている。  味方ヒーローを対象にすることで、Tangoを1つあげることができる。<br><br>木の範囲: %abilitycastrange%
+
+DOTA_Tooltip_ability_item_tango_single_Description: |-
+  <h1>使用: Devour</h1> 対象の木を消費し%health_regen%の体力自然回復を%buff_duration%秒間得る。Ironwood Treeの木を消費した場合、倍の効果時間を得る。<br><br>木の範囲: %abilitycastrange%
+
+DOTA_Tooltip_ability_item_tpscroll_Description: |-
+  <h1>使用: Teleport</h1>%tooltip_channel_time%秒の詠唱のあと、味方の建造物の近くへとテレポートする。 <br><br>ダブルクリックすると、味方ベースの泉へとテレポートする。
+
 DOTA_Tooltip_ability_item_tpscroll_Note1: |-
   テレポートはルートを受けると中断する。
+
+DOTA_Tooltip_ability_item_tranquil_boots_Description: |-
+  <h1>パッシブ: Respite</h1> 敵ヒーローを攻撃するかユニットから攻撃を受けたとき、%break_time%秒間、体力自然回復のボーナスが%broken_health_regen%まで弱体化し、移動速度ボーナスも%broken_movement_speed%まで弱体化する。
+
+  複数個の靴による移動速度ボーナスは重複しない。
+
+DOTA_Tooltip_ability_item_tranquil_boots_bonus_movement_speed: |-
+  +$move_speed
+
+DOTA_Tooltip_ability_item_tranquil_boots_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_travel_boots_Description: |-
+  <h1>Upgrade: Town Portal Scroll</h1>Town Portal Scrollを強化する。味方ユニットを対象にすることができるようになり、クールダウンが減少し、Town Portal Scrollのチャージを消費しなくなる。 ↵
+  複数の靴を所持しても移動速度ボーナスは重複しない。
+
+DOTA_Tooltip_ability_item_travel_boots_bonus_movement_speed: |-
+  +$move_speed
 
 DOTA_Tooltip_ability_item_travel_boots_tp_cooldown: |-
   TOWN PORTAL SCROLLクールダウン:
@@ -34700,8 +34807,14 @@ DOTA_Tooltip_ability_item_travel_boots_2_Description: |-
   <h1>Upgrade: Town Portal Scroll</h1>Town Portal Scrollを強化する。味方ユニットとヒーローを対象にとることができるようになり、クールダウン、詠唱時間が減少し、Town Portal Scrollのチャージを消費しなくなる。
   複数の靴を所持しても移動速度ボーナスは重複しない。
 
+DOTA_Tooltip_ability_item_travel_boots_2_bonus_movement_speed: |-
+  +$move_speed
+
 DOTA_Tooltip_ability_item_travel_boots_2_tp_channel_time: |-
   TOWN PORTAL SCROLL詠唱時間:
+
+DOTA_Tooltip_ability_item_ultimate_orb_bonus_all_stats: |-
+  +$all
 
 DOTA_Tooltip_modifier_item_aghanims_shard: |-
   Aghanim's Shard
@@ -34712,14 +34825,23 @@ DOTA_Tooltip_modifier_item_aghanims_shard_Description: |-
 DOTA_Tooltip_modifier_item_aghanims_shard_permanent_buff: |-
   Aghanim's Shard
 
+DOTA_Tooltip_modifier_item_aghanims_shard_permanent_buff_Description: |-
+  魔法のクリスタルの小さな欠片によって、隠れたポテンシャルが引き出された。
+
 DOTA_Tooltip_modifier_item_aghanims_shard_2: |-
   Aghanim's Shard
 
 DOTA_Tooltip_modifier_item_aghanims_shard_2_Description: |-
   Aghanim's Shard.
 
+DOTA_Tooltip_ability_item_aghanims_shard_Description: |-
+  <h1>パッシブ: Ability Upgrade</h1>既存の能力をアップグレードしたり、新しい能力をヒーローに追加したりする。
+
 DOTA_Tooltip_ability_item_aghanims_shard_bonus_all_stats: |-
   +$all
+
+DOTA_Tooltip_ability_item_aghanims_shard_roshan_Description: |-
+  <h1>パッシブ: Ability Upgrade</h1>既存の能力をアップグレードしたり、新しい能力をヒーローに追加したりする。
 
 DOTA_Tooltip_ability_item_aghanims_shard_roshan_Lore: |-
   一人の魔法使いだけがその起源を知っている。この神秘的なクリスタルの破片は有名なセプターと同じくらい切望されている。
@@ -34727,17 +34849,141 @@ DOTA_Tooltip_ability_item_aghanims_shard_roshan_Lore: |-
 DOTA_Tooltip_ability_item_aghanims_shard_roshan_bonus_all_stats: |-
   +$all
 
+DOTA_Tooltip_ability_item_ultimate_scepter_Description: |-
+  <h1>パッシブ: Ability Upgrade</h1>全てのヒーローのUltスキルやアビリティを強化する。
+
+DOTA_Tooltip_ability_item_ultimate_scepter_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_ability_item_ultimate_scepter_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_ultimate_scepter_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_ultimate_scepter_2_Description: |-
+  <h1>パッシブ: Ability Upgrade</h1>全てのヒーローのUltスキルやアビリティを強化する。
+
+DOTA_Tooltip_ability_item_ultimate_scepter_2_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_ability_item_ultimate_scepter_2_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_ultimate_scepter_2_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_ultimate_scepter_roshan_Description: |-
+  <h1>パッシブ: Ability Upgrade</h1>全ヒーローのUltスキルやいくつかのアビリティを強化する。
+
 DOTA_Tooltip_ability_item_ultimate_scepter_roshan_Lore: |-
   半神のような力を持つ魔法使いの杖。
 
+DOTA_Tooltip_ability_item_urn_of_shadows_Description: |-
+  <h1>アクティブ: Soul Release</h1>味方に使用した時は毎秒%soul_heal_amount% の体力回復効果を付与し、敵に使用した場合は毎秒%soul_damage_amount%のダメージを与える。<br><br>%duration%秒間持続する。<br><br> 範囲%soul_radius%以内で敵ヒーローが死んだときにチャージを得る。
+
+DOTA_Tooltip_ability_item_urn_of_shadows_Note1: |-
+  味方のユニットが敵のヒーローかRoshanに攻撃された場合、この効果は失われる。
+
+DOTA_Tooltip_ability_item_urn_of_shadows_Note2: |-
+  スペルブロックとスペル反射を誘発させない。
+
 DOTA_Tooltip_ability_item_urn_of_shadows_bonus_health: |-
   +$health
+
+DOTA_Tooltip_ability_item_urn_of_shadows_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_urn_of_shadows_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_urn_of_shadows_bonus_all_stats: |-
+  +$all
 
 DOTA_Tooltip_modifier_item_urn_heal: |-
   Soul Release
 
 DOTA_Tooltip_modifier_item_urn_damage: |-
   Soul Release
+
+DOTA_Tooltip_ability_item_essence_distiller_Description: |-
+  <h1>アクティブ: Soul Release</h1> 味方に使用した時は毎秒%soul_heal_amount% の体力回復効果を付与する。<br><br>地点指定で発動することができ、そうした場合%ground_duration%秒間地面に滞留し、最初に%latch_range%範囲内に入った敵に対して発動される。敵に対して発動すると毎秒%soul_damage_amount%のダメージを与え、看破し、その敵の視界を装備者のチームが得られる。<br><br>%duration%秒間持続する。<br><br>範囲%soul_radius%以内で敵ヒーローが死んだときにチャージを得る。
+
+DOTA_Tooltip_ability_item_essence_distiller_Note0: |-
+  空のEssence Distillerは2チャージ溜まる。
+
+DOTA_Tooltip_ability_item_essence_distiller_Note1: |-
+  死んだヒーローに一番近いEssence Distillerにのみチャージが貯まる。
+
+DOTA_Tooltip_ability_item_essence_distiller_Note2: |-
+  味方のユニットが敵のヒーローかRoshanに攻撃された場合、この効果は失われる。
+
+DOTA_Tooltip_ability_item_essence_distiller_Note3: |-
+  スペルブロックとスペルリフレクションを誘発させない。
+
+DOTA_Tooltip_ability_item_essence_distiller_Note4: |-
+  滞留中はその場所の周囲%latch_vision%の視界を得る。滞留が終了すると%linger_after_latch_duration%秒かけて視界は狭くなって無くなる。
+
+DOTA_Tooltip_ability_item_essence_distiller_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_essence_distiller_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_essence_distiller_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_ability_item_essence_distiller_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_modifier_item_essence_distiller_heal: |-
+  Soul Release
+
+DOTA_Tooltip_modifier_item_essence_distiller_heal_Description: |-
+  毎秒%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%体力回復している。
+
+DOTA_Tooltip_modifier_item_essence_distiller_damage: |-
+  Soul Release
+
+DOTA_Tooltip_modifier_item_essence_distiller_damage_Description: |-
+  秒間%dMODIFIER_PROPERTY_TOOLTIP%ダメージ受けている。
+
+DOTA_Tooltip_modifier_item_essence_distiller_vision: |-
+  Soul Release
+
+DOTA_Tooltip_modifier_item_essence_distiller_vision_Description: |-
+  敵チームに視界を確保されている。
+
+DOTA_Tooltip_ability_item_vanguard_Description: |-
+  <h1>パッシブ: Damage Block</h1> %block_chance%%% の確率で、メレーヒーローには %block_damage_melee% のダメージを、レンジヒーローには %block_damage_ranged% のダメージをブロックする効果を付与する。
+
+DOTA_Tooltip_ability_item_vanguard_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_vanguard_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_crimson_guard_Description: |-
+  <h1>アクティブ: Guard</h1> %duration%秒間、味方ヒーローと味方の建造物に%block_chance_active%%%の確率で、(%block_damage_active% + 所有者の最大体力の%max_hp_pct%%%)のダメージをブロックする効果を付与する。<br><br>効果範囲: %bonus_aoe_radius%
+
+  <h1>パッシブ: Damage Block</h1> %block_chance%%%の確率で、メレーヒーローには%block_damage_melee%ダメージを、レンジヒーローには %block_damage_ranged%ダメージをブロックする効果を付与する。
+
+  <h1>パッシブ: Buckler Aura</h1> 近くのプレイヤーユニットに%bonus_aoe_armor%アーマーを付与する。<br><br>範囲: %aura_radius%
+
+DOTA_Tooltip_ability_item_crimson_guard_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_crimson_guard_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_crimson_guard_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_crimson_guard_Note1: |-
+  レンジヒーローに対してGuardのバフは%block_penalty_ranged%少ないダメージをブロックする。
+
+DOTA_Tooltip_ability_item_crimson_guard_Note2: |-
+  GuardはCrimson GuardのGuardがクールダウンの間、再獲得することができない。
 
 DOTA_Tooltip_modifier_item_crimson_guard_aura: |-
   Crimson Guard アーマーボーナス
@@ -34754,6 +35000,15 @@ DOTA_Tooltip_modifier_item_crimson_guard_extra_Description: |-
 DOTA_Tooltip_modifier_item_crimson_guard_nostack: |-
   Guard Cooldown
 
+DOTA_Tooltip_ability_item_vitality_booster_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_vladmir_Description: |-
+  <h1>パッシブ: Vladmir's Aura</h1>%lifesteal_aura%%%ライフスティールと、 %damage_aura%%%ボーナスダメージ、%mana_regen_aura%マナ自然回復効果を近くの味方に付与する。<br><br>効果範囲: %aura_radius%
+
+DOTA_Tooltip_ability_item_vladmir_Note0: |-
+  クリープに対するライフスティールは%lifesteal_creeps_tooltip%%%に減少する。
+
 DOTA_Tooltip_ability_item_vladmir_armor: |-
   +$armor
 
@@ -34766,8 +35021,110 @@ DOTA_Tooltip_modifier_item_vladmir_aura: |-
 DOTA_Tooltip_modifier_item_vladmir_aura_Description: |-
   %dMODIFIER_PROPERTY_TOOLTIP%%% ライフスティール、%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%% ボーナスダメージ、%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%アーマー、%fMODIFIER_PROPERTY_MANA_REGEN_CONSTANT% マナ回復効果が付与されている。
 
+DOTA_Tooltip_ability_item_ristuls_devotion_Description: |-
+  <h1>パッシブ: Ristul's Aura</h1>%lifesteal_aura%%%ライフスティール、%spell_lifesteal_aura%%%スペルライフスティール、%damage_aura%%%ボーナスダメージ、%mana_regen_aura%マナ自然回復、%armor_aura%アーマーを周囲の味方に付与する。<br><br>範囲: %aura_radius%
+
+DOTA_Tooltip_ability_item_ristuls_devotion_Note0: |-
+  クリープに対するライフスティールは%lifesteal_creeps_tooltip%%%に弱体化する。
+
+DOTA_Tooltip_ability_item_ristuls_devotion_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_ristuls_devotion_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_modifier_item_ristuls_devotion_aura: |-
+  Ristul's Aura
+
+DOTA_Tooltip_modifier_item_ristuls_devotion_aura_Description: |-
+  %dMODIFIER_PROPERTY_TOOLTIP%%%のライフスティール、%dMODIFIER_PROPERTY_MAGICAL_LIFESTEAL%%%のスペルライフスティール、%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%のダメージ、%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%アーマー、そして%fMODIFIER_PROPERTY_MANA_REGEN_CONSTANT%マナ自然回復を獲得している。
+
+DOTA_Tooltip_ability_item_void_stone_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_tiara_of_selemene_Lore: |-
+  Selemeneの大司祭に授けられた寵愛の象徴。
+
+DOTA_Tooltip_ability_item_tiara_of_selemene_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_ward_observer_Description: |-
+  <h1>使用: Plant</h1>Observer Wardを刺す。Observer Wardは範囲%vision_range_tooltip%の視界をあなたのチームに提供する。 Observer Wardは%duration_minutes_tooltip%分間持続する。<br><br>Ctrlを押しながら使うことで味方に1つ渡すことができる。
+
+DOTA_Tooltip_ability_item_ward_sentry_Description: |-
+  <h1>使用: Plant</h1> 透明のSentry Wardを刺し、トゥルーサイトを提供する。トゥルーサイトは範囲%true_sight_range%以内に存在する敵の透明ユニットやワードを看破する。<br>Sentry Wardは%duration_minutes_tooltip%分間持続する。<br><br>地上の視界を提供することはない。<br>Ctrlを押しながら使うことで味方に一つ渡すことができる。
+
+DOTA_Tooltip_ability_item_ward_dispenser_Description: |-
+  <h1>使用: Plant</h1> 現在選択しているWardを刺す。ダブルクリックすることWardを切り替えることができる。
+
+DOTA_Tooltip_ability_item_ward_dispenser_Note0: |-
+  Ctrlを押しながら味方ヒーローに使用することで、味方に1つ渡すことができる。
+
+DOTA_Tooltip_ability_item_ward_dispenser_observer_vision_range_tooltip: |-
+  視界範囲:
+
+DOTA_Tooltip_ability_item_ward_dispenser_observer_duration_minutes_tooltip: |-
+  視界持続時間 (分):
+
+DOTA_Tooltip_ability_item_ward_dispenser_sentry_duration_minutes_tooltip: |-
+  持続時間(分):
+
+DOTA_Tooltip_ability_item_wraith_band_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_wraith_band_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_wraith_band_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_wraith_band_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_wraith_band_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_yasha_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_yasha_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_yasha_movement_speed_percent_bonus: |-
+  %+$move_speed
+
+DOTA_Tooltip_ability_item_arcane_boots_Description: |-
+  <h1>アクティブ: Replenish</h1>近くの味方のマナを%replenish_amount% 回復する。<br><br>範囲: %replenish_radius%
+
+  <h1>パッシブ: Basilius Aura</h1>%aura_mana_regen%のマナ自然回復効果を味方に付与する。  <br><br>効果範囲: %aura_radius% 
+  複数の靴を所持しても移動速度ボーナスは重複しない。
+
+DOTA_Tooltip_ability_item_arcane_boots_bonus_movement: |-
+  +$move_speed
+
+DOTA_Tooltip_ability_item_arcane_boots_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_arcane_boots_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_orb_of_venom_Description: |-
+  <h1>パッシブ: Poison Attack</h1>攻撃が対象ヒーローに毒を付与し、毎秒%damage%の魔法ダメージを与える。効果は%poison_duration%秒間持続する。
+
 DOTA_Tooltip_ability_item_orb_of_venom_Note0: |-
   派生アイテムと重複しない。
+
+DOTA_Tooltip_ability_item_orb_of_venom_Note1: |-
+  イリュージョンからの攻撃では発動しない。
+
+DOTA_Tooltip_modifier_item_orb_of_venom_slow_Description: |-
+  毎秒%dMODIFIER_PROPERTY_TOOLTIP%の毒ダメージ受けている。
+
+DOTA_Tooltip_ability_item_boots_of_bearing_Description: |-
+  <h1>アクティブ: Endurance</h1>%duration%秒間、近くの味方に+%bonus_attack_speed_pct%ボーナス攻撃速度と+%bonus_movement_speed_pct%%%ボーナス移動速度を付与する。最初の%bonus_ms_duration%秒間は味方にスローに対する耐性を与える。<br><br>効果範囲: %radius%  
+
+  <h1>パッシブ: Swiftness Aura</h1>味方に%aura_movement_speed%移動速度と%aura_health_regen%体力自然回復を与える。<br><br>範囲: %radius%
+  複数の靴を所持しても移動速度ボーナスは重複しない。
 
 DOTA_Tooltip_ability_item_boots_of_bearing_bonus_str: |-
   +$str
@@ -34781,6 +35138,11 @@ DOTA_Tooltip_ability_item_boots_of_bearing_bonus_movement_speed: |-
 DOTA_Tooltip_ability_item_boots_of_bearing_bonus_health_regen: |-
   +$hp_regen
 
+DOTA_Tooltip_ability_item_ancient_janggo_Description: |-
+  <h1>アクティブ: Endurance</h1>%duration%秒間、近くの味方に+%bonus_attack_speed_pct%ボーナス攻撃速度と+%bonus_movement_speed_pct%%%ボーナス移動速度を付与する。<br><br>効果範囲: %radius% 
+
+  <h1>パッシブ: Swiftness Aura</h1>味方に%aura_movement_speed%移動速度と%aura_health_regen%体力自然回復を与える。<br><br>範囲: %radius%
+
 DOTA_Tooltip_ability_item_ancient_janggo_bonus_str: |-
   +$str
 
@@ -34789,6 +35151,9 @@ DOTA_Tooltip_ability_item_ancient_janggo_bonus_int: |-
 
 DOTA_Tooltip_modifier_item_boots_of_bearing_aura: |-
   Swiftness Aura
+
+DOTA_Tooltip_modifier_item_boots_of_bearing_aura_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT%増加している。体力を毎秒%fMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%自然回復している。
 
 DOTA_Tooltip_modifier_item_boots_of_bearing_active: |-
   Endurance
@@ -34800,6 +35165,9 @@ DOTA_Tooltip_modifier_item_boots_of_bearing_active_Description: |-
 DOTA_Tooltip_modifier_item_ancient_janggo_aura: |-
   Swiftness Aura
 
+DOTA_Tooltip_modifier_item_ancient_janggo_aura_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT%増加している。体力を毎秒%fMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%自然回復している。
+
 DOTA_Tooltip_modifier_item_ancient_janggo_active: |-
   Endurance
 
@@ -34807,11 +35175,20 @@ DOTA_Tooltip_modifier_item_ancient_janggo_active_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、
   攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加している。
 
+DOTA_Tooltip_Ability_item_medallion_of_courage_Description: |-
+  <h1>アクティブ: Valor</h1>味方に使用した場合は%ally_armor%アーマー付与し、敵に使用した場合は%enemy_armor%アーマー減少させる効果を%duration%秒間付与する。自分自身に対しては発動できない。
+
 DOTA_Tooltip_modifier_item_medallion_of_courage_armor_reduction_Description: |-
   アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
 
+DOTA_Tooltip_ability_item_pavise_Description: |-
+  <h1>アクティブ: Protect</h1>指定した味方に%absorb_amount%物理ダメージを吸収するダメージバリアを与える。効果時間: %duration%秒。
+
 DOTA_Tooltip_ability_item_pavise_bonus_armor: |-
   +$armor
+
+DOTA_Tooltip_ability_item_pavise_bonus_mana: |-
+  +$mana
 
 DOTA_Tooltip_ability_item_pavise_bonus_health: |-
   +$health
@@ -34822,6 +35199,33 @@ DOTA_Tooltip_modifier_item_pavise_shield: |-
 DOTA_Tooltip_modifier_item_pavise_shield_Description: |-
   物理ダメージを吸収している。
 
+DOTA_Tooltip_ability_item_smoke_of_deceit_Description: |-
+  <h1>使用: Disguise</h1>範囲%application_radius%以内にいる、味方と味方プレイヤーによって操作されている対象を透明化させ、%bonus_movement_speed%%%の移動速度ボーナスを付与する。効果は%duration%秒間持続する。<br><br>キャスト者がこの効果で透明になっているとき、周囲%secondary_application_radius%内にいる味方にもバフが適用される。各Smokeは味方に1度だけ適用できる。<br><br>敵ヒーローまたは敵のタワーの周囲%visibility_radius%以内に近づくか、攻撃を行うことで透明状態は解除される。<br><br>この不可視効果はトゥルーサイトによって看破されない。<br><br>Smoke of Deceitはバックパックから直接使用することができ、メインインベントリに移してもクールダウン状態にならない。
+
+DOTA_Tooltip_ability_item_devastator_Note0: |-
+  イリュージョンにWitch Bladeの効果は適用されないが、Magic Corruptionの効果は適用される。
+
+DOTA_Tooltip_ability_item_devastator_Lore: |-
+  警告: 間違えて逆側を持ってしまったとしても解毒剤はない。
+
+DOTA_Tooltip_ability_item_devastator_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_devastator_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_devastator_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_devastator_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_devastator_projectile_speed: |-
+  +$projectile_speed
+
+DOTA_Tooltip_modifier_devastator_debuff: |-
+  Magic Corruption
+
 DOTA_Tooltip_modifier_devastator_debuff_Description: |-
   魔法耐性が%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%減少している。
 
@@ -34831,8 +35235,30 @@ DOTA_Tooltip_modifier_misery_debuff: |-
 DOTA_Tooltip_modifier_misery_debuff_Description: |-
   魔法耐性が%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%減少している。
 
+DOTA_Tooltip_ability_item_veil_of_discord_Description: |-
+  <h1>アクティブ: Spell Weakness</h1> 範囲%debuff_radius%内にいる敵ヒーローに、スペルによって受けるダメージを%spell_amp%%%増加させるデバフを与える。<br><br>チャネリング中にキャストする事ができる。<br><br>効果時間: %resist_debuff_duration%。
+
+DOTA_Tooltip_ability_item_veil_of_discord_Note0: |-
+  Spell WeaknessはBloodstoneのSpell Weakness Auraとスタックしない。
+
+DOTA_Tooltip_ability_item_veil_of_discord_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_veil_of_discord_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_veil_of_discord_spell_lifesteal: |-
+  %+$spell_lifesteal
+
+DOTA_Tooltip_modifier_item_veil_of_discord_debuff: |-
+  Spell Weakness
+
 DOTA_Tooltip_modifier_item_veil_of_discord_debuff_Description: |-
   スペルによって受けるダメージが%dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_ability_item_ring_of_aquila_Description: |-
+  <h1>パッシブ: Aquila Aura</h1>近くの味方に、 %aura_mana_regen% のマナ回復効果と%aura_bonus_armor% のボーナスアーマーを付与する。<br><br>効果半径: %aura_radius%
+  <h1>トグル: Aura</h1> ヒーロー以外の味方に上記のパッシブ効果を与えるかどうかを切り替える。
 
 DOTA_Tooltip_ability_item_ring_of_aquila_Note0: |-
   Aquila Auraの効果は重複しない。
@@ -34840,14 +35266,91 @@ DOTA_Tooltip_ability_item_ring_of_aquila_Note0: |-
 DOTA_Tooltip_modifier_item_ring_of_aquila_aura_bonus: |-
   Ring of Aquila Aura
 
+DOTA_Tooltip_ability_item_shadow_amulet_Description: |-
+  <h1>アクティブ: Fade</h1>自身または対象ヒーローに、%fade_duration%秒間不可視効果を付与する。透明になっている間は、%movement_speed_reduction%%%移動速度が減少する。
+
+DOTA_Tooltip_ability_item_shadow_amulet_Note0: |-
+  完全に透明になるまで%fade_time%秒かかり、発動から%fade_duration%秒後に透明が終わる。
+
+DOTA_Tooltip_ability_item_shadow_amulet_fade_time: |-
+  透明になるまでの時間:
+
 DOTA_Tooltip_modifier_item_shadow_amulet_fade: |-
   Shadow Amulet
+
+DOTA_Tooltip_modifier_item_shadow_amulet_fade_Description: |-
+  影に溶け込んでいる。移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_ability_item_meteor_hammer_Description: |-
+  <h1>アクティブ: Meteor Hammer</h1> チャネリング - %max_duration%秒間の詠唱をし、完了した%land_time%秒後に範囲%impact_radius%の隕石を降らせ、敵に%stun_duration%秒間のスタンと%impact_damage_units%初期ダメージを与える。続けて毎秒%burn_dps_units%のダメージを%burn_duration%秒間与える。<br><br>対象が建造物でなければ%burn_slow%%%のスローも%burn_duration%秒間与える。<br><br>建造物に対しては%building_damage_pct%%%のダメージを与える。
+
+DOTA_Tooltip_ability_item_meteor_hammer_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_meteor_hammer_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_meteor_hammer_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_meteor_hammer_spell_amp: |-
+  %+スペル増幅
+
+DOTA_Tooltip_ability_item_meteor_hammer_mana_regen_multiplier: |-
+  %+マナ自然回復増幅
+
+DOTA_Tooltip_ability_item_starforge_Description: |-
+  <h1>アクティブ: Meteor Hammer</h1> チャネリング - %max_duration%秒間の詠唱をし、完了した%land_time%秒後に範囲%impact_radius%の隕石を降らせ、敵に%stun_duration%秒間のスタンと%impact_damage_units%初期ダメージを与える。続けて毎秒%burn_dps_units%のダメージを%burn_duration%秒間与える。<br><br>対象が建造物でなければ追加の%impact_damage_units_pct_health%%%割合ダメージと%burn_duration%秒間の%burn_slow%%%スローも与える。<br><br>建造物に対しては%building_damage_pct%%%のダメージを与える。
+
+  <h1>Passive: Celestial Flare</h1>敵に対する自分からの何らかのディセーブルの効果が切れた時、対象を燃やして毎秒%burn_per_second%ダメージと%slow_pct%%%移動速度スローを%passive_debuff_duration%秒間与える。<br>Celestial Flareはどのスキルやアイテムの効果からも発動する。<br>Celestial FlareとMeteor Hammerの燃焼効果はスタックする。
+
+DOTA_Tooltip_ability_item_starforge_Note0: |-
+  Celestial Flareはこれらのディセーブルから発動する: スタン、ヘックス、催眠、サイクロン、挑発、恐怖、睡眠、追放。
+
+DOTA_Tooltip_ability_item_starforge_bonus_aoe: |-
+  +$aoe_bonus
+
+DOTA_Tooltip_ability_item_starforge_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_starforge_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_starforge_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_starforge_spell_amp: |-
+  %+スペル増幅
+
+DOTA_Tooltip_ability_item_starforge_mana_regen_multiplier: |-
+  %+マナ自然回復増幅
 
 DOTA_Tooltip_modifier_item_meteor_hammer_burn: |-
   Meteor Hammer 燃焼
 
 DOTA_Tooltip_modifier_item_meteor_hammer_burn_Description: |-
   移動速度が減少し、%dMODIFIER_PROPERTY_TOOLTIP%秒ごとに%dMODIFIER_PROPERTY_TOOLTIP2%のダメージを受けている。
+
+DOTA_Tooltip_modifier_item_starforge_frostfire_burn: |-
+  Celestial Flare
+
+DOTA_Tooltip_modifier_item_starforge_frostfire_burn_Description: |-
+  燃えており、毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージを受けている。%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%スローを受けている。
+
+DOTA_Tooltip_ability_item_nullifier_Description: |-
+  <h1>アクティブ: Nullify</h1>対象に継続的にディスペルとスローを与えるデバフを%mute_duration%秒間付与し、対象がその味方から受ける強制移動の効果を弱くする。<br><br>ディスペルタイプ: <span class="GameplayValues GameplayVariable">基本ディスペル</span>
+
+DOTA_Tooltip_ability_item_nullifier_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_nullifier_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_nullifier_slow_pct: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_item_nullifier_knockback_reduction: |-
+  %強制移動弱体化:
 
 DOTA_Tooltip_modifier_item_nullifier_mute: |-
   Nullifier
