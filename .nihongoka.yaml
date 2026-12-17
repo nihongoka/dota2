@@ -1,0 +1,117 @@
+appid: 570
+
+assets:
+  dota:
+    resource/localization/dota_$LANG$.txt:
+      key: dota
+      pak: pak01
+      translate:
+        path: main/dota_$LANG$.yaml
+        format: lang-tokens
+
+    resource/localization/abilities_$LANG$.txt:
+      key: abilities
+      pak: pak01
+      translate:
+        path: main/abilities_$LANG$.yaml
+        format: lang-tokens
+
+    resource/localization/dark_carnival_game_mode_$LANG$.txt:
+      key: dark_carnival_game_mode
+      pak: pak01
+      translate:
+        path: main/dark_carnival_game_mode_$LANG$.yaml
+        format: lang-tokens
+
+    resource/localization/chat_$LANG$.txt:
+      key: chat
+      pak: pak01
+      translate:
+        path: main/chat_$LANG$.yaml
+        format: lang-tokens
+
+    resource/localization/gameui_$LANG$.txt:
+      key: gameui
+      pak: pak01
+      translate:
+        path: main/gameui_$LANG$.yaml
+        format: lang-tokens
+
+    resource/localization/leagues_$LANG$.txt:
+      key: leagues
+      pak: pak01
+      translate:
+        path: main/leagues_$LANG$.yaml
+        format: flat-tokens
+        root: leagues
+
+    resource/localization/teamfandom_$LANG$.txt:
+      key: teamfandom
+      pak: pak01
+      translate:
+        path: main/teamfandom_$LANG$.yaml
+        format: lang-tokens
+
+    ################################
+    # Voice
+    ################################
+
+    resource/subtitles/subtitles_announcer_$LANG$.txt:
+      key: subtitles_announcer
+      pak: pak01
+      translate:
+        path: subtitles/subtitles_announcer_$LANG$.yaml
+        format: lang-tokens
+
+    resource/subtitles/subtitles_antimage_$LANG$.txt: # 001
+      key: subtitles_antimage
+      pak: pak01
+      translate:
+        path: subtitles/subtitles_antimage_$LANG$.yaml
+        format: lang-tokens
+
+    resource/subtitles/subtitles_crystalmaiden_$LANG$.txt: # 005
+      key: subtitles_crystal_maiden
+      pak: pak01
+      translate:
+        path: subtitles/subtitles_crystal_maiden_$LANG$.yaml
+        format: lang-tokens
+
+    resource/subtitles/subtitles_lina_$LANG$.txt: # 025
+      key: subtitles_lina
+      pak: pak01
+      translate:
+        path: subtitles/subtitles_lina_$LANG$.yaml
+        format: lang-tokens
+
+    steam.inf: {}
+
+
+  dota_addons/hero_demo:
+    resource/addon_$LANG$.txt:
+      key: hero_demo
+      translate:
+        path: addons/hero_demo_$LANG$.yaml
+        format: lang-tokens
+
+
+  dota_addons/npx_2019:
+    resource/addon_$LANG$.txt:
+      key: npx_2019
+      translate:
+        path: addons/npx_2019_$LANG$.yaml
+        format: lang-tokens
+
+
+  dota_addons/tutorial_basics:
+    panorama/localization/addon_$LANG$.txt:
+      key: tutorial_basics
+      translate:
+        path: addons/tutorial_basics
+        format: flat-tokens
+        root: dota
+
+
+language:
+  base: english
+  targets: [japanese]

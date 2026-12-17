@@ -1,0 +1,839 @@
+DOTA_GameMode_15: |-
+  Midway of Madness
+
+DarkCarnival_KilledByCreature: |-
+  {s:player_name}は{s:locstring_value}に倒された!
+
+DarkCarnival_KilledByElite: |-
+  {s:player_name}は{s:locstring_value} {s:locstring_value2}に倒された!
+
+DarkCarnival_KilledByEliteNoSurname: |-
+  {s:player_name}は{s:locstring_value}に倒された!
+
+DarkCarnival_KilledByCreatureNoLives: |-
+  {s:player_name}は{s:locstring_value}に倒され、もうライフがない!
+
+DarkCarnival_KilledByEliteNoLives: |-
+  {s:player_name}は{s:locstring_value} {s:locstring_value2}に倒され、もうライフがない!
+
+DarkCarnival_KilledByEliteNoSurnameNoLives: |-
+  {s:player_name}は{s:locstring_value}に倒され、もうライフがない!
+
+DarkCarnival_FinalBlowElite: |-
+  {s:player_name}が{s:locstring_value} {s:locstring_value2}にとどめを刺した!
+
+DarkCarnival_FinalBlowEliteNoSurname: |-
+  {s:player_name}が{s:locstring_value}にとどめを刺した!
+
+DarkCarnival_FinalBlowBoss: |-
+  {s:player_name}が{s:locstring_value}にとどめを刺した!
+
+DarkCarnival_TightRopeFall: |-
+  ロープからの落下
+
+DarkCarnival_RollingGlobeFall: |-
+  崖からの転落
+
+DarkCarnival_RollingGlobeBomb: |-
+  落ちてきた爆弾
+
+DarkCarnival_MysteryBoxLandmine: |-
+  地雷
+
+DarkCarnival_ReceivedSouvenir: |-
+  {s:player_name}は<font color='#FF8040'>{s:locstring_value}</font>のおみやげを受け取った!
+
+DarkCarnival_ChoseTarot: |-
+  {s:player_name} は {s:locstring_value} を選択した
+
+DarkCarnival_ReceivedRandomAffix: |-
+  {s:player_name}はランダムなaugmentを受け取った!
+
+DarkCarnival_RubickTrade: |-
+  {s:player_name}は{s:ability_name}をRubickと交換して{s:locstring_value}を受け取った!
+
+DarkCarnival_RubickTrade_Augment_1: |-
+  コモンオーグメント
+
+DarkCarnival_RubickTrade_Augment_2: |-
+  アンコモンオーグメント
+
+DarkCarnival_RubickTrade_Augment_3: |-
+  レアオーグメント
+
+DarkCarnival_RubickTrade_Augment_4: |-
+  レジェンダリーオーグメント
+
+DarkCarnival_RubickTrade_Augment_5: |-
+  エンシェントオーグメント
+
+DarkCarnival_RubickTrade_Augment_6: |-
+  ディバインオーグメント
+
+DarkCarnival_AttributeTome: |-
+  {s:player_name}はAttribute Tomeを拾って{s:locstring_value}が+{d:int_value}増えた!
+
+DarkCarnival_AttributeTomeUniversal: |-
+  {s:player_name}はAttribute Tomeを拾って全属性が+{d:int_value}増えた!
+
+DarkCarnival_GainedLife: |-
+  {s:player_name}がライフを獲得!
+
+DarkCarnival_MysteryBox_GoldForTeam: |-
+  {s:player_name}はチーム全員に{d:int_value}ゴールド獲得!
+
+DarkCarnival_LifeForTeam: |-
+  {s:player_name}がチーム全員にライフを獲得!
+
+DarkCarnival_AttributeTomeForTeam: |-
+  {s:player_name}がAttribute Tomeを獲得! 全員の全属性が+{d:int_value}増えた!
+
+DarkCarnival_CogliacciReviveBox: |-
+  Cogliacciが{s:player_name}を閉じ込めた! 箱を壊して蘇生しよう!
+
+DarkCarnival_AghanimReviveCrystal: |-
+  Aghanimが{s:player_name}を結晶化させた! 壊して復活させろ!
+
+DOTA_Hud_EventOgreMagi_SafeOption: |-
+  {s:player_name}は無難に{d:int_value}<panel class='CombatEventGoldIcon'/>受け取った。
+
+DOTA_Hud_EventOgreMagi_GambleGold: |-
+  {s:player_name} はサイコロを振り、 Glarf から {d:int_value} <panel class='CombatEventGoldIcon'/> 勝ち取った!
+
+DOTA_Hud_EventOgreMagi_GambleGold_Jackpot: |-
+  {s:player_name} はサイコロでジャックポットを振り、 Glarf から {d:int_value} <panel class='CombatEventGoldIcon'/> 勝ち取った!
+
+DOTA_Hud_EventTubby_Grow: |-
+  {s:player_name}はTubbyで大きくなることを選び、体力が増えたが移動速度は遅くなった!
+
+DOTA_Hud_EventTubby_Shrink: |-
+  {s:player_name}はTubbyで小さくなることを選び、移動速度が速くなったが体力は減った!
+
+DOTA_Hud_EventTubby_Gold: |-
+  {s:player_name}はTubbyから{d:int_value}<panel class='CombatEventGoldIcon'/>受け取った。
+
+DOTA_Hud_EventTonko_CooldownReduction: |-
+  {s:player_name}はKeenoと取引してクールダウンを対価に効果範囲を増やした!
+
+DOTA_Hud_EventTonko_AoEBonus: |-
+  {s:player_name}はKeenoと取引して効果範囲を対価にクールダウンを速くした!
+
+DOTA_Hud_EventTonko_Gold: |-
+  {s:player_name}はKeenoから{d:int_value}<panel class='CombatEventGoldIcon'/>を受け取った。
+
+DOTA_Hud_EventBashy_GlassCannon: |-
+  {s:player_name}はGlass Cannonになった!
+
+DOTA_Hud_EventBashy_Gold: |-
+  {s:player_name}はBashyから{d:int_value}<panel class='CombatEventGoldIcon'/>受け取った。
+
+DOTA_Hud_EventSplashy_Plunge: |-
+  {s:player_name}はSplashyからPlungeを受け取った!
+
+DOTA_Hud_EventSplashy_Splash: |-
+  {s:player_name}はSplashyからSplashを受け取った!
+
+DOTA_Hud_EventSplashy_Gold: |-
+  {s:player_name}はSplashyから{d:int_value}<panel class='CombatEventGoldIcon'/>ゴールドを受け取った。
+
+DOTA_Hud_EventZappy_SpellAmp: |-
+  {s:player_name}はZappyからスペル増幅を受け取った!
+
+DOTA_Hud_EventZappy_MagicResistance: |-
+  {s:player_name}はZappyから魔法耐性を受け取った!
+
+DOTA_Hud_EventZappy_Gold: |-
+  {s:player_name}はZappyから{d:int_value}<panel class='CombatEventGoldIcon'/>受け取った。
+
+DOTA_Hud_EventLifeBroker_Gold: |-
+  {s:player_name}はAsmodealからライフを引き換えに{d:int_value}<panel class='CombatEventGoldIcon'/>受け取った。
+
+DOTA_Hud_EventLifeBroker_ShopDiscount: |-
+  {s:player_name}はAsmodealとライフを引き換えにショップの割引を受け取った。
+
+DOTA_Hud_EventLifeBroker_UnwaveringCondition: |-
+  {s:player_name}はAsmodealとライフを引き換えにUnwavering Conditionを受け取った。
+
+DOTA_Hud_EventEggKeeper_TakeEgg: |-
+  {s:player_name}はEggmundから卵を受け取った。
+
+DOTA_Hud_EventEggKeeper_TurnInEgg: |-
+  {s:player_name}はEggmundに卵を返した! 全員が{d:int_value}<panel class='CombatEventGoldIcon'/>獲得。
+
+DOTA_Hud_EventEggKeeper_DoubleOrNothing: |-
+  {s:player_name}はEggmundの賭けに乗った!
+
+DOTA_Hud_EventEggKeeper_DoubleOrNothingWon: |-
+  {s:player_name}は賭けに勝った! 全員が{d:int_value}<panel class='CombatEventGoldIcon'/>獲得。
+
+DOTA_Hud_EventAugmentSmith_Fill: |-
+  {s:player_name}はShiftyに{s:ability_name}を託した。
+
+DOTA_Hud_EventAugmentSmith_Collect: |-
+  {s:player_name}はShiftyから預けたアイテムを受け取った。
+
+DOTA_Hud_EventAugmentTuner_Ability: |-
+  Smittyは{s:player_name}のオーグメントをスキルオーグメントに変換した!
+
+DOTA_Hud_EventAugmentTuner_Souvenir: |-
+  Smittyは{s:player_name}のオーグメントをSouvenirオーグメントに変換した!
+
+DOTA_Hud_EventAugmentTuner_Item: |-
+  Smittyは{s:player_name}のオーグメントをアイテムオーグメントに変換した!
+
+DOTA_Hud_EventAugmentTuner_Tuned: |-
+  Smittyは{s:player_name}のオーグメントを{s:ability_name}に変換した!
+
+DOTA_Hud_EventScrappy_Scrap: |-
+  Scrappyは{s:player_name}の{s:ability_name}をスクラップに変えた!
+
+DOTA_Hud_EventDitto_Duplicate: |-
+  Dittoは{s:player_name}の{s:ability_name}オーグメントを複製した!
+
+DarkCarnival_TopBar_Escape: |-
+  脱出しろ!
+
+DarkCarnival_ShopButton: |-
+  ショップ
+
+DarkCarnival_CarnivalTickets: |-
+  Cogs
+
+DarkCarnival_Notification_GetToTheAirLock: |-
+  舞台裏に逃げ込め!
+
+DarkCarnival_StageObjectives_Title: |-
+  目標
+
+DarkCarnival_StageObjective_TalkToEventNPC: |-
+  {s:objective_target}と話せ
+
+DarkCarnival_StageObjective_GoShopping: |-
+  買い物をしろ
+
+DarkCarnival_StageObjective_OpenEliteChest: |-
+  宝箱を開けろ
+
+DarkCarnival_StageObjective_ClaimDoorPrize: |-
+  参加賞を受け取れ
+
+DarkCarnival_StageObjective_StandOnPressurePlate: |-
+  ボタンの上に立て
+
+DarkCarnival_Chat_OutstandingObjectives: |-
+  {s:player_name}にはやるべき目標が残っている。
+
+DarkCarnival_Chat_OutstandingObjective: |-
+  {s:player_name}にはやるべき目標が残っている{s:chat_wheel_icon}{s:objective}
+
+DarkCarnival_StageObjective_Survive: |-
+  生き残れ
+
+DarkCarnival_StageObjective_DefeatBoss: |-
+  ボスを倒せ
+
+DarkCarnival_StageObjective_GetBackstage: |-
+  舞台裏に逃げ込め
+
+DarkCarnival_Tutorial_ClickToDismiss: |-
+  クリックして閉じる
+
+DarkCarnival_Tutorial_Objectives: |-
+  すべての部屋には必須と任意の追加目標がある。
+
+DarkCarnival_Tutorial_AugmentedComponent: |-
+  一部のアイテムにはオーグメントが装着されており、スキルの効果を強力にしてくれますが、値段も高くなっています。
+
+DarkCarnival_Tutorial_Respawn: |-
+  スキルを使ってリスポーンする場所を選択できる。
+
+DarkCarnival_RevivePrompt: |2-
+   でリスポーン地点を変更
+
+DarkCarnival_Tutorial_EventRoundAbility: |-
+  一部のステージではプレイヤーが使える特別なスキルが用意されます。
+
+DarkCarnival_Tutorial_BuyLife: |-
+  ゴールドを払って戦闘に使える追加ライフを買うことができます。
+
+DarkCarnival_Tutorial_EventRoundLives: |-
+  サイドショーで死んでもライフは失いません。
+
+DarkCarnival_Tutorial_Reroll: |-
+  ショップの品揃えはリロールができます。リロールするかボスを倒すたびに金額は上昇します。
+
+DarkCarnival_Tutorial_Craftables: |-
+  素材アイテムを持っていればほとんどのアイテムはクラフト可能です。
+
+DarkCarnival_Tutorial_LockItem: |-
+  アイテムをピン留めしておけば、次のショップでもリストからなくなるのを防げます。
+
+DarkCarnival_Tutorial_ClickStashAugment: |-
+  オーグメントをクリックしてアイテムのソケットに装着しましょう。
+
+DarkCarnival_Tutorial_ChooseAugmentSocket: |-
+  空のソケットをクリックしてオーグメントを装着しましょう。
+
+DarkCarnival_Tutorial_FullInventoryView: |-
+  ここをクリックすれば所持しているすべてのアイテムとオーグメントを確認できます。
+
+DarkCarnival_HowToPlay_Title: |-
+  遊び方
+
+DarkCarnival_HowToPlay_Fight: |-
+  戦闘
+
+DarkCarnival_HowToPlay_Fight_Description: |-
+  舞台の上で時間切れになるまで敵と戦い、ゴールドと経験値を稼ぎましょう。
+
+DarkCarnival_HowToPlay_Escape: |-
+  脱出
+
+DarkCarnival_HowToPlay_Escape_Description: |-
+  Roshanに追い出される前に、舞台裏に逃げ込みましょう。
+
+DarkCarnival_HowToPlay_Shop: |-
+  ショップ
+
+DarkCarnival_HowToPlay_Shop_Description: |-
+  苦労して稼いだゴールドで新しい強力なアイテムを購入しよう!
+
+DarkCarnival_HowToPlay_Close: |-
+  参戦!
+
+DarkCarnival_FullInventoryView: |-
+  全オーグメント
+
+DarkCarnival_ReplaceAugment_Title: |-
+  オーグメントを置き換える?
+
+DarkCarnival_AugmentGrid_Hint_Augment: |-
+  オーグメントを装着するソケットを選択
+
+DarkCarnival_AugmentGrid_Hint_item_dark_carnival_socket_tool_upgrade: |-
+  アップグレードするオーグメントを選択
+
+DarkCarnival_AugmentGrid_Hint_item_dark_carnival_socket_tool_duplicate: |-
+  複製するオーグメントを選択
+
+DarkCarnival_AugmentGrid_Hint_item_dark_carnival_socket_tool_extract: |-
+  取り外すオーグメントを選択
+
+DarkCarnival_AugmentGrid_Hint_item_dark_carnival_socket_tool_cleanse: |-
+  浄化するエルドリッチオーグメントを選択
+
+DarkCarnival_AugmentTooltip_ClickToSocket: |-
+  ソケットをクリック
+
+DarkCarnival_ReplaceAugment_Text: |-
+  このソケットにすでに装着されているオーグメントは破壊されます。
+
+DarkCarnival_Notification_TimeRemaining: |-
+  残り{d:time_remaining}秒
+
+DarkCarnival_Notification_RoundNumber: |-
+  {s:round_number}
+
+DarkCarnival_Notification_EliteSpawned: |-
+  エルドリッチに遭遇
+
+DarkCarnival_Notification_EliteName: |-
+  {s:elite_name} {s:elite_surname}
+
+DarkCarnival_Notification_PlayerBattleStart: |-
+  大乱闘開始!
+
+DarkCarnival_Notification_HeroCannonballStart: |-
+  3, 2, 1... 発射!
+
+DarkCarnival_Notification_MysteryBoxStart: |-
+  開始
+
+DarkCarnival_Notification_MysteryBoxRemember: |-
+  暗記して...
+
+DarkCarnival_Notification_HoldoutBegin: |-
+  開始
+
+DarkCarnival_Notification_UnicycleRaceOnYourMarks: |-
+  位置について...
+
+DarkCarnival_Notification_UnicycleRaceGetSet: |-
+  用意...
+
+DarkCarnival_Notification_UnicycleRaceGo: |-
+  ドン!
+
+DarkCarnival_Notification_UnicycleRaceRideBackstage: |-
+  舞台裏に向かえ!
+
+DarkCarnival_Notification_RollingGlobeReady: |-
+  準備は?
+
+DarkCarnival_Notification_RollingGlobeRoll: |-
+  転がせ!
+
+DarkCarnival_Notification_TightRopeStart: |-
+  向こう岸にたどり着け!
+
+DarkCarnival_Notification_Countdown: |-
+  {d:count}
+
+DarkCarnival_Notification_TimeUp: |-
+  時間切れ!
+
+DarkCarnival_Notification_LastLife: |-
+  最後のライフ!
+
+DarkCarnival_Notification_TeamWipe: |-
+  全滅!
+
+DarkCarnival_Notification_TeamWipe_Description: |-
+  舞台裏にリスポーン中...
+
+DarkCarnival_Notification_OptionalObjectiveCompleted: |-
+  達成！
+
+DarkCarnival_Notification_OptionalObjectiveFailed: |-
+  失敗
+
+DarkCarnival_OptionalObjectiveName_Defend: |-
+  防衛
+
+DarkCarnival_OptionalObjectiveName_Escort: |-
+  護衛しろ
+
+DarkCarnival_OptionalObjectiveName_Rescue: |-
+  助けろ
+
+DarkCarnival_OptionalObjectiveName_Retrieval: |-
+  探せ
+
+DarkCarnival_OptionalObjectiveName_Channel: |-
+  チャネリングしろ!
+
+DarkCarnival_OptionalObjectiveName_Press: |-
+  押せ
+
+DarkCarnival_OptionalObjectiveName_Elite: |-
+  エルドリッチ
+
+DarkCarnival_OptionalObjectives_Title: |-
+  追加目標
+
+DarkCarnival_OptionalObjective_DefeatElite: |-
+  {s:elite_name} {s:elite_surname}を倒せ
+
+DarkCarnival_OptionalObjective_DefeatEliteNoSurname: |-
+  {s:elite_name}を倒せ
+
+DarkCarnival_OptionalObjective_DefeatEliteUnnamed: |-
+  エルドリッチを倒せ
+
+DarkCarnival_OptionalObjective_Defend: |-
+  {s:name}を守れ
+
+DarkCarnival_OptionalObjective_Escort: |-
+  {s:name}をクリスタルまで護衛しろ
+
+DarkCarnival_OptionalObjective_Rescue: |-
+  {s:name}を助けろ
+
+DarkCarnival_OptionalObjective_Retrieval: |-
+  クリスタルを{s:name}の所に運べ
+
+DarkCarnival_OptionalObjective_Channel: |-
+  2つのアウトポストをチャネリングして{s:name}を解放しろ
+
+DarkCarnival_OptionalObjective_Press: |-
+  {s:name}とすべてのボタンを押せ
+
+DOTA_DarkCarnival_RoundInfoNumber: |-
+  {s:round_number}
+
+DOTA_DarkCarnival_RoundInfoBackstage: |-
+  舞台裏
+
+DOTA_DarkCarnival_RoundInfoIntroduction: |-
+  イントロ
+
+DarkCarnival_RoundName_Stage1_1: |-
+  舞台1-1
+
+DarkCarnival_RoundName_Stage1_2: |-
+  舞台1-2
+
+DarkCarnival_RoundName_Stage1_3: |-
+  舞台1-3
+
+DarkCarnival_RoundName_Stage1_Finale: |-
+  舞台1: フィナーレ
+
+DarkCarnival_RoundName_Sideshow1: |-
+  サイドショー1
+
+DarkCarnival_RoundName_Stage2_1: |-
+  舞台2-1
+
+DarkCarnival_RoundName_Stage2_2: |-
+  舞台2-2
+
+DarkCarnival_RoundName_Stage2_3: |-
+  舞台2-3
+
+DarkCarnival_RoundName_Stage2_Finale: |-
+  舞台2: フィナーレ
+
+DarkCarnival_RoundName_Sideshow2: |-
+  サイドショー2
+
+DarkCarnival_RoundName_Stage3_1: |-
+  舞台3-1
+
+DarkCarnival_RoundName_Stage3_2: |-
+  舞台3-2
+
+DarkCarnival_RoundName_Stage3_3: |-
+  舞台3-3
+
+DarkCarnival_RoundName_GrandFinale: |-
+  グランドフィナーレ
+
+DarkCarnival_RoundName_Encore: |-
+  アンコール
+
+DOTA_DarkCarnival_GoldCollected: |-
+  獲得ゴールド
+
+DOTA_DarkCarnival_BonusRewards: |-
+  ボーナスリワード
+
+DOTA_DarkCarnival_BonusStars: |-
+  獲得スター数
+
+DOTA_DarkCarnival_BonusNoDeaths: |-
+  0デスボーナス
+
+DOTA_DarkCarnival_BonusCompletion: |-
+  完了ボーナス
+
+DOTA_DarkCarnival_BonusBossDefeated: |-
+  ボス討伐
+
+DOTA_DarkCarnival_BonusTotal: |-
+  合計ボーナス
+
+DOTA_DarkCarnival_RoundTotalGold: |-
+  舞台合計
+
+DOTA_DarkCarnival_CogsTooltip: |-
+  Cogsを集めて次回以降のプレイに備えよう
+
+DOTA_DarkCarnival_StageComplete: |-
+  {s:stage_name}完了
+
+DarkCarnival_UpNext: |-
+  次: {s:up_next_stage_name}
+
+DarkCarnival_Ping_TimeLeft: |-
+  {s:stage_name}は後{s:time_left}
+
+DarkCarnival_Ping_Backstage: |-
+  舞台裏にいる。次の演目は{s:stage_name}
+
+DarkCarnival_Ping_InStage: |-
+  {s:stage_name}にいる
+
+DarkCarnival_Ping_LivesSelf: |-
+  自分は残り{s:lives_count}ライフ。
+
+DarkCarnival_Ping_LivesOther: |-
+  {s:hero_name}は残り{s:lives_count}ライフ。
+
+DarkCarnival_Ping_RespawningSelf: |-
+  {s:respawn_time}でリスポーンする
+
+DarkCarnival_Ping_RespawningOther: |-
+  {s:hero_name}のリスポーンまで{s:respawn_time}
+
+DarkCarnival_Ping_DeadSelf: |-
+  自分は死んでいる
+
+DarkCarnival_Ping_DeadOther: |-
+  {s:hero_name}は死んでいる
+
+DarkCarnival_Ping_Ascension: |-
+  {s:ascension_name}をプレイ中
+
+DarkCarnival_Ping_BossHealth: |-
+  {s:boss_name}の体力は残り{d:health_percentage_left}%!
+
+DarkCarnival_Ping_EventNPC: |-
+  {s:event_npc_name}がここにいる。
+
+DarkCarnival_Ping_Button: |-
+  誰かこのボタンに立って!
+
+DarkCarnival_Ping_Stars: |-
+  {s:star_count}スター獲得済み。
+
+DOTA_DarkCarnival_ObjectiveTitle_PointDefense: |-
+  防衛
+
+DOTA_DarkCarnival_ObjectiveTitle_PointDefense_Subtitle: |-
+  <b>{s:name}</b>を守れ。
+
+DOTA_DarkCarnival_ObjectiveTitle_Escort: |-
+  護衛
+
+DOTA_DarkCarnival_ObjectiveTitle_Escort_Subtitle: |-
+  クリスタルまで<b>{s:name}</b>を護衛しろ。
+
+DOTA_DarkCarnival_ObjectiveTitle_Rescue: |-
+  救助
+
+DOTA_DarkCarnival_ObjectiveTitle_Rescue_Subtitle: |-
+  クリスタルに閉じ込められた<b>{s:name}</b>を救助しろ。
+
+DOTA_DarkCarnival_ObjectiveTitle_Retrieval: |-
+  探せ
+
+DOTA_DarkCarnival_ObjectiveTitle_Retrieval_Subtitle: |-
+  2つのクリスタルを<b>{s:name}</b>のところまで持っていけ。
+
+DOTA_DarkCarnival_ObjectiveTitle_Channel: |-
+  チャネリングしろ
+
+DOTA_DarkCarnival_ObjectiveTitle_Channel_Subtitle: |-
+  2つのアウトポストを右クリックして<b>{s:name}</b>を救い出せ。
+
+DOTA_DarkCarnival_ObjectiveTitle_Press: |-
+  押せ
+
+DOTA_DarkCarnival_ObjectiveTitle_Press_Subtitle: |-
+  すべてのボタンを同時に押して<b>{s:name}</b>を救い出せ。
+
+DarkCarnival_ItemRarity_Common: |-
+  コモン
+
+DarkCarnival_ItemRarity_Uncommon: |-
+  アンコモン
+
+DarkCarnival_ItemRarity_Rare: |-
+  レア
+
+DarkCarnival_ItemRarity_Legendary: |-
+  レジェンダリー
+
+DarkCarnival_ItemRarity_Ancient: |-
+  エンシェント
+
+DarkCarnival_ItemRarity_Immortal: |-
+  イモータル
+
+DarkCarnival_EventRound_Scoreboard: |-
+  スコアボード
+
+DarkCarnival_EventRound_Header_Gold: |-
+  ゴールド
+
+DarkCarnival_EventRound_TeamTotal: |-
+  チーム合計
+
+DarkCarnival_Scoreboard_Header_Hero: |-
+  ヒーロー
+
+DarkCarnival_Scoreboard_Header_Abilities: |-
+  アビリティ
+
+DarkCarnival_Scoreboard_Header_Items: |-
+  アイテム
+
+combat_15_aghanim: |-
+  最強の魔術師
+
+npc_dota_dark_carnival_broodmother_spiderling: |-
+  Silk Spawn
+
+npc_dota_warlock_golem_dc: |-
+  ゴーレム
+
+npc_dota_wraith_king_skeleton_warrior_dc: |-
+  Skeleton Warrior
+
+npc_dota_clinkz_skeleton_archer_dc: |-
+  Skeleton Archer
+
+npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir_dismiss: |-
+  去る
+
+npc_dota_dark_carnival_funhouse_event_npc_life_broker_trade_gold: |-
+  ゴールド
+
+DOTA_EventGameName_DarkCarnivalGameMode_Desc: |-
+  4人用協力ローグライクモード
+
+DOTA_EventPlayButtonLabel_DarkCarnivalGameMode: |-
+  今すぐプレイ
+
+DOTA_Dark_Carnival_Blessings_Category_1: |-
+  ショップ
+
+DOTA_Dark_Carnival_Blessings_Category_7: |-
+  攻撃
+
+DOTA_Dark_Carnival_Blessings_Category_8: |-
+  スペル
+
+DOTA_DarkCarnivalBlessings_Reset: |-
+  リセット
+
+DOTA_DarkCarnivalBlessings_LastMatch: |-
+  前回の試合
+
+DOTA_DarkCarnivalBlessings_Win: |-
+  勝利
+
+DOTA_DarkCarnivalBlessings_Loss: |-
+  敗北
+
+DOTA_DarkCarnivalBlessings_UnlockedHeroes: |-
+  ヒーロー
+
+DOTA_DarkCarnivalBlessings_Achievements: |-
+  実績
+
+DOTA_DarkCarnivalBlessings_AchievementComplete: |-
+  コンプリート！
+
+DOTA_DarkCarnivalBlessings_AchievementClaim: |-
+  受け取る
+
+DOTA_DarkCarnivalStat_TotalHealing: |-
+  合計回復量
+
+DOTA_DarkCarnivalStat_TotalGoldEarned: |-
+  稼いだゴールドの合計
+
+"DOTA_LabyrinthBlessing_bonus_armor_Name:f": |-
+  アーマー
+
+"DOTA_LabyrinthBlessing_bonus_magic_resistance_Name:f": |-
+  魔法耐性
+
+"DOTA_LabyrinthBlessing_bonus_primary_stat_Name:f": |-
+  属性
+
+"DOTA_LabyrinthBlessing_bonus_attack_speed_Name:f": |-
+  攻撃速度
+
+"DOTA_LabyrinthBlessing_bonus_cast_range_Name:f": |-
+  キャスト範囲
+
+"DOTA_LabyrinthBlessing_bonus_attack_range_Name:f": |-
+  攻撃範囲
+
+"DOTA_LabyrinthBlessing_bonus_lifesteal_Name:f": |-
+  ライフスティール
+
+"DOTA_LabyrinthBlessing_bonus_spell_lifesteal_Name:f": |-
+  スペルライフスティール
+
+"DOTA_LabyrinthBlessing_cooldown_reduction_Name:f": |-
+  クールダウン減少
+
+"DOTA_LabyrinthBlessing_bonus_all_stat_Name:f": |-
+  全属性
+
+"DOTA_LabyrinthBlessing_bonus_evasion_Name:f": |-
+  回避率
+
+DarkCarnival_PostGame_Victory: |-
+  勝利
+
+DarkCarnival_PostGame_Duration: |-
+  試合時間
+
+DarkCarnival_PostGame_EncounterColumn: |-
+  エンカウンター
+
+DarkCarnival_PostGame_GoldColumn: |-
+  ゴールド
+
+DarkCarnival_PostGame_DamageDealt: |-
+  ダメージ
+
+DarkCarnival_PostGame_Kills: |-
+  キル
+
+DarkCarnival_PostGame_HealingDealt: |-
+  回復量
+
+DarkCarnival_PostGame_Deaths: |-
+  デス
+
+DarkCarnival_PostGame_Abilities: |-
+  アビリティ
+
+DarkCarnival_PostGame_Items: |-
+  アイテム
+
+DarkCarnival_PostGame_PermanentBuffs: |-
+  バフ
+
+DarkCarnival_PostGame_DamageAttack: |-
+  攻撃
+
+DarkCarnival_PostGame_HealthRegen: |-
+  HP自然回復
+
+DarkCarnival_HeroSelect_UnlockConfirm: |-
+  アンロック
+
+DarkCarnival_AutoRevive_Dismiss: |-
+  完了
+
+DarkCarnival_OptionalObjective_Success: |-
+  達成！
+
+DarkCarnival_ItemAffixViewer_EmptySocket: |-
+  空
+
+DarkCarnival_Shop_TreeCostTotal: |-
+  合計:
+
+DarkCarnival_Shop_Craft: |-
+  クラフト
+
+DarkCarnival_Shop_Owned: |-
+  所有済み
+
+DarkCarnival_InventoryAugmentViewer_EmptySocket: |-
+  空
+
+DarkCarnival_InventoryAugmentViewer_Title: |-
+  インベントリ
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT: |-
+  攻撃速度
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE: |-
+  攻撃速度
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT: |-
+  移動速度
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE: |-
+  移動速度
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_HEALTH_BONUS: |-
+  最大体力
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE: |-
+  最大体力
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MANA_BONUS: |-
+  最大マナ
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE: |-
+  最大マナ

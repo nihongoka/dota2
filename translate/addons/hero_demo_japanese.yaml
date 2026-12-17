@@ -1,0 +1,362 @@
+addon_game_name: |-
+  ヒーローデモモード
+
+Refresh_Msg: |-
+  ヒーローをリフレッシュした
+
+LevelUp_Msg: |-
+  ヒーローをレベルアップした
+
+MaxLevel_Msg: |-
+  ヒーローレベルは最大
+
+FreeSpellsOn_Msg: |-
+  スペル無制限: オン
+
+FreeSpellsOff_Msg: |-
+  スペル無制限: オフ
+
+InvulnerabilityOn_Msg: |-
+  無敵: オン
+
+InvulnerabilityOff_Msg: |-
+  無敵: オフ
+
+SpawnAlly_Msg: |-
+  味方をスポーンさせた
+
+MaxAllies_Msg: |-
+  これ以上味方をスポーンできない
+
+SpawnEnemy_Msg: |-
+  敵をスポーンさせた
+
+MaxEnemies_Msg: |-
+  これ以上敵をスポーンできない
+
+LevelUpEnemy_Msg: |-
+  敵のレベルを上げた
+
+MaxLevelEnemy_Msg: |-
+  敵のレベルは最大
+
+SpawnDummyTarget_Msg: |-
+  ダミーターゲットをスポーンさせた
+
+RemoveSpawnedUnits_Msg: |-
+  スポーンしたユニットを削除した
+
+LaneCreepsOn_Msg: |-
+  レーンクリープ: オン
+
+LaneCreepsOff_Msg: |-
+  レーンクリープ: オフ
+
+DemoOptions_MinimizeButton: |-
+  デモオプション
+
+DemoOptions_UnMinimizeButton: |2-
+    >&#xD;&#xD;&#xD;&#xD;  >
+
+HeroDemo_ButtonCategory: |-
+  ヒーローデモ
+
+Hero_ButtonCategory: |-
+  ヒーロー
+
+Spawn_ButtonCategory: |-
+  スポーン
+
+Misc_ButtonCategory: |-
+  カスタマイズ
+
+Global_ButtonCategory: |-
+  グローバル
+
+Map_ButtonCategory: |-
+  マップ
+
+SpawnCreeps_Button: |-
+  クリープ
+
+SpawnCreepsOn_Msg: |-
+  クリープウェーブ: オン
+
+SpawnCreepsOff_Msg: |-
+  クリープウェーブ: オフ
+
+SpawnSingleCreepWave_Button: |-
+  +
+
+SpawnSingleCreepWave_Tooltip: |-
+  クリープウェーブを1つ生成
+
+TowersEnabled_Button: |-
+  タワー
+
+TowersEnabledOn_Msg: |-
+  タワー: オン
+
+TowersEnabledOff_Msg: |-
+  タワー: オフ
+
+Refresh_Button: |-
+  リフレッシュ
+
+LevelUp_Button: |-
+  レベルアップ
+
+MaxLevel_Button: |-
+  レベル最大
+
+UltraMaxLevel_Button: |-
+  +
+
+UltraMaxLevel_Tooltip: |-
+  レベルを30にし、全てのタレント、セプター、シャードを獲得する
+
+FreeSpells_Button: |-
+  無限スペル
+
+Invulnerability_Button: |-
+  無敵
+
+Reset_Button: |-
+  リセット
+
+InvulnOn_Button: |-
+  無敵オン
+
+InvulnOff_Button: |-
+  無敵オフ
+
+AllVision_Button: |-
+  全視界
+
+EnableXP_Button: |-
+  経験値増加
+
+EnableRegen_Button: |-
+  体力/マナ自然回復
+
+Enemy_Button: |-
+  +敵
+
+SelectHero_Button: |-
+  敵ヒーロー選択
+
+LevelUpEnemy_Button: |-
+  敵レベルアップ
+
+MaxLevelEnemy_Button: |-
+  敵レベル最大
+
+Ally_Button: |-
+  +味方
+
+SelectAllyHero_Button: |-
+  味方ヒーローを選択
+
+LevelUpAlly_Button: |-
+  味方レベルアップ
+
+MaxLevelAlly_Button: |-
+  味方レベル最大
+
+DummyTarget_Button: |-
+  +ダミー
+
+RemoveSpawns_Button: |-
+  削除
+
+SelectCosmetics_Button: |-
+  装備画面へ
+
+ChangeHero_Button: |-
+  ヒーロー変更
+
+PauseDemo_Button: |-
+  ポーズ
+
+QuitDemo_Button: |-
+  終了
+
+NightEnable_Button: |-
+  夜間
+
+ChangeMyHero_Button: |-
+  自身のヒーローを変更
+
+Runes_ButtonCategory: |-
+  ルーン
+
+RuneSpawn_DoubleDamage_Button: |-
+  ダブルダメージ
+
+RuneSpawn_Haste_Button: |-
+  ヘイスト
+
+RuneSpawn_Illusion_Button: |-
+  イリュージョン
+
+RuneSpawn_Invisibility_Button: |-
+  インビジビリティ
+
+RuneSpawn_Regeneration_Button: |-
+  リジェネレーション
+
+RuneSpawn_Arcane_Button: |-
+  アルケーン
+
+RuneSpawn_Shield_Button: |-
+  シールド
+
+NewSpawn_ButtonCategory: |-
+  ユニット
+
+SpawnUnits_ButtonCategory: |-
+  スポーン
+
+EditUnits_ButtonCategory: |-
+  ユニット
+
+Bosses_ButtonCategory: |-
+  ボス
+
+Neutrals_ButtonCategory: |-
+  中立
+
+LevelUpSelectedHeroes_Button: |-
+  レベルアップ
+
+MaxLevelUpSelectedHeroes_Button: |-
+  レベル最大
+
+ScepterSelectedHeroes_Button: |-
+  セプター
+
+ShardSelectedHeroes_Button: |-
+  シャード
+
+ChooseHero_Button: |-
+  ヒーロースポーン
+
+SpawnEnemyHero_Button: |-
+  敵
+
+SpawnAllyHero_Button: |-
+  味方
+
+CombatLog_Button: |-
+  戦闘ログ
+
+AutoSkill_Button: |-
+  オートスキル
+
+NewHero_Button: |-
+  新ヒーロー
+
+GameState_ButtonCategory: |-
+  ゲーム状態
+
+SaveState_Button: |-
+  セーブ
+
+RestoreState_Button: |-
+  ロード
+
+GameState_Multiplayer: |-
+  マルチプレイ
+
+SpawnDummyTargeT_Tooltip: |-
+  ダミーターゲットをスポーン
+
+Invulnerable_Tooltip: |-
+  選択したヒーローの無敵を切り替え
+
+ToggleShard_Tooltip: |-
+  選択したヒーローのシャードを切り替え
+
+ToggleScepter_Tooltip: |-
+  選択したヒーローのセプターを切り替え
+
+SpeedIncrement_Tooltip: |-
+  速度増加
+
+SpeedDecrement_Tooltip: |-
+  速度減少
+
+SpeedReset_Tooltip: |-
+  通常の速度に戻す
+
+Arcana_Hero_Demo_Special_Venge: |-
+  ノート: Queen Imperia's voice packはCrownfallのネタバレ防止のため、無効になっています。
+
+Creeps_Title: |-
+  クリープ
+
+SpawnCreepWave_Button: |-
+  + クリープウェーブ
+
+SmallCamps_Title: |-
+  小キャンプ
+
+MediumCamps_Title: |-
+  中キャンプ
+
+LargeCamps_Title: |-
+  大キャンプ
+
+AncientCamps_Title: |-
+  エンシェントキャンプ
+
+AdditionalSettings_Title: |-
+  追加設定
+
+TimeScale_Title: |-
+  速度変更
+
+Base_Title: |-
+  通常
+
+Super_Title: |-
+  スーパー
+
+Mega_Title: |-
+  メガ
+
+Invuln_Button: |-
+  無敵
+
+SwapTeam_Button: |-
+  チーム変更
+
+RefreshSpells_Button: |-
+  スペル
+
+RefreshHealth_Button: |-
+  体力
+
+DemoWithFriends_Button: |-
+  フレンドとデモ
+
+DemoWithFriends_Tooltip: |-
+  フレンドリストの右クリックメニューから<b>'デモに招待'</b>を押してプレイヤーを追加
+
+InviteOnly_Button: |-
+  招待のみ
+
+InviteOnly_Tooltip: |-
+  フレンドリストの右クリックメニューから招待したプレイヤーのみが参加できる。
+
+AllFriends_Button: |-
+  全フレンド
+
+AllFriends_Tooltip: |-
+  フレンドリストの右クリックメニューから<b>'デモに参加'</b>を選ぶことで、すべてのフレンドが参加できる。
+
+Refresh_Title: |-
+  リフレッシュ:
+
+JoinPermissions_Title: |-
+  参加権限
