@@ -22836,6 +22836,9 @@ DOTA_Tooltip_ability_primal_beast_uproar_Description: |-
 DOTA_Tooltip_ability_primal_beast_uproar_Note0: |-
   自身へのダメージでUproarのスタックを獲得することはできない。
 
+DOTA_Tooltip_ability_primal_beast_uproar_Note1: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
 DOTA_Tooltip_ability_primal_beast_uproar_Lore: |-
   霧の森に現れたときから、すでに壊れた結界と鎖に覆われていたが、これ以上服従させることは許されない。
 
@@ -22871,6 +22874,9 @@ DOTA_Tooltip_ability_primal_beast_uproar_roared_bonus_armor: |-
 
 DOTA_Tooltip_modifier_primal_beast_uproar: |-
   UPROAR
+
+DOTA_Tooltip_modifier_primal_beast_uproar_Description: |-
+  Primal Beastは敵にスローを与え、攻撃力が増加している。
 
 DOTA_Tooltip_modifier_primal_beast_uproar_slow: |-
   UPROAR
@@ -22908,23 +22914,80 @@ DOTA_Tooltip_modifier_primal_beast_pulverize_self: |-
 DOTA_Tooltip_modifier_primal_beast_pulverize_self_Description: |-
   Primal Beastの怒り、対象を掴んでしきりに叩きつける。
 
+DOTA_Tooltip_modifier_primal_beast_pulverize_aoe_buff: |-
+  Ferocity
+
+DOTA_Tooltip_modifier_primal_beast_pulverize_aoe_buff_Description: |-
+  アイテムやアビリティの効果範囲が%dMODIFIER_PROPERTY_TOOLTIP%%%増加している
+
 DOTA_Tooltip_Facet_primal_beast_ferocity: |-
   Ferocity
 
 DOTA_Tooltip_Facet_primal_beast_romp_n_stomp: |-
   Romp n' Stomp
 
+DOTA_Tooltip_Facet_primal_beast_ferocity_Description: |-
+  Pulverizeで叩きつけるたびに、Primal Beastの効果範囲が増加する。
+
+DOTA_Tooltip_Facet_primal_beast_romp_n_stomp_Description: |-
+  Trampleの発動中にPrimal Beastとその味方にボーナス移動速度を与える。
+
+DOTA_Tooltip_Facet_primal_beast_provoke_the_beast: |-
+  Provoke the Beast
+
+DOTA_Tooltip_Facet_primal_beast_provoke_the_beast_Description: |-
+  敵ヒーローからディスエイブルを受けると{s:bonus_stack_count_increase_on_disable}のUproarスタックを獲得するようになる。
+
 DOTA_Tooltip_Ability_primal_beast_colossal: |-
   Colossal
 
+DOTA_Tooltip_Ability_primal_beast_colossal_Description: |-
+  Primal Beastは%base_slow_resist%%%の基本スロー耐性を持ち、%hp_per_threshold%最大体力ごとに追加で%aoe_per_threshold%%%の効果範囲ボーナスと%slow_resistance_per_threshold%%%スロー耐性も獲得する。
+
+DOTA_Tooltip_Ability_primal_beast_colossal_current_slow_resistance: |-
+  %スロー耐性:
+
+DOTA_Tooltip_Ability_primal_beast_colossal_current_aoe: |-
+  %効果範囲ボーナス:
+
+DOTA_Tooltip_ability_special_bonus_unique_muerta_dead_shot_damage: |-
+  +{s:bonus_damage} Dead Shotダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_muerta_dead_shot_range: |-
+  +{s:bonus_AbilityCastRange} Dead Shotキャスト範囲
+
+DOTA_Tooltip_Ability_special_bonus_unique_muerta_dead_shot_charges: |-
+  {s:bonus_AbilityCharges} Dead Shotチャージ
+
+DOTA_Tooltip_ability_special_bonus_unique_muerta_the_calling_num_revenants: |-
+  +{s:bonus_num_revenants} The Calling亡霊召喚数
+
+DOTA_Tooltip_ability_special_bonus_unique_muerta_the_calling_slow: |-
+  +{s:bonus_aura_movespeed_slow}% The Calling移動速度スロー
+
+DOTA_Tooltip_Ability_special_bonus_unique_muerta_gunslinger_double_shot_chance: |-
+  +{s:bonus_double_shot_chance}% Gunslinger確率
+
+DOTA_Tooltip_Ability_special_bonus_unique_muerta_gunslinger_bonus_damage: |-
+  +{s:bonus_bonus_damage} Gunslingerダメージ
+
 DOTA_Tooltip_Ability_special_bonus_unique_muerta_gunslinger_bonus_damage_Description: |-
   どちらのショットに対しても適用される。
+
+DOTA_Tooltip_Ability_special_bonus_unique_muerta_pierce_the_veil_duration: |-
+  +{s:bonus_duration}秒Pierce the Veil効果時間
 
 DOTA_Tooltip_Ability_muerta_dead_shot: |-
   Dead Shot
 
 DOTA_Tooltip_Ability_muerta_dead_shot_Description: |-
   木や敵ユニットに対してトリックショットを放つ。弾が当たった場合、ダメージと短いスローを与え、指定した方向へ跳ね返る。<br><br>跳ね返った後、弾は通過したユニットすべてにダメージを与え、ヒーローに当たると止まる。跳ね返った弾が当たったヒーローは反対方向への恐怖を受ける。
+
+DOTA_Tooltip_Ability_muerta_dead_shot_Facet_muerta_slingshot: |-
+  Dead Shotの恐怖がGunslingerの確率を%gunslinger_buffed_chance_duration%秒間、x%gunslinger_buffed_chance_multiplier%倍にする。
+
+DOTA_Tooltip_Ability_muerta_dead_shot_scepter_Description: |-
+  Dead Shotのダメージが増加する。Dead Shotが跳弾した後、徐々に大きくなり、敵ヒーローを貫通して恐怖を与えるようになる。
 
 DOTA_Tooltip_ability_muerta_dead_shot_Note0: |-
   恐怖を受けた敵はユニットをすり抜け、スローを受けない。
@@ -22956,6 +23019,12 @@ DOTA_Tooltip_Ability_muerta_the_calling: |-
 DOTA_Tooltip_Ability_muerta_the_calling_Lore: |-
   Muertaの家族は永遠に霊界の向こうにいるが、死との契約によって、必要に応じて呼び出すことができる。
 
+DOTA_Tooltip_Ability_muerta_the_calling_Description: |-
+  %num_revenants%体の亡霊を呼び出し、ゆっくりとサークル上を周回させる。サークル内にいる敵は移動速度が減少する。亡霊に当たった敵は、ダメージとサイレンスを受ける。
+
+DOTA_Tooltip_ability_muerta_the_calling_Facet_muerta_dance_of_the_dead: |-
+  The Calling内でヒーローがキルされた場合、効果時間を延長し、新しい亡霊を召喚し、範囲を%kill_radius_expansion%拡張する。
+
 DOTA_Tooltip_Ability_muerta_the_calling_duration: |-
   効果時間:
 
@@ -22983,8 +23052,17 @@ DOTA_Tooltip_modifier_muerta_the_calling_aura_slow: |-
 DOTA_Tooltip_modifier_muerta_the_calling_aura_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
 
+DOTA_Tooltip_modifier_muerta_the_calling_aura_hp_regen: |-
+  The Calling
+
+DOTA_Tooltip_modifier_muerta_the_calling_aura_hp_regen_Description: |-
+  %dMODIFIER_PROPERTY_HEALTH_REGEN_PERCENTAGE%%%の体力自然回復を得ている。
+
 DOTA_Tooltip_Ability_muerta_pierce_the_veil: |-
   Pierce the Veil
+
+DOTA_Tooltip_Ability_muerta_pierce_the_veil_Description: |-
+  Muertaは変身し、エーテル状態になってボーナスベースダメージとすり抜け移動を獲得する。<br><br>パッシブでMuertaはエーテル状態の対象を攻撃でき、Muerta自身がエーテル状態でも攻撃できるようになる。Muertaと対象のどちらかがエーテル状態なら、Muertaの攻撃は魔法ダメージになり、物理ライフスティールはスペルライフスティールとして作用する。<br><br>ディスペルタイプ: 基本ディスペル
 
 DOTA_Tooltip_Ability_muerta_pierce_the_veil_Lore: |-
   Muertaは肉体を脱ぎ捨て、魂のベールをまとい、呪われた怒りで敵を狩り尽くすのだ。
@@ -22995,6 +23073,12 @@ DOTA_Tooltip_Ability_muerta_pierce_the_veil_transform_duration: |-
 DOTA_Tooltip_Ability_muerta_pierce_the_veil_duration: |-
   効果時間:
 
+DOTA_Tooltip_Ability_muerta_pierce_the_veil_base_damage_percent: |-
+  %基本ダメージボーナス:
+
+DOTA_Tooltip_ability_muerta_pierce_the_veil_shard_description: |-
+  Pierce the Veil効果中%spell_lifesteal%%%スペルライフスティールを得る。<br>また、Pierce the Veil効果中に敵ヒーローをキルまたは近くで敵ヒーローが死ぬたびに永続的に%spell_amp_steal%%%スペル増幅を得る。過去のボーナスも増やす。
+
 DOTA_Tooltip_ability_muerta_pierce_the_veil_Note0: |-
   変身時、飛翔体を避ける。
 
@@ -23003,6 +23087,12 @@ DOTA_Tooltip_ability_muerta_pierce_the_veil_Note1: |-
 
 DOTA_Tooltip_Ability_muerta_gunslinger: |-
   Gunslinger
+
+DOTA_Tooltip_Ability_muerta_gunslinger_Description: |-
+  トグル可能。オンにしている場合、Muertaは攻撃時に追加のターゲットを攻撃する確率を得る。
+
+DOTA_Tooltip_Ability_muerta_gunslinger_Facet_muerta_slingshot: |-
+  Gunslingerが発動するとDead Shotのクールダウンが%dead_shot_cooldown_reduction_on_proc%秒減少する。
 
 DOTA_Tooltip_Ability_muerta_gunslinger_Note0: |-
   範囲内に他のユニットがいない場合、同じユニットに追加攻撃する。
@@ -23013,11 +23103,17 @@ DOTA_Tooltip_Ability_muerta_gunslinger_Note1: |-
 DOTA_Tooltip_Ability_muerta_gunslinger_Note2: |-
   追加攻撃にも、通常攻撃時の追加効果が付与される。
 
+DOTA_Tooltip_Ability_muerta_gunslinger_Note3: |-
+  ヒーロー、ヒーロー以外、建造物の順番で優先する。
+
 DOTA_Tooltip_Ability_muerta_gunslinger_Lore: |-
   Muertaはすべての犠牲者に慈悲を与える。その中には、幸運にも恩寵を得る者もいる。
 
 DOTA_Tooltip_Ability_muerta_gunslinger_double_shot_chance: |-
   %確率:
+
+DOTA_Tooltip_Ability_muerta_gunslinger_bonus_damage: |-
+  ボーナスダメージ:
 
 DOTA_Tooltip_modifier_muerta_pierce_the_veil_buff: |-
   Piercing the Veil
@@ -23046,14 +23142,41 @@ DOTA_Tooltip_Facet_muerta_ofrenda: |-
 DOTA_Tooltip_Facet_muerta_ofrenda_Description: |-
   マップ上にOfrendaを設置して、泉の代わりに設置地点からリスポーンすることができる。
 
+DOTA_Tooltip_Facet_muerta_slingshot: |-
+  Quickdraw
+
+DOTA_Tooltip_Facet_muerta_slingshot_Description: |-
+  Dead Shotの恐怖はGunslingerの確率を上昇させるようになる。<br><br>また、Gunslingerが発動するとDead Shotのクールダウンが減少するようになる。 
+
 DOTA_Tooltip_ability_muerta_ofrenda: |-
   Ofrenda
+
+DOTA_Tooltip_ability_muerta_ofrenda_Description: |-
+  Muertaは指定地点に神聖な祭壇Ofrendaを設置する。Ofrendaからのリスポーン時、%pierce_the_veil_duration_pct%%%の効果時間を持つPierce The Veilを得て、Ofrendaを破壊して、クールダウン状態となる。<br><br>Ofrendaを選択し、自身を破壊させることができる。Ofrendaは同時に1つしか存在できない。
+
+DOTA_Tooltip_ability_muerta_ofrenda_attackspeed_bonus: |-
+  攻撃速度ボーナス:
+
+DOTA_Tooltip_ability_muerta_ofrenda_effect_radius: |-
+  効果範囲:
+
+DOTA_Tooltip_modifier_muerta_ofrenda_damage_amp: |-
+  Ofrenda
+
+DOTA_Tooltip_modifier_muerta_ofrenda_damage_amp_Description: |-
+  Ofrendaの近くにいるので攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加している。
 
 DOTA_Tooltip_modifier_muerta_ofrenda_intrinsic: |-
   Ofrenda
 
 DOTA_Tooltip_modifier_muerta_ofrenda_intrinsic_Description: |-
   神聖な祭壇を置いた。
+
+DOTA_Tooltip_modifier_muerta_gunslinger_increased_proc_chance: |-
+  Dead Shot
+
+DOTA_Tooltip_modifier_muerta_gunslinger_increased_proc_chance_Description: |-
+  Dead Shotの早撃ちで恐怖している。Gunslingerの発動確率が上昇している。
 
 DOTA_Tooltip_ability_muerta_ofrenda_destroy: |-
   Destroy Ofrenda
@@ -23064,11 +23187,371 @@ DOTA_Tooltip_ability_muerta_ofrenda_destroy_Description: |-
 DOTA_Tooltip_Ability_muerta_supernatural: |-
   Supernatural
 
+DOTA_Tooltip_Ability_muerta_supernatural_Description: |-
+  Muertaの周囲%stack_collection_range%以内で敵ヒーローが死ぬたびに、スタックする%spell_amp_per_stack%%%のスペル増幅を獲得する。Muertaが死ぬと、切り捨てでスタックの半分を失う。
+
+DOTA_Tooltip_Ability_muerta_supernatural_stack_collection_range: |-
+  収集範囲:
+
+DOTA_Tooltip_Ability_muerta_supernatural_spell_amp_per_stack: |-
+  %スタックごとスペル増幅:
+
+DOTA_Tooltip_modifier_muerta_supernatural: |-
+  Supernatural
+
+DOTA_Tooltip_modifier_muerta_supernatural_Description: |-
+  スペル増幅が増加している。死ぬと半分のスタックを失う。
+
+DOTA_Tooltip_Ability_muerta_spectral_slug: |-
+  Spectral Slug
+
+DOTA_Tooltip_Ability_muerta_spectral_slug_Description: |-
+  Muertaはスペクトラル弾を敵撃ち込んでダメージとノックバックを与え、対象を物理攻撃を受けないが攻撃もできないエーテル状態に%duration%秒間する。対象はスローを受け、魔法ダメージを%bonus_spell_damage_pct%%%多く受ける。Muertaの攻撃射程より遠くまではノックバックしない。
+
+DOTA_Tooltip_Ability_muerta_spectral_slug_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_Ability_muerta_spectral_slug_duration: |-
+  持続時間:
+
+DOTA_Tooltip_Ability_muerta_spectral_slug_knockback_distance: |-
+  最大ノックバック距離:
+
+DOTA_Tooltip_Ability_muerta_spectral_slug_slow_pct: |-
+  %移動速度スロー:
+
+DOTA_Tooltip_Ability_muerta_spectral_slug_bonus_spell_damage_pct: |-
+  %魔法ダメージ増加:
+
+DOTA_Tooltip_modifier_muerta_spectral_slug_ethereal: |-
+  Spectral Slug
+
+DOTA_Tooltip_modifier_muerta_spectral_slug_ethereal_Description: |-
+  エーテル状態。物理ダメージを受けない。スローしており、魔法ダメージを多く受ける。
+
+DOTA_Tooltip_ability_ringmaster_spotlight: |-
+  Spotlight
+
+DOTA_Tooltip_ability_ringmaster_spotlight_Description: |-
+  Ringmasterは%spotlight_count%つのSpotlightで辺り一帯を照らす。照らされている敵は、攻撃を外すようになり、透明も看破される。イリュージョンが照らされた場合、毎秒体力の割合を失い、フェードアウトする。この効果はライトの外に出ても%linger_duration%秒間効果が残る。
+
+DOTA_Tooltip_ability_ringmaster_spotlight_AbilityDuration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_ringmaster_spotlight_illusion_percent_damage: |-
+  %イリュージョン最大体力減少:
+
+DOTA_Tooltip_ability_ringmaster_spotlight_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_ringmaster_spotlight_miss_chance: |-
+  %ミス確率:
+
+DOTA_Tooltip_ability_ringmaster_tame_the_beasts: |-
+  Tame the Beasts
+
+DOTA_Tooltip_ability_ringmaster_tame_the_beasts_Description: |-
+  チャネリング - Ringmasterは最長%abilitychanneltime%秒間、鞭を振り回し、その後、範囲を鞭で打つ。打たれた敵はダメージを受け、恐怖し、Ringmasterから逃げ惑う。チャネリング時間が長ければ長いほどダメージと恐怖の効果時間は指数関数的に上昇するが、範囲は狭くなる。
+
+DOTA_Tooltip_ability_ringmaster_tame_the_beasts_start_width: |-
+  初期範囲:
+
+DOTA_Tooltip_ability_ringmaster_tame_the_beasts_end_width: |-
+  最終範囲:
+
+DOTA_Tooltip_ability_ringmaster_tame_the_beasts_damage_min: |-
+  最低ダメージ:
+
+DOTA_Tooltip_ability_ringmaster_tame_the_beasts_damage_max: |-
+  最大ダメージ:
+
+DOTA_Tooltip_ability_ringmaster_tame_the_beasts_fear_duration_min: |-
+  最小恐怖時間:
+
+DOTA_Tooltip_ability_ringmaster_tame_the_beasts_fear_duration_max: |-
+  最大恐怖時間:
+
+DOTA_Tooltip_ability_ringmaster_tame_the_beasts_crack: |-
+  Crack
+
+DOTA_Tooltip_ability_ringmaster_tame_the_beasts_crack_Description: |-
+  *CRACK*
+
+DOTA_Tooltip_ability_ringmaster_the_box: |-
+  Escape Act
+
+DOTA_Tooltip_ability_ringmaster_the_box_Description: |-
+  Ringmasterは彼自身か味方ヒーローを移動可能な異次元ボックスに詰め込む。箱に入ったユニットはすり抜け、スロー耐性、ボーナス魔法耐性、ボーナス移動速度を得る。ただし、対象不可、ミュート、サイレンス、ディスアームも受ける。この箱は、時間切れか範囲外に出ると自動的に開く。
+
+DOTA_Tooltip_ability_ringmaster_the_box_scepter_description: |-
+  Escape Actが%max_charges%チャージになる。箱が開いたときにImpalement Artsのダガーを全方向に発射するようになり、更に周囲にいる敵全員にダメージを与えるようにもなる。
+
+DOTA_Tooltip_ability_ringmaster_the_box_move_speed: |-
+  %ボーナス移動速度:
+
+DOTA_Tooltip_ability_ringmaster_the_box_magic_resist: |-
+  %ボーナス魔法耐性:
+
+DOTA_Tooltip_ability_ringmaster_the_box_slow_resist: |-
+  %スロー耐性:
+
+DOTA_Tooltip_ability_ringmaster_the_box_invis_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_ringmaster_the_box_leash_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_ringmaster_the_box_explosion_radius: |-
+  爆発範囲:
+
+DOTA_Tooltip_ability_ringmaster_the_box_explosion_damage: |-
+  爆発ダメージ:
+
+DOTA_Tooltip_ability_ringmaster_wheel: |-
+  Wheel of Wonder
+
+DOTA_Tooltip_ability_ringmaster_wheel_Description: |-
+  Ringmasterは指定地点までWheel of Wonderを転がし、途中でぶつかった敵を押しのける。それが到着すると展開され、範囲内にいる敵は毎秒ダメージと%aura_slow%%%のスローを受ける。<br><br>敵ヒーローがWheel of Wonderに%face_duration%秒間対面すると、魅了され、Wheel of Wonderに惹かれる。最初の敵が魅了されると爆発までのタイマーが始動する。タイマーが始まらなくとも、展開後%trap_duration%秒経つと自動で爆発する。
+
+DOTA_Tooltip_ability_ringmaster_wheel_min_range: |-
+  最小範囲:
+
+DOTA_Tooltip_ability_ringmaster_wheel_wheel_stun: |-
+  タイマー時間:
+
+DOTA_Tooltip_ability_ringmaster_wheel_mesmerize_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_ringmaster_wheel_explosion_damage: |-
+  爆発ダメージ:
+
+DOTA_Tooltip_ability_ringmaster_wheel_aura_damage: |-
+  オーラ秒間ダメージ
+
+DOTA_Tooltip_ability_ringmaster_impalement: |-
+  Impalement Arts
+
+DOTA_Tooltip_ability_ringmaster_impalement_Description: |-
+  Ringmasterは思いのままにダガーの狙いを定め、投げつける。敵に命中すると、ダガーは初期ダメージを与え、更に一時的なスローと出血ダメージも与える。出血はヒーローには最大体力の割合ダメージを、クリープには一定のダメージを毎秒与える。
+
+DOTA_Tooltip_ability_ringmaster_impalement_damage_impact: |-
+  初期ダメージ:
+
+DOTA_Tooltip_ability_ringmaster_impalement_bleed_health_pct: |-
+  %割合出血ダメージ(ヒーロー):
+
+DOTA_Tooltip_ability_ringmaster_impalement_bleed_creep_dps: |-
+  出血ダメージ(クリープ):
+
+DOTA_Tooltip_ability_ringmaster_impalement_bleed_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_ringmaster_impalement_slow_percent: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_ringmaster_impalement_slow_duration: |-
+  スロー時間:
+
+DOTA_Tooltip_ability_ringmaster_empty_souvenir: |-
+  Souvenir Slot
+
+DOTA_Tooltip_ability_ringmaster_empty_souvenir_Description: |-
+  キルやアシストからSouvenirsを獲得できる。
+
+DOTA_Tooltip_ability_ringmaster_dark_carnival_souvenirs: |-
+  Dark Carnival Barker
+
+DOTA_Tooltip_ability_ringmaster_dark_carnival_souvenirs_Description: |-
+  Ringmasterは自身の周囲%souvenir_collection_range%以内で敵ヒーローが死亡するたび、ランダムで1回限りのDark Carnival Souvenirを受け取る。これは複数個持つことができる。<br><br>RingmasterがSouvenirを1つも持ってない状況で死亡しても受け取る。
+
+DOTA_Tooltip_ability_ringmaster_dark_carnival_souvenirs_facet_ringmaster_carny_classics: |-
+  RingmasterのSouvenierは<b color='white'>Funhouse Mirror</b>と<b color='white'>Strongman Tonic</b>と<b color='white'>Whoopee Cushion</b>になる。
+
+DOTA_Tooltip_ability_ringmaster_dark_carnival_souvenirs_facet_ringmaster_sideshow_secrets: |-
+  RingmasterのSouvenirは<b color='white'>Crystal Ball</b>と<b color='white'>Unicycle</b>と<b color='white'>Weighted Pie</b>になる。
+
+DOTA_Tooltip_ability_ringmaster_funhouse_mirror: |-
+  Funhouse Mirror
+
+DOTA_Tooltip_ability_ringmaster_funhouse_mirror_Description: |-
+  <h1>使用: Proportion Distortion</h1>%illusion_duration%秒間持続する、%images_count%体の自身の不完全な幻影を産み出す。このイリュージョンは%tooltip_damage_outgoing_ranged%%%のダメージを与え、%tooltip_damage_incoming_total_pct%%%のダメージを受ける。
+
+DOTA_Tooltip_ability_ringmaster_funhouse_mirror_illusion_effectiveness: |-
+  %イリュージョンアイテム効力:
+
+DOTA_Tooltip_ability_ringmaster_funhouse_mirror_Note0: |-
+  これを発動すると%invuln_duration%秒間無敵になる。
+
+DOTA_Tooltip_ability_ringmaster_whoopee_cushion: |-
+  Whoopee Cushion
+
+DOTA_Tooltip_ability_ringmaster_whoopee_cushion_Description: |-
+  <h1>使用: Whoopsie</h1>自身を距離%leap_distance%前に飛ばす。飛ばす前に%fart_cloud_duration%秒持続するオナラをまき散らし、範囲%fart_cloud_radius%内にいる敵に%fart_cloud_slow%%%スローを与える。
+
+DOTA_Tooltip_ability_ringmaster_strongman_tonic: |-
+  Strongman Tonic
+
+DOTA_Tooltip_ability_ringmaster_strongman_tonic_Description: |-
+  <h1>使用: Forcefully Imbibe</h1>味方ヒーローのStrengthを%duration%秒間の間、(%strength_bonus_base% + %strength_bonus_per_level% x Ringmasterのレベル)増加させる。この効果は%effect_strength_max_duration%秒経つと徐々に失われ始める。
+
+DOTA_Tooltip_ability_ringmaster_weighted_pie: |-
+  Weighted Pie
+
+DOTA_Tooltip_ability_ringmaster_weighted_pie_Description: |-
+  <h1>使用: Toss Pie</h1>相手をノックバックし、視界を%vision_radius%に%blind_duration%秒間減少させ、その間その敵の味方から視認されなくする。エンシェントでないクリープだった場合は即死させる。
+
+DOTA_Tooltip_ability_ringmaster_summon_unicycle: |-
+  Unicycle
+
+DOTA_Tooltip_ability_ringmaster_summon_unicycle_Description: |-
+  <h1>使用: Saddle Up</h1>%mount_duration%秒間、とても速くこげる一輪車を召喚し、乗りこなす。木にぶつかると破壊し、一輪車の速度が落ちる。攻撃したり、アビリティを使ったり、ダメージを受けたり、ルーンを拾ったり、ユニットやほかの障害物にぶつかると一輪車から降りて効果は無くなる。
+
+DOTA_Tooltip_ability_ringmaster_crystal_ball: |-
+  Crystal Ball
+
+DOTA_Tooltip_ability_ringmaster_crystal_ball_Description: |-
+  <h1>使用: Clairvoyance</h1>グローバルな対象の地点の周囲%radius%を%duration%秒間スキャンする。範囲内に敵ヒーローがいるかどうかが分かる。範囲内にいる透明なユニットを看破するが、直接視界を得ることはできない。この看破効果は%truesight_linger_duration%秒間持続する。
+
+DOTA_Tooltip_Facet_ringmaster_carny_classics: |-
+  Carny Classics
+
+DOTA_Tooltip_Facet_ringmaster_carny_classics_Description: |-
+  RingmasterのSouvenierは<b color='white'>Funhouse Mirror</b>と<b color='white'>Strongman Tonic</b>と<b color='white'>Whoopee Cushion</b>になる。
+
+DOTA_Tooltip_Facet_ringmaster_sideshow_secrets: |-
+  Sideshow Secrets
+
+DOTA_Tooltip_Facet_ringmaster_sideshow_secrets_Description: |-
+  RingmasterのSouvenirは<b color='white'>Crystal Ball</b>と<b color='white'>Unicycle</b>と<b color='white'>Weighted Pie</b>になる。
+
+DOTA_Tooltip_Facet_ringmaster_default: |-
+  Center Stage
+
+DOTA_Tooltip_Facet_ringmaster_default_Description: |-
+  Ringmasterはスポットライトを浴びたばかり。このファセットはまだ何もしない... まだ...
+
+DOTA_Tooltip_modifier_ringmaster_tame_the_beasts_fear: |-
+  Tame the Beasts
+
+DOTA_Tooltip_modifier_ringmaster_tame_the_beasts_fear_Description: |-
+  Running in fear
+
+DOTA_Tooltip_modifier_ringmaster_the_box_buff: |-
+  Escape Act
+
+DOTA_Tooltip_modifier_ringmaster_the_box_buff_Description: |-
+  スロー耐性が%dMODIFIER_PROPERTY_SLOW_RESISTANCE_STACKING%%%増加している。移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加している。魔法耐性が%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%増加している。
+
+DOTA_Tooltip_modifier_ringmaster_spotlight_debuff: |-
+  Spotlight
+
+DOTA_Tooltip_modifier_ringmaster_spotlight_debuff_Description: |-
+  %dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%の確率で攻撃を外す。
+
+DOTA_Tooltip_modifier_ringmaster_wheel_mesmerize_facing: |-
+  Wheel of Wonder
+
+DOTA_Tooltip_modifier_ringmaster_wheel_mesmerize_facing_Description: |-
+  ハンドルを見て魅了されている。
+
+DOTA_Tooltip_modifier_ringmaster_wheel_mesmerize_pull: |-
+  Wheel of Wonder
+
+DOTA_Tooltip_modifier_ringmaster_wheel_mesmerize_pull_Description: |-
+  ホイールに魅了されている。
+
+DOTA_Tooltip_modifier_ringmaster_wheel_debuff: |-
+  Wheel of Wonder
+
+DOTA_Tooltip_modifier_ringmaster_wheel_debuff_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%のスローを受け、毎秒ダメージを受けている。
+
+DOTA_Tooltip_modifier_ringmaster_impalement_bleed: |-
+  Impalement Arts
+
+DOTA_Tooltip_modifier_ringmaster_impalement_bleed_Description: |-
+  毎秒ダメージを受け、%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%スローを受けている。
+
+DOTA_Tooltip_modifier_ringmaster_strongman_tonic_buff: |-
+  Strongman Tonic
+
+DOTA_Tooltip_modifier_ringmaster_strongman_tonic_buff_Description: |-
+  一時的に%dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%Strengthを得ている。
+
+DOTA_Tooltip_modifier_ringmaster_whoopee_cushion_debuff: |-
+  Whoopee Cushion
+
+DOTA_Tooltip_modifier_ringmaster_whoopee_cushion_debuff_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_modifier_ringmaster_unicycle_movement: |-
+  Unicycle
+
+DOTA_Tooltip_modifier_ringmaster_unicycle_movement_Description: |-
+  一輪車に乗っている。
+
+DOTA_Tooltip_modifier_ringmaster_weighted_pie_debuff: |-
+  Weighted Pie
+
+DOTA_Tooltip_modifier_ringmaster_weighted_pie_debuff_Description: |-
+  パイを顔に投げつけられてノックバックしている。
+
+DOTA_Tooltip_modifier_ringmaster_weighted_pie_blind: |-
+  Weighted Pie
+
+DOTA_Tooltip_modifier_ringmaster_weighted_pie_blind_Description: |-
+  視界が減少しているが徐々に回復する。味方から視認されていない。
+
+DOTA_Tooltip_Ability_special_bonus_unique_ringmaster_whip_radius: |-
+  +{s:bonus_start_width} Tame the Beasts範囲
+
+DOTA_Tooltip_Ability_special_bonus_unique_ringmaster_box_cast_range: |-
+  +{s:bonus_AbilityCastRange} Escape Actキャストレンジ
+
+DOTA_Tooltip_Ability_special_bonus_unique_ringmaster_wheel_radius: |-
+  +{s:bonus_mesmerize_radius} Wheel of Wonder射程と範囲
+
+DOTA_Tooltip_Ability_special_bonus_unique_ringmaster_the_box_strong_dispel_and_flying: |-
+  Escape Act強化ディスペルと飛行を付与
+
+DOTA_Tooltip_Ability_special_bonus_unique_ringmaster_whip_damage: |-
+  +{s:bonus_damage_min}/+{s:bonus_damage_max} Tame the Beasts最小/最大ダメージ
+
+DOTA_Tooltip_Ability_special_bonus_unique_ringmaster_whip_debuff_immunity: |-
+  Tame the Beastsチャネリング中デバフ無効
+
+DOTA_Tooltip_ability_special_bonus_unique_ringmaster_whip_debuff_immunity_Description: |-
+  {s:bonus_magic_resist}%魔法耐性も得る。
+
+DOTA_Tooltip_Ability_special_bonus_unique_ringmaster_dagger_penetrates: |-
+  Impalement Arts 1体貫通
+
+DOTA_Tooltip_Ability_special_bonus_unique_ringmaster_dagger_bleed_and_slow_duration: |-
+  +{s:bonus_bleed_duration}秒Impalement Arts出血/スロー時間
+
+DOTA_Tooltip_Ability_special_bonus_unique_ringmaster_dagger_impact_damage: |-
+  +{s:bonus_damage_impact} Impalement Arts初期ダメージ
+
+DOTA_Tooltip_Ability_special_bonus_unique_ringmaster_dagger_charge: |-
+  +{s:bonus_AbilityCharges} Impalement Artsチャージ数
+
 DOTA_HUD_KezWeapon_Header: |-
   武器
 
+DOTA_HUD_KezWeapon_Katana: |-
+  Katana
+
+DOTA_HUD_KezWeapon_Sai: |-
+  Sai
+
 DOTA_Tooltip_ability_kez_switch_weapons: |-
   Switch Discipline
+
+DOTA_Tooltip_ability_kez_switch_weapons_Lore: |-
+  かつてのShodoの信者であったKazuraiの主導者たちは、SaiとKatana、2つの武術を器用に使い分けることができる。
+
+DOTA_Tooltip_ability_kez_switch_weapons_Description: |-
+  Kezは手持ちの武器をKazurai KatanaかShodo Saiで切り替える。<br><br>装備している武器によって攻撃方法やアビリティが変わる。2つの武器で関連しているアビリティはアビリティレベルとクールダウンを共有する。<br><br>Kezは武器を持ち替えたあと、最初の攻撃とアビリティのどちらかに追加ダメージが付与される。
 
 DOTA_Tooltip_modifier_kez_switch_weapons_aghs: |-
   Switch Discipline
