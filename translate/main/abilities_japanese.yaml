@@ -3412,6 +3412,9 @@ DOTA_Tooltip_ability_windrunner_shackleshot_Facet_windrunner_tangled: |-
 DOTA_Tooltip_ability_windrunner_shackleshot_Lore: |-
   Windrangerの多彩な弓の技の一つで、太いロープ付きの矢を放ち、逃げる標的を拘束することができる。
 
+DOTA_Tooltip_ability_windrunner_shackleshot_Note0: |-
+  2体の敵を縛り付けた場合、その両方をスタンさせる。
+
 DOTA_Tooltip_ability_windrunner_shackleshot_Note1: |-
   距離 %shackle_distance% 以内の敵または木に縛り付けることができる。
 
@@ -5636,6 +5639,9 @@ DOTA_Tooltip_ability_phantom_assassin_stifling_dagger_Note1: |-
 
 DOTA_Tooltip_ability_phantom_assassin_stifling_dagger_Note2: |-
   Stifling Daggerは、投げてから着弾するまでの間視界を持つ。
+
+DOTA_Tooltip_ability_phantom_assassin_stifling_dagger_move_slow: |-
+  %移動速度減少:
 
 DOTA_Tooltip_ability_phantom_assassin_stifling_dagger_duration: |-
   速度減少効果時間:
@@ -10894,6 +10900,9 @@ DOTA_Tooltip_modifier_slardar_amplify_damage_Description: |-
 DOTA_Tooltip_modifier_slithereen_crush: |-
   Slithereen Crush
 
+DOTA_Tooltip_modifier_slithereen_crush_Description: |-
+  SlardarのSlithereen Crushの効果を受けている。移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少する。
+
 DOTA_Tooltip_modifier_slardar_bash_active: |-
   Bash of the Deep
 
@@ -15702,6 +15711,9 @@ DOTA_Tooltip_ability_ancient_apparition_chilling_touch: |-
 DOTA_Tooltip_ability_ancient_apparition_chilling_touch_Description: |-
   Ancient Apparitionの攻撃を強化し、射程を伸ばしてバースト魔法ダメージとスローを追加する。
 
+DOTA_Tooltip_ability_ancient_apparition_chilling_touch_damage: |-
+  ダメージ:
+
 DOTA_Tooltip_ability_ancient_apparition_chilling_touch_slow: |-
   スロー:
 
@@ -19787,6 +19799,9 @@ DOTA_Tooltip_modifier_treant_overgrowth: |-
 
 DOTA_Tooltip_modifier_treant_overgrowth_Description: |-
   移動、攻撃、ブリンクができない。
+
+DOTA_Tooltip_modifier_treant_natures_guise_root: |-
+  Nature's Guise
 
 DOTA_Tooltip_modifier_treant_natures_guise_root_Description: |-
   ルート中は移動できない。
@@ -26829,6 +26844,9 @@ DOTA_Tooltip_modifier_monkey_king_transform: |-
 DOTA_Tooltip_modifier_monkey_king_transform_Description: |-
   このユニットは変装している。
 
+DOTA_Tooltip_ability_dark_willow_bramble_maze: |-
+  Bramble Maze
+
 DOTA_Tooltip_ability_dark_willow_bramble_maze_Description: |-
   Dark Willowは指定した範囲に%initial_creation_delay%秒後に成長する茨の迷路を作る。<br>茨の中に入った敵はルートを受け時間とともにダメージを受ける。
 
@@ -26864,6 +26882,15 @@ DOTA_Tooltip_ability_dark_willow_shadow_realm_Note1: |-
 
 DOTA_Tooltip_ability_dark_willow_shadow_realm_Note2: |-
   Shadow Realm使用中はスペルの対象にも指定できない。
+
+DOTA_Tooltip_ability_dark_willow_shadow_realm_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_dark_willow_shadow_realm_damage: |-
+  最大ダメージ:
+
+DOTA_Tooltip_ability_dark_willow_cursed_crown: |-
+  Cursed Crown
 
 DOTA_Tooltip_ability_dark_willow_cursed_crown_Description: |-
   指定した対象に太古の妖精の呪いをかける。発動からしばらく後、対象とその周囲の敵はスタンする。
@@ -36692,6 +36719,9 @@ DOTA_Tooltip_Ability_item_quelling_blade: |-
 
 DOTA_Tooltip_Ability_item_radiance: |-
   Radiance
+
+DOTA_Tooltip_Ability_item_rapier: |-
+  Divine Rapier
 
 DOTA_Tooltip_Ability_item_recipe_rapier: |-
   Divine Rapierレシピ
