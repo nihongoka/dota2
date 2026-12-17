@@ -4124,6 +4124,78 @@ DOTA_Tooltip_ability_sandking_sand_storm_Facet_sand_king_dust_devil: |-
 DOTA_Tooltip_ability_sandking_sand_storm_Note1: |-
   攻撃や、スペルを唱える際にはSand Kingは短い時間ではあるが姿を現してしまう。一度姿を現すと再び不可視状態を得るのに%fade_delay%秒かかる。
 
+DOTA_Tooltip_ability_sandking_sand_storm_sand_storm_damage: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_sandking_sand_storm_Facet_sand_king_obscurity: |-
+  Sand KingがSand Stormの中にいる敵を攻撃するたびにミス確率のデバフを対象に与える。
+
+DOTA_Tooltip_ability_sandking_sand_storm_blind_pct: |-
+  %ミス確率:
+
+DOTA_Tooltip_ability_sandking_caustic_finale_Description: |-
+  Sand Kingの攻撃は敵ユニットに毒を注入し、そのユニットが死ぬと爆散して周りのユニットに固定値と死んだユニットの体力の割合を合わせたダメージを与える。
+
+DOTA_Tooltip_ability_sandking_caustic_finale_caustic_finale_damage_flat: |-
+  基本ダメージ:
+
+DOTA_Tooltip_ability_sandking_caustic_finale_caustic_finale_damage_pct: |-
+  %最大体力割合ダメージ:
+
+DOTA_Tooltip_ability_sandking_caustic_finale_caustic_finale_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_sandking_epicenter_Description: |-
+  %abilitycastpoint%秒かかるキャストポイントの後、地球の内側をかき乱し、激しい地震をもたらす。周囲の範囲内にいる全ての敵にダメージとスローを与える。振動毎にその効果範囲とダメージは増加する。
+
+DOTA_Tooltip_ability_sandking_epicenter_shard_description: |-
+  Epicenterのパルスダメージが増加する。%shard_interval%秒ごとに周囲に小さいEpicenterの地震波を放つ。
+
+DOTA_Tooltip_ability_sandking_scorpion_strike: |-
+  Stinger
+
+DOTA_Tooltip_ability_sandking_scorpion_strike_Description: |-
+  Sand Kingは範囲内の全ての敵に追加ダメージ付きで少ないアイテム効力の攻撃をする。内側の範囲である半径%inner_radius%内にいる敵それぞれに更に%inner_radius_bonus_damage_pct%%%の追加ダメージを与える。全ての命中した敵にスローとCaustic Finaleの効果を与える。
+
+DOTA_Tooltip_ability_sandking_scorpion_strike_attack_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_sandking_scorpion_strike_radius: |-
+  効果範囲:
+
+DOTA_Tooltip_ability_sandking_scorpion_strike_debuff_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_sandking_scorpion_strike_strike_slow: |-
+  %移動速度スロー:
+
+DOTA_Tooltip_ability_sandking_scorpion_strike_potency: |-
+  %アイテム効力:
+
+DOTA_Tooltip_ability_sandking_scorpion_strike_shard_Description: |-
+  Stingerの内側の範囲で命中したすべての敵ヒーローは%caustic_damage_pct%%%分のダメージのcaustic Finaleの爆発を起こす。セプターの追加効果からは発生しない。
+
+DOTA_Tooltip_Facet_sand_king_dust_devil: |-
+  Dust Devil
+
+DOTA_Tooltip_Facet_sand_king_sandshroud: |-
+  Sandshroud
+
+DOTA_Tooltip_Facet_sand_king_sandshroud_Description: |-
+  Sand Stormの範囲が広がり、Sand Kingはその中にいる間、透明状態になる。
+
+DOTA_Tooltip_Facet_sand_king_obscurity: |-
+  Sandblast
+
+DOTA_Tooltip_Facet_sand_king_obscurity_Description: |-
+  Sand KingがSand Stormの中にいる敵を攻撃するたびにミス確率のデバフを対象に与えるようになる。
+
+DOTA_Tooltip_Facet_sand_king_pinpoint: |-
+  Final Sting
+
+DOTA_Tooltip_Facet_sand_king_pinpoint_Description: |-
+  Stingerの内円が命中した敵ヒーローはCaustic Finaleの爆発を起こすようになる。
+
 DOTA_Tooltip_ability_sandking_epicenter_shard_radius: |-
   範囲:
 
@@ -4139,6 +4211,18 @@ DOTA_Tooltip_ability_sandking_epicenter_epicenter_radius_base: |-
 DOTA_Tooltip_ability_sandking_epicenter_epicenter_radius_increment: |-
   振動ごとの範囲増加:
 
+DOTA_Tooltip_ability_sandking_epicenter_abilityduration: |-
+  EPICENTER持続時間:
+
+DOTA_Tooltip_ability_sandking_epicenter_linger_duration: |-
+  デバフ効果時間:
+
+DOTA_Tooltip_modifier_sandking_sand_storm_Description: |-
+  自身を不可視状態にし、近くの敵ユニットに毎秒%dMODIFIER_PROPERTY_TOOLTIP%のダメージを与える。
+
+DOTA_Tooltip_modifier_sand_king_caustic_finale_orb_Description: |-
+  Sand Kingの攻撃によって毒が注入されている。倒された場合爆散し、付近の味方にダメージを与える。
+
 DOTA_Tooltip_modifier_sand_king_epicenter_Description: |-
   地中に衝撃を送り込んで、範囲内の敵にダメージと移動速度減少を与えている
 
@@ -4148,11 +4232,56 @@ DOTA_Tooltip_modifier_sand_king_epicenter_slow: |-
 DOTA_Tooltip_modifier_sand_king_epicenter_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
 
+DOTA_Tooltip_modifier_sandking_sand_storm_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し、攻撃を%dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%の確率でミスしている。
+
+DOTA_Tooltip_modifier_sand_king_scorpion_strike_slow: |-
+  Stinger
+
+DOTA_Tooltip_modifier_sand_king_scorpion_strike_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_modifier_sandking_sandstorm_blind: |-
+  Sand Stormミス
+
+DOTA_Tooltip_modifier_sandking_sandstorm_blind_Description: |-
+  攻撃が%dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%の確率でミスしている。
+
+DOTA_Tooltip_ability_nevermore_shadowraze1: |-
+  Shadowraze
+
+DOTA_Tooltip_ability_nevermore_shadowraze1_Description: |-
+  Shadow Fiendは自分のすぐ前の地面を討滅し、そこにいる敵ユニットにShadow FiendのNecromastery Soulの量に応じたボーナスダメージ付きダメージを与える。対象のスタックダメージ増加を追加し、1スタック毎にShadowrazeからのダメージにボーナスダメージを加える。
+
+DOTA_Tooltip_ability_nevermore_shadowraze1_shard_Description: |-
+  命中した敵ヒーロー1体毎に%cooldown_reduction_on_hero_hit%秒クールダウンを減少させる。スタックする%movement_speed_debuff%%%の移動速度低下デバフも命中した敵に与える。
+
 DOTA_Tooltip_ability_nevermore_shadowraze1_Note0: |-
   スタック効果時間はさらにスタックされるとリセットされる。
 
+DOTA_Tooltip_ability_nevermore_shadowraze1_shadowraze_range: |-
+  射程:
+
+DOTA_Tooltip_ability_nevermore_shadowraze1_stack_bonus_damage: |-
+  スタック毎ボーナスダメージ:
+
+DOTA_Tooltip_ability_nevermore_shadowraze1_duration: |-
+  スタック効果時間:
+
 DOTA_Tooltip_ability_nevermore_shadowraze1_shadowraze_damage: |-
   基本ダメージ:
+
+DOTA_Tooltip_ability_nevermore_shadowraze1_damage_per_soul: |-
+  SOULごとボーナスダメージ:
+
+DOTA_Tooltip_ability_nevermore_shadowraze2: |-
+  Shadowraze
+
+DOTA_Tooltip_ability_nevermore_shadowraze2_Description: |-
+  Shadow Fiendは自分から少し離れた場所の地面を討滅し、そこにいる敵ユニットにShadow FiendのNecromastery Soulの量に応じたボーナスダメージ付きダメージを与える。対象のスタックダメージ増加を追加し、1スタック毎にShadowrazeからのダメージにボーナスダメージを加える。
+
+DOTA_Tooltip_ability_nevermore_shadowraze2_shard_Description: |-
+  命中した敵ヒーロー1体毎に%cooldown_reduction_on_hero_hit%秒クールダウンを減少させる。スタックする%movement_speed_debuff%%%の移動速度低下デバフも命中した敵に与える。
 
 DOTA_Tooltip_ability_nevermore_shadowraze2_Lore: |-
   この魂の収穫はNevermoreの専売特許である。
@@ -4160,8 +4289,29 @@ DOTA_Tooltip_ability_nevermore_shadowraze2_Lore: |-
 DOTA_Tooltip_ability_nevermore_shadowraze2_Note0: |-
   スタック効果時間はさらにスタックされるとリセットされる。
 
+DOTA_Tooltip_ability_nevermore_shadowraze2_shadowraze_range: |-
+  射程:
+
+DOTA_Tooltip_ability_nevermore_shadowraze2_stack_bonus_damage: |-
+  スタック毎ボーナスダメージ:
+
+DOTA_Tooltip_ability_nevermore_shadowraze2_duration: |-
+  スタック効果時間:
+
 DOTA_Tooltip_ability_nevermore_shadowraze2_shadowraze_damage: |-
   基本ダメージ:
+
+DOTA_Tooltip_ability_nevermore_shadowraze2_damage_per_soul: |-
+  SOULごとボーナスダメージ:
+
+DOTA_Tooltip_ability_nevermore_shadowraze3: |-
+  Shadowraze
+
+DOTA_Tooltip_ability_nevermore_shadowraze3_Description: |-
+  Shadow Fiendは自分から長い距離のある場所の地面を討滅し、そこにいる敵ユニットにShadow FiendのNecromastery Soulの量に応じたボーナスダメージ付きダメージを与える。対象のスタックダメージ増加を追加し、1スタック毎にShadowrazeからのダメージにボーナスダメージを加える。
+
+DOTA_Tooltip_ability_nevermore_shadowraze3_shard_Description: |-
+  命中した敵ヒーロー1体毎に%cooldown_reduction_on_hero_hit%秒クールダウンを減少させる。スタックする%movement_speed_debuff%%%の移動速度低下デバフも命中した敵に与える。
 
 DOTA_Tooltip_ability_nevermore_shadowraze3_Lore: |-
   この魂の収穫はNevermoreの専売特許である。
@@ -4169,8 +4319,26 @@ DOTA_Tooltip_ability_nevermore_shadowraze3_Lore: |-
 DOTA_Tooltip_ability_nevermore_shadowraze3_Note0: |-
   スタック効果時間はさらにスタックされるとリセットされる。
 
+DOTA_Tooltip_ability_nevermore_shadowraze3_shadowraze_range: |-
+  射程:
+
+DOTA_Tooltip_ability_nevermore_shadowraze3_stack_bonus_damage: |-
+  スタック毎ボーナスダメージ:
+
+DOTA_Tooltip_ability_nevermore_shadowraze3_duration: |-
+  スタック効果時間:
+
 DOTA_Tooltip_ability_nevermore_shadowraze3_shadowraze_damage: |-
   基本ダメージ:
+
+DOTA_Tooltip_ability_nevermore_shadowraze3_damage_per_soul: |-
+  SOULごとボーナスダメージ:
+
+DOTA_Tooltip_ability_nevermore_necromastery: |-
+  Necromastery
+
+DOTA_Tooltip_ability_nevermore_necromastery_Facet_nevermore_lasting_presence: |-
+  ヒーローを倒すたびに最大魂数が%max_soul_increase_on_hero_kill%増加する。Shadow Fiendが死ぬとこの効果は無くなる。
 
 DOTA_Tooltip_ability_nevermore_necromastery_scepter_description: |-
   魂の最大数が増える。
@@ -4178,20 +4346,109 @@ DOTA_Tooltip_ability_nevermore_necromastery_scepter_description: |-
 DOTA_Tooltip_ability_nevermore_necromastery_Lore: |-
   収穫された魂は Abysmを行き来し、Shadow Fiendに力を与え、コレクションを拡大させる。
 
+DOTA_Tooltip_ability_nevermore_necromastery_Note0: |-
+  Necromasteryはディナイや中立クリープからもボーナスダメージを得ることができる。
+
+DOTA_Tooltip_ability_nevermore_necromastery_Note1: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_nevermore_necromastery_Note2: |-
+  ブレイクしても既存のスタックからのボーナスを無効にしない。
+
+DOTA_Tooltip_ability_nevermore_necromastery_necromastery_max_souls: |-
+  魂の基本最大数:
+
+DOTA_Tooltip_ability_nevermore_necromastery_current_max_souls_tooltip: |-
+  現在の最大魂数:
+
+DOTA_Tooltip_ability_nevermore_necromastery_necromastery_damage_per_soul: |-
+  魂あたりのダメージ:
+
+DOTA_Tooltip_ability_nevermore_dark_lord: |-
+  Presence of the Dark Lord
+
+DOTA_Tooltip_ability_nevermore_dark_lord_Description: |-
+  Shadow Fiendの存在は近くの敵のアーマーと魔法耐性を減少させる。
+
+DOTA_Tooltip_ability_nevermore_dark_lord_Facet_nevermore_lasting_presence: |-
+  周囲で敵ヒーローが殺されると、Presence of the Dark Lordのアーマー低下効果が一時的に強化される。
+
 DOTA_Tooltip_ability_nevermore_dark_lord_Lore: |-
   Nevermoreの近くにいるだけで魂は蝕まれる。
 
 DOTA_Tooltip_ability_nevermore_dark_lord_Note0: |-
   他のアーマー減少オーラと完全に重複する。
 
+DOTA_Tooltip_ability_nevermore_dark_lord_presence_armor_reduction: |-
+  アーマー減少:
+
+DOTA_Tooltip_ability_nevermore_dark_lord_presence_magic_resistance_reduction: |-
+  %魔法耐性減少:
+
+DOTA_Tooltip_ability_nevermore_dark_lord_presence_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_nevermore_dark_lord_bonus_armor_per_stack: |-
+  ヒーローごとの低下:
+
+DOTA_Tooltip_ability_nevermore_frenzy: |-
+  Feast of Souls
+
+DOTA_Tooltip_ability_nevermore_frenzy_Description: |-
+  Shadow Fiendはボーナス移動速度と攻撃速度を%duration%秒間獲得する。効果時間中、%soul_collection_interval%秒ごとに周囲%soul_collection_radius%以内にいる敵から魂を%soul_collection_per_interval%収集する。効果が終わったとき、この効果で収集した魂の持ち主が生きていれば即座に返却されるが、生きていなければ%linger_duration%秒の間保持することができる。
+
+  それぞれの敵からは1回しか魂を収集することはできない。
+
 DOTA_Tooltip_ability_nevermore_frenzy_bonus_attack_speed: |-
   ボーナス攻撃速度:
+
+DOTA_Tooltip_ability_nevermore_frenzy_bonus_move_speed: |-
+  %ボーナス移動速度:
+
+DOTA_Tooltip_ability_nevermore_frenzy_max_collection_count: |-
+  最大収集対象数:
+
+DOTA_Tooltip_ability_nevermore_frenzy_soul_collection_per_hero: |-
+  ヒーローごと魂:
+
+DOTA_Tooltip_ability_nevermore_frenzy_soul_collection_per_creep: |-
+  クリープごと魂:
 
 DOTA_Tooltip_ability_nevermore_dark_lord_kill_buff_duration: |-
   アーマー減少効果時間:
 
+DOTA_Tooltip_ability_nevermore_requiem: |-
+  Requiem of Souls
+
+DOTA_Tooltip_ability_nevermore_requiem_Description: |-
+  Shadow Fiendは捉えた魂のうち最大%max_soul_release%つまでの魂を悪魔的なエネルギーにして開放する。開放された時周囲にいるユニットは複数のエネルギーのダメージを受けることがある。Requiem of Soulsのダメージを受けた全てのユニットは恐怖し、(%requiem_fear_duration% + 当たったエネルギーの数 x %requiem_duration_per_soul%)秒間移動速度が減少する。エネルギーは捉えている魂の数だけ放出される。<br><br>Requiem of SoulsはShadow Fiendの死亡時、クールダウン中だったとしてもクールダウンを発生させることなく自動的にキャストされる。
+
+DOTA_Tooltip_ability_nevermore_requiem_scepter_description: |-
+  クールダウンが減少し、Requiem of Souls使用時に魂が戻ってくるようになる。戻ってくる魂はダメージを与えた分だけShadow Fiendを回復させる。
+
+DOTA_Tooltip_ability_nevermore_requiem_abilitydraft_note: |-
+  <span class="ADWarning">ダメージを与えるには<b>Necromastery</b>をドラフトする必要がある。</span>
+
+DOTA_Tooltip_ability_nevermore_requiem_abilitycastpoint: |-
+  キャスト遅延:
+
+DOTA_Tooltip_ability_nevermore_requiem_requiem_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_nevermore_requiem_requiem_reduction_ms: |-
+  %移動速度減少:
+
 DOTA_Tooltip_ability_nevermore_requiem_requiem_heal_pct_scepter: |-
   %帰還時の回復:
+
+DOTA_Tooltip_ability_nevermore_requiem_requiem_fear_duration: |-
+  恐怖効果時間:
+
+DOTA_Tooltip_ability_nevermore_requiem_requiem_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_nevermore_requiem_requiem_duration_per_soul: |-
+  魂ごと追加効果時間:
 
 DOTA_Tooltip_ability_nevermore_requiem_abilitycooldown: |-
   クールダウン:
@@ -4208,11 +4465,26 @@ DOTA_Tooltip_ability_nevermore_requiem_Note1: |-
 DOTA_Tooltip_facet_nevermore_shadowmire: |-
   Shadowmire
 
+DOTA_Tooltip_Facet_nevermore_lasting_presence_Description: |-
+  周囲で敵ヒーローが殺されると、Presence of the Dark Lordのアーマー低下効果が一時的に強化される。
+
 DOTA_Tooltip_facet_nevermore_shadowmire_Description: |-
   Shadowrazeが敵にスローを与える。
 
 DOTA_Tooltip_Facet_nevermore_lasting_presence: |-
   Lasting Presence
+
+DOTA_Tooltip_modifier_nevermore_necromastery: |-
+  Necromastery
+
+DOTA_Tooltip_modifier_nevermore_necromastery_Description: |-
+  捉えた霊によりボーナスダメージを%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%得ている。
+
+DOTA_Tooltip_modifier_nevermore_presence: |-
+  Presence of the Dark Lord
+
+DOTA_Tooltip_modifier_nevermore_presence_Description: |-
+  Shadow Fiendの存在によりアーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%、魔法耐性が%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%減少している。
 
 DOTA_Tooltip_modifier_nevermore_presence_aura: |-
   Lasting Presence
@@ -4220,8 +4492,14 @@ DOTA_Tooltip_modifier_nevermore_presence_aura: |-
 DOTA_Tooltip_modifier_nevermore_presence_aura_Description: |-
   更にアーマーを減少させる。
 
+DOTA_Tooltip_modifier_nevermore_requiem: |-
+  Requiem of Souls
+
 DOTA_Tooltip_modifier_nevermore_requiem_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、与えるダメージが %dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_modifier_nevermore_shadowraze_debuff: |-
+  Shadowraze
 
 DOTA_Tooltip_modifier_nevermore_shadowraze_debuff_description: |-
   Shadowrazeを受けると%dMODIFIER_PROPERTY_TOOLTIP%のボーナスダメージを受ける。また、移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
@@ -4232,11 +4510,26 @@ DOTA_Tooltip_modifier_nevermore_requiem_fear: |-
 DOTA_Tooltip_modifier_nevermore_requiem_fear_Description: |-
   恐怖を受けている。
 
+DOTA_Tooltip_modifier_nevermore_requiem_slow: |-
+  Requiem of Souls
+
 DOTA_Tooltip_modifier_nevermore_requiem_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
 DOTA_Tooltip_modifier_nevermore_frenzy: |-
   Feast of Souls
+
+DOTA_Tooltip_modifier_nevermore_frenzy_Description: |-
+  攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加している。移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%上昇している。
+
+DOTA_Tooltip_modifier_nevermore_feast_of_souls_linger: |-
+  Feast Of Souls
+
+DOTA_Tooltip_modifier_nevermore_feast_of_souls_linger_Description: |-
+  Feast of Soulsによるボーナスダメージが残存している。
+
+DOTA_Tooltip_ability_sven_storm_bolt_scepter_description: |-
+  キャスト範囲を%AbilityCastRange%広げ、対象に基本ディスペルを与えるようになる。無敵のユニットも効果を受ける。オルトキャストが有効にすることで、%scepter_bonus_damage%ダメージ増加し、Svenはスキル使用時にStorm Hammerと一緒に移動する。
 
 DOTA_Tooltip_ability_sven_storm_bolt_bolt_stun_duration: |-
   スタン効果時間:
@@ -4247,6 +4540,12 @@ DOTA_Tooltip_ability_sven_great_cleave_Description: |-
 DOTA_Tooltip_ability_sven_great_cleave_great_cleave_damage: |-
   %クリーブダメージ:
 
+DOTA_Tooltip_ability_sven_great_cleave_cleave_distance: |-
+  クリーブ距離:
+
+DOTA_Tooltip_ability_sven_warcry_shard_description: |-
+  範囲とボーナス移動速度を増やす。Warcryがディスペル不可になり、%base_barrier_amount%の物理ダメージバリアを与えるようになる。
+
 DOTA_Tooltip_ability_sven_warcry_Description: |-
   Warcryは味方ヒーローを鼓舞し、アーマーと移動速度増加をもたらす。効果は%duration% 秒間持続する。
 
@@ -4255,6 +4554,9 @@ DOTA_Tooltip_ability_sven_warcry_shard_radius: |-
 
 DOTA_Tooltip_ability_sven_warcry_shard_passive_armor: |-
   パッシブボーナスアーマー:
+
+DOTA_Tooltip_ability_sven_warcry_base_barrier_amount: |-
+  物理バリア量:
 
 DOTA_Tooltip_ability_sven_gods_strength_Description: |-
   Svenが狂暴で屈強な自分に目覚めることで、%abilityduration%秒間ボーナスダメージとスロー耐性を得る。
@@ -4271,17 +4573,79 @@ DOTA_Tooltip_modifier_sven_warcry_passive: |-
 DOTA_Tooltip_modifier_sven_warcry_passive_Description: |-
   アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%増加する。
 
+DOTA_Tooltip_modifier_sven_gods_strength_Description: |-
+  基本ダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%、スロー耐性が%dMODIFIER_PROPERTY_SLOW_RESISTANCE_STACKING%%%増加している。
+
+DOTA_Tooltip_ability_sven_vanquisher: |-
+  Vanquisher
+
+DOTA_Tooltip_ability_sven_vanquisher_Description: |-
+  Svenの攻撃はスタンしてる敵に対して%bonus_damage_pct%%%多く与える。
+
+DOTA_Tooltip_ability_sven_wrath_of_god: |-
+  Wrath of God
+
+DOTA_Tooltip_ability_sven_wrath_of_god_bonus_damage_per_str: |-
+  STR毎ダメージ:
+
+DOTA_Tooltip_ability_sven_wrath_of_god_current_bonus_damage_tooltip: |-
+  ダメージボーナス現在値:
+
+DOTA_Tooltip_Facet_sven_heavy_plate: |-
+  Heavy Plate
+
+DOTA_Tooltip_Facet_sven_heavy_plate_Description: |-
+  Warcryは物理ダメージバリアを提供する。
+
+DOTA_Tooltip_ability_phantom_assassin_immaterial: |-
+  Immaterial
+
+DOTA_Tooltip_ability_phantom_assassin_immaterial_Description: |-
+  Phantom Assassinは内面に集中することで、敵の攻撃を回避する能力を高める。
+
+  他の回避と重なる。
+
+DOTA_Tooltip_ability_phantom_assassin_immaterial_evasion: |-
+  %ボーナス回避:
+
+DOTA_Tooltip_ability_phantom_assassin_stifling_dagger_Description: |-
+  敵の移動速度を減少させる短剣を投げ、(%base_damage% + 自身の攻撃力の%attack_factor_tooltip%%%)のダメージと、アイテムやアビリティによる追加効果を与える。
+
 DOTA_Tooltip_ability_phantom_assassin_stifling_dagger_Note1: |-
   スペル耐性を持つユニットはStifling Daggerによる移動速度減少の効果を受けない。
 
 DOTA_Tooltip_ability_phantom_assassin_stifling_dagger_Note2: |-
   Stifling Daggerは、投げてから着弾するまでの間視界を持つ。
 
+DOTA_Tooltip_ability_phantom_assassin_stifling_dagger_duration: |-
+  速度減少効果時間:
+
 DOTA_Tooltip_ability_phantom_assassin_stifling_dagger_base_damage: |-
   基本ダメージ:
 
+DOTA_Tooltip_ability_phantom_assassin_phantom_strike_Description: |-
+  ユニットの場所にテレポートし、もしその対象が敵ユニットであり、その対象を攻撃中の場合にボーナス攻撃速度を得る。
+
+DOTA_Tooltip_ability_phantom_assassin_blur_Description: |-
+  Phantom Assassinは自身を霞ませ、飛翔体を避け、移動速度を増加させ、敵ヒーローや敵タワーの近くを通るまで敵から見えないようになる。
+
+DOTA_Tooltip_ability_phantom_assassin_blur_shard_description: |-
+  クールダウンを%bonus_AbilityCooldown%秒減少させる。どんなときでもPhatom Assassinが敵ヒーローをキルしたとき、自身の全てのスキルのクールダウンを最大の%cooldown_refund_pct%%%経過させるようになる。
+
 DOTA_Tooltip_ability_phantom_assassin_blur_abilitydraft_note: |-
   セプター所持時、アルティメットスキル以外のスキルがリフレッシュされる。
+
+DOTA_Tooltip_ability_phantom_assassin_blur_manacost_reduction_during_blur_pct: |-
+  %BLUR中マナコスト減少量:
+
+DOTA_Tooltip_ability_phantom_assassin_blur_manacost_reduction_after_blur_pct: |-
+  %BLUR後マナコスト減少量:
+
+DOTA_Tooltip_ability_phantom_assassin_blur_buff_duration_after_break: |-
+  BLUR後バフ効果時間:
+
+DOTA_Tooltip_ability_phantom_assassin_blur_active_movespeed_bonus: |-
+  %ボーナス移動速度増加:
 
 DOTA_Tooltip_ability_phantom_assassin_blur_fade_duration: |-
   バッファ秒数:
@@ -4295,6 +4659,18 @@ DOTA_Tooltip_ability_phantom_assassin_blur_Note0: |-
 DOTA_Tooltip_ability_phantom_assassin_coup_de_grace_Description: |-
   自身の戦闘能力を高め、攻撃するたび、一定確率でDeadly Focusスタックを得る。Deadly Focusスタックを消費することで、クリティカルが発生する。Stifling Daggerで攻撃した際も、一定確率でDeadly Focusスタックを得る。
 
+DOTA_Tooltip_ability_phantom_assassin_coup_de_grace_crit_chance: |-
+  %DEADLY FOCUS獲得確率:
+
+DOTA_Tooltip_ability_phantom_assassin_coup_de_grace_attacks_to_proc: |-
+  発動までの攻撃数:
+
+DOTA_Tooltip_ability_phantom_assassin_coup_de_grace_duration: |-
+  DEADLY FOCUS効果時間:
+
+DOTA_Tooltip_ability_phantom_assassin_coup_de_grace_dagger_crit_chance: |-
+  %DEADLY FOCUS獲得確率(DAGGER):
+
 DOTA_Tooltip_ability_phantom_assassin_fan_of_knives_Description: |-
   鋭いナイフを周囲にばら撒き、最大体力に対する割合ピュアダメージとブレイクを与える。
 
@@ -4307,8 +4683,53 @@ DOTA_Tooltip_ability_phantom_assassin_fan_of_knives_radius: |-
 DOTA_Tooltip_ability_phantom_assassin_fan_of_knives_duration: |-
   ブレイク効果時間:
 
+DOTA_Tooltip_Facet_phantom_assassin_methodical: |-
+  Methodical
+
+DOTA_Tooltip_Facet_phantom_assassin_veiled_one: |-
+  Veiled One
+
+DOTA_Tooltip_Facet_phantom_assassin_veiled_one_Description: |-
+  Blurは攻撃により解除されなくなり、Blur中に再度発動する時のマナコストが減少するようになる。
+
+DOTA_Tooltip_Facet_phantom_assassin_sweet_release: |-
+  Sweet Release
+
+DOTA_Tooltip_Facet_phantom_assassin_sweet_release_Description: |-
+  Stifling Daggerは敵が倒されると再発動する。
+
+DOTA_Tooltip_modifier_phantom_assassin_blur_manacost_reduction: |-
+  Veiled One
+
+DOTA_Tooltip_modifier_phantom_assassin_coup_counter: |-
+  Methodical.
+
+DOTA_Tooltip_modifier_phantom_assassin_coup_counter_Description: |-
+  クリティカル攻撃になる。
+
+DOTA_Tooltip_modifier_phantom_assassin_immaterial: |-
+  Immaterial
+
+DOTA_Tooltip_modifier_phantom_assassin_immaterial_Description: |-
+  %fMODIFIER_PROPERTY_EVASION_CONSTANT%%%の攻撃を回避している。
+
 DOTA_Tooltip_modifier_phantom_assassin_stiflingdagger_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している
+
+DOTA_Tooltip_modifier_phantom_assassin_dagger_recast: |-
+  Sweet Release
+
+DOTA_Tooltip_modifier_phantom_assassin_dagger_recast_Description: |-
+  死ぬと死体からダガーが飛び出す!
+
+DOTA_Tooltip_modifier_phantom_assassin_blurred: |-
+  Blurred
+
+DOTA_Tooltip_modifier_phantom_assassin_blurred_Description: |-
+  敵の目を欺いている。敵に近づくと少しの間をおいてBlurの効果が切れる。
+
+DOTA_Tooltip_modifier_phantom_assassin_phantom_strike_Description: |-
+  攻撃速度が %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加している。
 
 DOTA_Tooltip_modifier_phantom_assassin_fan_of_knives: |-
   Fan of Knives
@@ -4322,8 +4743,74 @@ DOTA_Tooltip_modifier_phantom_assassin_mark_of_death: |-
 DOTA_Tooltip_modifier_phantom_assassin_mark_of_death_Description: |-
   次の攻撃またはStifling Daggerはクリティカルとなる。
 
+DOTA_Tooltip_ability_skeleton_king_hellfire_blast_Description: |-
+  Wraith Kingは敵ユニットを幽火で焼き焦がし、ダメージとスタンを与え、その後持続ダメージとスローを与える。
+
+DOTA_Tooltip_ability_skeleton_king_hellfire_blast_damage: |-
+  着弾ダメージ:
+
+DOTA_Tooltip_ability_skeleton_king_hellfire_blast_blast_dot_duration: |-
+  速度減少効果時間:
+
 DOTA_Tooltip_ability_skeleton_king_hellfire_blast_blast_slow: |-
   %移動速度減少:
+
+DOTA_Tooltip_ability_skeleton_king_hellfire_blast_blast_dot_damage: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_skeleton_king_bone_guard: |-
+  Bone Guard
+
+DOTA_Tooltip_ability_skeleton_king_bone_guard_Description: |-
+  2体のクリープをキルするたびに1、1体のヒーローをキルするたびに2のチャージを手に入れる。発動することで、チャージをすべて消費し、殺されても1回復活するSkeletonをチャージ数と同じ数召喚する。SkeletonはVampiric Spiritのライフスティールを持っている。
+
+DOTA_Tooltip_ability_skeleton_king_bone_guard_Note0: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_skeleton_king_bone_guard_Note1: |-
+  敵にWraithfire Blastを発動するとSkeleton達はその敵を攻撃する。
+
+DOTA_Tooltip_ability_skeleton_king_bone_guard_max_skeleton_charges: |-
+  最大チャージ数:
+
+DOTA_Tooltip_ability_skeleton_king_bone_guard_skeleton_duration: |-
+  SKELETON効果時間:
+
+DOTA_Tooltip_ability_skeleton_king_bone_guard_skeleton_damage_tooltip: |-
+  SKELETONダメージ:
+
+DOTA_Tooltip_ability_skeleton_king_bone_guard_skeleton_building_damage_reduction: |-
+  %SKELETON建造物ダメージ減少:
+
+DOTA_Tooltip_ability_skeleton_king_bone_guard_skeleton_bonus_hero_damage: |-
+  %SKELETONヒーローボーナスダメージ:
+
+DOTA_Tooltip_ability_skeleton_king_spectral_blade: |-
+  Spectral Blade
+
+DOTA_Tooltip_ability_skeleton_king_spectral_blade_Description: |-
+  Wraith Kingの攻撃は敵を呪い、短時間の後、一定量のダメージと攻撃ダメージの一部を相手に与える。Vampiric Spiritのライフスティールは呪いのダメージでも発動する。この呪いを受けた後、敵は短時間の間新たに呪いを受けることはできない。
+
+DOTA_Tooltip_ability_skeleton_king_spectral_blade_Lore: |-
+  Ostarionによって奪われたすべての魂の永遠の憎しみが、彼の残虐な剣の一振りと共に現実へと滲み出る。
+
+DOTA_Tooltip_ability_skeleton_king_spectral_blade_cursed_damage: |-
+  基本ダメージ:
+
+DOTA_Tooltip_ability_skeleton_king_spectral_blade_cursed_damage_pct: |-
+  %呪いダメージ:
+
+DOTA_Tooltip_ability_skeleton_king_spectral_blade_curse_cooldown: |-
+  呪いクールダウン (ヒーロー):
+
+DOTA_Tooltip_ability_skeleton_king_spectral_blade_curse_cooldown_creep: |-
+  呪いクールダウン (クリープ):
+
+DOTA_Tooltip_ability_skeleton_king_spectral_blade_curse_delay: |-
+  呪い遅延:
+
+DOTA_Tooltip_ability_skeleton_king_mortal_strike_Description: |-
+  Wraith Kingの攻撃は、クールダウンごとに1回ボーナスダメージを与える。
 
 DOTA_Tooltip_ability_skeleton_king_reincarnation_movespeed: |-
   %移動速度減少:
