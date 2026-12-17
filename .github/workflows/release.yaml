@@ -84,7 +84,6 @@ jobs:
         with:
           client-id: ${{ vars.BOT_APP_CLIENT_ID }}
           private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
-          permission-variables: write
 
       - name: Upload ZIP and translation totals to Discord
         if: steps.compare.outputs.changed == 'true'
