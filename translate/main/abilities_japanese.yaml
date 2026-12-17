@@ -24227,11 +24227,338 @@ DOTA_Tooltip_Ability_bex_madness_madness_on_hit: |-
 DOTA_Tooltip_Ability_bex_madness_debuff_duration: |-
   効果時間:
 
+DOTA_Tooltip_Ability_bex_madness_attack_speed: |-
+  攻撃速度:
+
+DOTA_Tooltip_Ability_bex_madness_victim_madness_on_hit: |-
+  狂気ユニット攻撃狂気度:
+
+DOTA_Tooltip_Ability_bex_madness_movement_speed_pct: |-
+  %移動速度ボーナス:
+
+DOTA_Tooltip_Ability_bex_madness_attack_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_Ability_bex_madness_bonus_magic_damage: |-
+  ボーナス魔法ダメージ:
+
+DOTA_Tooltip_Ability_bex_madness_attack_range_bonus: |-
+  ボーナス攻撃範囲:
+
+DOTA_Tooltip_Ability_bex_madness_attack_range_min: |-
+  最小攻撃射程:
+
+DOTA_Tooltip_modifier_bex_madness_tracker: |-
+  狂気
+
+DOTA_Tooltip_modifier_bex_madness_tracker_Description: |-
+  Bex & Boggのアビリティにより狂気度が100まで貯まると味方を攻撃してしまう...
+
+DOTA_Tooltip_modifier_bex_madness_timeout: |-
+  Madness Decay
+
+DOTA_Tooltip_modifier_bex_madness_debuff: |-
+  狂気
+
+DOTA_Tooltip_modifier_bex_madness_debuff_Description: |-
+  近くの味方ヒーローか自分自身を攻撃している。
+
+DOTA_Tooltip_Ability_bex_cosmic_horrors: |-
+  Cosmic Horrors
+
+DOTA_Tooltip_Ability_bex_cosmic_horrors_Description: |-
+  Bogg Shuggothは対象地点に塊を吐き出す。その塊はルート、ダメージ、狂気度を与え、操作不能なCosmic Horrorを効果を受けた敵ユニットと同じ数出現させる。<br><br>Cosmic Horrorの攻撃は魔法ダメージで、狂気度も与える。Cosmic Horrorは%horror_resistance_share_percent%%%分のBexのアーマーと魔法耐性を持っている。
+
+DOTA_Tooltip_Ability_bex_cosmic_horrors_Note0: |-
+  Cosmic Horrorは自身を出現させた敵を優先して攻撃する。その敵が見つからない場合は周辺のヒーローを攻撃する。
+
+DOTA_Tooltip_Ability_bex_cosmic_horrors_Note1: |-
+  建造物は最も優先度が低い。Cosmic Horrorは%building_damage_multiplier%%%分のダメージを建造物に与える。
+
+DOTA_Tooltip_Ability_bex_cosmic_horrors_shard_Description: |-
+  Cosmic Horrorの生存時間が長くなる。またCosmic Horrorが倒された時、分裂して2体のLesser Cosmic Horrorが出現するようになる。Lesser Cosmic Horrorは%horror_lesser_health_percent%%%の体力を持ち、その攻撃は%horror_lesser_health_percent%%%分のダメージと%horror_lesser_madness_on_hit%の狂気度を与える。
+
+DOTA_Tooltip_Ability_bex_cosmic_horrors_impact_radius: |-
+  範囲:
+
+DOTA_Tooltip_Ability_bex_cosmic_horrors_impact_damage: |-
+  着弾ダメージ:
+
+DOTA_Tooltip_Ability_bex_cosmic_horrors_impact_madness: |-
+  着弾狂気度:
+
+DOTA_Tooltip_Ability_bex_cosmic_horrors_root_duration: |-
+  ルート効果時間:
+
+DOTA_Tooltip_Ability_bex_cosmic_horrors_horror_lifetime: |-
+  COSMIC HORROR生存時間:
+
+DOTA_Tooltip_ability_bex_cosmic_horrors_unit: |-
+  Cosmic Horror
+
+DOTA_Tooltip_ability_bex_cosmic_horrors_unit_subability_Description: |-
+  基本体力: %horror_health%<br>移動速度: %horror_speed%<br>基本ダメージ: %horror_damage_tooltip%<br>攻撃時付与狂気度: %madness_on_hit%
+
+DOTA_Tooltip_modifier_bex_cosmic_horrors_rooted: |-
+  Cosmic Horror Impact
+
+DOTA_Tooltip_modifier_bex_cosmic_horrors_rooted_Description: |-
+  Boggの塊でルートされている。
+
+DOTA_Tooltip_Ability_bex_shriek: |-
+  Shriek of Shuggoth
+
+DOTA_Tooltip_Ability_bex_shriek_Description: |-
+  チャネリング - Bogg Shuggothが前方のコーン場に向けて叫び声を上げ、ダメージを与えて狂気度を付与する。チャネリング中、Bexは攻撃できないが、ゆっくりと向きを変えることができる。<br><br>The Howling Massの発動中、このスキルは対象なしのスキルになり、全方向に叫び声をばらまくようになる。
+
+DOTA_Tooltip_Ability_bex_shriek_damage_per_second_tooltip: |-
+  毎秒ダメージ:
+
+DOTA_Tooltip_Ability_bex_shriek_madness_per_second_tooltip: |-
+  毎秒狂気度:
+
+DOTA_Tooltip_Ability_bex_shriek_AbilityDuration: |-
+  チャネリング時間:
+
+DOTA_Tooltip_Ability_bex_shriek_radial_blast_radius: |-
+  HOWLING MASS時範囲:
+
+DOTA_Tooltip_Ability_bex_shriek_stop: |-
+  Stop Shriek
+
+DOTA_Tooltip_Ability_bex_shriek_stop_Description: |-
+  叫ぶのをやめる。
+
+DOTA_Tooltip_Ability_bex_eldritch_grasp: |-
+  Eldritch Grasp
+
+DOTA_Tooltip_Ability_bex_eldritch_grasp_Description: |-
+  Bexは味方ユニットか建造物から触手を顕現させ、周囲のすべての敵に触手を絡めさせる。その敵は看破され、スローも受け、継続的にダメージと狂気度を受ける。敵は距離%latch_range%離れることで触手から抜け出すことができる。<br><br>その後、触手は根本まで敵を引きずり込み、ダメージと狂気度を与える。
+
+DOTA_Tooltip_Ability_bex_eldritch_grasp_duration: |-
+  引き寄せ遅延:
+
+DOTA_Tooltip_Ability_bex_eldritch_grasp_madness_per_second: |-
+  毎秒狂気度:
+
+DOTA_Tooltip_Ability_bex_eldritch_grasp_damage_per_second: |-
+  毎秒ダメージ:
+
+DOTA_Tooltip_Ability_bex_eldritch_grasp_pull_damage: |-
+  引き寄せダメージ:
+
+DOTA_Tooltip_Ability_bex_eldritch_grasp_pull_madness: |-
+  引き寄せ狂気度:
+
+DOTA_Tooltip_Ability_bex_eldritch_grasp_slow_pct: |-
+  %スロー:
+
+DOTA_Tooltip_Ability_bex_eldritch_grasp_tentacle_range: |-
+  範囲:
+
+dota_hud_error_eldritch_grasp_already_applied: |-
+  Eldritch Graspの効果をすでに受けている。
+
+DOTA_Tooltip_modifier_bex_eldritch_grasp: |-
+  Eldritch Grasp
+
+DOTA_Tooltip_modifier_bex_eldritch_grasp_Description: |-
+  つながったユニットを看破し、スローを与え、毎秒ダメージと狂気度も与えている。もうすぐそれらを引き寄せる。
+
+DOTA_Tooltip_modifier_bex_eldritch_grasp_latch: |-
+  Eldritch Grasp
+
+DOTA_Tooltip_modifier_bex_eldritch_grasp_latch_Description: |-
+  スローを受け、看破され、ダメージと狂気度も受けている。もうすぐ根本に引き寄せられてダメージを受ける。
+
+DOTA_Tooltip_Ability_bex_howling_mass: |-
+  The Howling Mass
+
+DOTA_Tooltip_Ability_bex_howling_mass_Description: |-
+  BexとBogg Shuggothは一体化し、恐ろしい肉の塊となって転がり、全ダメージバリア、地形無視、%slow_resistance%%%スロー耐性を獲得する。<br><br>この間、周囲の敵に噛みつき続け、継続的にダメージと狂気度を与える。<br><br>この間もBex & Boggは他のスキルを発動可能で、The Howling Massは発動可能な<b>Engorge</br>スキルへと置き換えられ、周囲の敵を飲み込むことができるようにもなる。
+
+DOTA_Tooltip_Ability_bex_howling_mass_shard_Description: |-
+  Bex & BoggがThe Howling Massの間に%horror_release_threshold%バリア失うたびにCosmic Horrorを生み出すようになる。
+
+DOTA_Tooltip_Ability_bex_howling_mass_duration: |-
+  効果時間:
+
+DOTA_Tooltip_Ability_bex_howling_mass_shield_base: |-
+  バリア:
+
+DOTA_Tooltip_Ability_bex_howling_mass_damage_radius: |-
+  ダメージ範囲:
+
+DOTA_Tooltip_Ability_bex_howling_mass_damage_per_second: |-
+  毎秒ダメージ:
+
+DOTA_Tooltip_Ability_bex_howling_mass_madness_per_second: |-
+  毎秒狂気度:
+
+DOTA_Tooltip_Ability_bex_howling_mass_status_resistance: |-
+  %異常耐性:
+
+DOTA_Tooltip_Ability_bex_engorge: |-
+  Engorge
+
+DOTA_Tooltip_Ability_bex_engorge_Description: |-
+  Bex & Boggは周囲のすべての敵ユニットを飲み込んで貪り食う。敵はディセーブルを受けて無敵となる。<br><br>消化液に浸かった後、飲み込まれたユニットはThe Howling Massの進行方向に向かってコーン状に吐き出される。吐き出し時にダメージと狂気度を与える。
+
+DOTA_Tooltip_ability_bex_engorge_Note0: |-
+  Bex & Boggが0.05秒以内に距離425移動する場合、その前に強制的に吐き出される。
+
+DOTA_Tooltip_ability_bex_engorge_subability_Description: |-
+  Bex & Boggは周囲%radius%内のすべての敵を飲み込む。敵は%engorge_duration%秒間ディセーブルを受け無敵になるが、%engorge_damage%ダメージと%engorge_madness%狂気度を受ける。<br>デバフ耐性を貫通する。
+
+DOTA_Tooltip_Ability_bex_engorge_engorge_duration: |-
+  効果時間:
+
+DOTA_Tooltip_Ability_bex_engorge_engorge_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_Ability_bex_engorge_engorge_madness: |-
+  狂気度:
+
+DOTA_Tooltip_Ability_bex_engorge_radius: |-
+  範囲:
+
+DOTA_Tooltip_modifier_bex_howling_mass_victim: |-
+  飲み込まれた!
+
+DOTA_Tooltip_modifier_bex_howling_mass_victim_Description: |-
+  Bex & Boggの中に追放されて無敵状態。
+
+DOTA_Tooltip_Ability_bex_tendril: |-
+  Tendril from Beyond
+
+DOTA_Tooltip_Ability_bex_tendril_Description: |-
+  Bexは操作不能で巨大な触手である暗き古の者の力であるTendril呼び出す。Tendrilは地面を直線上に叩きつけ続け、ダメージと狂気度と強力なスローを敵に与える。
+
+DOTA_Tooltip_ability_bex_tendril_Note0: |-
+  このTendrilは範囲内の一番狂気度が高い敵を優先的に攻撃する。
+
+DOTA_Tooltip_ability_bex_tendril_Note1: |-
+  クリープやイリュージョンはTendrilに25%のダメージを与える。Eldritch Graspの対象にすることもできる。
+
+DOTA_Tooltip_ability_bex_tendril_Note2: |-
+  このTendrilは脆弱な目盛り体力で、メレーヒーローかRoshanからは2目盛り分のダメージを受ける。
+
+DOTA_Tooltip_Ability_bex_tendril_hits_to_destroy_tooltip: |-
+  目盛り体力:
+
+DOTA_Tooltip_Ability_bex_tendril_attack_rate_tooltip: |-
+  攻撃間隔:
+
+DOTA_Tooltip_Ability_bex_tendril_AbilityDuration: |-
+  持続時間:
+
+DOTA_Tooltip_Ability_bex_tendril_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_Ability_bex_tendril_madness_on_hit: |-
+  狂気度:
+
+DOTA_Tooltip_Ability_bex_tendril_attack_range: |-
+  攻撃範囲:
+
+DOTA_Tooltip_Ability_bex_tendril_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_Ability_bex_tendril_slow_pct: |-
+  %スロー:
+
+DOTA_Tooltip_Ability_bex_tendril_strike: |-
+  Tendril Slam
+
+DOTA_Tooltip_Ability_bex_tendril_strike_Description: |-
+  Tendrilは地面を直線上に叩きつけ、ダメージ、狂気度、強力なスローを与える。
+
+DOTA_Tooltip_modifier_bex_howling_mass: |-
+  Bogg Shuggothが解き放たれた!
+
+DOTA_Tooltip_modifier_bex_howling_mass_Description: |-
+  Boggは大鎌から抜け出した。
+
+DOTA_Tooltip_ability_special_bonus_unique_bex_cosmic_horrors_health: |-
+  +{s:bonus_horror_health} Cosmic Horror体力
+
+DOTA_Tooltip_ability_special_bonus_unique_bex_eldritch_grasp_radius: |-
+  +{s:bonus_tentacle_range} Eldritch Grasp範囲
+
+DOTA_Tooltip_ability_special_bonus_unique_bex_howling_mass_status_resistance: |-
+  +{s:bonus_status_resistance}% The Howling Mass異常耐性
+
+DOTA_Tooltip_ability_special_bonus_unique_bex_cosmic_horrors_cooldown: |-
+  -{s:bonus_AbilityCooldown}s Cosmic Horrorsクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_bex_madness_magic_resist_debuff_per_stack: |-
+  狂気度毎に-{s:bonus_magic_resist_debuff_per_stack}%魔法耐性低下
+
+DOTA_Tooltip_ability_special_bonus_unique_bex_howling_mass_shield_base: |-
+  +{s:bonus_shield_base} The Howling Massバリア
+
+DOTA_Tooltip_ability_special_bonus_unique_bex_horror_haste: |-
+  +{s:bonus_horror_speed} Cosmic Horror移動速度 / +{s:bonus_horror_attack_speed}攻撃速度
+
+DOTA_Tooltip_ability_special_bonus_unique_bex_madness_debuff_duration: |-
+  +{s:bonus_debuff_duration}秒狂気度持続時間
+
+DOTA_Tooltip_ability_special_bonus_unique_bex_engorge_shield_per_hero: |-
+  Engorgeがヒーロー毎にHowling Massの{s:bonus_shield_per_hero}バリア付与
+
+DOTA_Tooltip_ability_special_bonus_unique_bex_howling_mass_cooldown: |-
+  -{s:bonus_AbilityCooldown}秒The Howling Massクールダウン
+
 DOTA_Tooltip_ability_special_bonus_undefined: |-
   置き換えを検討中
 
 DOTA_Tooltip_ability_ad_special_bonus_gold_lvl10_l: |-
   +{s:value} ゴールド
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl15_l: |-
+  +{s:value}ゴールド
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl20_l: |-
+  +{s:value}ゴールド
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl25_l: |-
+  +{s:value}ゴールド
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl10_r: |-
+  +{s:value}ゴールド
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl15_r: |-
+  +{s:value}ゴールド
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl20_r: |-
+  +{s:value}ゴールド
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl25_r: |-
+  +{s:value}ゴールド
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl10_l_Description: |-
+  関連するアビリティがドラフトされていません。ゴールドをどうぞ！
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl15_l_Description: |-
+  関連するアビリティがドラフトされていません。ゴールドをどうぞ！
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl20_l_Description: |-
+  関連するアビリティがドラフトされていません。ゴールドをどうぞ！
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl25_l_Description: |-
+  関連するアビリティがドラフトされていません。ゴールドをどうぞ！
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl10_r_Description: |-
+  関連するアビリティがドラフトされていません。ゴールドをどうぞ！
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl15_r_Description: |-
+  関連するアビリティがドラフトされていません。ゴールドをどうぞ！
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl20_r_Description: |-
+  関連するアビリティがドラフトされていません。ゴールドをどうぞ！
+
+DOTA_Tooltip_ability_ad_special_bonus_gold_lvl25_r_Description: |-
+  関連するアビリティがドラフトされていません。ゴールドをどうぞ！
 
 DOTA_Tooltip_ability_special_bonus_hp_100: |-
   +{s:value} HP
@@ -24467,6 +24794,63 @@ DOTA_Tooltip_ability_special_bonus_cleave_150: |-
 DOTA_Tooltip_ability_special_bonus_cleave_175: |-
   +{s:value}% クリーブ
 
+DOTA_Tooltip_ability_special_bonus_hp_regen_3: |-
+  +{s:value}体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_4: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_4_5: |-
+  +{s:value}体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_5: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_6: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_7: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_8: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_10: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_12: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_14: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_15: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_16: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_20: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_25: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_30: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_35: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_40: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_50: |-
+  +{s:value} 体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_hp_regen_80: |-
+  +{s:value} 体力自然回復
+
 DOTA_Tooltip_ability_special_bonus_mp_regen_amp_10: |-
   +{s:value}% マナ自然回復増幅
 
@@ -24634,6 +25018,105 @@ DOTA_Tooltip_ability_special_bonus_lifesteal_40: |-
 
 DOTA_Tooltip_ability_special_bonus_lifesteal_100: |-
   +{s:value}% ライフスティール
+
+DOTA_Tooltip_ability_special_bonus_agility_and_intelligence_6: |-
+  +{s:value} AGI/INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_6: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_7: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_8: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_10: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_12: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_13: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_14: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_15: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_16: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_20: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_25: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_30: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_35: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_40: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_intelligence_75: |-
+  +{s:value} INT
+
+DOTA_Tooltip_ability_special_bonus_strength_3: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_4: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_5: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_6: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_7: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_8: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_9: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_10: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_11: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_12: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_13: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_14: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_15: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_16: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_18: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_20: |-
+  +{s:value} STR
+
+DOTA_Tooltip_ability_special_bonus_strength_25: |-
+  +{s:value} STR
 
 DOTA_Tooltip_ability_special_bonus_armor_2: |-
   +{s:value} アーマー
