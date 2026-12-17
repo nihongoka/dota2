@@ -1,3 +1,9 @@
+DOTA_ItemOnSale: |-
+  セール!
+
+DOTA_SalePrice: |-
+  セール価格
+
 DOTA_MoreInfo: |-
   より詳しく
 
@@ -10,8 +16,317 @@ DOTA_PatchNotes: |-
 DOTA_AttackMove: |-
   攻撃ムーブ / 強制アタック
 
+DOTA_Move: |-
+  移動
+
+DOTA_UnitQuery: |-
+  オブジェクト/ユニットにクエリ
+
+DOTA_ExecuteAbility0: |-
+  アビリティ1
+
+DOTA_ExecuteAbility1: |-
+  アビリティ2
+
+DOTA_ExecuteAbility2: |-
+  アビリティ3
+
+DOTA_ExecuteAbility3: |-
+  アビリティ4
+
+DOTA_ExecuteAbility4: |-
+  アビリティ5
+
+DOTA_ExecuteAbility5: |-
+  アルティメットアビリティ
+
+DOTA_AutocastAbility0: |-
+  オートキャスト1番アビリティ
+
+DOTA_AutocastAbility1: |-
+  オートキャスト2番アビリティ
+
+DOTA_AutocastAbility2: |-
+  オートキャスト3番アビリティ
+
+DOTA_AutocastAbility3: |-
+  オートキャスト4番アビリティ
+
+DOTA_AutocastAbility4: |-
+  オートキャスト5番アビリティ
+
+DOTA_AutocastAbility5: |-
+  オートキャストアルティメットアビリティ
+
+DOTA_QuickCastAbility0: |-
+  クイックキャスト1番アビリティ
+
+DOTA_QuickCastAbility1: |-
+  クイックキャスト2番アビリティ
+
+DOTA_QuickCastAbility2: |-
+  クイックキャスト3番アビリティ
+
+DOTA_QuickCastAbility3: |-
+  クイックキャスト4番アビリティ
+
+DOTA_QuickCastAbility4: |-
+  クイックキャスト5番アビリティ
+
+DOTA_QuickCastAbility5: |-
+  クイックキャストアルティメットアビリティ
+
+DOTA_CourierAbility1: |-
+  ベースに戻る
+
+DOTA_CourierAbility2: |-
+  シークレットショップに向かう
+
+DOTA_CourierAbility3: |-
+  アイテムをスタッシュにしまう
+
+DOTA_CourierAbility4: |-
+  スタッシュからアイテムを装備
+
+DOTA_CourierAbility5: |-
+  アイテムを運搬
+
+DOTA_CourierAbility6: |-
+  スピードブースト
+
+DOTA_NeutralAbility1: |-
+  中立1番アビリティ
+
+DOTA_NeutralAbility2: |-
+  中立2番アビリティ
+
+DOTA_NeutralAbility3: |-
+  中立3番アビリティ
+
+DOTA_NeutralAbility4: |-
+  中立4番アビリティ
+
+DOTA_NeutralAbility5: |-
+  中立5番アビリティ
+
+DOTA_NeutralAbility6: |-
+  中立アルティメットアビリティ
+
+DOTA_RespawnTime: |-
+  リスポーンまで後%s1秒
+
+DOTA_RespawnOutOfLives: |-
+  チームのライフがないのでリスポーンできません
+
+DOTA_RespawnTimeShort: |-
+  リスポーンまで%s1秒
+
+DOTA_UnitLevel: |-
+  レベル%s1
+
+DOTA_StrengthStatus: |-
+  %s1 STR
+
+DOTA_STR: |-
+  STR
+
+DOTA_AgilityStatus: |-
+  %s1 AGI
+
+DOTA_AGI: |-
+  AGI
+
+DOTA_IntellectStatus: |-
+  %s1 INT
+
+DOTA_INT: |-
+  INT
+
+DOTA_DamageStatus: |-
+  %s1 ダメージ
+
+DOTA_ArmorStatus: |-
+  %s1 アーマー
+
+DOTA_ARMOR: |-
+  アーマー
+
+DOTA_UnitHold: |-
+  ホールドポジション
+
+DOTA_UnitStop: |-
+  ストップ
+
+DOTA_LevelUp_Req: |-
+  ヒーローレベル%s1が必要
+
+DOTA_AttributesUp: |-
+  レベル %s1
+
+DOTA_Abilities: |-
+  アビリティ
+
+DOTA_Items: |-
+  装備済みアイテム
+
+DOTA_Shop: |-
+  ショップを開く
+
+DOTA_HUDShop: |-
+  ショップ
+
+DOTA_AttribArmor: |-
+  アーマー
+
+DOTA_AttribDamage: |-
+  ダメージ
+
+DOTA_More: |-
+  更に
+
+DOTA_More_ellipses: |-
+  更に…
+
+DOTA_Developer: |-
+  開発者
+
+DOTA_NeedMana: |-
+  %s1秒
+
+DOTA_ManaCost: |-
+  マナコスト%s1
+
+DOTA_Basics: |-
+  基本
+
+DOTA_Upgrades: |-
+  上位
+
+DOTA_Neutrals: |-
+  中立
+
+DOTA_Attributes: |-
+  属性
+
+DOTA_LevelLabel: |-
+  レベル: %s1
+
+DOTA_StackCount: |-
+  スタック数: %s1
+
+DOTA_Charges: |-
+  チャージ数: %s1
+
+DOTA_Aura_Active: |-
+  オーラ: 有効
+
+DOTA_Aura_Inactive: |-
+  オーラ: 無効
+
+DOTA_Aura_Allied: |-
+  オーラ: 味方
+
+DOTA_Aura_Enemy: |-
+  オーラ: 敵
+
+DOTA_Health: |-
+  体力
+
+DOTA_Mana: |-
+  マナ
+
+DOTA_Skills: |-
+  スキル
+
+DOTA_AttributeFooter: |-
+  ダメージ: %s1 アーマー: %s2
+
+DOTA_UnitSelection_Title: |-
+  ユニット選択
+
+DOTA_SelectHeroAndCenter: |-
+  ヒーローを選択しカメラを中心に
+
+DOTA_TabUnit: |-
+  選択ユニットを切り替え
+
+DOTA_ActivateGlyph: |-
+  Glyphを起動
+
+DOTA_ActivateRadar: |-
+  スキャンを使用
+
+DOTA_RecentEvent: |-
+  最近のイベントを表示
+
+DOTA_SelectAllOthers: |-
+  全ての非ヒーローユニットを選択
+
+DOTA_SelectAll: |-
+  全てのユニットを選択
+
+DOTA_PurchaseQuickbuy: |-
+  クイックバイを購入
+
+DOTA_PurchaseSticky: |-
+  付箋のアイテムを購入
+
+DOTA_GrabStashItems: |-
+  スタッシュのアイテムを装備
+
+DOTA_Pause: |-
+  ポーズ
+
+DOTA_Summary: |-
+  概要
+
+DOTA_Lore: |-
+  伝記
+
+DOTA_View_Lore: |-
+  ヒーローの伝記を表示
+
+DOTA_SkillsLabel: |-
+  スキル:
+
+DOTA_RoleLabel: |-
+  ロール:
+
+DOTA_Legacy: |-
+  レガシーキーを使用
+
+DOTA_CopyHeroBindsForCourier: |-
+  ヒーローパネルからホットキーをミラー
+
+DOTA_CopyHeroBindsForNeutrals: |-
+  ヒーローパネルからホットキーをミラー
+
+DOTA_CopyPlayerBinds: |-
+  プレイヤーパネルからホットキーをミラー
+
+DOTA_No_Courier: |-
+  クーリエ無し
+
+DOTA_LocalPlayer: |-
+  ローカルプレイヤー
+
+DOTA_ViewAll: |-
+  全て表示
+
+DOTA_LearnMore: |-
+  更に表示
+
 DOTA_HowToPlay: |-
   遊び方
+
+DOTA_PointsAvailable: |-
+  ポイントが有効
+
+DOTA_Hud_Shop_Toggle: |-
+  ショップのレイアウトの行と列を切り替える。
+
+DOTA_Hud_Shop_Filter_Toggle: |-
+  チームアイテムの表示を切り替え。
 
 DOTA_DPC: |-
   DPC
@@ -37,8 +352,74 @@ DOTA_Purchase_One: |-
 DOTA_Purchase_Nine: |-
   9個購入
 
+DOTA_Purchase_Eleven: |-
+  11個購入
+
 DOTA_Purchase_CC_Bundle: |-
   13個購入
+
+DOTA_Keybind_ALT: |-
+  ALT
+
+DOTA_Keybind_SHIFT: |-
+  SHIFT
+
+DOTA_Keybind_WINDOWS: |-
+  WINDOWS
+
+DOTA_Keybind_COMMAND: |-
+  COMMAND
+
+DOTA_Keybind_GUI: |-
+  GUI
+
+DOTA_Keybind_CTRL: |-
+  CTRL
+
+CopyToClipboard: |-
+  クリップボードにコピー
+
+TimeOfDay_Day: |-
+  昼
+
+TimeOfDay_Night: |-
+  夜
+
+TimeOfDay_am: |-
+  a.m.
+
+TimeOfDay_pm: |-
+  p.m.
+
+DOTA_Tooltip_topbar_dashboard: |-
+  ダッシュボード
+
+DOTA_Tooltip_topbar_chat: |-
+  チャット
+
+DOTA_Tooltip_topbar_score: |-
+  スコアボード
+
+DOTA_Tooltip_topbar_guide: |-
+  ガイド
+
+DOTA_Tooltip_topbar_log: |-
+  ログ
+
+DOTA_Tooltip_topbar_stats: |-
+  スタッツ
+
+DOTA_Tooltip_topbar_spectate: |-
+  観戦
+
+DOTA_Tooltip_topbar_disconnect: |-
+  切断
+
+spectate_autospeed_label: |-
+  自動速度
+
+spectate_chatenabled_label: |-
+  観戦チャット
 
 new_store_items: |-
   新しいストアのアイテム
@@ -188,6 +569,12 @@ DOTA_Barracks: |-
 
 DOTA_DraftPool: |-
   ドラフトプール
+
+Captains_Mode: |-
+  キャプテンズモード
+
+timeline_ban: |-
+  BAN
 
 timeline_pick: |-
   ピック
@@ -387,6 +774,12 @@ dota_chatwheel_label_Enemy_Had_Rune: |-
 dota_chatwheel_label_Split_Push: |-
   分かれてプッシュしよう
 
+dota_chatwheel_label_Coming_To_Gank: |-
+  ギャンクに行く
+
+dota_chatwheel_label_Request_Gank: |-
+  ギャンクに来て
+
 dota_chatwheel_label_Fight_Under_Tower: |-
   タワーの下で戦おう
 
@@ -438,6 +831,9 @@ dota_chatwheel_label_Jungling: |-
 dota_chatwheel_label_Roshan: |-
   Roshan
 
+dota_chatwheel_label_Affirmative: |-
+  了解
+
 dota_chatwheel_label_Wait: |-
   待って
 
@@ -449,6 +845,9 @@ dota_chatwheel_label_Current_Time: |-
 
 dota_chatwheel_label_Check_Runes: |-
   ルーンをチェックして
+
+dota_chatwheel_label_Smoke_Gank: |-
+  スモークでギャンクだ！
 
 dota_chatwheel_label_GLHF: |-
   楽しもう
@@ -479,6 +878,9 @@ dota_chatwheel_label_My_Bad: |-
 
 dota_chatwheel_label_Regret: |-
   後悔してる
+
+dota_chatwheel_label_Relax: |-
+  落ち着いて
 
 dota_chatwheel_label_GG: |-
   GG
@@ -545,6 +947,9 @@ dota_chatwheel_label_Drum_Roll: |-
 
 dota_chatwheel_label_Headshake: |-
   あばばばば
+
+dota_chatwheel_label_Crybaby: |-
+  おんぎゃー
 
 dota_chatwheel_label_Day_Night_Cycle: |-
   昼/夜の切り替わり
@@ -851,6 +1256,9 @@ dota_chatwheel_message_Enemy_Had_Rune: |-
 
 dota_chatwheel_message_Split_Push: |-
   分かれてプッシュしよう
+
+dota_chatwheel_message_Coming_To_Gank: |-
+  ギャンクに向かう
 
 dota_chatwheel_message_Fight_Under_Tower: |-
   タワーの下で戦おう

@@ -517,3 +517,77 @@ DarkCarnival_Ping_InStage: |-
 DarkCarnival_Ping_LivesSelf: |-
   自分は残り{s:lives_count}ライフ。
 
+DarkCarnival_Ping_LivesOther: |-
+  {s:hero_name}は残り{s:lives_count}ライフ。
+
+DarkCarnival_Ping_RespawningSelf: |-
+  {s:respawn_time}でリスポーンする
+
+DarkCarnival_Ping_RespawningOther: |-
+  {s:hero_name}のリスポーンまで{s:respawn_time}
+
+DarkCarnival_Ping_DeadSelf: |-
+  自分は死んでいる
+
+DarkCarnival_Ping_DeadOther: |-
+  {s:hero_name}は死んでいる
+
+DarkCarnival_Ping_Ascension: |-
+  {s:ascension_name}をプレイ中
+
+DarkCarnival_Ping_BossHealth: |-
+  {s:boss_name}の体力は残り{d:health_percentage_left}%!
+
+DarkCarnival_Ping_EventNPC: |-
+  {s:event_npc_name}がここにいる。
+
+DarkCarnival_Ping_Button: |-
+  誰かこのボタンに立って!
+
+DarkCarnival_Ping_Stars: |-
+  {s:star_count}スター獲得済み。
+
+DOTA_DarkCarnival_ObjectiveTitle_PointDefense_Subtitle: |-
+  <b>{s:name}</b>を守れ。
+
+DOTA_DarkCarnival_ObjectiveTitle_Escort: |-
+  護衛
+
+DOTA_DarkCarnival_ObjectiveTitle_Escort_Subtitle: |-
+  クリスタルまで<b>{s:name}</b>を護衛しろ。
+
+DOTA_DarkCarnival_ObjectiveTitle_Rescue: |-
+  救助
+
+DOTA_DarkCarnival_ObjectiveTitle_Rescue_Subtitle: |-
+  クリスタルに閉じ込められた<b>{s:name}</b>を救助しろ。
+
+DOTA_DarkCarnival_ObjectiveTitle_Retrieval: |-
+  探せ
+
+DOTA_DarkCarnival_ObjectiveTitle_Retrieval_Subtitle: |-
+  2つのクリスタルを<b>{s:name}</b>のところまで持っていけ。
+
+DOTA_DarkCarnival_ObjectiveTitle_Channel: |-
+  チャネリングしろ
+
+DOTA_DarkCarnival_ObjectiveTitle_Channel_Subtitle: |-
+  2つのアウトポストを右クリックして<b>{s:name}</b>を救い出せ。
+
+DOTA_DarkCarnival_ObjectiveTitle_Press: |-
+  押せ
+
+DOTA_DarkCarnival_ObjectiveTitle_Press_Subtitle: |-
+  すべてのボタンを同時に押して<b>{s:name}</b>を救い出せ。
+
+npc_dota_dark_carnival_broodmother_spiderling: |-
+  Silk Spawn
+
+npc_dota_wraith_king_skeleton_warrior_dc: |-
+  Skeleton Warrior
+
+npc_dota_clinkz_skeleton_archer_dc: |-
+  Skeleton Archer
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE: |-
+  最大マナ
