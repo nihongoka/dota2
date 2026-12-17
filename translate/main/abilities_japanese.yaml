@@ -7051,6 +7051,12 @@ DOTA_Tooltip_ability_razor_plasma_field: |-
 DOTA_Tooltip_ability_razor_plasma_field_Description: |-
   円状のプラズマの波を放ち、触れた敵ユニットにダメージを与え、移動速度を減少させる。ダメージと移動速度減少量はRazorから離れているほど増加する。Plasma Fieldは行きと帰りで1回ずつ、各ユニットに2回命中する。
 
+DOTA_Tooltip_ability_razor_plasma_field_damage_min: |-
+  最小ダメージ:
+
+DOTA_Tooltip_ability_razor_plasma_field_damage_max: |-
+  最大ダメージ:
+
 DOTA_Tooltip_ability_razor_plasma_field_slow_min: |-
   %最小 移動速度減少:
 
@@ -7059,6 +7065,9 @@ DOTA_Tooltip_ability_razor_plasma_field_slow_max: |-
 
 DOTA_Tooltip_ability_razor_plasma_field_slow_duration: |-
   速度減少効果時間:
+
+DOTA_Tooltip_ability_razor_plasma_field_radius: |-
+  範囲:
 
 DOTA_Tooltip_ability_razor_static_link: |-
   Static Link
@@ -7072,8 +7081,14 @@ DOTA_Tooltip_ability_razor_static_link_shard_Description: |-
 DOTA_Tooltip_ability_razor_static_link_Note0: |-
   この繋ぎとめは、自身か対象のどちらかが死亡するか、自身と対象が%drain_range_buffer%ユニット以上離れた時に解除される。
 
+DOTA_Tooltip_ability_razor_static_link_drain_rate: |-
+  攻撃力吸収速度:
+
 DOTA_Tooltip_ability_razor_static_link_drain_length: |-
   LINK持続時間:
+
+DOTA_Tooltip_ability_razor_static_link_drain_duration: |-
+  バフ持続時間:
 
 DOTA_Tooltip_ability_razor_storm_surge: |-
   Storm Surge
@@ -7110,6 +7125,9 @@ DOTA_Tooltip_ability_razor_storm_surge_Note0: |-
 
 DOTA_Tooltip_ability_razor_eye_of_the_storm: |-
   Eye of the Storm
+
+DOTA_Tooltip_ability_razor_eye_of_the_storm_Description: |-
+  強力な雷雲を召喚し、体力が最も低い敵ユニット一体を雷撃してダメージを与え、アーマーを減少させる。
 
 DOTA_Tooltip_ability_razor_eye_of_the_storm_scepter_description: |-
   Eye of the Stormが2つの異なるユニットを攻撃するようになり、建造物も攻撃するようになる。建造物を攻撃する場合、タワーとバラックとエンシェントが対象となる。
@@ -7192,8 +7210,23 @@ DOTA_Tooltip_ability_storm_spirit_static_remnant: |-
 DOTA_Tooltip_ability_storm_spirit_static_remnant_Description: |-
   %abilityduration%秒間持続し、爆発するStorm Spiritのエネルギーの虚像を作り出し、対象地点に歩かせる。虚像に敵が近づくと爆発して周囲の敵にダメージを与える。
 
+DOTA_Tooltip_ability_storm_spirit_static_remnant_Note0: |-
+  Remnantはスキルを使用してから%static_remnant_delay%秒後に出現する。
+
+DOTA_Tooltip_ability_storm_spirit_static_remnant_Note1: |-
+  効果時間中、Remnantは上空視界を持つ。
+
+DOTA_Tooltip_ability_storm_spirit_static_remnant_Note2: |-
+  爆発は %static_remnant_damage_radius% の範囲内のユニットにヒットするが、%static_remnant_radius% の範囲内でのみ発動する。
+
 DOTA_Tooltip_ability_storm_spirit_static_remnant_Note3: |-
   セルフキャストする事で自身の位置に出すことができる。
+
+DOTA_Tooltip_ability_storm_spirit_static_remnant_static_remnant_damage_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_storm_spirit_static_remnant_static_remnant_damage: |-
+  ダメージ:
 
 DOTA_Tooltip_ability_storm_spirit_static_remnant_static_remnant_vision_radius_day: |-
   視界範囲:
@@ -7204,11 +7237,17 @@ DOTA_Tooltip_ability_storm_spirit_static_remnant_static_remnant_travel_speed: |-
 DOTA_Tooltip_ability_storm_spirit_electric_vortex: |-
   Electric Vortex
 
+DOTA_Tooltip_ability_storm_spirit_electric_vortex_Description: |-
+  指定した敵ユニットを自身のいる場所へ引き寄せる。
+
 DOTA_Tooltip_ability_storm_spirit_electric_vortex_facet_storm_spirit_shock_collar: |-
   Electric Vortexは敵に%enemy_overload_duration%秒間持続するデバフを与え、その敵が攻撃した時に対象自身にダメージが入り、更にOverloadの爆発を発生させる。
 
 DOTA_Tooltip_ability_storm_spirit_electric_vortex_scepter_description: |-
   Electric Voltexが範囲スキルになる。
+
+DOTA_Tooltip_ability_storm_spirit_electric_vortex_electric_vortex_pull_distance: |-
+  引き寄せる距離:
 
 DOTA_Tooltip_ability_storm_spirit_electric_vortex_AbilityDuration: |-
   効果時間:
@@ -7218,6 +7257,9 @@ DOTA_Tooltip_ability_storm_spirit_electric_vortex_radius_scepter: |-
 
 DOTA_Tooltip_ability_storm_spirit_overload: |-
   Overload
+
+DOTA_Tooltip_ability_storm_spirit_overload_Description: |-
+  スキルを使用した次の通常攻撃時、対象とその周囲に追加ダメージを与え、減速させる。
 
 DOTA_Tooltip_ability_storm_spirit_overload_shard_description: |-
   発動すると、Storm Spiritと周囲の味方にOverloadチャージを%shard_activation_charges%回付与する。Overloadチャージはボーナス攻撃速度を与える。%shard_activation_duration%秒経過するかチャージがなくなるまで持続する。
@@ -7237,8 +7279,23 @@ DOTA_Tooltip_ability_storm_spirit_overload_shard_attack_speed_bonus: |-
 DOTA_Tooltip_ability_storm_spirit_overload_Lore: |-
   バーンッ！ザッ！ザッ！
 
+DOTA_Tooltip_ability_storm_spirit_overload_Note0: |-
+  Overloadはアイテムの使用では発動しない。
+
+DOTA_Tooltip_ability_storm_spirit_overload_Note1: |-
+  Overloadはスタックしない。
+
 DOTA_Tooltip_ability_storm_spirit_overload_overload_attack_slow: |-
   攻撃速度減少:
+
+DOTA_Tooltip_ability_storm_spirit_overload_overload_aoe: |-
+  範囲:
+
+DOTA_Tooltip_ability_storm_spirit_overload_abilityduration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_storm_spirit_overload_overload_damage: |-
+  ダメージ:
 
 DOTA_Tooltip_ability_storm_spirit_ball_lightning: |-
   Ball Lightning
@@ -7246,8 +7303,20 @@ DOTA_Tooltip_ability_storm_spirit_ball_lightning: |-
 DOTA_Tooltip_ability_storm_spirit_ball_lightning_Lore: |-
   嵐がやってくる。
 
+DOTA_Tooltip_ability_storm_spirit_ball_lightning_Note0: |-
+  移動中にスキルとアイテムの使用が可能である。
+
 DOTA_Tooltip_ability_storm_spirit_ball_lightning_Note1: |-
   このスキルは木を破壊する。
+
+DOTA_Tooltip_ability_storm_spirit_ball_lightning_Note2: |-
+  Storm SpiritはBall Lightningを使用中は無敵である。
+
+DOTA_Tooltip_ability_storm_spirit_ball_lightning_ball_lightning_move_speed: |-
+  速度:
+
+DOTA_Tooltip_ability_storm_spirit_ball_lightning_ball_lightning_aoe: |-
+  範囲:
 
 DOTA_Tooltip_ability_storm_spirit_ball_lightning_ball_lightning_travel_cost_percent: |-
   %100ユニットごとの消費マナ:
@@ -7255,8 +7324,14 @@ DOTA_Tooltip_ability_storm_spirit_ball_lightning_ball_lightning_travel_cost_perc
 DOTA_Tooltip_modifier_storm_spirit_electric_vortex_pull: |-
   Electric Vortexによって引き寄せられている
 
+DOTA_Tooltip_modifier_storm_spirit_electric_vortex_pull_Description: |-
+  Storm SpiritのVortexに引き寄せられている
+
 DOTA_Tooltip_modifier_storm_spirit_overload: |-
   Overload
+
+DOTA_Tooltip_modifier_storm_spirit_overload_Description: |-
+  スキルを発動したため電気を帯びている
 
 DOTA_Tooltip_modifier_storm_spirit_overload_debuff: |-
   Overloadによる移動速度減少
@@ -7266,6 +7341,9 @@ DOTA_Tooltip_modifier_storm_spirit_overload_debuff_Description: |-
 
 DOTA_Tooltip_modifier_storm_spirit_ball_lightning: |-
   Ball Lightning
+
+DOTA_Tooltip_modifier_storm_spirit_ball_lightning_Description: |-
+  マップを駆けて突撃中！
 
 DOTA_Tooltip_modifier_storm_spirit_electric_rave: |-
   Overload
