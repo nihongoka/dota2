@@ -30509,8 +30509,308 @@ DOTA_SearchAlias_Ability_item_holy_locket: |-
 DOTA_SearchAlias_Ability_item_pipe: |-
   pipe of insight
 
+DOTA_SearchAlias_Ability_item_urn_of_shadows: |-
+  urn of shadows
+
+DOTA_SearchAlias_Ability_item_headdress: |-
+  headdress
+
+DOTA_SearchAlias_Ability_item_sheepstick: |-
+  hex;sheepstick;scythe of vyse
+
+DOTA_SearchAlias_Ability_item_orchid: |-
+  orchid malevolence;silence
+
+DOTA_SearchAlias_Ability_item_bloodthorn: |-
+  orchid malevolence
+
+DOTA_SearchAlias_Ability_item_echo_sabre: |-
+  echo sabre
+
+DOTA_SearchAlias_Ability_item_harpoon: |-
+  harpoon
+
+DOTA_SearchAlias_Ability_item_cyclone: |-
+  cyclone euls;eul\'s scepter of divinity
+
+DOTA_SearchAlias_Ability_item_wind_waker: |-
+  cyclone;wind waker;ww
+
+DOTA_SearchAlias_Ability_item_aether_lens: |-
+  aether lens
+
+DOTA_SearchAlias_Ability_item_force_staff: |-
+  fs;force staff
+
+DOTA_SearchAlias_Ability_item_hurricane_pike: |-
+  fs;force staff
+
+DOTA_SearchAlias_Ability_item_dagon: |-
+  dagon 1
+
+DOTA_SearchAlias_Ability_item_dagon_2: |-
+  dagon 2
+
+DOTA_SearchAlias_Ability_item_dagon_3: |-
+  dagon 3
+
+DOTA_SearchAlias_Ability_item_dagon_4: |-
+  dagon 4
+
+DOTA_SearchAlias_Ability_item_dagon_5: |-
+  dagon 5
+
+DOTA_SearchAlias_Ability_item_ultimate_scepter: |-
+  ags;ultimate;aghanim\'s scepter;ags
+
+DOTA_SearchAlias_Ability_item_ultimate_scepter_2: |-
+  ags;ultimate;aghanim\'s scepter;ags
+
+DOTA_SearchAlias_Ability_item_aghanims_shard: |-
+  ags;shard;aghanim\'s shard;aghs
+
+DOTA_SearchAlias_Ability_item_refresher: |-
+  refresher orb
+
+DOTA_SearchAlias_Ability_item_assault: |-
+  ac;assault cuirass
+
+DOTA_SearchAlias_Ability_item_heart: |-
+  hot;heart of tarrasque
+
+DOTA_SearchAlias_Ability_item_black_king_bar: |-
+  bkb;black king bar
+
+DOTA_SearchAlias_Ability_item_shivas_guard: |-
+  shiva\'s guard;shivas
+
+DOTA_SearchAlias_Ability_item_bloodstone: |-
+  bs;bloodstone
+
+DOTA_SearchAlias_Ability_item_sphere: |-
+  ls;linken\'s sphere
+
+DOTA_SearchAlias_Ability_item_lotus_orb: |-
+  ls;lotus orb
+
+DOTA_SearchAlias_Ability_item_meteor_hammer: |-
+  mh;meteor hammer
+
+DOTA_SearchAlias_Ability_item_starforge: |-
+  mh2;meteor hammer 2;starforge
+
+DOTA_SearchAlias_Ability_item_nullifier: |-
+  nlf;nullifier
+
+DOTA_SearchAlias_Ability_item_aeon_disk: |-
+  ad;aeon disk
+
+DOTA_SearchAlias_Ability_item_kaya: |-
+  ky;kaya
+
+DOTA_SearchAlias_Ability_item_spirit_vessel: |-
+  sv;spirit vessel
+
+DOTA_SearchAlias_Ability_item_essence_distiller: |-
+  ed;essence distiller
+
+DOTA_SearchAlias_Ability_item_vanguard: |-
+  vg;vanguard
+
+DOTA_SearchAlias_Ability_item_crimson_guard: |-
+  crimson guard
+
+DOTA_SearchAlias_Ability_item_blade_mail: |-
+  bm;blade mail;blademail
+
+DOTA_SearchAlias_Ability_item_soul_booster: |-
+  soul booster
+
+DOTA_SearchAlias_Ability_item_eternal_shroud: |-
+  eternal shroud;es
+
+DOTA_SearchAlias_Ability_item_consecrated_wraps: |-
+  consecrated wraps;cw
+
+DOTA_SearchAlias_Ability_item_rapier: |-
+  divine rapier
+
+DOTA_SearchAlias_Ability_item_monkey_king_bar: |-
+  mkb;monkey king bar
+
+DOTA_SearchAlias_Ability_item_radiance: |-
+  radiance
+
+DOTA_SearchAlias_Ability_item_butterfly: |-
+  bfly;butterfly
+
+DOTA_SearchAlias_Ability_item_greater_crit: |-
+  daedalus;crit
+
+DOTA_SearchAlias_Ability_item_basher: |-
+  skull basher
+
+DOTA_SearchAlias_Ability_item_bfury: |-
+  bf;battle fury
+
+DOTA_SearchAlias_Ability_item_manta: |-
+  manta style
+
+DOTA_SearchAlias_Ability_item_lesser_crit: |-
+  crystalys
+
+DOTA_SearchAlias_Ability_item_dragon_lance: |-
+  dragon lance
+
+DOTA_SearchAlias_Ability_item_armlet: |-
+  armlet of mordiggian
+
+DOTA_SearchAlias_Ability_item_invis_sword: |-
+  sb;invis;shadow blade;silver edge
+
+DOTA_SearchAlias_Ability_item_silver_edge: |-
+  sb;invis;shadow blade
+
+DOTA_SearchAlias_Ability_item_sange_and_yasha: |-
+  sny;s&y;sy;sange and yasha
+
+DOTA_SearchAlias_Ability_item_kaya_and_sange: |-
+  snk;s&k;sk;sange and kaya
+
+DOTA_SearchAlias_Ability_item_yasha_and_kaya: |-
+  ynk;y&k;sk;yasha and kaya
+
+DOTA_SearchAlias_Ability_item_satanic: |-
+  satanic
+
+DOTA_SearchAlias_Ability_item_mjollnir: |-
+  mjollnir
+
+DOTA_SearchAlias_Ability_item_skadi: |-
+  eos;eye of skadi
+
+DOTA_SearchAlias_Ability_item_sange: |-
+  sange
+
+DOTA_SearchAlias_Ability_item_helm_of_the_dominator: |-
+  hotd;helm of the dominator
+
+DOTA_SearchAlias_Ability_item_helm_of_the_overlord: |-
+  hoto;helm of the overlord
+
+DOTA_SearchAlias_Ability_item_maelstrom: |-
+  maelstrom
+
+DOTA_SearchAlias_Ability_item_gungir: |-
+  gleipnir;gliepnir;glaypnir
+
+DOTA_SearchAlias_Ability_item_desolator: |-
+  desolator
+
+DOTA_SearchAlias_Ability_item_yasha: |-
+  yasha
+
+DOTA_SearchAlias_Ability_item_mask_of_madness: |-
+  mom;mask of madness
+
+DOTA_SearchAlias_Ability_item_diffusal_blade: |-
+  diffusal blade 1
+
+DOTA_SearchAlias_Ability_item_disperser: |-
+  diffusal blade 1
+
+DOTA_SearchAlias_Ability_item_ethereal_blade: |-
+  eb;ethereal blade;eblade
+
+DOTA_SearchAlias_Ability_item_soul_ring: |-
+  soul ring
+
+DOTA_SearchAlias_Ability_item_arcane_boots: |-
+  mana;mb;arcane boots
+
+DOTA_SearchAlias_Ability_item_octarine_core: |-
+  mana;mb;octarine core
+
+DOTA_SearchAlias_Ability_item_orb_of_venom: |-
+  oov;orb of venom
+
+DOTA_SearchAlias_Ability_item_blight_stone: |-
+  blight stone
+
+DOTA_SearchAlias_Ability_item_orb_of_corrosion: |-
+  ooc;orb of corrosion;corosion;corossion
+
+DOTA_SearchAlias_Ability_item_orb_of_frost: |-
+  oof;orb of frost;frost
+
+DOTA_SearchAlias_Ability_item_falcon_blade: |-
+  fb;falcon blade
+
+DOTA_SearchAlias_Ability_item_mage_slayer: |-
+  mage slayer;ms
+
+DOTA_SearchAlias_Ability_item_ancient_janggo: |-
+  drum of endurance
+
+DOTA_SearchAlias_Ability_item_boots_of_bearing: |-
+  marching boots;bongo boots
+
+DOTA_SearchAlias_Ability_item_solar_crest: |-
+  solar crest
+
+DOTA_SearchAlias_Ability_item_pavise: |-
+  pavise
+
+DOTA_SearchAlias_Ability_item_smoke_of_deceit: |-
+  smoke of deceit
+
+DOTA_SearchAlias_Ability_item_veil_of_discord: |-
+  vod;veil of discord
+
+DOTA_SearchAlias_Ability_item_devastator: |-
+  staff;misery;sm
+
+DOTA_SearchAlias_Ability_item_guardian_greaves: |-
+  guardian greaves
+
+DOTA_SearchAlias_Ability_item_rod_of_atos: |-
+  rod of atos
+
+DOTA_SearchAlias_Ability_item_iron_talon: |-
+  quelling blade
+
+DOTA_SearchAlias_Ability_item_abyssal_blade: |-
+  abyssal blade
+
+DOTA_SearchAlias_Ability_item_heavens_halberd: |-
+  heaven\'s halberd
+
+DOTA_SearchAlias_Ability_item_tranquil_boots: |-
+  tranquil boots
+
+DOTA_SearchAlias_Ability_item_shadow_amulet: |-
+  shadow amulet
+
+DOTA_SearchAlias_Ability_item_glimmer_cape: |-
+  glimmer cape
+
+DOTA_Tooltip_Ability_item_recipe_aeon_disk: |-
+  Aeon Diskレシピ
+
 DOTA_Tooltip_Ability_item_recipe_solar_crest: |-
   Solar Crest Recipe
+
+DOTA_Tooltip_Ability_item_recipe_consecrated_wraps: |-
+  Consecrated Wrapsレシピ
+
+DOTA_Tooltip_Ability_item_recipe_skypiercer: |-
+  Skypiercerレシピ
+
+DOTA_Tooltip_Ability_item_recipe_devastator: |-
+  Parasma Recipe
+
+DOTA_Tooltip_Ability_item_recipe_dragon_lance: |-
+  Dragon Lance Recipe
 
 DOTA_Tooltip_Ability_item_recipe_helm_of_the_overlord: |-
   Helm of the Overlord Recipe
@@ -30527,8 +30827,17 @@ DOTA_Tooltip_Ability_item_recipe_gungir: |-
 DOTA_Tooltip_Ability_item_recipe_meteor_hammer: |-
   Meteor Hammerレシピ
 
+DOTA_Tooltip_Ability_item_recipe_starforge: |-
+  Starforgeレシピ
+
+DOTA_Tooltip_Ability_item_recipe_arcane_boots: |-
+  Arcane Boots レシピ
+
 DOTA_Tooltip_Ability_item_recipe_disperser: |-
   Disperser レシピ
+
+DOTA_Tooltip_Ability_item_recipe_phylactery: |-
+  Phylactery レシピ
 
 DOTA_Tooltip_Ability_item_recipe_angels_demise: |-
   Khanda レシピ
@@ -30542,14 +30851,92 @@ DOTA_Tooltip_ability_item_recipe_lotus_orb: |-
 DOTA_Tooltip_Ability_item_recipe_harpoon: |-
   Harpoon レシピ
 
+DOTA_Tooltip_Ability_item_recipe_caduceus: |-
+  Caduceus Recipe
+
+DOTA_Tooltip_Ability_item_recipe_specialists_array: |-
+  Specialist's Arrayレシピ
+
+DOTA_Tooltip_Ability_item_recipe_hydras_breath: |-
+  Hydra's Breathレシピ
+
 DOTA_Tooltip_Ability_roshan_spell_block: |-
   スペルブロック
 
 DOTA_Tooltip_Ability_roshan_bash: |-
   バッシュ
 
+DOTA_Tooltip_Ability_roshan_slam: |-
+  Slam
+
+DOTA_Tooltip_Ability_roshan_slam_Description: |-
+  Roshanが地面をたたきつけ、近くにいる敵にダメージとスローを与える。Slamのダメージは1分毎に増加する。 Slamはクリープに%damage_bonus_creeps%%%多くダメージを与える。
+
+DOTA_Tooltip_Ability_roshan_slam_radius: |-
+  範囲:
+
+DOTA_Tooltip_Ability_roshan_slam_slow_duration: |-
+  効果時間:
+
 DOTA_Tooltip_Ability_roshan_devotion: |-
   不死の力
+
+DOTA_Tooltip_Ability_roshan_revengeroar: |-
+  Roar of Retribution
+
+DOTA_Tooltip_Ability_roshan_revengeroar_Description: |-
+  最後に殺されたチームに攻撃されたとき、Roshanはマップ上の全員に聞こえる怒りの咆哮を上げ、効果範囲%radius%にいる全員にダメージと、%disarm_duration%秒間ディスアームを与える。咆哮を受けたユニットは受けるダメージが%damage_pct%%%増加する。 
+
+DOTA_Tooltip_Ability_roshan_revengeroar_damage_growth: |-
+  1分毎に増加するダメージ:
+
+DOTA_Tooltip_Ability_roshan_revengeroar_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_Ability_roshan_revengeroar_duration: |-
+  ダメージバフ時間増加:
+
+DOTA_Tooltip_Ability_roshan_grab_and_throw: |-
+  Throw
+
+DOTA_Tooltip_Ability_roshan_grab_and_throw_Description: |-
+  Roshanがピット間を移動している間に邪魔になったヒーローは激しく投げ飛ばされる。着地時にダメージを受け、%stun_duration%秒間スタンする。Roshanが1回の移動中に投げる毎にそのダメージは大きくなる。
+
+DOTA_Tooltip_Ability_roshan_grab_and_throw_Note0: |-
+  ヒーローとRoshanの位置関係の基づいた方向に投げられる。
+
+DOTA_Tooltip_Ability_roshan_grab_and_throw_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_Ability_roshan_grab_and_throw_damage_per_combo: |-
+  投げる毎に増えるダメージ:
+
+DOTA_Tooltip_Ability_roshan_grab_and_throw_damage_growth_curr_hp_pct: |-
+  %1分ごとに増える割合ダメージ:
+
+DOTA_Tooltip_Ability_roshan_grab_and_throw_max_knockback_distance: |-
+  投げる距離:
+
+DOTA_Tooltip_Ability_roshan_grab_and_throw_stun_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_modifier_roshan_grab_thrown: |-
+  投げられた
+
+DOTA_Tooltip_modifier_roshan_grab_thrown_Description: |-
+  Roshanに投げられている。
+
+DOTA_Tooltip_modifier_roshan_grab: |-
+  つかまれた
+
+DOTA_Tooltip_modifier_roshan_grab_Description: |-
+  Roshanに捕まれている。
+
+DOTA_Tooltip_modifier_roshan_moving: |-
+  引っ越し中
+
+DOTA_Tooltip_modifier_roshan_moving_Description: |-
+  Roshanが別の場所に引っ越している間は25%%のスロー耐性を得ている。また、引っ越しを邪魔されるたびに移動速度が上昇する。
 
 DOTA_Tooltip_modifier_roshan_spell_block: |-
   スペルブロック
@@ -30557,17 +30944,56 @@ DOTA_Tooltip_modifier_roshan_spell_block: |-
 DOTA_Tooltip_modifier_roshan_bash: |-
   バッシュ
 
+DOTA_Tooltip_modifier_roshan_slam: |-
+  Slam
+
 DOTA_Tooltip_modifier_roshan_devotion: |-
   Devotion
 
+DOTA_Tooltip_modifier_roshan_devotion_Description: |-
+  55%%の魔法耐性、25%%のスロー耐性、イリュージョンからのダメージ軽減、%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%のアーマーボーナスを持つ。アーマーボーナスは時間経過で増加する。
+
+DOTA_Tooltip_modifier_roshan_revengeroar: |-
+  咆哮
+
+DOTA_Tooltip_modifier_roshan_revengeroar_Description: |-
+  受けるダメージが増えている。
+
+DOTA_Tooltip_modifier_roshan_revengeroar_disarm: |-
+  咆哮中
+
+DOTA_Tooltip_modifier_roshan_revengeroar_disarm_Description: |-
+  復習の咆哮でディスアームを受けている。攻撃できない。
+
 DOTA_Tooltip_Ability_miniboss_unyielding_shield: |-
   Unyielding Shield
+
+DOTA_Tooltip_Ability_miniboss_unyielding_shield_Description: |-
+  回復する全ダメージバリアを得る。アーマーは0以下にならない。
 
 DOTA_Tooltip_Ability_miniboss_reflect: |-
   Reflect
 
 DOTA_Tooltip_Ability_miniboss_reflect_Description: |-
   受けたダメージを攻撃者と範囲1200内にいるすべてのヒーローに均等に反射する。
+
+DOTA_Tooltip_Ability_miniboss_reflect_Note0: |-
+  このアビリティによるダメージは反射ダメージとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
+
+DOTA_Tooltip_Ability_miniboss_radiance: |-
+  The Shining
+
+DOTA_Tooltip_Ability_miniboss_radiance_Description: |-
+  ダメージを受けたり攻撃されたりすると%attack_timer_duration%秒間の間、%aura_radius%内にいる全てのユニットに毎秒%aura_damage%ダメージを与える。
+
+npc_dota_miniboss_minion: |-
+  Tormentor
+
+DOTA_Tooltip_Ability_miniboss_alleviation: |-
+  Alleviation
+
+DOTA_Tooltip_Ability_miniboss_alleviation_Description: |-
+  倒されるとトーメンターは緑豊かな谷を残し、近くにいる全員の体力を最大体力の%hp_restoration_pct%%%回復させる。
 
 DOTA_Tooltip_modifier_miniboss_unyielding_shield: |-
   Unyielding Shield
@@ -30581,11 +31007,68 @@ DOTA_Tooltip_modifier_miniboss_reflect: |-
 DOTA_Tooltip_modifier_miniboss_reflect_Description: |-
   周囲のすべての敵ヒーローに受けたダメージを%dMODIFIER_PROPERTY_TOOLTIP%%%反射する。
 
+DOTA_Tooltip_modifier_miniboss_radiance: |-
+  The Shining
+
+DOTA_Tooltip_modifier_miniboss_radiance_Description: |-
+  周りの全ユニットにダメージを与えている。
+
+DOTA_Tooltip_modifier_miniboss_radiance_debuff: |-
+  燃焼ダメージ
+
+DOTA_Tooltip_modifier_miniboss_radiance_debuff_Description: |-
+  毎秒30ダメージ受けている。
+
+DOTA_Tooltip_modifier_miniboss_alleviation_active: |-
+  Alleviation
+
+DOTA_Tooltip_modifier_miniboss_alleviation_active_Description: |-
+  トーメンターが倒されるたびにその自然回復は多くなる。
+
+DOTA_Tooltip_Ability_miniboss_fortification: |-
+  Fortification
+
+DOTA_Tooltip_Ability_miniboss_fortification_Description: |-
+  お互いのチームのティア1タワーの残存数に応じて受けるダメージが%damage_reduction_per_tower%%%減少する。
+
+DOTA_Tooltip_modifier_miniboss_fortification: |-
+  Fortification
+
+DOTA_Tooltip_modifier_miniboss_fortification_Description: |-
+  受けるダメージが%dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%%減少している。
+
 DOTA_Tooltip_ability_kobold_disarm: |-
   Steal Weapon
 
+DOTA_Tooltip_ability_kobold_disarm_Description: |-
+  Kobold Soldierは敵に当たると小さいダメージとブレイクを与える投射物を前方に発射する。
+
+DOTA_Tooltip_ability_kobold_disarm_break_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_kobold_disarm_base_damage: |-
+  ダメージ:
+
 DOTA_Tooltip_ability_berserker_troll_break: |-
   Break
+
+DOTA_Tooltip_ability_berserker_troll_break_Description: |-
+  対象地点に石を投げ、命中したユニットに小さいダメージとブレイクを与える。
+
+DOTA_Tooltip_ability_berserker_troll_break_base_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_berserker_troll_break_impact_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_berserker_troll_break_duration: |-
+  ブレイク効果時間:
+
+DOTA_Tooltip_ability_mud_golem_hurl_big_boulder: |-
+  Hurl Big Boulder
+
+DOTA_Tooltip_ability_mud_golem_hurl_big_boulder_Description: |-
+  大きな石を対象地点に投げつけ、当たったユニットに小さいダメージとスタンを与える。
 
 DOTA_Tooltip_modifier_break: |-
   ブレイク
