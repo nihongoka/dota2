@@ -8114,6 +8114,9 @@ DOTA_Tooltip_ability_zuus_thundergods_wrath_damage: |-
 DOTA_Tooltip_ability_zuus_thundergods_wrath_sight_radius_day: |-
   トゥルーサイト範囲:
 
+DOTA_Tooltip_ability_zuus_thundergods_wrath_sight_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_zuus_thundergods_wrath_growing_delay: |-
   稲妻の遅延:
 
@@ -8180,6 +8183,9 @@ DOTA_Tooltip_ability_zuus_heavenly_jump_targets: |-
 DOTA_Tooltip_ability_zuus_heavenly_jump_vision_radius: |-
   視界範囲:
 
+DOTA_Tooltip_modifier_zuus_static_field: |-
+  Static Field
+
 DOTA_Tooltip_modifier_zuus_static_field_Description: |-
   Zeusが攻撃またはスペルを敵に当てる度、周囲の敵に現在の体力の割合ダメージを与える。
 
@@ -8219,6 +8225,9 @@ DOTA_Tooltip_ability_tiny_avalanche_total_duration: |-
 DOTA_Tooltip_ability_tiny_avalanche_avalanche_damage: |-
   AVALANCHEダメージ:
 
+DOTA_Tooltip_ability_tiny_craggy_exterior: |-
+  Craggy Exterior
+
 DOTA_Tooltip_ability_tiny_craggy_exterior_Description: |-
   敵がTinyを攻撃するたびデバフがスタックしていき、攻撃で与えるダメージが弱くなっていく。
 
@@ -8237,11 +8246,17 @@ DOTA_Tooltip_ability_tiny_craggy_exterior_max_stacks: |-
 DOTA_Tooltip_ability_tiny_craggy_exterior_damage_reduction_per_stack: |-
   %スタック毎ダメージ減少:
 
+DOTA_Tooltip_ability_tiny_toss: |-
+  Toss
+
 DOTA_Tooltip_ability_tiny_toss_Description: |-
   Tinyの半径%grab_radius%内の最も近いユニットをつかみ、対象ユニットまたはルーンに向けて発射し、着地点にダメージを与える。
 
 DOTA_Tooltip_ability_tiny_toss_toss_land_damage_pct: |-
   %ボーナス着地ダメージ:
+
+DOTA_Tooltip_ability_tiny_grow: |-
+  Grow
 
 DOTA_Tooltip_ability_tiny_grow_Description: |-
   Tinyはごつごつとした塊を得て、攻撃速度が減少するが移動速度、攻撃ダメージ、アーマー、Tossの威力が増加する。
@@ -8282,6 +8297,9 @@ DOTA_Tooltip_ability_tiny_grow_land_toss_damage_tooltip: |-
 DOTA_Tooltip_ability_tiny_grow_land_tree_damage_tooltip: |-
   TREE THROWボーナスダメージ:
 
+DOTA_Tooltip_ability_tiny_toss_Note0: |-
+  味方をtossすることができるが、ダメージは受けない。
+
 DOTA_Tooltip_ability_tiny_toss_Note1: |-
   Tossは建造物には33%のダメージを与える。
 
@@ -8296,6 +8314,9 @@ DOTA_Tooltip_ability_tiny_toss_radius: |-
 
 DOTA_Tooltip_ability_tiny_toss_toss_damage: |-
   ダメージ:
+
+DOTA_Tooltip_ability_tiny_tree_grab: |-
+  Tree Grab
 
 DOTA_Tooltip_ability_tiny_tree_grab_Description: |-
   Tinyは木を掴んで攻撃時にボーナス射程とダメージを得て、攻撃が範囲攻撃になるが、一定回数攻撃すると木は壊れる。  これで掴んでいる木は投げつけることができ、離れた敵に攻撃ダメージを与えることができる。
@@ -8318,6 +8339,9 @@ DOTA_Tooltip_ability_tiny_tree_grab_attack_count: |-
 DOTA_Tooltip_ability_tiny_tree_grab_Note0: |-
   クールダウンは木を投げた後から始まる。
 
+DOTA_Tooltip_ability_tiny_toss_tree: |-
+  Tree Throw
+
 DOTA_Tooltip_ability_tiny_toss_tree_Description: |-
   対象のユニットに木を投げつけ、対象の周りにダメージを与える。
 
@@ -8336,8 +8360,23 @@ DOTA_Tooltip_ability_tiny_toss_tree_slow_duration: |-
 DOTA_Tooltip_ability_tiny_toss_tree_bonus_damage: |-
   ボーナスダメージ:
 
+DOTA_Tooltip_ability_tiny_tree_channel: |-
+  Tree Volley
+
 DOTA_Tooltip_ability_tiny_tree_channel_Description: |-
   チャネリング - Tinyが周囲のランダムな木を次々と指定地点に投げ続ける。投げた木はそれぞれボーナス付きでTinyの攻撃ダメージを与える。
+
+DOTA_Tooltip_ability_tiny_tree_channel_splash_radius: |-
+  指定範囲:
+
+DOTA_Tooltip_ability_tiny_tree_channel_abilitychanneltime: |-
+  最大詠唱時間:
+
+DOTA_Tooltip_ability_tiny_tree_channel_tree_grab_radius: |-
+  TREE GRAB 範囲:
+
+DOTA_Tooltip_ability_tiny_tree_channel_interval: |-
+  投擲間隔:
 
 DOTA_Tooltip_modifier_tiny_craggy_exterior_debuff: |-
   Craggy Exterior
@@ -8366,8 +8405,14 @@ DOTA_Tooltip_Facet_tiny_crash_landing: |-
 DOTA_Tooltip_Facet_tiny_crash_landing_Description: |-
   Tossされたユニットはスローし、対象ユニットにボーナスダメージを与える。
 
+DOTA_Tooltip_modifier_tiny_avalanche_stun: |-
+  Avalanche
+
 DOTA_Tooltip_modifier_tiny_avalanche_stun_Description: |-
   落岩でスタンさせられる。
+
+DOTA_Tooltip_modifier_tiny_tree_grab: |-
+  Tree Grab
 
 DOTA_Tooltip_modifier_tiny_tree_grab_Description: |-
   攻撃範囲が%dMODIFIER_PROPERTY_ATTACK_RANGE_BONUS%増加し、追加ダメージと拡散ダメージを与えるようになる。
@@ -20302,11 +20347,20 @@ DOTA_Tooltip_ability_undying_decay_Note0: |-
 DOTA_Tooltip_ability_undying_decay_Note1: |-
   Strength奪取効果はダメージを与える前に発生する。
 
+DOTA_Tooltip_ability_undying_decay_Note2: |-
+  透明ユニットにも効果がある。
+
 DOTA_Tooltip_ability_undying_decay_decay_damage: |-
   基本ダメージ:
 
 DOTA_Tooltip_ability_undying_decay_str_steal: |-
   Strength奪取量:
+
+DOTA_Tooltip_ability_undying_decay_decay_duration: |-
+  奪取時間:
+
+DOTA_Tooltip_ability_undying_decay_radius: |-
+  範囲:
 
 DOTA_Tooltip_ability_undying_decay_scepter_Description: |-
   Strength奪取量が増加する。
@@ -20395,6 +20449,9 @@ DOTA_Tooltip_ability_undying_tombstone_zombie_deathstrike_health_threshold_pct: 
 DOTA_Tooltip_ability_undying_tombstone_zombie_deathstrike_duration: |-
   スロー効果時間:
 
+DOTA_Tooltip_ability_undying_tombstone_zombie_deathstrike_slow: |-
+  %移動速度減少:
+
 DOTA_Tooltip_ability_undying_tombstone_zombie_deathstrike_bonus_move_speed: |-
   %ボーナス移動速度:
 
@@ -20469,6 +20526,9 @@ DOTA_Tooltip_ability_undying_flesh_golem_Facet_undying_rotting_mitts: |-
 
 DOTA_Tooltip_ability_undying_flesh_golem_Lore: |-
   死んだ者の肉は、Dirgeの疫病の威力を増大させる。
+
+DOTA_Tooltip_ability_undying_flesh_golem_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_undying_flesh_golem_damage_amp: |-
   %ダメージ増幅:
@@ -45397,6 +45457,9 @@ DOTA_Tooltip_rune_invisibility: |-
 
 DOTA_Tooltip_rune_invisibility_description: |-
   2秒かけて透明になる。透明になった時、Smoke of Deceitの効果も獲得する。透明は45秒間続く。この透明は通常攻撃するかスキルまたはアイテムを使用することによって解除される。
+
+DOTA_Tooltip_rune_regeneration: |-
+  リジェネレーション
 
 DOTA_Tooltip_rune_regeneration_description: |-
   効果時間中、体力とマナを最大値まで回復する。 回復中に敵ヒーローから攻撃を受けると、毎秒1%の回復になってしまう。
