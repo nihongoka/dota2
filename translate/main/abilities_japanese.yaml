@@ -12156,14 +12156,187 @@ DOTA_Tooltip_ability_spectre_reality_shard_description: |-
 DOTA_Tooltip_ability_spectre_shadow_step: |-
   Shadow Step
 
+DOTA_Tooltip_ability_spectre_shadow_step_Description: |-
+  操作不能なイリュージョンを送り出し、対象の追尾と攻撃をさせる。<br><br>Realityサブアビリティを使うことでイリュージョンの位置にテレポートし、それを破壊する。
+
+DOTA_Tooltip_ability_spectre_shadow_step_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_spectre_shadow_step_illusion_outgoing_damage: |-
+  %イリュージョンダメージ:
+
+DOTA_Tooltip_ability_spectre_shadow_step_tooltip_illusion_total_damage_incoming: |-
+  %イリュージョン受ダメージ:
+
+DOTA_Tooltip_ability_spectre_shadow_step_illusion_effectiveness: |-
+  %イリュージョンアイテム効力:
+
+DOTA_Tooltip_ability_special_bonus_unique_spectre_shadow_step_duration: |-
+  +{s:bonus_duration}秒Shadow Step効果時間
+
+DOTA_Tooltip_ability_spectre_spectral: |-
+  Spectral
+
+DOTA_Tooltip_ability_spectre_spectral_Description: |-
+  ユニットを攻撃指定している間、Spectreはユニットをすり抜けて移動できる、  ユニットをすり抜けるたびにSpectreは%speed_bonus%移動速度上昇を得る。  この効果は%linger_time%秒間持続する。<br><br>Spectreのイリュージョンは常にすり抜け移動ができ、ボーナス移動速度は得られない。
+
+DOTA_Tooltip_Facet_spectre_forsaken: |-
+  Forsaken
+
+DOTA_Tooltip_Facet_spectre_forsaken_Description: |-
+  SpectreはDesolateで{s:bonus_bonus_damage_multiplier_tooltip}xダメージを与える。SpectreのイリュージョンはDesolateを持たなくなる。
+
+DOTA_Tooltip_Facet_spectre_twist_the_knife: |-
+  Twist the Knife
+
+DOTA_Tooltip_Facet_spectre_twist_the_knife_Description: |-
+  RealityはHauntのイリュージョンの対象にSpectral Daggerを放つようになる。
+
+DOTA_Tooltip_Facet_spectre_spectre: |-
+  Ephemeral
+
+DOTA_Tooltip_Facet_spectre_spectre_Description: |-
+  このファセットはまだ何もしない。SpectreはまだPlanes間を超越している...
+
+DOTA_Tooltip_modifier_spectre_spectral_dagger: |-
+  Dagger Path Creator
+
+DOTA_Tooltip_modifier_spectre_spectral_dagger_Description: |-
+  ダガーが命中し、影の道を作っている
+
+DOTA_Tooltip_modifier_spectre_spectral_dagger_in_path: |-
+  Spectral Dagger Path
+
+DOTA_Tooltip_modifier_spectre_spectral_dagger_in_path_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_modifier_spectre_dispersion_boost: |-
+  Dispersion
+
+DOTA_Tooltip_modifier_spectre_dispersion_boost_Description: |-
+  より多くのダメージを吸収し、反射している。
+
+DOTA_Tooltip_modifier_spectre_haunt_fear: |-
+  Hauntされた
+
+DOTA_Tooltip_modifier_spectre_haunt_fear_Description: |-
+  恐怖から逃れようとしている!
+
+DOTA_Tooltip_ability_doom_bringer_devour: |-
+  Devour
+
+DOTA_Tooltip_ability_doom_bringer_devour_Description: |-
+  敵もしくは中立のクリープを喰らい、そのクリープが持っていた固有のアビリティを獲得する。オルトキャストすれば、Doomはクリープのアビリティを取得しない。持続時間はクールダウンに等しい。
+
+DOTA_Tooltip_ability_doom_bringer_devour_shard_Description: |-
+  Devourが%AbilityCharges%チャージになり、エンシェントクリープを対象にできるようになる。また、クリープから盗んだスキルの効果範囲が%bonus_aoe_pct%%%広くなり、%bonus_spell_amp_pct%%%スペル増幅する。
+
+DOTA_Tooltip_ability_doom_bringer_devour_abilitydraft_note: |-
+  Devourはクリープのパッシブアビリティのみ獲得する。  Rearmをドラフトして発動してもこのアビリティのクールダウンは<b>リセットされない</b>。
+
+DOTA_Tooltip_ability_doom_bringer_devour_Note1: |-
+  アビリティのないクリープを食べても、それまで持っていたアビリティは維持される。
+
+DOTA_Tooltip_ability_doom_bringer_devour_AbilityChargeRestoreTime: |-
+  基礎チャージ回復秒数:
+
+DOTA_Tooltip_Facet_doom_bringer_gluttony: |-
+  Gluttony
+
 DOTA_Tooltip_Facet_doom_bringer_gluttony_Description: |-
   Devourは{s:bonus_AbilityCharges}チャージを持つようになり、盗まれたクリープ能力は1レベル増加する。
+
+DOTA_Tooltip_ability_doom_bringer_devils_bargain: |-
+  Devil's Bargain
+
+DOTA_Tooltip_ability_doom_bringer_devils_bargain_Description: |-
+  一時的に無効
+
+DOTA_Tooltip_Facet_doom_bringer_impending_doom: |-
+  Impending Doom
+
+DOTA_Tooltip_Facet_doom_bringer_impending_doom_Description: |-
+  {s:bonus_upgrade_interval}分経過するごとに、Doomの効果時間は{s:bonus_upgrade_amount}秒長くなる。
+
+DOTA_Tooltip_ability_doom_bringer_lvl_pain: |-
+  Lvl ? Pain
+
+DOTA_Tooltip_ability_doom_bringer_lvl_pain_Description: |-
+  Doomの攻撃は敵ヒーローを呪う。%damage_debuff_duration%秒後に呪われたヒーローは火柱を拭き上げ、呪われてる最中にDoomから受けたダメージの%bonus_damage_pct_base%%%を周囲%spread_radius%内のすべてのユニットに与える。対象の敵のレベルが%level_multiplier%の倍数だった場合、このダメージは%bonus_at_level_pct%%%多くなる。
+
+DOTA_Tooltip_ability_doom_bringer_lvl_pain_Note0: |-
+  Doomのレベルが最大になった場合、全ての攻撃に適用される。
+
+DOTA_Tooltip_modifier_doom_bringer_lvl_pain_debuff: |-
+  Lvl ? Pain
+
+DOTA_Tooltip_modifier_doom_bringer_lvl_pain_debuff_Description: |-
+  Doomから受けたダメージに応じた爆発を起こす呪いを受けている。
+
+DOTA_Tooltip_ability_doom_bringer_scorched_earth: |-
+  Scorched Earth
+
+DOTA_Tooltip_ability_doom_bringer_scorched_earth_Description: |-
+  Doomの移動速度と体力自然回復を増加させ、周囲の敵を燃焼し続けてダメージを与える。
+
+DOTA_Tooltip_ability_doom_bringer_scorched_earth_bonus_health_regen: |-
+  ボーナス体力自然回復:
+
+DOTA_Tooltip_ability_doom_bringer_infernal_blade: |-
+  Infernal Blade
+
+DOTA_Tooltip_ability_doom_bringer_infernal_blade_Description: |-
+  Doomは煉獄の剣を振り回し、敵に火をつける。%ministun_duration%秒間スタンさせ、 %burn_duration%秒間燃やして基本ダメージに加えて対象の最大体力の割合に応じて毎秒ダメージを与える。
 
 DOTA_Tooltip_ability_doom_bringer_infernal_blade_burn_damage: |-
   基本燃焼ダメージ:
 
+DOTA_Tooltip_ability_doom_bringer_infernal_blade_burn_damage_pct: |-
+  %最大体力に対するダメージ:
+
 DOTA_Tooltip_ability_doom_bringer_infernal_blade_burn_duration: |-
   燃焼時間:
+
+DOTA_Tooltip_ability_doom_bringer_doom: |-
+  Doom
+
+DOTA_Tooltip_ability_doom_bringer_doom_Description: |-
+  敵に呪いをかけ、ディスペルし、時間の経過とともにダメージを与え、スペルのキャストや体力の回復を不可能にする。
+
+  ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_doom_bringer_doom_Facet_doom_bringer_impending_doom: |-
+  %upgrade_interval%分経過するごとに、Doomの効果時間は%upgrade_amount%秒長くなる。
+
+DOTA_Tooltip_ability_doom_bringer_doom_scepter_description: |-
+  Doomが敵にブレイクも与えるようになる。Doomの対象の周囲%scepter_aura_radius%内にいる敵も効果を受けるようになる。また、自身にキャストすることで、Doomの周囲の敵に効果を与えることできるようになる。
+
+DOTA_Tooltip_ability_doom_bringer_doom_damage: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_doom_bringer_empty1: |-
+  Devoured Ability
+
+DOTA_Tooltip_ability_doom_bringer_empty2: |-
+  Devoured Ability
+
+DOTA_Tooltip_modifier_doom_bringer_devour: |-
+  Devour
+
+DOTA_Tooltip_modifier_doom_bringer_devour_Description: |-
+  美味しいクリープを消化中。
+
+DOTA_Tooltip_modifier_doom_bringer_scorched_earth_effect: |-
+  Scorched Earth
+
+DOTA_Tooltip_modifier_doom_bringer_scorched_earth_effect_Description: |-
+  周囲の敵にダメージを与え続けている。Doomの移動速度は%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加している。Doomの体力自然回復が%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%上昇している。
+
+DOTA_Tooltip_modifier_doom_bringer_infernal_blade_burn: |-
+  Infernal Blade Burn
+
+DOTA_Tooltip_modifier_doom_bringer_doom: |-
+  Doom
 
 DOTA_Tooltip_modifier_doom_bringer_doom_Description: |-
   サイレンス、毎秒%dMODIFIER_PROPERTY_TOOLTIP%のダメージで燃やされており、体力の回復ができない。
@@ -12180,14 +12353,197 @@ DOTA_Tooltip_modifier_doom_bringer_doom_aura_enemy: |-
 DOTA_Tooltip_modifier_doom_bringer_doom_aura_enemy_Description: |-
   Doom効果中の敵はサイレンス、毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージを受け、回復ができない。
 
+DOTA_Tooltip_ability_ancient_apparition_cold_feet: |-
+  Cold Feet
+
+DOTA_Tooltip_ability_ancient_apparition_cold_feet_Description: |-
+  1体の敵を呪い、継続ダメージとスローを対象に与える。  敵が呪いがかけられた場所から遠くに離れずに%AbilityDuration%秒間留まると、その敵は凍りついてスタンを受ける。
+
+DOTA_Tooltip_ability_ancient_apparition_cold_feet_facet_ancient_apparition_exposure: |-
+  Cold Feetが地点指定の効果範囲スキルとなり、広さは現在のレベルのIce Blastに依存する。
+
 DOTA_Tooltip_ability_ancient_apparition_cold_feet_Note0: |-
   0.5秒ごとにダメージを与える。
+
+DOTA_Tooltip_ability_ancient_apparition_cold_feet_damage_per_second: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_ancient_apparition_ice_vortex: |-
+  Ice Vortex
+
+DOTA_Tooltip_ability_ancient_apparition_ice_vortex_Description: |-
+  範囲内にいる敵にスローとダメージを与え、魔法耐性を低下させる氷のエネルギーの渦を作り出す。
+
+DOTA_Tooltip_ability_ancient_apparition_ice_vortex_spell_resist_pct: |-
+  魔法ダメージ増加:
+
+DOTA_Tooltip_ability_ancient_apparition_ice_vortex_movement_speed_pct: |-
+  移動速度減少:
+
+DOTA_Tooltip_ability_ancient_apparition_ice_vortex_damage_per_second: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_ancient_apparition_chilling_touch: |-
+  Chilling Touch
+
+DOTA_Tooltip_ability_ancient_apparition_chilling_touch_Description: |-
+  Ancient Apparitionの攻撃を強化し、射程を伸ばしてバースト魔法ダメージとスローを追加する。
+
+DOTA_Tooltip_ability_ancient_apparition_chilling_touch_slow: |-
+  スロー:
+
+DOTA_Tooltip_ability_ancient_apparition_chilling_touch_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_ancient_apparition_chilling_touch_scepter_description: |-
+  クールダウンをなくす。
+
+DOTA_Tooltip_ability_ancient_apparition_chilling_touch_2: |-
+  Chilling Touch
+
+DOTA_Tooltip_ability_ancient_apparition_bone_chill: |-
+  Bone Chill
+
+DOTA_Tooltip_ability_ancient_apparition_bone_chill_Description: |-
+  Ancient Apparitionがアビリティを使って魔法ダメージを敵ヒーローに与えるたびにそのヒーローのStrengthを減少させる。このデバフはスタックし、独立した持続時間を持つ。
+
+DOTA_Tooltip_ability_ancient_apparition_bone_chill_str_reduction_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_ancient_apparition_bone_chill_str_reduction: |-
+  STR減少:
+
+DOTA_Tooltip_ability_ancient_apparition_bone_chill_movement_slow_pct: |-
+  移動速度減少:
+
+DOTA_Tooltip_ability_ancient_apparition_bone_chill_scepter_Description: |-
+  基本Strength減少量を%tooltip_scepter_bonus%増やす。
+
+DOTA_Tooltip_modifier_ancient_apparition_bone_chill_debuff: |-
+  Bone Chill
+
+DOTA_Tooltip_modifier_ancient_apparition_bone_chill_debuff_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%のスローを受けており、Ancient Apparitionから受けたダメージでStrengthが%fMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%減少している。
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast: |-
+  Ice Blast
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast_Description: |-
+  指定した方向に照準を発射し、もう一度スキルを使用することで氷弾を照準めがけて発射する。氷弾は照準の位置で爆発し、範囲内の敵に魔法ダメージを与える。爆発を受けるか、発射後の氷弾に触れた敵ヒーローは凍傷状態となる。凍傷は時間経過でダメージを与え、体力を回復を完全に阻害する。更に、凍傷状態となったユニットは体力が一定の割合未満になったとき即死する。
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast_shard_description: |-
+  氷弾の爆発を受けた敵ユニットが、Cold Feetの %cold_feet_stun_duration_pct%%%の効果時間のスタンも受けるようになる。
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast_Note0: |-
+  このスキルを発動すると、Releaseスキルと入れ替わる。それを発動した時点で照準は固定され、同時に氷弾を発射する。
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast_Note1: |-
+  爆発の効果範囲は(%radius_min% + %radius_grow% × 氷弾の移動距離)で、上限は%radius_max%。
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast_Note2: |-
+  体力が即死閾値を下回るダメージを与えたユニットが倒した判定となる。
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast_Note3: |-
+  凍傷効果はイリュージョンには作用しない。
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast_Note4: |-
+  凍傷状態の間、泉ですら一部の例外を除いて一切回復はできない。例外はSunder, Time Lapse, Supernova。
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast_damage_per_second: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast_kill_pct: |-
+  即死体力閾値:
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast_path_radius: |-
+  パス半径:
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast_release: |-
+  Release
+
+DOTA_Tooltip_ability_ancient_apparition_ice_blast_release_Description: |-
+  氷弾を照準の現在位置に射出する。サイレンス中でも発動できる。
+
+DOTA_Tooltip_Facet_ancient_apparition_exposure: |-
+  Exposure
+
+DOTA_Tooltip_Facet_ancient_apparition_exposure_Description: |-
+  Cold FeetはIce Blastのレベルに応じた広さの効果範囲を持つ。
+
+DOTA_Tooltip_Facet_ancient_apparition_bone_chill: |-
+  Bone Chill
+
+DOTA_Tooltip_Facet_ancient_apparition_bone_chill_Description: |-
+  Ancient Apparitionのアビリティは敵のStrengthを下げる。
+
+DOTA_Tooltip_modifier_cold_feet: |-
+  Cold Feet
+
+DOTA_Tooltip_modifier_cold_feet_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%のスローを受けており、その場から離れなければ凍りついてしまう。
+
+DOTA_Tooltip_modifier_ancientapparition_coldfeet_freeze: |-
+  Frozen
+
+DOTA_Tooltip_modifier_ice_vortex: |-
+  Ice Vortex
+
+DOTA_Tooltip_modifier_ice_vortex_Description: |-
+  受ける魔法ダメージが増加しており、%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%スローしている。
+
+DOTA_Tooltip_modifier_chilling_touch_super_slow: |-
+  Chilling Touch
+
+DOTA_Tooltip_modifier_chilling_touch_super_slow_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%スローを受けている。
+
+DOTA_Tooltip_modifier_ice_blast: |-
+  Frostbitten
+
+DOTA_Tooltip_modifier_ice_blast_Description: |-
+  体力を回復したり自然回復することができなくなっている。  体力が低くなりすぎると即死する。
+
+DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_cold_feet_dps: |-
+  +{s:bonus_damage_per_second} Cold Feet毎秒ダメージ
+
+DOTA_Tooltip_ability_ursa_earthshock: |-
+  Earthshock
+
+DOTA_Tooltip_ability_ursa_earthshock_shard_description: |-
+  Earthshockが当たった敵にFury Swipesの効果を%fury_swipe_stacks_on_hit%回分与える。
+
+DOTA_Tooltip_ability_ursa_earthshock_movement_slow: |-
+  %移動速度スロー:
+
+DOTA_Tooltip_ability_ursa_earthshock_abilitydraft_note: |-
+  <span class="ADWarning">シャードのアップグレードを利用するには<b>Enrage</b>もドラフトする必要がある。</span>
+
+DOTA_Tooltip_ability_ursa_overpower: |-
+  Overpower
 
 DOTA_Tooltip_ability_ursa_overpower_Description: |-
   戦闘中にスキルを使用すると、その後の数回の攻撃の間攻撃速度とスロー耐性が増加する。
 
+DOTA_Tooltip_ability_ursa_overpower_Note0: |-
+  攻撃をミスしてもOverpowerのカウントは消費される。
+
 DOTA_Tooltip_ability_ursa_overpower_slow_resist: |-
   %スロー耐性:
+
+DOTA_Tooltip_ability_ursa_fury_swipes: |-
+  Fury Swipes
+
+DOTA_Tooltip_ability_ursa_fury_swipes_Note0: |-
+  ブレイクすると新しいスタックを与えなくなる。
+
+DOTA_Tooltip_ability_ursa_fury_swipes_Note1: |-
+  ブレイクしても既存のスタックからの効果を無効にしない。
+
+DOTA_Tooltip_ability_ursa_enrage: |-
+  Enrage
+
+DOTA_Tooltip_ability_ursa_enrage_Facet_ursa_grudge_bearer: |-
+  Enrage中にダメージを受けると、Ursaはボーナス攻撃ダメージを得る。
 
 DOTA_Tooltip_ability_ursa_enrage_damage_reduction: |-
   %ダメージ軽減:
@@ -12195,17 +12551,146 @@ DOTA_Tooltip_ability_ursa_enrage_damage_reduction: |-
 DOTA_Tooltip_ability_ursa_enrage_status_resistance: |-
   %異常耐性:
 
+DOTA_Tooltip_ability_ursa_enrage_AbilityCooldown: |-
+  クールダウン:
+
+DOTA_Tooltip_ability_ursa_enrage_damage_increase: |-
+  %吸収ダメージ変換:
+
+DOTA_Tooltip_ability_ursa_enrage_damage_increase_duration: |-
+  ダメージ線形増加効果時間:
+
+DOTA_Tooltip_modifier_ursa_earthshock: |-
+  Earthshock
+
+DOTA_Tooltip_modifier_ursa_overpower: |-
+  Overpower
+
 DOTA_Tooltip_modifier_ursa_overpower_Description: |-
   攻撃速度が大幅に増加中！スロー耐性が%dMODIFIER_PROPERTY_SLOW_RESISTANCE%%%増加している。
+
+DOTA_Tooltip_modifier_ursa_fury_swipes_damage_increase: |-
+  Fury Swipes
+
+DOTA_Tooltip_modifier_ursa_enrage: |-
+  Enrage
 
 DOTA_Tooltip_modifier_ursa_enrage_Description: |-
   受けるダメージが%dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%%軽減し、異常耐性が%dMODIFIER_PROPERTY_STATUS_RESISTANCE_STACKING%%%増加する。
 
+DOTA_Tooltip_ability_ursa_maul: |-
+  Maul
+
+DOTA_Tooltip_ability_ursa_maul_Description: |-
+  Ursaは現在の体力の割合分のダメージボーナスを得る。
+
+DOTA_Tooltip_ability_ursa_maul_health_as_damage_pct: |-
+  %ダメージ化体力:
+
+DOTA_Tooltip_modifier_ursa_maul: |-
+  Maul
+
 DOTA_Tooltip_modifier_ursa_maul_Description: |-
   ダメージが%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%増加している。
 
+DOTA_Tooltip_Facet_ursa_grudge_bearer: |-
+  Grudge Bearer
+
+DOTA_Tooltip_Facet_ursa_grudge_bearer_Description: |-
+  Enrage中にダメージを受けると、Ursaはボーナス攻撃ダメージを得る。
+
+DOTA_Tooltip_ability_ursa_bear_down: |-
+  Bear Down
+
+DOTA_Tooltip_ability_ursa_bear_down_Description: |-
+  Ursaが与えたデバフは長くなる。
+
+DOTA_Tooltip_ability_ursa_bear_down_debuff_amp: |-
+  %効果時間ボーナス:
+
+DOTA_Tooltip_modifier_ursa_increase_damage: |-
+  Grudge Bearer
+
+DOTA_Tooltip_modifier_ursa_increase_damage_Description: |-
+  %dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%ボーナスダメージを受けている。
+
+DOTA_Tooltip_modifier_fountain_fury_swipes_damage_increase: |-
+  泉ダメージ
+
+DOTA_Tooltip_ability_gyrocopter_chop_shop: |-
+  Chop Shop
+
+DOTA_Tooltip_ability_gyrocopter_chop_shop_Description: |-
+  Gyrocopterはほとんどのアイテムを分解することができる。
+
+DOTA_Tooltip_ability_gyrocopter_chop_shop_Note0: |-
+  Divine RapierとHand of Midasは分解できない。
+
+DOTA_Tooltip_ability_gyrocopter_chop_shop_Note1: |-
+  Gyrocopterはいつでもレシピを購入価格で売ることができる。
+
+DOTA_Tooltip_ability_gyrocopter_afterburner: |-
+  Afterburner
+
+DOTA_Tooltip_ability_gyrocopter_afterburner_Description: |-
+  Gyrocopterは攻撃やアビリティで敵にダメージを与えるたびに短時間移動速度が上昇する。
+
+DOTA_Tooltip_ability_gyrocopter_afterburner_Note0: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_gyrocopter_afterburner_Note1: |-
+  ブレイクしても既存のスタックからのボーナスを無効にしない。
+
+DOTA_Tooltip_ability_gyrocopter_afterburner_bonus_movement_speed_per_hit_creep: |-
+  移動速度(クリープ):
+
+DOTA_Tooltip_ability_gyrocopter_afterburner_bonus_movement_speed_per_hit: |-
+  移動速度(ヒーロー):
+
+DOTA_Tooltip_ability_gyrocopter_afterburner_bonus_movespeed_duration: |-
+  持続時間:
+
+DOTA_Tooltip_modifier_gyrocopter_afterburner: |-
+  Afterburner
+
+DOTA_Tooltip_modifier_gyrocopter_afterburner_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT%増加している。
+
+DOTA_Tooltip_ability_gyrocopter_rocket_barrage: |-
+  Rocket Barrage
+
+DOTA_Tooltip_ability_gyrocopter_rocket_barrage_Description: |-
+  Gyrocopterの周囲の敵ユニットに向けてロケットを一斉発射する。%barrage_duration%秒続く。
+
+DOTA_Tooltip_ability_gyrocopter_rocket_barrage_facet_gyrocopter_afterburner: |-
+  敵ヒーローにRocket Barrageのロケットが命中するたびにGyrocopterの移動速度が増加するようになる。
+
+DOTA_Tooltip_ability_gyrocopter_rocket_barrage_Note1: |-
+  Homing Missileから発射されたRocket BarrageはAfterburnerを発動させない。
+
+DOTA_Tooltip_ability_gyrocopter_rocket_barrage_bonus_movement_speed_per_hit: |-
+  命中毎移動速度:
+
+DOTA_Tooltip_ability_gyrocopter_rocket_barrage_bonus_movespeed_duration: |-
+  移動速度効果時間:
+
+DOTA_Tooltip_ability_gyrocopter_homing_missile: |-
+  Homing Missile
+
+DOTA_Tooltip_ability_gyrocopter_homing_missile_Description: |-
+  対象の敵ユニットを狙うホーミングミサイルを発射する。ミサイルは時間経過でスピードが増し、ヒット時にダメージとスタンを与える。敵ユニットは当たるまでにミサイルを破壊することができる。
+
 DOTA_Tooltip_ability_gyrocopter_homing_missile_shard_description: |-
   Homing Missileはキャストから%shard_delay%秒後、常に範囲%shard_radius%の現在のレベルのRocket Barrageを発射するようになる。このRocket Barrageはミサイルの対象を優先的に攻撃する。
+
+DOTA_Tooltip_ability_gyrocopter_homing_missile_Note0: |-
+  クリープやイリュージョンはミサイルに対して25%のダメージを与える。
+
+DOTA_Tooltip_ability_gyrocopter_homing_missile_hits_to_kill_tooltip: |-
+  目盛り体力:
+
+DOTA_Tooltip_ability_gyrocopter_homing_missile_hit_damage: |-
+  ダメージ:
 
 DOTA_Tooltip_modifier_gyrocopter_flak_cannon_Description: |-
   近くのすべての対象に攻撃する。
