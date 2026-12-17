@@ -10880,8 +10880,20 @@ DOTA_Tooltip_ability_huskar_inner_fire_hero_damage_heal_pct: |-
 DOTA_Tooltip_ability_huskar_inner_fire_creep_damage_heal_pct: |-
   %回復量 (非ヒーローへのダメージ):
 
+DOTA_Tooltip_ability_huskar_burning_spear: |-
+  Burning Spear
+
 DOTA_Tooltip_ability_huskar_burning_spear_Description: |-
   Huskarは槍に火をつけ、通常攻撃で時間経過とともにダメージを与える。 複数回攻撃することで、スタックしさらなるダメージを与えることができる。 各攻撃はHuskarの体力の一部を消費する。
+
+DOTA_Tooltip_ability_huskar_burning_spear_Facet_huskar_nothl_conflagration: |-
+  Burning Spearsが敵の最大体力の割合でダメージを与える火傷を負わせる。 現在の体力ではなく最大体力の割合に基づいた体力を消費するようになる。
+
+DOTA_Tooltip_ability_huskar_burning_spear_scepter_description: |-
+  Burning SpearはHuskarの攻撃範囲内にいるランダムな敵%multishot_targets%体にも発射される。
+
+DOTA_Tooltip_ability_huskar_burning_spear_Note0: |-
+  Burning Spear を1つの標的に複数回使用すると、効果はスタックする。<br>上限はない。
 
 DOTA_Tooltip_ability_huskar_burning_spear_Note1: |-
   Huskarはこのスキルで死ぬことはない。
@@ -10901,11 +10913,66 @@ DOTA_Tooltip_ability_huskar_burning_spear_burn_damage_max_pct: |-
 DOTA_Tooltip_ability_huskar_burning_spear_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_huskar_blood_magic: |-
+  Blood Magic
+
+DOTA_Tooltip_ability_huskar_blood_magic_Description: |-
+  Huskarはマナを持たない。アイテムのマナコストは代わりに体力コストとなる。<br/><br/>また、Huskarの体力コストは魔法ダメージ扱いとなり、魔法耐性で軽減することができる。
+
+DOTA_Tooltip_ability_huskar_berserkers_blood: |-
+  Berserker's Blood
+
+DOTA_Tooltip_ability_huskar_berserkers_blood_Description: |-
+  Huskarの怪我は彼の力を養い、減った体力に基づき攻撃速度、魔法耐性、体力自然回復を得る。体力自然回復量はStrengthの割合に基づく。
+
+DOTA_Tooltip_ability_huskar_berserkers_blood_shard_Description: |-
+  Huskarは体力をコストにBerserker's Bloodを発動可能になる。Huskarをディスペルし、短い遅延のあとにコストに使用した体力にディスペルしたデバフの数に応じたボーナスを追加した分回復する。<br/><br/>ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_huskar_berserkers_blood_Facet_huskar_cauterize: |-
+  Berserker's Bloodが体力をコストに発動可能になる。Huskarにディスペルを適用し、短い遅延の後に消費した体力とディスペルしたデバフの数に応じた体力を回復する。
+
+  ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_huskar_berserkers_blood_Note0: |-
+  ボーナスは直線的に増加し、最大体力ではボーナスはなく、%hp_threshold_max%%% HP未満で最大ボーナスとなる。
+
 DOTA_Tooltip_ability_huskar_berserkers_blood_maximum_magic_resist: |-
   %最大魔法耐性:
 
+DOTA_Tooltip_ability_huskar_berserkers_blood_hp_threshold_max: |-
+  %最大ボーナス化体力:
+
+DOTA_Tooltip_ability_huskar_berserkers_blood_activation_cooldown: |-
+  クールダウン:
+
+DOTA_Tooltip_ability_huskar_berserkers_blood_activation_healthcost_pct: |-
+  %消費体力割合:
+
+DOTA_Tooltip_ability_huskar_berserkers_blood_activation_delay: |-
+  CAUTERIZE遅延:
+
+DOTA_Tooltip_ability_huskar_berserkers_blood_activation_heal_pct_per_debuff: |-
+  %デバフ毎最大体力回復:
+
+DOTA_Tooltip_ability_huskar_life_break: |-
+  Life Break
+
+DOTA_Tooltip_ability_huskar_life_break_Description: |-
+  Huskarは自分の命を利用して敵の生命力を破壊し、対象に向かって跳躍し、そのヒーローの現在の体力の割合ダメージを与え、移動速度と攻撃速度を減少させる。 跳躍している間、Huskarはデバフ無効と%immunity_resist%%%魔法耐性増加を得る。
+
+  ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_huskar_life_break_Facet_huskar_bloodbath: |-
+  Life Breakは対象の周囲の敵にスローを与える。
+
+DOTA_Tooltip_ability_huskar_life_break_Facet_huskar_nothl_transfusion: |-
+  Life Breakは対象の周囲の味方を回復する。
+
 DOTA_Tooltip_ability_huskar_life_break_Note0: |-
   突進中にHuskarがディセーブルされるか、対象が0.015秒で距離1400以上移動した場合、突進が停止する。
+
+DOTA_Tooltip_ability_huskar_life_break_Note1: |-
+  スローはスペル耐性ユニットも受ける。
 
 DOTA_Tooltip_ability_huskar_life_break_attack_speed: |-
   攻撃速度減少:
@@ -10919,14 +10986,89 @@ DOTA_Tooltip_ability_huskar_life_break_taunt_duration: |-
 DOTA_Tooltip_ability_huskar_life_break_cast_range_bonus: |-
   キャスト範囲ボーナス:
 
+DOTA_Tooltip_ability_huskar_life_break_splash_radius: |-
+  スプラッシュ範囲:
+
+DOTA_Tooltip_ability_huskar_life_break_life_break_heal_radius: |-
+  回復範囲:
+
+DOTA_Tooltip_modifier_huskar_burning_spear_debuff: |-
+  Burning Spear
+
+DOTA_Tooltip_modifier_huskar_berserkers_blood: |-
+  Berserker's Blood
+
+DOTA_Tooltip_modifier_huskar_berserkers_blood_Description: |-
+  攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加し、魔法耐性が%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%増加し、体力自然回復が%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%増加している。
+
+DOTA_Tooltip_modifier_huskar_life_break_slow: |-
+  Life Break
+
+DOTA_Tooltip_modifier_huskar_life_break_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
+
+DOTA_Tooltip_modifier_huskar_inner_fire_disarm: |-
+  Inner Fire
+
+DOTA_Tooltip_modifier_huskar_inner_fire_disarm_Description: |-
+  HuskarのInner Fireによりサイレンスを受けている。
+
 DOTA_Tooltip_modifier_huskar_life_break_taunt: |-
   Life Break
 
 DOTA_Tooltip_modifier_huskar_life_break_taunt_Description: |-
   挑発を受けている。
 
+DOTA_Tooltip_modifier_huskar_cauterize_delay: |-
+  Cauterize
+
+DOTA_Tooltip_modifier_huskar_cauterize_delay_Description: |-
+  期限が切れると%dMODIFIER_PROPERTY_TOOLTIP%回復する。
+
+DOTA_Tooltip_Facet_huskar_bloodbath: |-
+  Bloodbath
+
+DOTA_Tooltip_Facet_huskar_bloodbath_Description: |-
+  Life Breakは対象の周囲の敵にスローを与える。
+
+DOTA_Tooltip_Facet_huskar_nothl_transfusion: |-
+  Nothl Transfusion
+
+DOTA_Tooltip_Facet_huskar_nothl_transfusion_Description: |-
+  Life Breakは対象の周囲の味方を回復する。
+
+DOTA_Tooltip_Facet_huskar_cauterize: |-
+  Cauterize
+
+DOTA_Tooltip_Facet_huskar_cauterize_Description: |-
+  Berserker's Bloodが体力を消費して発動できるようになる。Huskarをディスペルし、少しの遅延の後、消費した体力とディスペルされたデバフの個数に応じた追加のボーナス分の体力を回復する。
+
 DOTA_Tooltip_Facet_huskar_nothl_conflagration: |-
   Incendiary
+
+DOTA_Tooltip_Facet_huskar_nothl_conflagration_Description: |-
+  Burning Spearsが敵の最大体力の割合でダメージを与える火傷を負わせる。 現在の体力ではなく最大体力の割合に基づいた体力を消費するようになる。
+
+DOTA_Tooltip_ability_night_stalker_void_Description: |-
+  敵ユニットを虚無のエネルギーで包み、ダメージとスローを与える。夜に使うとミニスタンでチャネリングを妨害できる効果が付き、ほかの効果も増加する。
+
+DOTA_Tooltip_ability_night_stalker_void_Shard_Description: |-
+  Voidが夜の間に対象の周囲のすべてのユニットに影響するようになる。
+
+DOTA_Tooltip_ability_night_stalker_void_cast_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_night_stalker_void_Facet_night_stalker_blinding_void: |-
+  Voidの効果を受けた敵は味方と視界を共有しない。影響を受けた敵は味方から見えない時に毎秒ダメージを受ける。
+
+DOTA_Tooltip_ability_night_stalker_void_Facet_night_stalker_voidbringer: |-
+  Voidの最大レベルを増加させる。%max_level%レベルのVoidは夜間のみ地点指定になり、移動速度と攻撃速度も減少させる、効果範囲%cast_radius_tooltip%のアビリティになる。
+
+DOTA_Tooltip_ability_night_stalker_void_invisible_damage_pers: |-
+  孤立時秒間ダメージ:
+
+DOTA_Tooltip_ability_night_stalker_void_vision_penalty: |-
+  視界減少:
 
 DOTA_Tooltip_ability_night_stalker_crippling_fear_Description: |-
   周囲の敵ユニットを恐れさせ、サイレンス状態と持続ダメージを与えるオーラをまとう。夜に使うと効果時間が増加する。
@@ -10936,6 +11078,15 @@ DOTA_Tooltip_ability_night_stalker_crippling_fear_dps: |-
 
 DOTA_Tooltip_ability_night_stalker_hunter_in_the_night_Description: |-
   夜が来ると真の姿になり、速度がとても増加する。
+
+DOTA_Tooltip_ability_night_stalker_hunter_in_the_night_Scepter_Description: |-
+  ボーナス移動速度を%bonus_bonus_movement_speed_pct_night%%%と攻撃速度を%bonus_bonus_attack_speed_night%増加させる。敵ヒーローを倒すたびに基本アビリティのクールダウンがリセットされるようになる。
+
+DOTA_Tooltip_ability_night_stalker_hunter_in_the_night_shard_description: |-
+  クリープにキャストすることで対象を即死させ、最大体力と最大マナを回復する。昼間はエンシェントクリープを対象とすることはできない。
+
+DOTA_Tooltip_ability_night_stalker_hunter_in_the_night_Facet_night_stalker_dayswap: |-
+  Hunter in the Nightの最大レベルを%max_level_tooltip%にする。Night Stalkerにゲーム開始時からHunter in the Nightに1レベル与える。
 
 DOTA_Tooltip_ability_night_stalker_hunter_in_the_night_shard_hp_restore_pct: |-
   %最大体力回復:
@@ -10949,11 +11100,101 @@ DOTA_Tooltip_ability_night_stalker_hunter_in_the_night_shard_cooldown: |-
 DOTA_Tooltip_ability_night_stalker_hunter_in_the_night_shard_cast_range: |-
   キャスト範囲:
 
+DOTA_Tooltip_ability_night_stalker_darkness_Description: |-
+  太陽を覆い隠して夜を呼び、万全の状態で戦う。飛行して壁などを無視して移動できるようになり、木などに視界を遮られなくなり、ダメージボーナスを得る。
+
+DOTA_Tooltip_ability_night_stalker_darkness_bonus_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_modifier_night_stalker_crippling_fear: |-
+  Crippling Fear
+
 DOTA_Tooltip_modifier_night_stalker_crippling_fear_Description: |-
   Crippling Fearによってサイレンス状態と持続ダメージを受けている。
 
 DOTA_Tooltip_modifier_night_stalker_crippling_fear_aura_Description: |-
   周囲の敵ユニットをサイレンス状態と持続ダメージを与えている。
+
+DOTA_Tooltip_Facet_night_stalker_blinding_void: |-
+  Blinding Void
+
+DOTA_Tooltip_Facet_night_stalker_blinding_void_Description: |-
+  Voidの効果を受けた敵は味方と視界を共有しない。影響を受けた敵は味方から見えない時に毎秒ダメージを受ける。
+
+DOTA_Tooltip_Facet_night_stalker_voidbringer: |-
+  Voidbringer
+
+DOTA_Tooltip_Facet_night_stalker_voidbringer_Description: |-
+  Voidの最大レベルを増加させる。レベル{s:bonus_max_level_tooltip}のVoidは夜間のみ地点指定の範囲スキルになる。
+
+DOTA_Tooltip_Ability_night_stalker_night_reign: |-
+  Night Reign
+
+DOTA_Tooltip_Ability_night_stalker_night_reign_Description: |-
+  試合開始時が昼ではなく夜になる。夜の時間が長くなる。
+
+DOTA_Tooltip_Ability_night_stalker_night_reign_daytime_change: |-
+  昼の時間減少秒数:
+
+DOTA_Tooltip_Ability_night_stalker_night_reign_tooltip_nighttime_change: |-
+  夜の時間増加秒数:
+
+DOTA_Tooltip_ability_night_stalker_heart_of_darkness: |-
+  Heart of Darkness
+
+DOTA_Tooltip_ability_night_stalker_heart_of_darkness_Description: |-
+  Night Stalkerの体力自然回復は、夜の間%hp_regen_during_night_pct%%%増加する。
+
+DOTA_Tooltip_Ability_night_stalker_heart_of_darkness_hp_regen_during_night_pct: |-
+  %夜間ボーナス体力自然回復:
+
+DOTA_Tooltip_Ability_night_stalker_midnight_feast: |-
+  Midnight Feast
+
+DOTA_Tooltip_Ability_night_stalker_midnight_feast_1: |-
+  Breakfeast
+
+DOTA_Tooltip_Ability_night_stalker_midnight_feast_2: |-
+  Afternoon Feast
+
+DOTA_Tooltip_Ability_night_stalker_midnight_feast_3: |-
+  Evening Feast
+
+DOTA_Tooltip_Ability_night_stalker_midnight_feast_Description: |-
+  Night Stalkerが敵ユニットを攻撃したとき回復する。夜ならこのアビリティは発動可能になり、エンシェントではないクリープを即死させてNight Stalkerの体力とマナを割合で増加させる。
+
+DOTA_Tooltip_Ability_night_stalker_midnight_feast_Note0: |-
+  攻撃時に発生する体力の増加は回復扱いで、ヒーローでないユニットに攻撃するときは効果が減少する。
+
+DOTA_Tooltip_Ability_night_stalker_midnight_feast_attack_heal: |-
+  ライフスティール:
+
+DOTA_Tooltip_Ability_night_stalker_midnight_feast_hp_restore: |-
+  %最大体力回復:
+
+DOTA_Tooltip_Ability_night_stalker_midnight_feast_mp_restore: |-
+  %最大マナ回復:
+
+DOTA_Tooltip_Ability_night_stalker_midnight_feast_heal_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_broodmother_spawn_spiderlings_Description: |-
+  敵ユニットに子供を注入し、ダメージと%slow_duration%秒間スローを与える。この効果中に対象が殺されると、子蜘蛛が生まれる。
+
+DOTA_Tooltip_ability_broodmother_spawn_spiderlings_Note1: |-
+  Spiderlingに殺されたユニットの死体からは追加のSpiderlingが生まれる。
+
+DOTA_Tooltip_ability_broodmother_spawn_spiderlings_spiderling_duration: |-
+  生存時間:
+
+DOTA_Tooltip_ability_broodmother_spawn_spiderlings_movement_speed: |-
+  %スロー:
+
+DOTA_Tooltip_ability_broodmother_spawn_spiderlings_tooltip_spiderling_hp: |-
+  SPIDERLING体力:
+
+DOTA_Tooltip_ability_broodmother_spawn_spiderlings_tooltip_spiderling_damage: |-
+  SPIDERLINGダメージ:
 
 DOTA_Tooltip_ability_broodmother_sticky_snare: |-
   Spinner's Snare
@@ -10976,17 +11217,125 @@ DOTA_Tooltip_ability_broodmother_sticky_snare_damage_per_second: |-
 DOTA_Tooltip_ability_broodmother_sticky_snare_width: |-
   糸の長さ:
 
+DOTA_Tooltip_Ability_broodmother_spin_web: |-
+  Spin Web
+
+DOTA_Tooltip_ability_broodmother_spin_web_Description: |-
+  大きな巣を張り、その上にいる間Bloodmotherは移動速度、振り向き速度のボーナスと地形を無視して移動できる能力を得る。<br><br>すでに張った巣のとなりに新しく巣を張るときは射程制限が無くなり、マップのどこからでも張れる。巣は巣自体の持つアビリティで消さない限り永久に残り続けるが、張っている巣の数が上限数になっている時に新しく張ると最も古い巣が消滅する。
+
+DOTA_Tooltip_ability_broodmother_spin_web_Facet_broodmother_necrotic_webs: |-
+  Broodmotherと同じクモの巣の上にいる敵の体力回復が減少する。
+
+DOTA_Tooltip_ability_broodmother_spin_web_Note0: |-
+  Spiderlingにもこのボーナスは有効。
+
 DOTA_Tooltip_ability_broodmother_spin_web_count: |-
   同時張れる巣の最大数:
+
+DOTA_Tooltip_ability_broodmother_spin_web_bonus_movespeed: |-
+  %移動速度ボーナス:
 
 DOTA_Tooltip_ability_broodmother_spin_web_bonus_turn_rate: |-
   振り向き速度ボーナス:
 
+DOTA_Tooltip_ability_broodmother_spin_web_degen: |-
+  %敵体力回復減少:
+
+DOTA_Tooltip_ability_special_bonus_unique_broodmother_web_speed: |-
+  +{s:bonus_bonus_movespeed}% Spin Web移動速度 / 速度上限無視
+
+DOTA_Tooltip_ability_broodmother_webwalk: |-
+  Spinner's Snare
+
+DOTA_Tooltip_ability_broodmother_incapacitating_bite_Description: |-
+  攻撃した敵ユニットに毒を注入し、移動速度を減少させ攻撃を一定確率でミスさせるようにし、攻撃から追加のダメージを受けるようになる。
+
+DOTA_Tooltip_ability_broodmother_incapacitating_bite_Note0: |-
+  攻撃ミス確率と回避率の計算はそれぞれ別々に行われる。
+
+DOTA_Tooltip_ability_broodmother_incapacitating_bite_attack_damage: |-
+  攻撃ボーナス:
+
+DOTA_Tooltip_ability_broodmother_incapacitating_bite_miss_chance: |-
+  %ミス確率:
+
+DOTA_Tooltip_ability_broodmother_insatiable_hunger_Description: |-
+  体液への激しい渇望で攻撃力が増加し、吸血攻撃が可能になる。
+
+DOTA_Tooltip_ability_broodmother_insatiable_hunger_Facet_broodmother_feeding_frenzy: |-
+  Insatiable Hungerは近くのSpiderlingsにも適用される。
+
+DOTA_Tooltip_ability_broodmother_insatiable_hunger_aura_radius: |-
+  SPIDERLING範囲:
+
+DOTA_Tooltip_ability_broodmother_spiders_milk: |-
+  Spider's Milk
+
+DOTA_Tooltip_ability_broodmother_spiders_milk_Description: |-
+  Broodmotherかその周辺のユニットが敵を倒すたびに、倒れた敵の近くにいるBroodmotherとその支配下のユニットは、倒したユニットの体力の一定割合を%tick_rate%秒毎に回復するバフを%kill_heal_duration%秒間獲得する。クリープからの回復は%kill_creeps_penalty%%%減少する。
+
+DOTA_Tooltip_ability_broodmother_spiders_milk_kill_heal_heroes: |-
+  %ヒーロー回復割合:
+
+DOTA_Tooltip_ability_broodmother_spiders_milk_kill_heal_aoe: |-
+  周辺範囲:
+
+DOTA_Tooltip_modifier_broodmother_spiders_milk_heal: |-
+  Spider's Milk
+
+DOTA_Tooltip_modifier_broodmother_spiders_milk_heal_Description: |-
+  時間経過で回復中。
+
+DOTA_Tooltip_ability_broodmother_insatiable_hunger_shard_Description: |-
+  効果中、ボーナスダメージが%shard_damage_tick_interval%秒毎に%shard_damage_per_tick%%%増加していくようになる。
+
 DOTA_Tooltip_ability_broodmother_insatiable_hunger_bonus_damage: |-
   %基本攻撃力ボーナス:
 
+DOTA_Tooltip_ability_broodmother_insatiable_hunger_lifesteal_pct: |-
+  %ライフスティール:
+
 DOTA_Tooltip_ability_broodmother_poison_sting_Description: |-
   攻撃によって敵の移動速度を減少させる。
+
+DOTA_Tooltip_ability_broodmother_spawn_spiderite: |-
+  Spawn Spiderling
+
+DOTA_Tooltip_ability_broodmother_spawn_spiderite_Description: |-
+  攻撃でデバフを与える。デバフの効果時間中に死んだとき、死体からSpiderlingが生まれる。
+
+DOTA_Tooltip_ability_broodmother_spawn_spiderite_buff_duration: |-
+  デバフ効果時間:
+
+DOTA_Tooltip_modifier_broodmother_spawn_spiderlings_slow: |-
+  Spawn Spiderlings
+
+DOTA_Tooltip_modifier_broodmother_spawn_spiderlings_slow_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%スローしている。
+
+DOTA_Tooltip_modifier_broodmother_spin_web_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_modifier_broodmother_spin_web_degen: |-
+  Necrotic Webs
+
+DOTA_Tooltip_modifier_broodmother_spin_web_degen_Description: |-
+  クモの巣の上にいる間、体力回復が%dMODIFIER_PROPERTY_RESTORATION_AMPLIFICATION%%%減少している。
+
+DOTA_Tooltip_modifier_broodmother_insatiable_hunger_Description: |-
+  %dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%の基礎ダメージボーナスと%dMODIFIER_PROPERTY_TOOLTIP%%%のライフスティールを得ている。
+
+DOTA_Tooltip_modifier_broodmother_insatiable_hunger_aura: |-
+  Insatiable Hunger Aura
+
+DOTA_Tooltip_modifier_broodmother_spawn_spiderite_debuff: |-
+  Spawn Spiderling
+
+DOTA_Tooltip_modifier_broodmother_spawn_spiderite_debuff_Description: |-
+  殺されると、死体からSpidelingが生まれる。
+
+DOTA_Tooltip_modifier_broodmother_poison_sting_debuff_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
 DOTA_Tooltip_modifier_broodmother_sticky_snare_root: |-
   Spinner's Snare
@@ -10994,11 +11343,53 @@ DOTA_Tooltip_modifier_broodmother_sticky_snare_root: |-
 DOTA_Tooltip_modifier_broodmother_sticky_snare_root_Description: |-
   蜘蛛の巣が絡まっている。
 
+DOTA_Tooltip_Facet_broodmother_feeding_frenzy: |-
+  Feeding Frenzy
+
+DOTA_Tooltip_Facet_broodmother_feeding_frenzy_Description: |-
+  Insatiable Hungerは周囲のSpiderlingにも効果がある。
+
+DOTA_Tooltip_Facet_broodmother_necrotic_webs: |-
+  Necrotic Webs
+
+DOTA_Tooltip_Facet_broodmother_necrotic_webs_Description: |-
+  クモの巣の上にいる敵の体力回復は減少する。
+
+DOTA_Tooltip_ability_bounty_hunter_shuriken_toss: |-
+  Shuriken Toss
+
+DOTA_Tooltip_ability_bounty_hunter_shuriken_toss_Description: |-
+  敵ユニットに手裏剣を投げつけ、対象にダメージとスローを与える。  この手裏剣は周囲%bounce_aoe%以内のTrackがついた敵の間を跳弾する。
+
 DOTA_Tooltip_ability_bounty_hunter_shuriken_toss_scepter_description: |-
   キャスト範囲が増加し、ヒット時にJinadaが発動するようになる。
 
+DOTA_Tooltip_ability_bounty_hunter_shuriken_toss_AbilityCastRange: |-
+  キャスト範囲:
+
+DOTA_Tooltip_ability_bounty_hunter_shuriken_toss_slow: |-
+  %スロー:
+
+DOTA_Tooltip_ability_bounty_hunter_shuriken_toss_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_bounty_hunter_jinada: |-
+  Jinada
+
+DOTA_Tooltip_ability_bounty_hunter_jinada_Description: |-
+  クールダウン毎に攻撃攻撃にボーナスダメージと不確実なゴールドを敵から盗む。
+
+DOTA_Tooltip_ability_bounty_hunter_wind_walk: |-
+  Shadow Walk
+
+DOTA_Tooltip_ability_bounty_hunter_wind_walk_Description: |-
+  Bounty Hunterは透明状態となり、攻撃をするかスキルを使用するまで移動速度上昇とユニットすり抜けて効果を獲得する。  攻撃して透明を解除した場合、対象に短時間スタンを与える。
+
 DOTA_Tooltip_ability_bounty_hunter_wind_walk_stun_duration: |-
   スタン効果時間:
+
+DOTA_Tooltip_ability_bounty_hunter_wind_walk_bonus_move_speed_pct: |-
+  %ボーナススピード:
 
 DOTA_Tooltip_ability_bounty_hunter_wind_walk_ally: |-
   Friendly Shadow
@@ -11006,14 +11397,80 @@ DOTA_Tooltip_ability_bounty_hunter_wind_walk_ally: |-
 DOTA_Tooltip_ability_bounty_hunter_wind_walk_ally_Description: |-
   指定した味方にShadow Walkとそのすべてのボーナスを与える。味方は%fade_time%秒かけて透明になる。キャスト時に、自身の透明が解除されることはない。
 
+DOTA_Tooltip_ability_bounty_hunter_track: |-
+  Track
+
+DOTA_Tooltip_ability_bounty_hunter_track_Description: |-
+  敵ヒーローにTrackを付ける。トゥルーサイトを得て、受けるダメージが増し、所持ゴールドが見えるようになる。対象ユニットが死亡した場合、Bounty Hunterと近くにいる味方ヒーローはボーナスゴールドを取得する。Trackを使用時に透明化を解除しない。
+
+DOTA_Tooltip_ability_bounty_hunter_track_target_damage_amp: |-
+  %ダメージ増幅:
+
+DOTA_Tooltip_modifier_bounty_hunter_wind_walk: |-
+  Shadow Walk
+
+DOTA_Tooltip_modifier_bounty_hunter_wind_walk_Description: |-
+  影の中で移動しており、%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%ボーナス移動速度を得ている。
+
+DOTA_Tooltip_modifier_bounty_hunter_track: |-
+  Track
+
+DOTA_Tooltip_modifier_bounty_hunter_track_Description: |-
+  視界を得ており、受けるダメージが%dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_modifier_bounty_hunter_track_effect: |-
+  Track
+
 DOTA_Tooltip_modifier_bounty_hunter_wind_walk_slow: |-
   Shuriken Toss
+
+DOTA_Tooltip_modifier_bounty_hunter_jinada_permanent_buff: |-
+  Jinada
+
+DOTA_Tooltip_modifier_bounty_hunter_cutpurse_permanent_buff: |-
+  Cutpurse
+
+DOTA_Tooltip_modifier_bounty_hunter_cutpurse_permanent_buff_PostGame: |-
+  盗んだ合計ゴールド
+
+DOTA_Tooltip_modifier_bounty_hunter_track_permanent_buff: |-
+  Track
+
+DOTA_Tooltip_modifier_bounty_hunter_track_permanent_buff_PostGame: |-
+  Trackから得た合計ゴールド
+
+DOTA_Tooltip_ability_bounty_hunter_cutpurse: |-
+  Cutpurse
+
+DOTA_Tooltip_ability_bounty_hunter_cutpurse_Description: |-
+  Bounty Hunterは敵ヒーローを対象にアビリティやアイテムを使うとゴールドを盗む。
+
+DOTA_Tooltip_ability_bounty_hunter_cutpurse_Note0: |-
+  TrackをつけなおしてもCutpurseによってゴールドは盗めない。
 
 DOTA_Tooltip_ability_bounty_hunter_big_game_hunter: |-
   Big Game Hunter
 
+DOTA_Tooltip_ability_bounty_hunter_big_game_hunter_Description: |-
+  Bounty HunterがBig Game指定されている敵ヒーローから%kill_assist_gold_bonus_percent%%%多くのキルやアシストゴールドを受け取る。敵チームのヒーローの中から純資産が多い3体のヒーローがBig Game指定される。
+
+DOTA_Tooltip_modifier_bounty_hunter_big_game_hunter_tracks: |-
+  Big Game Hunter
+
+DOTA_Tooltip_modifier_bounty_hunter_big_game_hunter_tracks_Description: |-
+  Big Game。死ぬとBounty Hunterに%dMODIFIER_PROPERTY_TOOLTIP%%%多く賞金を与える。
+
+DOTA_Tooltip_ability_weaver_the_swarm: |-
+  The Swarm
+
+DOTA_Tooltip_ability_weaver_the_swarm_Description: |-
+  %count%体の虫を行進させる。虫は接触した敵ユニットに噛み付き、攻撃して虫が死ぬまでアーマーを下げる。
+
 DOTA_Tooltip_ability_weaver_the_swarm_Facet_weaver_hivemind: |-
   Swarmの虫がヒーローを攻撃しているとき、経験値を得る。
+
+DOTA_Tooltip_ability_weaver_the_swarm_Note1: |-
+  虫は魔法に対して無敵であり、%destroy_attacks%の目盛り大量を持つ。クリープとイリュージョンからは25%分のダメージを受ける。
 
 DOTA_Tooltip_ability_weaver_the_swarm_Note2: |-
   虫は視界を持つ。
@@ -11024,14 +11481,44 @@ DOTA_Tooltip_ability_weaver_the_swarm_attack_rate: |-
 DOTA_Tooltip_ability_weaver_the_swarm_armor_reduction: |-
   攻撃毎のアーマー減少:
 
+DOTA_Tooltip_ability_weaver_the_swarm_destroy_attacks: |-
+  目盛り体力:
+
 DOTA_Tooltip_ability_weaver_the_swarm_experience_gain: |-
   攻撃毎獲得経験値:
+
+DOTA_Tooltip_ability_weaver_shukuchi: |-
+  Shukuchi
+
+DOTA_Tooltip_ability_weaver_shukuchi_Description: |-
+  Weaverは透明になり、移動速度が最大になってすれ違ったユニットにダメージを与える。
 
 DOTA_Tooltip_ability_weaver_shukuchi_Facet_weaver_skitterstep: |-
   Shukuchiの移動速度が増加し、敵を通過したときにスローを与える。
 
+DOTA_Tooltip_ability_weaver_shukuchi_shard_Description: |-
+  Shukuchiでダメージを与えた敵に%geminate_attack_mark_duration%秒間マークを付けるようになる。Shukuchi効果終了時の%shukuchi_attack_delay%秒後、範囲%shukuchi_attack_mark_radius%内にいるマークが付いているすべての敵にGeminateの2回目の攻撃をするようになる。 
+
 DOTA_Tooltip_ability_weaver_shukuchi_min_movespeed_override: |-
   移動速度:
+
+DOTA_Tooltip_ability_weaver_geminate_attack: |-
+  Geminate Attack
+
+DOTA_Tooltip_ability_weaver_geminate_attack_Description: |-
+  1回の攻撃で弾が2発発射される。追加の攻撃はボーナスダメージと追加のアイテム効力を持つ。
+
+DOTA_Tooltip_ability_weaver_geminate_attack_Note1: |-
+  ボーナスダメージはGeminated Attackの追加分にだけ付与され、通常の攻撃には付与されない。
+
+DOTA_Tooltip_ability_weaver_geminate_attack_extra_attack: |-
+  追加攻撃数:
+
+DOTA_Tooltip_ability_weaver_geminate_attack_bonus_damage: |-
+  GEMINATEボーナスダメージ:
+
+DOTA_Tooltip_ability_weaver_geminate_attack_bonus_potency: |-
+  %ボーナスアイテム効力:
 
 DOTA_Tooltip_ability_weaver_geminate_attack_shard_description: |-
   Geminate Attackは対象の周囲%shard_beetle_search_range%内にいる虫が付いている敵にも攻撃するようになる。
