@@ -8610,20 +8610,137 @@ DOTA_Tooltip_ability_slardar_bash_Description: |-
 DOTA_Tooltip_ability_slardar_bash_abilitydraft_note: |-
   アビリティドラフト限定でSkull Basherと<b>重複する</b>。
 
+DOTA_Tooltip_ability_slardar_amplify_damage_Description: |-
+  敵のアーマーを減少させ物理ダメージを増幅し、対象のTrue Sightを得て不可視を看破する。敵ユニットは背後に水の軌道を残す。
+
 DOTA_Tooltip_ability_slardar_amplify_damage_Facet_slardar_brineguard: |-
   Corrosive HazeはSlardarのアーマーを減少させた分の%armor_pct%%%増加させる。
+
+DOTA_Tooltip_ability_slardar_amplify_damage_puddle_radius: |-
+  軌道半径:
+
+DOTA_Tooltip_ability_slardar_amplify_damage_puddle_duration: |-
+  軌道時間:
+
+DOTA_Tooltip_modifier_slardar_seaborn_sentinel_river: |-
+  Seaborn Sentinel
+
+DOTA_Tooltip_modifier_slardar_seaborn_sentinel_river_Description: |-
+  追加の移動速度、体力自然回復、攻撃ダメージ、アーマーを得ている。更にAghanim's Scepterを持っているなら追加の異常耐性を得る。
+
+DOTA_Tooltip_modifier_slardar_amplify_damage: |-
+  Corrosive Haze
+
+DOTA_Tooltip_modifier_slardar_bash_active: |-
+  Bash of the Deep
+
+DOTA_Tooltip_modifier_slardar_bash_active_Description: |-
+  4回攻撃するごとにバッシュが発生する。
+
+DOTA_Tooltip_modifier_slardar_amplify_damage_self_buff: |-
+  Brineguard
 
 DOTA_Tooltip_modifier_slardar_amplify_damage_self_buff_Description: |-
   相手にCorrosive Hazeを与えたことによりアーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%増加している。
 
+DOTA_Tooltip_Facet_slardar_leg_day: |-
+  Leg Day
+
+DOTA_Tooltip_Facet_slardar_brineguard: |-
+  Brineguard
+
 DOTA_Tooltip_Facet_slardar_brineguard_Description: |-
   Corrosive HazeはSlardarのアーマーを減少させた分の{s:bonus_armor_pct}%増加させる。
+
+DOTA_Tooltip_Facet_slardar_leg_day_Description: |-
+  Slardarはスロー耐性を持ち、Guardian Sprintの追加移動速度をさらに増やす。
+
+DOTA_Tooltip_ability_beastmaster_wild_axes: |-
+  Wild Axes
+
+DOTA_Tooltip_ability_beastmaster_wild_axes_shard_Description: |-
+  Beastmasterが敵ヒーローに攻撃したとき、現在のレベルのWild Axesのデバフも与えるようになる。
 
 DOTA_Tooltip_ability_beastmaster_wild_axes_duration: |-
   デバフ効果時間:
 
+DOTA_Tooltip_ability_beastmaster_summon_razorback: |-
+  Summon Razorback
+
+DOTA_Tooltip_ability_beastmaster_summon_razorback_Description: |-
+  Beastmasterは相棒のBoarを戦場に呼び出す。Boarはパッシブで毒の攻撃を持っており、対象の移動速度と攻撃速度を減少させる。
+
+DOTA_Tooltip_ability_beastmaster_summon_razorback_duration: |-
+  召喚持続時間:
+
+DOTA_Tooltip_ability_beastmaster_summon_razorback_boar_base_max_health: |-
+  BOAR基本体力:
+
+DOTA_Tooltip_ability_beastmaster_summon_razorback_boar_total_damage_tooltip: |-
+  BOAR攻撃ダメージ:
+
+DOTA_Tooltip_ability_beastmaster_summon_razorback_boar_moveslow_tooltip: |-
+  %BOARスロー:
+
+DOTA_Tooltip_ability_beastmaster_summon_razorback_boar_poison_duration_tooltip: |-
+  BOAR毒持続時間:
+
+DOTA_Tooltip_ability_beastmaster_summon_thunderhide: |-
+  Summon Ancient Thunderhide
+
+DOTA_Tooltip_ability_beastmaster_summon_thunderhide_Description: |-
+  Beastmasterは共に戦うAncient Thunderhideを召喚する。Thunderhideは周囲の敵にダメージと移動速度低下を与えるSlam、Beastmasterやその支配下のユニットが攻撃するたびにそのダメージを増加し、それらの最大体力を増やすThunderhide Drumのスキルを持っている。
+
+DOTA_Tooltip_ability_beastmaster_summon_thunderhide_thunderhide_base_max_health: |-
+  THUNDERHIDE基本体力:
+
+DOTA_Tooltip_ability_beastmaster_summon_thunderhide_thunderhide_total_damage_tooltip: |-
+  THUNDERHIDE攻撃ダメージ:
+
+DOTA_Tooltip_ability_beastmaster_summon_thunderhide_thunderhide_base_movespeed: |-
+  THUNDERHIDE移動速度:
+
+DOTA_Tooltip_ability_beastmaster_summon_thunderhide_thunderhide_base_xp_bounty: |-
+  THUNDERHIDE経験値:
+
+DOTA_Tooltip_ability_beastmaster_summon_thunderhide_Note0: |-
+  ThunderhideのSlamは召喚時に%thunderhide_slam_spawn_cooldown%秒のクールダウン状態になる。
+
+DOTA_Tooltip_ability_beastmaster_summon_thunderhide_Note1: |-
+  ThunderhideのSlamは敵に%thunderhide_slam_duration%秒間のスローを与える。
+
+DOTA_Tooltip_ability_beastmaster_summon_raptor: |-
+  Summon Raptors
+
+DOTA_Tooltip_ability_beastmaster_summon_raptor_Description: |-
+  Beastmasterは%hawk_count%羽のHawkを召喚する。このHawkはBeastmasterの周囲を自動で旋回し、%hawk_base_attack_interval%秒ごとに周囲の敵めがけて急降下特攻してダメージとルートを与える。この特攻間隔はHawkの攻撃す速度に依存する。ヒーローを優先する。 
+
+DOTA_Tooltip_ability_beastmaster_summon_raptor_shard_description: |-
+  Hawkの持続時間を%bonus_duration%秒伸ばし、追加で1体多くHawkを召喚するようになる。
+
+DOTA_Tooltip_ability_beastmaster_summon_raptor_duration: |-
+  召喚持続時間:
+
+DOTA_Tooltip_ability_beastmaster_summon_raptor_hawk_base_max_health: |-
+  HAWK基本体力:
+
+DOTA_Tooltip_ability_beastmaster_summon_raptor_hawk_base_magic_resist: |-
+  %HAWK基本魔法耐性:
+
+DOTA_Tooltip_ability_beastmaster_summon_raptor_dive_damage: |-
+  特攻ダメージ:
+
+DOTA_Tooltip_ability_beastmaster_summon_raptor_dive_root_duration: |-
+  ルート効果時間:
+
 DOTA_Tooltip_ability_beastmaster_hawk_dive_Description: |-
   対象の敵に向かって飛び込み、ダメージとルートを与える。
+
+DOTA_Tooltip_ability_beastmaster_inner_beast: |-
+  Inner Beast
+
+DOTA_Tooltip_ability_beastmaster_inner_beast_Description: |-
+  内なる怒りを解き放ち、Beastermasterとその支配下のユニットの攻撃速度を増加させる。
 
 DOTA_Tooltip_ability_beastmaster_inner_beast_Facet_beastmaster_wild_hunt: |-
   Inner Beastの効果を受けたユニットの数だけ攻撃速度ボーナスは増加する。
@@ -8631,11 +8748,38 @@ DOTA_Tooltip_ability_beastmaster_inner_beast_Facet_beastmaster_wild_hunt: |-
 DOTA_Tooltip_ability_beastmaster_inner_beast_Facet_beastmaster_beast_mode: |-
   発動可能になり、発動するとBeastmasterの攻撃速度が増加し、攻撃対象にWild Axesのダメージ増幅デバフを与えるようになる。
 
+DOTA_Tooltip_ability_beastmaster_inner_beast_Note0: |-
+  ブレイクするとパッシブの攻撃速度ボーナスが無効化される。
+
+DOTA_Tooltip_ability_beastmaster_inner_beast_attack_speed_per_unit: |-
+  ユニット毎ボーナス攻撃速度:
+
+DOTA_Tooltip_ability_beastmaster_rugged: |-
+  Rugged
+
+DOTA_Tooltip_ability_beastmaster_rugged_Description: |-
+  Beastmasterのメレーヒーローに対するダメージブロック確率は非ヒーローユニットと建造物以外に対して%damage_block_pct_fifty_tooltip%%%から%damage_block_pct_vs_creeps%%%に増加する。
+
+DOTA_Tooltip_ability_beastmaster_primal_roar_Description: |-
+  Beastmasterは、耳をつんざくような轟音を放ちスタンさせ、対象までの道を切り開く。 轟音の進路にあるすべてのユニットにはダメージを与え、移動速度と攻撃速度が遅くする。 さらに、Beastmasterと支配下のユニットは、%movement_speed_duration%秒間%movement_speed%%%の移動速度を得る。
+
+DOTA_Tooltip_modifier_beastmaster_inner_beast_berserk: |-
+  Inner Beast
+
 DOTA_Tooltip_modifier_beastmaster_inner_beast_berserk_Description: |-
   攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加し、攻撃時にWild Axesのスタックを与えるようになっている。
 
+DOTA_Tooltip_modifier_beastmaster_summon_raptor: |-
+  Hawk
+
+DOTA_Tooltip_modifier_beastmaster_summon_raptor_Description: |-
+  操作できない。
+
 DOTA_Tooltip_ability_beastmaster_drums_of_slom: |-
   Drums of Slom
+
+DOTA_Tooltip_ability_beastmaster_drums_of_slom_Description: |-
+  自身または支配下のユニットが一定回数攻撃するたびドラムを叩くようになり、自身と支配下のユニットは与えたダメージの一部を回復する。攻撃するたびにドラムの間隔が短くなり、最大%max_stacks%スタックで間隔は%min_drum_hit_interval%秒となる。攻撃を行わないと、間隔は徐々に短くなる。<br><br>Primal Roarを発動すると%primal_roar_stacks%回の攻撃分のスタックを獲得する。
 
 DOTA_Tooltip_ability_beastmaster_drums_of_slom_max_drum_hit_interval: |-
   最長間隔:
@@ -8664,11 +8808,125 @@ DOTA_Tooltip_modifier_beastmaster_drums_of_slom: |-
 DOTA_Tooltip_modifier_beastmaster_drums_of_slom_Description: |-
   ドラムを叩いている。周囲の敵にダメージを与え、自身を与えたダメージの割合で回復する。
 
+DOTA_Tooltip_ability_beastmaster_thunderhide_drum: |-
+  Thunderhide Drum
+
+DOTA_Tooltip_ability_beastmaster_thunderhide_drum_Description: |-
+  Ancient Thunderhide、または周囲のその所有者かその支配下のユニットが攻撃するたびに太鼓を叩き、最大%max_stacks%スタックまでスタックを得る。1スタックごとにそれらのユニットの最大体力と基本攻撃ダメージが%bonus_pct_per_stack%%%上昇する。攻撃しないでいると徐々にスタックは失われていく。Ancient Thunderhideが死亡するか、範囲から出た場合も同じ速度で徐々に効果を失う。
+
+DOTA_Tooltip_ability_beastmaster_thunderhide_drum_max_stacks: |-
+  最大スタック数:
+
+DOTA_Tooltip_ability_beastmaster_thunderhide_drum_bonus_pct_per_stack: |-
+  %スタックごと体力/ダメージ:
+
+DOTA_Tooltip_ability_beastmaster_thunderhide_drum_aura_radius: |-
+  範囲:
+
+DOTA_Tooltip_modifier_beastmaster_thunderhide_drum: |-
+  Thunderhide Drum
+
+DOTA_Tooltip_modifier_beastmaster_thunderhide_drum_Description: |-
+  周囲の所有者の支配下のユニットの最大体力と基本ダメージを増加させている。
+
+DOTA_Tooltip_modifier_beastmaster_thunderhide_drum_aura: |-
+  Thunderhide Drum
+
+DOTA_Tooltip_modifier_beastmaster_thunderhide_drum_aura_Description: |-
+  最大体力が%dMODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE%%%と基本ダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%増加している。Thunderhideの範囲から離れるか、Thunderhideが死ぬとこの効果は徐々に失われていく。
+
+DOTA_Tooltip_Facet_beastmaster_wild_hunt: |-
+  Wild Hunt
+
 DOTA_Tooltip_Facet_beastmaster_wild_hunt_Description: |-
   Beastmasterの攻撃は自身の支配下のユニットが近くにいる場合増加する。
 
+DOTA_Tooltip_Facet_beastmaster_beast_mode: |-
+  Beast Mode
+
+DOTA_Tooltip_Facet_beastmaster_beast_mode_Description: |-
+  Beastmasterは自身の攻撃速度を上げ、ダメージを増幅するブーストを得る。
+
+DOTA_Tooltip_ability_venomancer_venomous_gale: |-
+  Venomous Gale
+
+DOTA_Tooltip_ability_venomancer_venomous_gale_shard_description: |-
+  キャスト範囲と射出速度を%shard_travel_tooltip%%%増加させる。また、Venomous Galeが敵ヒーローに命中したとき、%num_created_wards_tooltip%体のPlague Wardをその場に作り出すようになる。
+
+DOTA_Tooltip_ability_venomancer_venomous_gale_Note0: |-
+  Venomous Galeでキルすることができる。
+
+DOTA_Tooltip_ability_venomancer_venomous_gale_tick_damage: |-
+  1回毎のダメージ:
+
+DOTA_Tooltip_ability_venomancer_venomous_gale_speed: |-
+  弾速:
+
+DOTA_Tooltip_ability_venomancer_poison_sting: |-
+  Poison Sting
+
+DOTA_Tooltip_ability_venomancer_poison_sting_Description: |-
+  Venomancerの攻撃は敵をスローにし、時間経過ダメージも与える。
+
+DOTA_Tooltip_ability_venomancer_poison_sting_movement_speed: |-
+  %移動速度スロー:
+
+DOTA_Tooltip_ability_venomancer_poison_sting_damage: |-
+  秒間ダメージ
+
+DOTA_Tooltip_Ability_venomancer_poison_sting_Shard_description: |-
+  Poison Stingが適用されるたび、その敵がVenomancerかその支配下のユニットから受けたデバフの数1つにつき攻撃者の基本ダメージの%debuff_dmg%%%のダメージも与えるようになる。
+
+DOTA_Tooltip_Facet_venomancer_patient_zero: |-
+  Patient Zero
+
+DOTA_Tooltip_Facet_venomancer_patient_zero_Description: |-
+  Noxious Plagueは追加で1回多く拡散する。
+
+DOTA_Tooltip_Facet_venomancer_plague_carrier: |-
+  Plague Carrier
+
+DOTA_Tooltip_Facet_venomancer_plague_carrier_Description: |-
+  Venomous Galeが敵に当たるたびに、{s:bonus_num_created_wards_tooltip}のPlague Wardを周囲に生成する。更に、Plague WardはSeptic Shockのダメージに応じた追加のダメージも与える。
+
+DOTA_Tooltip_ability_venomancer_plague_ward: |-
+  Plague Ward
+
+DOTA_Tooltip_ability_venomancer_plague_ward_Description: |-
+  敵ユニットと建造物を攻撃するPlague Wardを召喚する。このPlague Wardはスペル耐性を持つ。また、Plague Wardの攻撃は%poison_sting_potency%%%分のダメージとスローを持つVenomancerのPoison Stingも与える。
+
+DOTA_Tooltip_ability_venomancer_plague_ward_Note0: |-
+  Plague WardからのPoison StingもVenomancerによるものと同等のスタックを与える。
+
+DOTA_Tooltip_ability_venomancer_plague_ward_ward_max_health: |-
+  WARD体力:
+
+DOTA_Tooltip_ability_venomancer_plague_ward_threshold: |-
+  ひっつけたWARDの体力:
+
+DOTA_Tooltip_ability_venomancer_plague_ward_threshold_max_hp_pct: |-
+  %ユニットからのWARDの体力:
+
+DOTA_Tooltip_ability_venomancer_plague_ward_ward_base_damage: |-
+  WARDダメージ:
+
 DOTA_Tooltip_ability_venomancer_noxious_plague: |-
   Noxious Plague
+
+DOTA_Tooltip_ability_venomancer_noxious_plague_Description: |-
+  1体の敵に初期ダメージを与えて疫病に感染させる。疫病は対象の最大体力に応じたスローと時間経過ダメージを与える。疫病のデバフが理由を問わずに無くなったとき、Venomancerがもたらしたすべての初期感染者に対するデバフとこの疫病が周囲のすべての敵に二次感染する。追加の感染は初期ダメージは引き起こさない。
+
+DOTA_Tooltip_ability_venomancer_noxious_plague_Note0: |-
+  感染したデバフは持続時間が固定化され、異常体制やデバフ増幅の影響を受けない。
+
+DOTA_Tooltip_ability_venomancer_noxious_plague_Scepter_Description: |-
+  クールダウンを%bonus_AbilityCooldown%秒減らす。感染したユニットは魔法耐性が低下する。追加のヒーローを対象とした感染は最大の初期ダメージを与えるようになる。
+
+DOTA_Tooltip_ability_venomancer_noxious_plague_spread_count: |-
+  感染回数:
+
+DOTA_Tooltip_ability_venomancer_noxious_plague_movement_slow: |-
+  %スロー:
 
 DOTA_Tooltip_ability_venomancer_noxious_plague_debuff_duration: |-
   効果時間:
@@ -8676,17 +8934,86 @@ DOTA_Tooltip_ability_venomancer_noxious_plague_debuff_duration: |-
 DOTA_Tooltip_ability_venomancer_noxious_plague_impact_damage: |-
   初期ダメージ:
 
+DOTA_Tooltip_ability_venomancer_noxious_plague_damage_per_second: |-
+  %最大体力ダメージ:
+
+DOTA_Tooltip_ability_venomancer_noxious_plague_debuff_radius: |-
+  感染範囲:
+
 DOTA_Tooltip_ability_venomancer_noxious_plague_projectile_speed: |-
   弾速:
+
+DOTA_Tooltip_ability_venomancer_noxious_plague_mres_reduce: |-
+  %魔法耐性減少:
+
+DOTA_Tooltip_ability_venomancer_poison_nova: |-
+  Poison Nova
+
+DOTA_Tooltip_ability_venomancer_poison_nova_damage_base: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_venomancer_poison_nova_hp_damage: |-
+  %最大体力ダメージ:
+
+DOTA_Tooltip_ability_venomancer_poison_nova_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_venomancer_poison_nova_attack_slow: |-
+  攻撃スロー:
+
+DOTA_Tooltip_modifier_venomancer_poison_nova: |-
+  Poison Nova
+
+DOTA_Tooltip_modifier_venomancer_poison_nova_Description: |-
+  時間経過とともに非致死的ダメージを受ける。
+
+DOTA_Tooltip_ability_venomancer_sepsis: |-
+  Septic Shock
+
+DOTA_Tooltip_ability_venomancer_sepsis_Description: |-
+  Venomancerの攻撃は攻撃対象のデバフ数に応じて追加ダメージを与える。追加ダメージは魔法ダメージ。VenomancerとそのPlague Wardによるデバフのみカウントされる。
+
+DOTA_Tooltip_ability_venomancer_sepsis_shard_description: |-
+  Plague Wardは対象の攻撃力をベースとしたSeptic Shockダメージも与える。
+
+DOTA_Tooltip_ability_venomancer_sepsis_scepter_Description: |-
+  デバフ1つにつき基礎ダメージが増加する。
+
+DOTA_Tooltip_ability_venomancer_sepsis_Note0: |-
+  ブレイクはVenomancer自身の攻撃ダメージのボーナスのみ無効化する。
+
+DOTA_Tooltip_ability_venomancer_sepsis_bonus_dmg_per_debuff_pct: |-
+  %デバフ毎基礎ダメージ:
+
+DOTA_Tooltip_modifier_venomancer_poison_sting: |-
+  Poison Sting
 
 DOTA_Tooltip_modifier_venomancer_poison_sting_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し、毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージ受けている。
 
+DOTA_Tooltip_modifier_venomancer_poison_sting_ward: |-
+  Poison Sting (Plague Ward)
+
+DOTA_Tooltip_modifier_venomancer_poison_sting_ward_Description: |-
+  スロー耐性を%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%と毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージを受けている。
+
 DOTA_Tooltip_modifier_venomancer_noxious_plague_primary: |-
   Noxious Plague
 
+DOTA_Tooltip_modifier_venomancer_noxious_plague_primary_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少しており、時間経過でダメージを受けている。このデバフはディスペルできない。
+
 DOTA_Tooltip_modifier_venomancer_noxious_plague_secondary: |-
   Noxious Plague
+
+DOTA_Tooltip_modifier_venomancer_noxious_plague_secondary_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%スローし、持続ダメージを受けている。このデバフはディスペルできない。
+
+DOTA_Tooltip_modifier_venomancer_noxious_plague_contagious: |-
+  Contagious
+
+DOTA_Tooltip_modifier_venomancer_noxious_plague_contagious_Description: |-
+  理由を問わずデバフが切れたとき、Venomancerからによる疫病と他のデバフは周囲のその味方のユニットに伝染する。
 
 DOTA_Tooltip_modifier_venomancer_noxious_plague_slow: |-
   Noxious Plague
@@ -8694,17 +9021,131 @@ DOTA_Tooltip_modifier_venomancer_noxious_plague_slow: |-
 DOTA_Tooltip_modifier_venomancer_noxious_plague_slow_Description: |-
   Noxious Plagueの感染源の近くにおり、移動速度が減少している。
 
+DOTA_Tooltip_ability_venomancer_snakebite: |-
+  Snakebite
+
+DOTA_Tooltip_ability_venomancer_snakebite_Description: |-
+  VenomancerはSpawn of Aktokを呼び出して対象に噛みつかせて魔法ダメージを与え、秒間ダメージを与える毒素を注入する。毒を受けている対象は攻撃するたびに、追加で初期ダメージを受ける。
+
+DOTA_Tooltip_ability_venomancer_snakebite_base_damage: |-
+  初期ダメージ:
+
+DOTA_Tooltip_ability_venomancer_snakebite_tick_damage: |-
+  秒間ダメージ:
+
+DOTA_Tooltip_ability_venomancer_snakebite_duration: |-
+  効果時間:
+
+DOTA_Tooltip_modifier_venomancer_snakebite: |-
+  Snakebite
+
+DOTA_Tooltip_modifier_venomancer_snakebite_Description: |-
+  時間経過でダメージを受けている。攻撃されると追加のダメージも受けている。
+
+DOTA_Tooltip_ability_faceless_void_time_walk: |-
+  Time Walk
+
 DOTA_Tooltip_ability_faceless_void_time_walk_scepter_description: |-
   到達地点の周囲にいるすべてのユニットにTime Lockを与える。
+
+DOTA_Tooltip_ability_faceless_void_time_walk_radius: |-
+  TIME LOCK範囲:
 
 DOTA_Tooltip_ability_faceless_void_time_walk_reverse_Description: |-
   Time Walk使用後1.5秒間以内に再度使用すると、Time Walk使用前の元の位置に戻る。HP巻き戻しやセプター効果は適用されない。
 
+DOTA_Tooltip_ability_faceless_void_time_dilation: |-
+  Time Dilation
+
+DOTA_Tooltip_ability_faceless_void_time_dilation_shard_Description: |-
+  スタックごとのスローを増加させる。Faceless Voidに攻撃速度と移動速度を増加させる別のスタックを与える。このスタックはTime Dilationの発動時に相手に与えた本来のスタックの数と同じだけ獲得する。また、このスタックの効果は徐々に弱くなっていく。
+
+DOTA_Tooltip_ability_faceless_void_time_dilation_Note1: |-
+  スタック数は効果中に変動する。効果を受けている敵がアビリティを発動してクールダウン状態にした場合スタック数が1増える。Time Dilation中にアビリティのクールダウンが終わった場合スタック数が1減る。
+
+DOTA_Tooltip_ability_faceless_void_time_dilation_slow: |-
+  %スタックごと移動スロー:
+
+DOTA_Tooltip_ability_faceless_void_time_dilation_attack_slow: |-
+  スタックごと攻撃スロー:
+
+DOTA_Tooltip_ability_faceless_void_time_dilation_damage_per_stack: |-
+  スタックごとボーナス持続ダメージ:
+
+DOTA_Tooltip_ability_faceless_void_time_dilation_self_movespeed_tooltip: |-
+  %スタックごと自身移動速度:
+
+DOTA_Tooltip_ability_faceless_void_time_dilation_self_attackspeed_tooltip: |-
+  スタックごと自身攻撃速度:
+
+DOTA_Tooltip_ability_faceless_void_time_lock: |-
+  Time Lock
+
+DOTA_Tooltip_ability_faceless_void_time_lock_Note0: |-
+  Skull Basherとスタックしない。
+
 DOTA_Tooltip_ability_faceless_void_time_lock_abilitydraft_note: |-
   アビリティドラフト限定でSkull Basherと<b>重複する</b>。
 
+DOTA_Tooltip_ability_faceless_void_chronosphere: |-
+  Chronosphere
+
+DOTA_Tooltip_ability_faceless_void_chronosphere_Description: |-
+  範囲内の全てのユニットを閉じ込める時空の水膨れを発生させ、その内部を高速で移動できる。 Faceless Voidと彼のコントロールするユニットのみが影響を受けない。内部で敵の不可視ユニットは看破される。
+
 DOTA_Tooltip_ability_faceless_void_chronosphere_Note0: |-
   Faceless Voidのコントロール下のユニットを除き、全ての敵ユニット、味方ユニット、建造物は停止する。
+
+DOTA_Tooltip_ability_faceless_void_chronosphere_abilitydraft_note: |-
+  Faceless VoidはChronosphereをドラフトしていなくても、Chronosphere内で自由に行動できる。
+
+DOTA_Tooltip_Facet_faceless_void_chronosphere: |-
+  Chronosphere
+
+DOTA_Tooltip_Facet_faceless_void_chronosphere_Description: |-
+  Faceless Voidは<b color='white'>Chronosphere</b>が使えるようになり、敵を球体の中で拘束することができる。
+
+DOTA_Tooltip_Facet_faceless_void_time_zone: |-
+  Time Zone
+
+DOTA_Tooltip_Facet_faceless_void_time_zone_Description: |-
+  Faceless Voidは、範囲内の敵を劇的にスローさせ、味方はスピードアップさせる<b color='white'>Time Zone</b>をキャストする事ができるようになる。
+
+DOTA_Tooltip_ability_faceless_void_time_zone: |-
+  Time Zone
+
+DOTA_Tooltip_ability_faceless_void_time_zone_Description: |-
+  時空のゆがみを作り出して、範囲内の全てのユニットと飛翔体の移動、攻撃、キャスト、振り返りの速度をすべて変動させる。味方のものである場合は速くなり、クールダウンも促進される、敵のものである場合は遅くなり、アイテムとアビリティのクールダウンが凍結される。アルティメットスキルは凍結しない。中でTime Dilationの効果は進まない。
+
+DOTA_Tooltip_ability_faceless_void_time_zone_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_faceless_void_time_zone_bonus_attack_speed: |-
+  攻撃速度変動:
+
+DOTA_Tooltip_ability_faceless_void_time_zone_bonus_move_speed: |-
+  %移動速度変動:
+
+DOTA_Tooltip_ability_faceless_void_time_zone_bonus_cast_speed: |-
+  %キャスト速度変動:
+
+DOTA_Tooltip_ability_faceless_void_time_zone_bonus_turn_speed: |-
+  %振り返り速度変動:
+
+DOTA_Tooltip_ability_faceless_void_time_zone_bonus_projectile_speed: |-
+  %飛翔体速度変動:
+
+DOTA_Tooltip_ability_faceless_void_time_zone_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_faceless_void_time_zone_cooldown_acceleration: |-
+  %クールダウン促進:
+
+DOTA_Tooltip_ability_faceless_void_distortion_field: |-
+  Distortion Field
+
+DOTA_Tooltip_ability_faceless_void_distortion_field_Description: |-
+  Faceless Voidかその周囲%friendly_hero_distance%内の味方ヒーローを対象とした敵の攻撃の飛翔体は、対象との距離%slow_distance_max%まで近ければ、速度が%attack_projectile_slow%%%遅くなる。
 
 DOTA_Tooltip_modifier_faceless_void_time_walk_shardbuff: |-
   Time Walking
@@ -8712,8 +9153,50 @@ DOTA_Tooltip_modifier_faceless_void_time_walk_shardbuff: |-
 DOTA_Tooltip_modifier_faceless_void_time_walk_shardbuff_Description: |-
   Time Walkを反転することができる。
 
+DOTA_Tooltip_modifier_faceless_void_time_dilation_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
+
+DOTA_Tooltip_modifier_faceless_void_timelock_freeze: |-
+  Time Lock
+
+DOTA_Tooltip_modifier_faceless_void_chronosphere_freeze: |-
+  Chronosphere
+
+DOTA_Tooltip_modifier_faceless_void_time_zone_effect: |-
+  Time Zone
+
+DOTA_Tooltip_modifier_faceless_void_time_zone_effect_Description: |-
+  時空のゆがみに捕まっている。
+
+DOTA_Tooltip_modifier_faceless_void_time_dilation_selfbuff: |-
+  Time Dilationバフ
+
+DOTA_Tooltip_modifier_faceless_void_time_dilation_selfbuff_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加している。
+
 DOTA_Tooltip_Ability_death_prophet_witchcraft: |2-
    
+
+DOTA_Tooltip_Ability_death_prophet_witchcraft_Description: |-
+  Death Prophetが的に攻撃すると幽霊が出現し、その敵にダメージを与えたあと戻ってくる。幽霊はDeath Prophetの攻撃力の割合のダメージを与え、戻ってきたときに与えたダメージの%heal_percent%%%分回復する。<br><br>また、Death Prophetはレベルが上がるにつれオカルトの知識が深まり、移動速度とWitchcraftの幽霊のダメージが上昇する。
+
+DOTA_Tooltip_Ability_death_prophet_witchcraft_Note0: |-
+  幽霊は建造物にも%building_damage_pct%%%のダメージを与える。
+
+DOTA_Tooltip_Ability_death_prophet_witchcraft_attack_damage_pct: |-
+  %攻撃ダメージ:
+
+DOTA_Tooltip_Ability_death_prophet_witchcraft_current_damage_tooltip: |-
+  幽霊ダメージ現在値:
+
+DOTA_Tooltip_Ability_death_prophet_witchcraft_movement_speed_pct: |-
+  %移動速度増加:
+
+DOTA_Tooltip_ability_death_prophet_carrion_swarm: |-
+  Crypt Swarm
+
+DOTA_Tooltip_ability_death_prophet_carrion_swarm_Note1: |-
+  スペルブロックとスペル反射を誘発させない。
 
 DOTA_Tooltip_ability_death_prophet_spirit_siphon_Note0: |-
   同じ対象に同時に複数使用できない。
