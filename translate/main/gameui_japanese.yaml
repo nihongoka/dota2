@@ -67,14 +67,54 @@ GameUI_High: |-
 GameUI_Low: |-
   低
 
+GameUI_UseDefaults: |-
+  デフォルトを使用
+
 GameUI_Time: |-
   時間
+
+GameUI_OptionsRestartRequired_Info: |-
+  変更した場合は、ゲームの再起動が必要です。
+  再起動する必要があります。 再起動しますか？
+
+GameUI_OptionsRestart_OKButton: |-
+  今すぐ再起動する
+
+GameUI_OptionsRestart_CancelButton: |-
+  後で再起動する
 
 GameUI_Spray_Import_Error_TGA_Format_Not_Supported: |-
   このファイルのTGAフォーマットはサポートされていません。 サポートされているTGAフォーマットは24ビットRGBと32ビットRGBAです。
 
+GameUI_Console_FileCorrupt: |-
+  選択したストレージデバイスに、破損しているか開けないファイルがあります。 別のストレージデバイスを選択するか、破損したファイルを削除してください。
+
+GameUI_Console_QuitWarning: |-
+  本当に辞めてもよいですか？
+  保存されていない進捗状況はすべて失われます。
+
+GameUI_Console_StorageRemovedBody: |-
+  ストレージデバイスがないと、進捗状況を保存することができません。別のストレージデバイスを選択しますか？
+
+GameUI_Console_StorageNeededBody: |-
+  ストレージデバイスがないと、プレイを続けることができません。別のストレージデバイスを選択しますか？
+
+GameUI_Console_StorageChange: |-
+  ストレージデバイスの変更
+
+GameUI_Console_StorageTooFullTitle: |-
+  ストレージデバイスが満杯
+
+GameUI_Console_StorageTooFullBody: |-
+  選択したストレージデバイスには、新たに作成したゲームを保存するための十分な容量がありません。別のストレージデバイスを選択しますか？
+
 GameUI_Console_NoStorageDeviceSelectedTitle: |-
   ストレージデバイスが選択されていません
+
+GameUI_Console_NoStorageDeviceSelectedBody: |-
+  ストレージデバイスの選択をしますか？
+
+  'いいえ'を選択すると、ゲームをプレイすることはできますが、進捗状況を保存することはできません。
 
 GameUI_Language_English: |-
   英語
@@ -151,3 +191,11 @@ GameUI_Language_Bulgarian: |-
 GameUI_Language_Greek: |-
   ギリシャ語
 
+GameUI_CustomTab_Explanation3: |-
+  次のリンクをクリックすると、カスタムサーバーの詳細が表示されます（リンク先はデフォルトのWebブラウザが開きます）
+
+GameUI_EnableOpenMic: |-
+  オープンマイク有効化
+
+GameUI_VoiceThreshold: |-
+  オープンマイクの音量閾値

@@ -2083,6 +2083,9 @@ DOTA_Tooltip_modifier_necronomicon_archer_purge_Description: |-
 DOTA_Tooltip_ability_necronomicon_archer_aoe: |-
   Archer Aura
 
+DOTA_Tooltip_ability_necronomicon_archer_aoe_Description: |-
+  近くにいるユニットの移動速度を増加させる。
+
 DOTA_Tooltip_ability_necronomicon_archer_aoe_radius: |-
   半径:
 
@@ -2668,6 +2671,9 @@ DOTA_Tooltip_ability_mirana_invis_bonus_outgoing_damage_pct: |-
 DOTA_Tooltip_ability_mirana_leap: |-
   Leap
 
+DOTA_Tooltip_ability_mirana_leap_Description: |-
+  前方に跳躍し、ボーナス攻撃速度と移動速度を得る。ボーナスは%leap_bonus_duration%秒間続く。
+
 DOTA_Tooltip_ability_mirana_leap_shard_description: |-
   Leapのチャージ数が%additional_charges%増える。
 
@@ -2897,8 +2903,14 @@ DOTA_Tooltip_ability_life_stealer_feast_hp_damage_percent: |-
 DOTA_Tooltip_ability_life_stealer_feast_bonus_hp_total: |-
   永続最大体力:
 
+DOTA_Tooltip_ability_life_stealer_ghoul_frenzy: |-
+  Ghoul Frenzy
+
 DOTA_Tooltip_ability_life_stealer_ghoul_frenzy_Description: |-
   パッシブでLifestealerの攻撃速度が増加する。
+
+DOTA_Tooltip_ability_life_stealer_ghoul_frenzy_attack_speed_bonus: |-
+  攻撃速度ボーナス:
 
 DOTA_Tooltip_ability_life_stealer_open_wounds: |-
   Open Wounds
@@ -2991,6 +3003,12 @@ DOTA_Tooltip_modifier_life_stealer_feast_PostGame: |-
 
 DOTA_Tooltip_ability_life_stealer_consume_Description: |-
   宿主の体を食い破り外に出る。食い破る際には爆発を伴う。
+
+DOTA_Tooltip_modifier_life_stealer_infest_enemy_hero: |-
+  Infested
+
+DOTA_Tooltip_modifier_life_stealer_infest_enemy_hero_Description: |-
+  あなたは敵ヒーローに寄生されている。
 
 DOTA_Tooltip_modifier_life_stealer_infest_dot: |-
   Gorestorm
@@ -3771,6 +3789,9 @@ DOTA_Tooltip_modifier_vengefulspirit_command_aura_effect: |-
 DOTA_Tooltip_modifier_vengefulspirit_command_aura_effect_Description: |-
   +%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%の基本ダメージを与える。
 
+DOTA_Tooltip_modifier_vengefulspirit_wave_of_terror_buff: |-
+  Wave of Terror
+
 DOTA_Tooltip_modifier_vengefulspirit_wave_of_terror_buff_Description: |-
   敵の基本ダメージを奪っている。
 
@@ -3855,8 +3876,14 @@ DOTA_Tooltip_ability_witch_doctor_death_ward_Lore: |-
 DOTA_Tooltip_ability_witch_doctor_death_ward_bounce_radius: |-
   バウンド範囲:
 
+DOTA_Tooltip_ability_witch_doctor_voodoo_switcheroo: |-
+  Voodoo Switcheroo
+
 DOTA_Tooltip_ability_witch_doctor_voodoo_switcheroo_Description: |-
   Witch Doctorは短い間、攻撃速度を抑えたDeath Wardに変身する。変身中、自身は隠れる。
+
+DOTA_Tooltip_ability_witch_doctor_voodoo_switcheroo_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_witch_doctor_voodoo_switcheroo_attack_speed_reduction: |-
   攻撃速度減少:
@@ -3951,11 +3978,17 @@ DOTA_Tooltip_ability_leshrac_lightning_storm_Lore: |-
 DOTA_Tooltip_ability_leshrac_lightning_storm_movespeed_slow: |-
   %移動速度減少:
 
+DOTA_Tooltip_ability_leshrac_greater_lightning_storm: |-
+  Nihilism
+
 DOTA_Tooltip_ability_leshrac_greater_lightning_storm_Description: |-
   Leshracは周囲の敵ユニットにディスアームと継続的なディスペルを付与するオーラを展開する。ディスペルはLeshrac自身にも付与される。<br><br>ディスペルタイプ: 基本ディスペル
 
 DOTA_Tooltip_ability_leshrac_greater_lightning_storm_radius: |-
   範囲:
+
+DOTA_Tooltip_ability_leshrac_greater_lightning_storm_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_leshrac_pulse_nova_Lore: |-
   必要であれば、時空そのものを操り、より劣った存在を蹂躙することも可能である。
@@ -5364,6 +5397,9 @@ DOTA_Tooltip_ability_phantom_assassin_coup_de_grace_duration: |-
 DOTA_Tooltip_ability_phantom_assassin_coup_de_grace_dagger_crit_chance: |-
   %DEADLY FOCUS獲得確率(DAGGER):
 
+DOTA_Tooltip_ability_phantom_assassin_fan_of_knives: |-
+  Fan of Knives
+
 DOTA_Tooltip_ability_phantom_assassin_fan_of_knives_Description: |-
   鋭いナイフを周囲にばら撒き、最大体力に対する割合ピュアダメージとブレイクを与える。
 
@@ -5723,6 +5759,9 @@ DOTA_Tooltip_ability_drow_ranger_multishot_Description: |-
 
 DOTA_Tooltip_ability_drow_ranger_multishot_Lore: |-
   若かりし頃、一度に複数の矢を放つことを学ぶことは、気晴らしの軽薄な行為と考えていた。古代人の戦争では、その技術は奇妙にも必須なものとなった。
+
+DOTA_Tooltip_ability_drow_ranger_multishot_wave_count: |-
+  ウェーブ数:
 
 DOTA_Tooltip_ability_drow_ranger_multishot_multishot_movespeed: |-
   %移動速度ペナルティ:
@@ -6227,6 +6266,9 @@ DOTA_Tooltip_ability_bloodseeker_rupture_duration: |-
 
 DOTA_Tooltip_ability_bloodseeker_rupture_movement_damage_pct: |-
   %移動によるダメージ割合:
+
+DOTA_Tooltip_ability_bloodseeker_rupture_hp_pct: |-
+  %体力ダメージ:
 
 DOTA_Tooltip_ability_bloodseeker_rupture_knockback: |-
   押し出す距離:
@@ -6745,8 +6787,14 @@ DOTA_Tooltip_ability_razor_storm_surge_strike_internal_cd: |-
 DOTA_Tooltip_ability_razor_storm_surge_Note0: |-
   このアビリティによるダメージは反射ダメージとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
 
+DOTA_Tooltip_ability_razor_eye_of_the_storm_scepter_description: |-
+  Eye of the Stormが2つの異なるユニットを攻撃するようになり、建造物も攻撃するようになる。建造物を攻撃する場合、タワーとバラックとエンシェントが対象となる。
+
 DOTA_Tooltip_ability_razor_eye_of_the_storm_Note1: |-
   Eye of the Storm使用中にStatic Linkを使用すると繋ぎとめた敵ヒーローを優先して攻撃するようになる。
+
+DOTA_Tooltip_ability_razor_eye_of_the_storm_Note2: |-
+  Eye of the Stormを二重に使用した場合、効果が重複する。
 
 DOTA_Tooltip_modifier_razor_static_link_buff: |-
   Static Link
@@ -6970,6 +7018,9 @@ DOTA_Tooltip_ability_crystal_maiden_frostbite_Lore: |-
 DOTA_Tooltip_ability_crystal_maiden_frostbite_Note0: |-
   Frostbiteはルートとして扱われる。
 
+DOTA_Tooltip_ability_crystal_maiden_frostbite_damage_per_second: |-
+  秒間ダメージ:
+
 DOTA_Tooltip_ability_crystal_maiden_frostbite_duration: |-
   効果時間:
 
@@ -7050,6 +7101,12 @@ DOTA_Tooltip_ability_crystal_maiden_freezing_field_scepter_description: |-
 
 DOTA_Tooltip_ability_crystal_maiden_freezing_field_abilitydraft_note: |-
   セプターの効果を発動させるにはFrostbiteをドラフトしている必要がある。
+
+DOTA_Tooltip_ability_crystal_maiden_freezing_field_stop: |-
+  Stop Freezing Field
+
+DOTA_Tooltip_ability_crystal_maiden_freezing_field_stop_Description: |-
+  Freezing Fieldを即座に停止する
 
 DOTA_Tooltip_ability_crystal_maiden_blueheart_floe: |-
   Blueheart Floe
@@ -7390,6 +7447,9 @@ DOTA_Tooltip_ability_warlock_shadow_word_duration: |-
 DOTA_Tooltip_ability_warlock_shadow_word_spell_aoe: |-
   効果範囲:
 
+DOTA_Tooltip_ability_warlock_shadow_word_damage: |-
+  回復/ダメージ:
+
 DOTA_Tooltip_ability_warlock_upheaval: |-
   Upheaval
 
@@ -7398,6 +7458,9 @@ DOTA_Tooltip_ability_warlock_upheaval_Description: |-
 
 DOTA_Tooltip_ability_warlock_upheaval_Note0: |-
   詠唱時間に応じて移動速度減少の効果は増幅する。敵がそのエリアにとどまっている時間とは関係ない。
+
+DOTA_Tooltip_ability_warlock_upheaval_abilitychanneltime: |-
+  最大詠唱時間:
 
 DOTA_Tooltip_ability_warlock_upheaval_max_slow: |-
   %最大スロー:
@@ -8638,6 +8701,9 @@ DOTA_Tooltip_modifier_lich_sinister_gaze_cryophobia_debuff: |-
 DOTA_Tooltip_modifier_lich_sinister_gaze_cryophobia_debuff_Description: |-
   Evil Eyeを見てしまったのでLichから追加の魔法ダメージを受け、追加の移動速度スローを受けている。
 
+DOTA_Tooltip_ability_lich_ice_spire: |-
+  Ice Spire
+
 DOTA_Tooltip_ability_lich_ice_spire_Description: |-
   指定した地点に、周囲の敵にスローを与える氷の柱を生成する。破壊された場合、周囲にFrost Blastを放出する。<br><br>Chain Frostは氷柱にキャストすることができ、範囲内に他の敵がいない場合、氷柱に跳ねることができ、その時氷柱は1目盛りのダメージを受ける。<br><br>Frost Shieldの対象にすることもできる。柱にFrost Shieldを使用すると、1ウェーブごとに1目盛り回復する。
 
@@ -8745,6 +8811,9 @@ DOTA_Tooltip_ability_tidehunter_gush_aoe_scepter: |-
 
 DOTA_Tooltip_ability_tidehunter_gush_cooldown_scepter: |-
   クールダウン:
+
+DOTA_Tooltip_ability_tidehunter_gush_scepter_description: |-
+  Gushは、一列に並んだ敵ユニットに影響を与える地点指定のアビリティとなる。 クールダウンを減少させる。
 
 DOTA_Tooltip_ability_tidehunter_kraken_shell: |-
   Kraken Shell
@@ -9412,6 +9481,9 @@ DOTA_Tooltip_ability_enigma_midnight_pulse_duration: |-
 DOTA_Tooltip_ability_enigma_midnight_pulse_damage_percent: |-
   %現在体力割合ダメージ:
 
+DOTA_Tooltip_ability_enigma_midnight_pulse_radius: |-
+  範囲:
+
 DOTA_Tooltip_ability_enigma_black_hole: |-
   Black Hole
 
@@ -9420,6 +9492,12 @@ DOTA_Tooltip_ability_enigma_black_hole_Description: |-
 
 DOTA_Tooltip_ability_enigma_black_hole_scepter_description: |-
   Black Holeはユニットの1秒毎に最大体力の%scepter_pct_damage%%%を追加ダメージとして与えるようになり、効果範囲%scepter_radius%内にいる敵ユニットを中心に向かって引き付けるようになる。引き付けは中断できず、速度は%scepter_drag_speed%。
+
+DOTA_Tooltip_ability_enigma_black_hole_damage: |-
+  秒間ダメージ:
+
+DOTA_Tooltip_ability_enigma_black_hole_radius: |-
+  範囲:
 
 DOTA_Tooltip_ability_enigma_black_hole_duration: |-
   効果時間:
@@ -10656,6 +10734,9 @@ DOTA_Tooltip_ability_faceless_void_time_walk_backtrack_duration: |-
 DOTA_Tooltip_ability_faceless_void_time_walk_radius: |-
   TIME LOCK範囲:
 
+DOTA_Tooltip_ability_faceless_void_time_walk_reverse: |-
+  Reverse Time Walk
+
 DOTA_Tooltip_ability_faceless_void_time_walk_reverse_Description: |-
   Time Walk使用後1.5秒間以内に再度使用すると、Time Walk使用前の元の位置に戻る。HP巻き戻しやセプター効果は適用されない。
 
@@ -11881,6 +11962,9 @@ DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_frost_bonus_attack_speed: |
 
 DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_abilitydraft_note: |-
   シャード: Grants Fireball
+
+DOTA_Tooltip_ability_dragon_knight_fireball: |-
+  Fireball
 
 DOTA_Tooltip_ability_dragon_knight_fireball_Description: |-
   炎の海を生み出し、敵に持続ダメージを与える。メレー状態の時はキャスト範囲が減少する。
@@ -13763,11 +13847,17 @@ DOTA_Tooltip_ability_jakiro_liquid_fire_building_dmg_pct: |-
 DOTA_Tooltip_ability_jakiro_liquid_fire_abilitydraft_note: |-
   <span class="ADWarning">シャードは<b>Liquid Frost</b>のアビリティは <i>付与しない</i> 。</span>
 
+DOTA_Tooltip_ability_jakiro_liquid_ice: |-
+  Liquid Frost
+
 DOTA_Tooltip_ability_jakiro_liquid_ice_Description: |-
   Jakiroの攻撃に効果範囲内の敵を凍らせる効果を追加し、その敵に%duration%秒の移動速度減少を与え、その間Jakiroから受ける攻撃とアビリティのダメージを増幅させる。この効果は建造物には適用されない。Liquid Fireとクールダウンを共有する。
 
 DOTA_Tooltip_ability_jakiro_liquid_ice_shard_Description: |-
   JakiroのLiquid Frostのマナコストがなくなり、Liquid Fireとクールダウンを共有しなくなる。
+
+DOTA_Tooltip_ability_jakiro_liquid_ice_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_jakiro_liquid_ice_movement_slow: |-
   %移動速度減少:
@@ -14889,6 +14979,9 @@ DOTA_Tooltip_ability_ursa_enrage_Description: |-
   自身のデバフを解除し、ダメージ軽減と状態異常耐性を得る。
 
   ディスペルタイプ: 強化ディスペル
+
+DOTA_Tooltip_ability_ursa_enrage_scepter_description: |-
+  クールダウンが減少し、ディスエイブル状態でもEnrageが使用できる。
 
 DOTA_Tooltip_ability_ursa_enrage_damage_reduction: |-
   %ダメージ軽減:
@@ -18430,6 +18523,9 @@ DOTA_Tooltip_ability_ogre_magi_multicast_Note1: |-
 DOTA_Tooltip_ability_ogre_magi_multicast_yes: |-
   はい
 
+DOTA_Tooltip_ability_ogre_magi_smash: |-
+  Fire Shield
+
 DOTA_Tooltip_ability_ogre_magi_smash_Description: |-
   指定した味方にシールドを張り、敵ヒーローからの攻撃を%attacks%回まで割合でダメージを吸収する。ダメージ吸収時、攻撃者に対して火の玉を飛ばす。タワーにもキャストできる。
 
@@ -19678,6 +19774,12 @@ DOTA_Tooltip_ability_disruptor_kinetic_field_duration: |-
 
 DOTA_Tooltip_ability_disruptor_kinetic_field_shard_Description: |-
   Kinetic Fieldに触れた敵に%strike_knockback_pct_tooltip_only%%%弱いElectromagnetic Repulsionによるノックバックを与えるようになる。
+
+DOTA_Tooltip_ability_disruptor_static_storm_Description: |-
+  Static Stormを発生させ、範囲内の敵をサイレンス状態にし、ダメージを与える。<br>ダメージは時間経過で徐々に大きくなる。
+
+DOTA_Tooltip_ability_disruptor_static_storm_scepter_description: |-
+  アイテムをミュートさせる。
 
 DOTA_Tooltip_ability_disruptor_kinetic_fence: |-
   Kinetic Fence
@@ -21646,6 +21748,9 @@ DOTA_Tooltip_ability_shredder_flamethrower_width: |-
 
 DOTA_Tooltip_ability_shredder_flamethrower_length: |-
   射程:
+
+DOTA_Tooltip_ability_shredder_flamethrower_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_shredder_flamethrower_damage_per_second: |-
   秒間ダメージ
@@ -26048,6 +26153,9 @@ DOTA_Tooltip_Facet_mars_arena_Description: |-
 DOTA_Tooltip_ability_void_spirit_aether_remnant: |-
   Aether Remnant
 
+DOTA_Tooltip_ability_void_spirit_aether_remnant_Description: |-
+  指定地点に残像を設置する。残像は向いている方向を見守るように立っている。ユニットが監視範囲を横切ると、それを引き込んでダメージを与える。
+
 DOTA_Tooltip_ability_void_spirit_aether_remnant_shard_Description: |-
   Remnantの周りを周回する追加の監視経路を獲得する。  また、Remnantが周囲の敵を看破するようになり、クリープに対して発動しなくなり、両方の経路上のクリープに%creep_damage_pct%%%のダメージを毎秒与えるようになる。 Wardは見えるようにならない。
 
@@ -26057,8 +26165,29 @@ DOTA_Tooltip_ability_void_spirit_aether_remnant_Lore: |-
 DOTA_Tooltip_ability_void_spirit_aether_remnant_pull_duration: |-
   引き寄せ効果時間:
 
+DOTA_Tooltip_ability_void_spirit_aether_remnant_impact_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_void_spirit_aether_remnant_duration: |-
+  残像の監視時間:
+
+DOTA_Tooltip_ability_void_spirit_aether_remnant_activation_delay: |-
+  反応時間:
+
 DOTA_Tooltip_ability_void_spirit_aether_remnant_remnant_watch_distance: |-
   監視距離:
+
+DOTA_Tooltip_modifier_void_spirit_aether_remnant_pull: |-
+  Aether Remnant
+
+DOTA_Tooltip_modifier_void_spirit_aether_remnant_pull_Description: |-
+  このユニットは Void Spiritの残像に引き寄せられている。
+
+DOTA_Tooltip_ability_void_spirit_dissimilate: |-
+  Dissimilate
+
+DOTA_Tooltip_ability_void_spirit_dissimilate_Description: |-
+  一時的にエーテルに潜り込み、再出現することのできるポータルを召喚する。再出現すると、その範囲内のすべての敵にダメージを与える。
 
 DOTA_Tooltip_ability_void_spirit_dissimilate_Facet_void_spirit_aether_artifice: |-
   Dissimilateから出現した時、出現したポータルの逆側の%aether_remnant_count%つのポータルからAether Remnantが現れる。中央のポータルから出現した時この効果は発動しない。Aether Remnantは中央のポータルの方向を向き、引っ張る距離とダメージは本来より少ない。
@@ -26066,11 +26195,17 @@ DOTA_Tooltip_ability_void_spirit_dissimilate_Facet_void_spirit_aether_artifice: 
 DOTA_Tooltip_ability_void_spirit_dissimilate_Lore: |-
   Inaiは、肉体にとらわれず、我々の平面を自由に観察することを好んでいる。
 
+DOTA_Tooltip_ability_void_spirit_dissimilate_phase_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_void_spirit_dissimilate_artifice_duration_override_tooltip: |-
   REMNANT効果時間:
 
 DOTA_Tooltip_ability_void_spirit_dissimilate_artifice_pct_effectiveness_tooltip: |-
   %REMNANT弱体化量:
+
+DOTA_Tooltip_ability_void_spirit_astral_step: |-
+  Astral Step
 
 DOTA_Tooltip_ability_void_spirit_astral_step_Description: |-
   アストラル面を切り裂いて対象の場所に現れ、その経路上にいる全ての敵を攻撃する。この攻撃はボーナスアイテム効力を持ち、%pop_damage_delay%秒間スローになるVoid Markも付与して爆発させる。
@@ -26080,6 +26215,12 @@ DOTA_Tooltip_ability_void_spirit_astral_step_Note0: |-
 
 DOTA_Tooltip_ability_void_spirit_astral_step_Lore: |-
   Inaiの小さな一歩が、人間界に大きな破壊をもたらす。
+
+DOTA_Tooltip_ability_void_spirit_astral_step_max_travel_distance: |-
+  キャスト範囲:
+
+DOTA_Tooltip_ability_void_spirit_astral_step_pop_damage: |-
+  VOID MARKダメージ:
 
 DOTA_Tooltip_ability_void_spirit_astral_step_movement_slow_pct: |-
   %移動速度減少:
@@ -26105,8 +26246,14 @@ DOTA_Tooltip_ability_void_spirit_intrinsic_edge_attackspeed: |-
 DOTA_Tooltip_ability_void_spirit_intrinsic_edge_mp_regen: |-
   マナ自然回復:
 
+DOTA_Tooltip_modifier_void_spirit_astral_step_debuff: |-
+  Astral Step
+
 DOTA_Tooltip_modifier_void_spirit_astral_step_debuff_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少しており、効果終了時にダメージを受ける。
+
+DOTA_Tooltip_ability_void_spirit_resonant_pulse: |-
+  Resonant Pulse
 
 DOTA_Tooltip_ability_void_spirit_resonant_pulse_Description: |-
   Void Spiritは物理ダメージを吸収するシールドを展開し、自身の周囲にダメージを1回与えるパルスを放つ。このスキルでダメージを与えた敵ヒーロー毎にシールドは強化される。
@@ -26120,8 +26267,14 @@ DOTA_Tooltip_ability_void_spirit_resonant_pulse_scepter_description: |-
 DOTA_Tooltip_ability_void_spirit_resonant_pulse_Lore: |-
   Inaiは、人間との交流を余儀なくされたとき、躊躇なく真の自分のエッセンスに身を包むことができる。
 
+DOTA_Tooltip_ability_void_spirit_resonant_pulse_radius: |-
+  パルス範囲:
+
 DOTA_Tooltip_ability_void_spirit_resonant_pulse_buff_duration: |-
   バリア効果時間:
+
+DOTA_Tooltip_ability_void_spirit_resonant_pulse_damage: |-
+  ダメージ:
 
 DOTA_Tooltip_ability_void_spirit_resonant_pulse_base_absorb_amount: |-
   基本ダメージバリア:
@@ -26183,11 +26336,23 @@ DOTA_Tooltip_ability_special_bonus_unique_void_spirit_3: |-
 DOTA_Tooltip_ability_special_bonus_unique_void_spirit_4: |-
   +{s:bonus_damage} Resonant Pulseダメージ
 
+DOTA_Tooltip_ability_special_bonus_unique_void_spirit_5: |-
+  {s:value}% Dissimilate ポータルサイズアップ
+
 DOTA_Tooltip_ability_special_bonus_unique_void_spirit_6: |-
   Dissimilateは{s:value}秒間透明化を与える
 
+DOTA_Tooltip_ability_special_bonus_unique_void_spirit_7: |-
+  Remnant 範囲 {s:value} トゥルーサイト
+
 DOTA_Tooltip_ability_special_bonus_unique_void_spirit_8: |-
   {s:bonus_crit_damage}% Astral Stepクリティカル
+
+DOTA_Tooltip_ability_special_bonus_unique_void_spirit_8_Description: |-
+  Astral Step を使った攻撃はクリティカルになる。
+
+DOTA_Tooltip_ability_special_bonus_unique_void_spirit_9: |-
+  +{s:value} Astral Step チャージ数
 
 DOTA_Tooltip_ability_special_bonus_unique_void_spirit_dissimilate_outerring: |-
   Dissimilate リングを追加
@@ -26332,6 +26497,9 @@ DOTA_Tooltip_ability_hoodwink_acorn_shot: |-
 
 DOTA_Tooltip_ability_hoodwink_acorn_shot_Facet_hoodwink_treebounce_trickshot: |-
   Acorn Shotのバウンド先が見つからない場合、1回だけ近くの木にバウンドし、残りのバウンド回数が%bounces_after_tree_bounce%になるようになる。
+
+DOTA_Tooltip_ability_hoodwink_acorn_shot_bounce_count: |-
+  跳ね返る回数:
 
 DOTA_Tooltip_ability_hoodwink_acorn_shot_debuff_duration: |-
   スロー効果時間:
@@ -33165,6 +33333,12 @@ DOTA_Tooltip_ability_special_bonus_unique_phantom_assassin_6: |-
 DOTA_Tooltip_ability_special_bonus_unique_phantom_assassin_7: |-
   -{s:bonus_AbilityCooldown}秒 Stifling Daggerクールダウン
 
+DOTA_Tooltip_ability_special_bonus_unique_phantom_assassin_8: |-
+  Stifling Dagger +{s:value} キャスト範囲 & 地点指定
+
+DOTA_Tooltip_ability_special_bonus_unique_phantom_assassin_8_Description: |-
+  Stifling Daggerの対象にBlink Strikeする。800の視界を得る。効果は2分持続する。
+
 DOTA_Tooltip_ability_special_bonus_unique_phantom_assassin_9: |-
   {s:value} Phantom Strike チャージ
 
@@ -34497,6 +34671,9 @@ DOTA_Tooltip_Ability_item_crellas_crozier: |-
 DOTA_Tooltip_Ability_item_flying_courier: |-
   Flying Courier
 
+DOTA_Tooltip_Ability_item_wind_waker: |-
+  Wind Waker
+
 DOTA_Tooltip_Ability_item_cyclone: |-
   Eul's Scepter of Divinity
 
@@ -34577,6 +34754,9 @@ DOTA_Tooltip_Ability_item_helm_of_the_overlord: |-
 
 DOTA_Tooltip_Ability_item_hood_of_defiance: |-
   Hood of Defiance
+
+DOTA_Tooltip_Ability_item_eternal_shroud: |-
+  Eternal Shroud
 
 DOTA_Tooltip_Ability_item_hyperstone: |-
   Hyperstone
@@ -34682,6 +34862,9 @@ DOTA_Tooltip_Ability_item_hurricane_pike: |-
 
 DOTA_Tooltip_Ability_item_oblivion_staff: |-
   Oblivion Staff
+
+DOTA_Tooltip_Ability_item_witch_blade: |-
+  Witch Blade
 
 DOTA_Tooltip_Ability_item_orchid: |-
   Orchid Malevolence
@@ -34851,14 +35034,41 @@ DOTA_Tooltip_Ability_item_ultimate_scepter_roshan: |-
 DOTA_Tooltip_Ability_item_recipe_ultimate_scepter_2: |-
   Aghanim's Blessing Recipe
 
+DOTA_Tooltip_Ability_item_aghanims_shard: |-
+  Aghanim's Shard
+
 DOTA_Tooltip_Ability_item_aghanims_shard_roshan: |-
   Aghanim's Shard - 消費アイテム
+
+DOTA_Tooltip_Ability_item_aghanims_shard_2: |-
+  Aghanim's Shard Consumed
+
+DOTA_Tooltip_Ability_item_recipe_aghanims_shard: |-
+  Aghanim's Shard Recipe
+
+DOTA_Tooltip_Ability_item_recipe_aghanims_shard_2: |-
+  Aghanim's Shard Consumed Recipe
 
 DOTA_Tooltip_Ability_item_urn_of_shadows: |-
   Urn of Shadows
 
 DOTA_Tooltip_Ability_item_recipe_urn_of_shadows: |-
   Urn of Shadowsレシピ
+
+DOTA_Tooltip_Ability_item_recipe_falcon_blade: |-
+  Falcon Blade Recipe
+
+DOTA_Tooltip_Ability_item_recipe_mage_slayer: |-
+  Mage Slayer Recipe
+
+DOTA_Tooltip_Ability_item_recipe_overwhelming_blink: |-
+  Overwhelming Blink Recipe
+
+DOTA_Tooltip_Ability_item_recipe_swift_blink: |-
+  Swift Blink Recipe
+
+DOTA_Tooltip_Ability_item_recipe_arcane_blink: |-
+  Arcane Blink Recipe
 
 DOTA_Tooltip_Ability_item_recipe_boots_of_bearing: |-
   Boots of Bearing Recipe
@@ -34871,6 +35081,24 @@ DOTA_Tooltip_Ability_item_recipe_crellas_crozier: |-
 
 DOTA_Tooltip_Ability_item_wizard_hat: |-
   Wizard Hat
+
+DOTA_Tooltip_Ability_item_fluffy_hat: |-
+  Fluffy Hat
+
+DOTA_Tooltip_Ability_item_falcon_blade: |-
+  Falcon Blade
+
+DOTA_Tooltip_Ability_item_mage_slayer: |-
+  Mage Slayer
+
+DOTA_Tooltip_Ability_item_overwhelming_blink: |-
+  Overwhelming Blink
+
+DOTA_Tooltip_Ability_item_swift_blink: |-
+  Swift Blink
+
+DOTA_Tooltip_Ability_item_arcane_blink: |-
+  Arcane Blink
 
 DOTA_Tooltip_Ability_item_vanguard: |-
   Vanguard
@@ -34929,8 +35157,35 @@ DOTA_Tooltip_Ability_item_ring_of_aquila: |-
 DOTA_Tooltip_Ability_item_shadow_amulet: |-
   Shadow Amulet
 
+DOTA_Tooltip_Ability_item_river_painter: |-
+  River Vial: Chrome
+
+DOTA_Tooltip_Ability_item_river_painter2: |-
+  River Vial: Dry
+
+DOTA_Tooltip_Ability_item_river_painter3: |-
+  River Vial: Slime
+
+DOTA_Tooltip_Ability_item_river_painter4: |-
+  River Vial: Oil
+
+DOTA_Tooltip_Ability_item_river_painter5: |-
+  River Vial: Electrified
+
+DOTA_Tooltip_Ability_item_river_painter6: |-
+  River Vial: Potion
+
+DOTA_Tooltip_Ability_item_river_painter7: |-
+  River Vial: Blood
+
 DOTA_Tooltip_Ability_item_mutation_tombstone: |-
   Tombstone
+
+DOTA_Tooltip_Ability_item_pocket_tower: |-
+  Pocket Tower
+
+DOTA_Tooltip_Ability_item_pocket_roshan: |-
+  Pocket Roshan
 
 DOTA_Tooltip_Ability_item_keen_optic: |-
   Keen Optic
@@ -35109,8 +35364,23 @@ DOTA_Tooltip_Ability_item_titan_sliver: |-
 "DOTA_Tooltip_Ability_item_chipped_vest:n": |-
   Chipped Vest
 
+DOTA_Tooltip_Ability_item_orb_of_corrosion: |-
+  Orb of Corrosion
+
 DOTA_Tooltip_Ability_item_orb_of_frost: |-
   Orb of Frost
+
+DOTA_Tooltip_Ability_item_elven_tunic: |-
+  Elven Tunic
+
+DOTA_Tooltip_Ability_item_cloak_of_flames: |-
+  Cloak of Flames
+
+DOTA_Tooltip_Ability_item_trickster_cloak: |-
+  Trickster Cloak
+
+DOTA_Tooltip_Ability_item_possessed_mask: |-
+  Possessed Mask
 
 DOTA_Tooltip_Ability_item_force_field: |-
   Arcanist's Armor
@@ -35136,11 +35406,35 @@ DOTA_Tooltip_Ability_item_heavy_blade: |-
 "DOTA_Tooltip_Ability_item_misericorde:n": |-
   Brigand's Blade
 
+DOTA_Tooltip_Ability_item_stormcrafter: |-
+  Stormcrafter
+
+DOTA_Tooltip_Ability_item_mysterious_hat: |-
+  Fairy's Trinket
+
+DOTA_Tooltip_Ability_item_penta_edged_sword: |-
+  Penta-Edged Sword
+
+DOTA_Tooltip_Ability_item_gungir: |-
+  Gleipnir
+
 "DOTA_Tooltip_Ability_item_psychic_headband:n": |-
   Psychic Headband
 
 "DOTA_Tooltip_Ability_item_ceremonial_robe:n": |-
   Ceremonial Robe
+
+DOTA_Tooltip_Ability_item_book_of_shadows: |-
+  Book of Shadows
+
+DOTA_Tooltip_Ability_item_giants_ring: |-
+  Giant's Ring
+
+DOTA_Tooltip_Ability_item_bullwhip: |-
+  Bullwhip
+
+DOTA_Tooltip_Ability_item_quicksilver_amulet: |-
+  Quicksilver Amulet
 
 DOTA_Tooltip_Ability_item_seeds_of_serenity: |-
   Seeds of Serenity
@@ -36156,11 +36450,32 @@ DOTA_SearchAlias_Ability_item_glimmer_cape: |-
 DOTA_Tooltip_Ability_item_recipe_aeon_disk: |-
   Aeon Diskレシピ
 
+DOTA_Tooltip_Ability_item_recipe_wind_waker: |-
+  Wind Waker Recipe
+
 DOTA_Tooltip_Ability_item_recipe_solar_crest: |-
   Solar Crest Recipe
 
+DOTA_Tooltip_Ability_item_recipe_maelstrom: |-
+  Maelstrom Recipe
+
+DOTA_Tooltip_Ability_item_recipe_eternal_shroud: |-
+  Eternal Shroud Recipe
+
 DOTA_Tooltip_Ability_item_recipe_consecrated_wraps: |-
   Consecrated Wrapsレシピ
+
+DOTA_Tooltip_Ability_item_recipe_octarine_core: |-
+  Octarine Core Recipe
+
+DOTA_Tooltip_Ability_item_recipe_satanic: |-
+  Satanic Recipe
+
+DOTA_Tooltip_Ability_item_recipe_blade_mail: |-
+  Blade Mail Recipe
+
+DOTA_Tooltip_Ability_item_recipe_heavens_halberd: |-
+  Heaven's Halberd Recipe
 
 DOTA_Tooltip_Ability_item_recipe_skypiercer: |-
   Skypiercerレシピ
@@ -36171,8 +36486,23 @@ DOTA_Tooltip_Ability_item_recipe_devastator: |-
 DOTA_Tooltip_Ability_item_recipe_dragon_lance: |-
   Dragon Lance Recipe
 
+DOTA_Tooltip_Ability_item_recipe_mask_of_madness: |-
+  Mask of Madness Recipe
+
 DOTA_Tooltip_Ability_item_recipe_helm_of_the_overlord: |-
   Helm of the Overlord Recipe
+
+DOTA_Tooltip_Ability_item_recipe_iron_talon: |-
+  Iron Talon Recipe
+
+DOTA_Tooltip_Ability_item_recipe_nullifier: |-
+  Nullifier Recipe
+
+DOTA_Tooltip_Ability_item_recipe_bfury: |-
+  Battle Fury Recipe
+
+DOTA_Tooltip_Ability_item_recipe_monkey_king_bar: |-
+  Monkey King Bar Recipe
 
 DOTA_Tooltip_Ability_item_recipe_glimmer_cape: |-
   Glimmer Cape Recipe
@@ -36735,6 +37065,12 @@ DOTA_Tooltip_modifier_ghost_frost_attack: |-
 DOTA_Tooltip_modifier_ghost_frost_attack_Description: |-
   対象の移動速度を%dMODIFIER_PROPERTY_TOOLTIP%%%、攻撃速度を%dMODIFIER_PROPERTY_TOOLTIP%%%減少させる。
 
+DOTA_Tooltip_ability_polar_furbolg_ursa_warrior_thunder_clap: |-
+  Thunder Clap
+
+DOTA_Tooltip_ability_polar_furbolg_ursa_warrior_thunder_clap_Description: |-
+  Hellbear Smasherは、巨大な手を叩き、耳をつんざくような爆風を発生させる。爆風は近くの敵にダメージとスローを与える。
+
 DOTA_Tooltip_ability_polar_furbolg_ursa_warrior_thunder_clap_radius: |-
   範囲:
 
@@ -36743,6 +37079,9 @@ DOTA_Tooltip_ability_polar_furbolg_ursa_warrior_thunder_clap_attackspeed_slow: |
 
 DOTA_Tooltip_ability_polar_furbolg_ursa_warrior_thunder_clap_duration: |-
   効果時間:
+
+DOTA_Tooltip_modifier_polar_furbolg_ursa_warrior_thunder_clap: |-
+  Thunder Clap
 
 DOTA_Tooltip_modifier_polar_furbolg_ursa_warrior_thunder_clap_Description: |-
   移動速度%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少 攻撃速度%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少.
@@ -36792,11 +37131,38 @@ DOTA_Tooltip_modifier_mudgolem_cloak_aura_bonus: |-
 DOTA_Tooltip_modifier_mudgolem_cloak_aura_bonus_Description: |-
   魔法耐性が%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%増加している。
 
+DOTA_Tooltip_ability_ogre_magi_frost_armor: |-
+  Ice Armor
+
+DOTA_Tooltip_ability_ogre_magi_frost_armor_Description: |-
+  Ogre Frostmageは、指定した味方ユニットに対して、アーマーを増加させ、攻撃してくる勇敢な敵を一時的にスローさせる、目に見えない氷の空気の層を作り出す。
+
+DOTA_Tooltip_ability_ogre_magi_frost_armor_armor_bonus: |-
+  ボーナスアーマー:
+
+DOTA_Tooltip_ability_ogre_magi_frost_armor_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_ogre_magi_frost_armor_movespeed_slow: |-
+  %スロー:
+
 DOTA_Tooltip_ability_ogre_magi_frost_armor_attackspeed_slow: |-
   攻撃速度減少:
 
+DOTA_Tooltip_ability_ogre_magi_frost_armor_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_modifier_ogre_magi_frost_armor: |-
+  Ice Armor
+
 DOTA_Tooltip_modifier_ogre_magi_frost_armor_Description: |-
   アーマーが %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS% 増加し、攻撃してくるメレーの敵ユニットは移動速度と攻撃速度が減少する。
+
+DOTA_Tooltip_modifier_ogre_magi_frost_armor_slow: |-
+  Ice Armor スロー
+
+DOTA_Tooltip_modifier_ogre_magi_frost_armor_slow_Description: |-
+  移動速度が %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% 減少し、攻撃速度が %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT% 減少する。
 
 DOTA_Tooltip_ability_dark_troll_warlord_ensnare: |-
   Ensnare
@@ -37678,8 +38044,14 @@ DOTA_Tooltip_ability_item_armlet_Note1: |-
 DOTA_Tooltip_ability_item_armlet_Note2: |-
   Unholy Strengthの起動や起動の停止でチャネリングは中断されない。
 
+DOTA_Tooltip_ability_item_armlet_bonus_magical_armor: |-
+  %+$spell_resist
+
 DOTA_Tooltip_ability_item_armlet_bonus_health_regen: |-
   +$hp_regen
+
+DOTA_Tooltip_modifier_item_armlet_unholy_strength: |-
+  Unholy Strength
 
 DOTA_Tooltip_modifier_item_armlet_unholy_strength_Description: |-
   ダメージが%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%増加している。
@@ -37689,6 +38061,31 @@ DOTA_Tooltip_modifier_item_armlet_unholy_strength_Description: |-
 
 DOTA_Tooltip_ability_item_assault_Description: |-
   <h1>パッシブ: Assault Aura</h1>周囲の味方のユニットと建造物は攻撃速度%aura_attack_speed%とアーマー%aura_positive_armor%増加し、周囲の敵のユニットと建造物のアーマーを%aura_negative_armor%減少させる。<br><br>範囲:%aura_radius%
+
+DOTA_Tooltip_modifier_item_assault_negative_armor: |-
+  Assault Cuirass
+
+DOTA_Tooltip_modifier_item_assault_negative_armor_Description: |-
+  アーマーを %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS% 減少させる
+
+DOTA_Tooltip_modifier_item_assault_positive: |-
+  Assault Cuirass
+
+DOTA_Tooltip_modifier_item_assault_positive_Description: |-
+  アーマー%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%強化。
+  攻撃速度%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加。
+
+DOTA_Tooltip_modifier_item_assault_positive_buildings: |-
+  Assault Cuirass
+
+DOTA_Tooltip_modifier_item_assault_positive_buildings_Description: |-
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%強化されている
+
+DOTA_Tooltip_modifier_item_assault_negative_buildings_aura: |-
+  Assault Cuirass
+
+DOTA_Tooltip_modifier_item_assault_negative_buildings_aura_Description: |-
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している
 
 DOTA_Tooltip_modifier_item_giants_ring_visual: |-
   Giant's Ring
@@ -37756,6 +38153,12 @@ DOTA_Tooltip_ability_item_blade_mail_Note1: |-
 DOTA_Tooltip_ability_item_blade_mail_Note2: |-
   このアイテムによるダメージは反射ダメージとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
 
+DOTA_Tooltip_modifier_item_blade_mail_reflect: |-
+  Blade Mail Reflection
+
+DOTA_Tooltip_modifier_item_blade_mail_reflect_Description: |-
+  攻撃したユニットにダメージを返す。
+
 DOTA_Tooltip_ability_item_blink_Description: |-
   <h1>アクティブ: Blink</h1>最大距離%blink_range%以内の選択した地点にテレポートする。<br><br>Blink Daggerは敵ヒーローまたはRoshanからダメージを受けると%blink_damage_cooldown%秒間使用できなくなる。
 
@@ -37765,17 +38168,44 @@ DOTA_Tooltip_ability_item_blink_Note0: |-
 DOTA_Tooltip_ability_item_overwhelming_blink_Description: |-
   <h1>アクティブ: Overwhelming Blink</h1>最大距離%blink_range%以内の選択した地点にテレポートする。<br><br>テレポート後、周囲%radius%内にいるすべての敵に(%damage_base% + 自身のStrengthの%damage_pct_instant%%%)に等しいダメージと、時間経過による%damage_pct_over_time%%%ダメージ与える。また、%duration%秒間、移動速度%movement_slow%%%減少、攻撃速度%attack_slow%減少も与える。<br><br>Overwhelming Blinkは敵ヒーローまたはRoshanからダメージを受けると%blink_damage_cooldown%秒間使用できなくなる。
 
+DOTA_Tooltip_ability_item_overwhelming_blink_Note0: |-
+  セルフキャストすると、自分のチームの泉の方向にブリンクする。
+
+DOTA_Tooltip_ability_item_overwhelming_blink_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_modifier_item_overwhelming_blink_debuff: |-
+  Overwhelming Blink
+
 DOTA_Tooltip_modifier_item_overwhelming_blink_debuff_Description: |-
   持続ダメージを受けている。移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少する。
 
 DOTA_Tooltip_ability_item_swift_blink_Description: |-
   <h1>アクティブ: Swift Blink</h1>最大距離%blink_range%以内の選択した地点にテレポートする。<br><br>テレポート後、%duration%秒間自身はユニットをすり抜けるようになり、%bonus_movement%%%ボーナス移動速度と+%bonus_agi_active% Agilityを獲得する。<br><br>Swift Blinkは敵ヒーローまたはRoshanからダメージを受けると%blink_damage_cooldown%秒間使用できなくなる。
 
+DOTA_Tooltip_ability_item_swift_blink_Note0: |-
+  セルフキャストすると、自分のチームの泉の方向にブリンクする。
+
+DOTA_Tooltip_ability_item_swift_blink_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_modifier_item_swift_blink_buff: |-
+  Swift Blink
+
 DOTA_Tooltip_modifier_item_swift_blink_buff_Description: |-
   Agilityが%dMODIFIER_PROPERTY_STATS_AGILITY_BONUS%増加している。移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加し、ユニットをすり抜けて移動できる。
 
 DOTA_Tooltip_ability_item_arcane_blink_Description: |-
   <h1>アクティブ: Arcane Blink</h1>最大距離%blink_range%以内の選択した地点にテレポートする。<br><br>テレポート後、%heal_amount%体力と%mana_amount%マナを回復する。<br><br>Arcane Blinkは敵ヒーローまたはRoshanからダメージを受けると%blink_damage_cooldown%秒間使用できなくなる。
+
+DOTA_Tooltip_ability_item_arcane_blink_Note0: |-
+  セルフキャストすると、自分のチームの泉の方向にブリンクする。
+
+DOTA_Tooltip_ability_item_arcane_blink_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_modifier_item_arcane_blink_buff: |-
+  Arcane Blink
 
 DOTA_Tooltip_modifier_item_arcane_blink_buff_Description: |-
   キャスト範囲が%dMODIFIER_PROPERTY_CAST_RANGE_BONUS%%%増加している。
@@ -37817,6 +38247,9 @@ DOTA_Tooltip_modifier_item_bloodstone_active: |-
 
 DOTA_Tooltip_modifier_item_bloodstone_active_Description: |-
   スペルライフスティールが増加している。
+
+DOTA_Tooltip_ability_item_boots_Description: |-
+  移動速度ボーナスは複数の靴を持つことによって重複しない。
 
 DOTA_Tooltip_ability_item_boots_bonus_movement_speed: |-
   +$move_speed
@@ -37868,6 +38301,15 @@ DOTA_Tooltip_ability_item_broadsword_bonus_damage: |-
 DOTA_Tooltip_ability_item_buckler_Description: |-
   <h1>パッシブ: Buckler Aura</h1> 近くのプレイヤーユニットに%bonus_aoe_armor%アーマーを付与する。<br><br>範囲: %bonus_aoe_radius%
 
+DOTA_Tooltip_modifier_item_buckler_effect: |-
+  Buckler アーマーボーナス
+
+DOTA_Tooltip_modifier_item_buckler_effect_Description: |-
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%増加している。
+
+DOTA_Tooltip_ability_item_butterfly_Note0: |-
+  他の回避能力との重複効果は減少する。
+
 DOTA_Tooltip_ability_item_butterfly_bonus_agility: |-
   +$agi
 
@@ -37880,14 +38322,26 @@ DOTA_Tooltip_ability_item_butterfly_bonus_attack_speed: |-
 DOTA_Tooltip_ability_item_butterfly_bonus_damage: |-
   +$damage
 
+DOTA_Tooltip_modifier_item_butterfly_extra: |-
+  Flutter
+
+DOTA_Tooltip_modifier_item_butterfly_extra_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%ボーナス移動速度を得ている。
+
 DOTA_Tooltip_ability_item_chainmail_bonus_armor: |-
   +$armor
 
 DOTA_Tooltip_ability_item_cheese_Description: |-
   <h1>使用: Fondue</h1>%health_restore%HPと%mana_restore%マナを瞬時に回復する。
 
+DOTA_Tooltip_ability_item_cheese_Note0: |-
+  Cheeseは共有可能。
+
 DOTA_Tooltip_Ability_item_refresher_shard_Description: |-
   <h1>使用: Reset Cooldowns</h1>自身の全てのアビリティのクールダウンをリセットする。Refresher Orbとクールダウンを共有する。このアイテムのクールダウンはヒーローのメインインベントリ内でのみ進行する。
+
+DOTA_Tooltip_ability_item_refresher_shard_Note0: |-
+  Refresher Shardは共有可能。
 
 DOTA_Tooltip_ability_item_refresher_shard_bonus_health_regen: |-
   +$hp_regen
@@ -37903,6 +38357,12 @@ DOTA_Tooltip_ability_item_circlet_bonus_all_stats: |-
 
 DOTA_Tooltip_ability_item_wizard_hat_bonus_mana: |-
   +$mana
+
+DOTA_Tooltip_ability_item_fluffy_hat_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_falcon_blade_bonus_health: |-
+  +$health
 
 DOTA_Tooltip_ability_item_falcon_blade_bonus_mana_regen: |-
   +$mana_regen
@@ -38560,6 +39020,18 @@ DOTA_Tooltip_ability_item_ethereal_blade_bonus_agility: |-
 
 DOTA_Tooltip_ability_item_ethereal_blade_mana_regen_multiplier: |-
   %+マナ自然回復増幅
+
+DOTA_Tooltip_modifier_item_ethereal_blade_ethereal: |-
+  Ether Blast
+
+DOTA_Tooltip_modifier_item_ethereal_blade_ethereal_Description: |-
+  エーテル状態。受ける魔法ダメージが%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_DECREPIFY_UNIQUE%%%が増幅し、通常攻撃をすることもされることもできない。
+
+DOTA_Tooltip_modifier_item_ethereal_blade_slow: |-
+  Ethereal Blade スロー
+
+DOTA_Tooltip_modifier_item_ethereal_blade_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
 DOTA_Tooltip_ability_item_flask_Description: |-
   <h1>使用: Salve</h1> 対象は%buff_duration%秒間%health_regen%体力自然回復を得る。<br><br>もし敵ヒーロ―またはRoshanに攻撃された場合、効果は切れる。<br><br>味方に対して使用すると毎秒の回復量が半分になる。
@@ -39433,6 +39905,9 @@ DOTA_Tooltip_ability_item_magic_stick_Description: |-
 
 DOTA_Tooltip_ability_item_magic_stick_Note0: |-
   範囲1200の中にいる見えている敵がスキルを使用した時にチャージを得る。
+
+DOTA_Tooltip_ability_item_magic_stick_Note1: |-
+  特定のスキルやアイテムによってはチャージが得られない。
 
 DOTA_Tooltip_ability_item_magic_wand_Description: |-
   <h1>アクティブ: Energy Charge</h1> チャージごとに%restore_per_charge%体力とマナを即座に回復する。<br><br> 最大%max_charges%チャージ。見えている敵が周囲%charge_radius%以内でスキルを使用したとき、チャージがたまる。
@@ -40717,8 +41192,14 @@ DOTA_Tooltip_modifier_item_ancient_janggo_active_Description: |-
 DOTA_Tooltip_Ability_item_medallion_of_courage_Description: |-
   <h1>アクティブ: Valor</h1>味方に使用した場合は%ally_armor%アーマー付与し、敵に使用した場合は%enemy_armor%アーマー減少させる効果を%duration%秒間付与する。自分自身に対しては発動できない。
 
+DOTA_Tooltip_modifier_item_medallion_of_courage_armor_reduction: |-
+  Medallion of Courage
+
 DOTA_Tooltip_modifier_item_medallion_of_courage_armor_reduction_Description: |-
   アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
+
+DOTA_Tooltip_modifier_item_medallion_of_courage_armor_addition: |-
+  Medallion of Courage
 
 DOTA_Tooltip_modifier_item_medallion_of_courage_armor_addition_Description: |-
   アーマーが %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS% 増加している。
