@@ -20250,6 +20250,36 @@ DOTA_Tooltip_modifier_oracle_diviners_deck_the_world: |-
 DOTA_Tooltip_modifier_oracle_diviners_deck_the_world_Description: |-
   Intelligenceが%dMODIFIER_PROPERTY_STATS_INTELLECT_BONUS_PERCENTAGE%%%増加している。
 
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_lovers_next: |-
+  The Lovers - 次のTarot Card
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_lovers_next_Description: |-
+  Oracleは次にThe Loversを引く。
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_lovers: |-
+  The Lovers
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_lovers_Description: |-
+  %dMODIFIER_PROPERTY_HEAL_AMPLIFY_PERCENTAGE_SOURCE%%%回復増幅を得ている。
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_tower_next: |-
+  The Tower - 次のTarot Card
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_tower_next_Description: |-
+  Oracleは次にThe Towerを引く。
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_tower: |-
+  The Tower
+
+DOTA_Tooltip_modifier_oracle_diviners_deck_the_tower_Description: |-
+  受けるダメージを%dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT%吸収している。
+
+DOTA_Tooltip_ability_techies_land_mines: |-
+  Proximity Mines
+
+DOTA_Tooltip_ability_techies_land_mines_Description: |-
+  不可視の爆弾を植え付ける。トゥルーサイトで看破できないが、効果範囲%radius%に敵ユニットが近づくと見えるようになる。%proximity_threshold%秒範囲内に敵が居続けると爆発してダメージと一時的な魔法耐性減少を与える。爆発は効果範囲%min_distance%内にいる対象に最大ダメージを与え、離れるほどダメージは減少し、最小ダメージは%outer_damage%%%である。建造物には%building_damage_pct%%% ダメージを与える。
+
 DOTA_Tooltip_ability_techies_land_mines_radius: |-
   爆発範囲:
 
@@ -20258,6 +20288,9 @@ DOTA_Tooltip_ability_techies_land_mines_mres_reduction: |-
 
 DOTA_Tooltip_ability_techies_land_mines_burn_duration: |-
   デバフ効果時間:
+
+DOTA_Tooltip_Ability_techies_land_mines_tooltip_health_pips: |-
+  地雷目盛り体力:
 
 DOTA_Tooltip_ability_techies_land_mines_Note0: |-
   別のProximity Mineの範囲%placement_radius%内に設置することはできない。
@@ -20271,6 +20304,9 @@ DOTA_Tooltip_ability_techies_land_mines_Note4: |-
 DOTA_Tooltip_ability_techies_land_mines_abilitydraft_note: |-
   Minefield Signアビリティも得る。
 
+DOTA_Tooltip_ability_techies_stasis_trap: |-
+  Stasis Trap
+
 DOTA_Tooltip_ability_techies_stasis_trap_cast_range_scepter_bonus: |-
   セプターボーナスキャスト範囲:
 
@@ -20280,6 +20316,27 @@ DOTA_Tooltip_ability_techies_stasis_trap_scepter_description: |-
 DOTA_Tooltip_ability_techies_stasis_trap_Note2: |-
   Stasis Trapsは中立クリープのスポーンを妨げない。
 
+DOTA_Tooltip_ability_techies_snare_trap: |-
+  Snare Trap
+
+DOTA_Tooltip_ability_techies_snare_trap_damage: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_techies_snare_trap_move_slow_pct: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_techies_snare_trap_cast_slow_pct: |-
+  %キャスト速度減少:
+
+DOTA_Tooltip_ability_techies_suicide: |-
+  Blast Off!
+
+DOTA_Tooltip_ability_techies_suicide_Description: |-
+  敵の真っ只中に突っ込み、衝撃で起爆し広範囲に及ぶダメージとスタンを与える。着弾時にTechiesは現在の体力に対する割合ダメージを受けるが、これにより死亡することはない。
+
+DOTA_Tooltip_ability_techies_suicide_Facet_techies_spleens_secret_sauce: |-
+  Blast Off!のダメージと自己ダメージが増加させる。
+
 DOTA_Tooltip_ability_techies_suicide_Lore: |-
   どこへ向かっているのだろうか？
 
@@ -20288,6 +20345,15 @@ DOTA_Tooltip_ability_techies_suicide_radius: |-
 
 DOTA_Tooltip_ability_techies_suicide_stun_duration: |-
   スタン効果時間:
+
+DOTA_Tooltip_ability_techies_suicide_hp_cost: |-
+  %割合自己ダメージ:
+
+DOTA_Tooltip_ability_techies_suicide_hp_dmg: |-
+  %ダメージ化最大体力:
+
+DOTA_Tooltip_ability_techies_suicide_Note0: |-
+  爆発による自身へのダメージはピュアで、Techies自身が死亡することはない。
 
 DOTA_Tooltip_ability_techies_suicide_Note1: |-
   このアビリティは木を破壊する。
@@ -20319,11 +20385,20 @@ DOTA_Tooltip_ability_techies_sticky_bomb_damage: |-
 DOTA_Tooltip_ability_techies_reactive_tazer: |-
   Reactive Tazer
 
+DOTA_Tooltip_ability_techies_reactive_tazer_Description: |-
+  対象の味方に電撃をまとわせ、短い間ボーナス移動速度を与える。効果中に攻撃してきた敵にディスアームと基本ディスペルを与える。<br><br>効果終了時か、サブアビリティを使って終了させたとき、電撃は爆発し、範囲内にいるすべての敵にディスアームとダメージを与える。
+
 DOTA_Tooltip_ability_techies_reactive_tazer_duration: |-
   バフ効果時間:
 
+DOTA_Tooltip_ability_techies_reactive_tazer_explosion_radius: |-
+  爆発範囲:
+
 DOTA_Tooltip_ability_techies_reactive_tazer_disarm_duration: |-
   ディスアーム効果時間:
+
+DOTA_Tooltip_ability_techies_reactive_tazer_damage: |-
+  ダメージ:
 
 DOTA_Tooltip_ability_techies_reactive_tazer_bonus_ms: |-
   %移動速度ボーナス:
@@ -20334,8 +20409,14 @@ DOTA_Tooltip_ability_techies_reactive_tazer_stop: |-
 DOTA_Tooltip_ability_techies_reactive_tazer_stop_Description: |-
   Reactive Tazerをすぐに爆発させる。
 
+DOTA_Tooltip_ability_techies_remote_mines: |-
+  Remote Mines
+
 DOTA_Tooltip_ability_techies_remote_mines_scepter_description: |-
   ダメージとキャスト範囲が増加する。
+
+DOTA_Tooltip_ability_techies_remote_mines_abilitydraft_note: |-
+  Minefield Signアビリティも獲得する。
 
 DOTA_Tooltip_ability_techies_remote_mines_cast_range_scepter_bonus: |-
   セプターボーナスキャスト範囲:
@@ -20343,8 +20424,26 @@ DOTA_Tooltip_ability_techies_remote_mines_cast_range_scepter_bonus: |-
 DOTA_Tooltip_ability_techies_remote_mines_damage_scepter: |-
   セプターダメージ:
 
+DOTA_Tooltip_ability_techies_focused_detonate: |-
+  Detonate M.A.D.
+
+DOTA_Tooltip_ability_techies_focused_detonate_Description: |-
+  設置したM.A.D.を爆発させる。
+
+DOTA_Tooltip_ability_techies_remote_mines_self_detonate: |-
+  PINPOINT DETONATE
+
 DOTA_Tooltip_ability_techies_remote_mines_self_detonate_Lore: |-
   爆！発！
+
+DOTA_Tooltip_ability_techies_minefield_sign: |-
+  Minefield Sign
+
+DOTA_Tooltip_ability_techies_minefield_sign_Description: |-
+  注意書きの看板を設置し、周囲のProximity Mineを無敵にして与えるダメージを%bonus_mine_damage_pct%%%増やす。この看板は同時に1つまでしか存在できない。%lifetime%秒間持続する。<br><br>敵ヒーローが看板の周囲%trigger_radius%以内に立ち入ったとき、看板の周囲%aura_radius%の範囲を%minefield_duration%秒間地雷原にする。敵ヒーローが地雷原の中で移動するたびに爆発し、範囲ダメージを与える。地雷原の効果が終了するとMinefield Signは破壊される。
+
+DOTA_Tooltip_ability_techies_minefield_sign_lifetime: |-
+  SIGN持続時間:
 
 DOTA_Tooltip_ability_techies_minefield_sign_Lore: |-
   足元に気を付けな！
@@ -20355,11 +20454,77 @@ DOTA_Tooltip_ability_techies_minefield_sign_scepter_move_damage: |-
 DOTA_Tooltip_ability_techies_minefield_sign_scepter_move_amt: |-
   起爆する移動距離:
 
+DOTA_Tooltip_ability_techies_mutually_assured_destruction: |-
+  M.A.D.
+
+DOTA_Tooltip_ability_techies_mutually_assured_destruction_Description: |-
+  Techiesは最大マナに応じた割合マナ自然回復を持っている。<br><br>また、Techiesが死んだときに爆発する樽を残し、%explosion_delay%秒後に爆発して周囲の敵にダメージを与える。このダメージはTechiesの最大マナに基づいている。
+
+DOTA_Tooltip_ability_techies_mutually_assured_destruction_Note0: |-
+  ブレイクはボーナスマナ自然回復を無効化する。
+
+DOTA_Tooltip_ability_techies_mutually_assured_destruction_bonus_mana_as_mana_regen: |-
+  %マナ割合自然回復:
+
+DOTA_Tooltip_ability_techies_mutually_assured_destruction_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_techies_mutually_assured_destruction_base_damage: |-
+  基本ダメージ:
+
+DOTA_Tooltip_ability_techies_mutually_assured_destruction_max_mana_pct_as_damage: |-
+  %ダメージ化最大マナ:
+
+DOTA_Tooltip_ability_techies_mutually_assured_destruction_shard_Description: |-
+  アクティブアビリティとしてM.A.D.を習得する。最大マナからのダメージの割合が増える。Techiesはサブアビリティで手動で爆発できるM.A.D.を設置できるようになる。同時に設置できるM.A.D.は1つのみ。
+
+DOTA_Tooltip_ability_techies_mutually_assured_destruction_current_damage: |-
+  現在のダメージ:
+
+DOTA_Tooltip_ability_techies_mutually_assured_destruction_current_mana_regen: |-
+  現在のマナ自然回復:
+
+DOTA_Tooltip_ability_techies_mutually_assured_destruction_tooltip_health_pips: |-
+  目盛り体力:
+
+npc_dota_techies_innate_mine: |-
+  M.A.D.
+
+DOTA_Tooltip_ability_techies_squees_scope: |-
+  Squee's Scope
+
+DOTA_Tooltip_ability_techies_squees_scope_Description: |-
+  Techiesは攻撃速度が1上がるにつき、攻撃範囲%attack_range_tooltip%が広がり、攻撃の飛翔体の速度が速くなる。
+
+DOTA_Tooltip_facet_techies_spleens_secret_sauce: |-
+  Spleen's Secret Sauce
+
+DOTA_Tooltip_Facet_techies_spleens_secret_sauce_Description: |-
+  Blast Off!のダメージと自己ダメージが増加させる。
+
+DOTA_Tooltip_ability_techies_spoons_stash: |-
+  Spoon's Stash
+
+DOTA_Tooltip_ability_techies_spoons_stash_Description: |-
+  Techiesがクラフトした中立アイテムは過去に選択したエンチャントの効果も得る。
+
+DOTA_Tooltip_ability_techies_spoons_stash_Note0: |-
+  2つ目のティア5の中立アイテムをクラフトした後に重ねられるティア5エンチャントは1つだけ。
+
+DOTA_Tooltip_ability_techies_spoons_stash_Note1: |-
+  Divine RegaliaのExaltedの効果で失われるエンチャントは直近に取得したティア5のエンチャントのみ。
+
 DOTA_Tooltip_modifier_techies_reactive_tazer_disarmed: |-
   Tazered
 
 DOTA_Tooltip_modifier_techies_reactive_tazer_disarmed_Description: |-
   Reactive Tazerによってディスアームを受けている
+
+DOTA_Tooltip_modifier_techies_land_mines_charge_counter_Description: |-
+  Proximity Mineのチャージがあるときにのみ設置できる。チャージは時間経過とともにゆっくりと回復する。
+
+DOTA_Tooltip_modifier_techies_minefield_sign_aura: |-
+  Minefield Sign
 
 DOTA_Tooltip_modifier_techies_sticky_bomb_slow: |-
   Sticky Bomb
@@ -20397,14 +20562,56 @@ DOTA_Tooltip_modifier_techies_minefield_sign_scepter: |-
 DOTA_Tooltip_modifier_techies_minefield_sign_scepter_Description: |-
   近くを通る敵にダメージを与える。
 
+DOTA_Tooltip_ability_winter_wyvern_arctic_burn: |-
+  Arctic Burn
+
+DOTA_Tooltip_ability_winter_wyvern_arctic_burn_Description: |-
+  Winter Wyvernは北極の風に乗って空を舞い、地形を無視して移動できる。舞い上がっている間、攻撃はより遠くへ、より速く移動し、魔法のフリーズで敵の動きを鈍らせ、毎秒現在の体力の%percent_damage%%%を奪う。
+
+DOTA_Tooltip_ability_winter_wyvern_arctic_burn_scepter_description: |-
+  Arctic Burnがトグル可能になり、起動中に毎秒マナを消費するようになる。Winter Wyvernの移動速度が増加させる。
+
 DOTA_Tooltip_ability_winter_wyvern_arctic_burn_mana_cost_scepter: |-
   毎秒消費マナ:
 
 DOTA_Tooltip_ability_winter_wyvern_arctic_burn_movement_scepter: |-
   %移動速度:
 
+DOTA_Tooltip_ability_winter_wyvern_arctic_burn_Note0: |-
+  Roshanはこのアビリティの影響を受けない。
+
+DOTA_Tooltip_ability_winter_wyvern_arctic_burn_Note1: |-
+  Winter Wyvernの攻撃ポイントが%attack_point%遅くなる。
+
+DOTA_Tooltip_ability_winter_wyvern_arctic_burn_Note2: |-
+  Arctic Burnによるスローとダメージはディスペル可能。
+
+DOTA_Tooltip_ability_winter_wyvern_splinter_blast: |-
+  Splinter Blast
+
+DOTA_Tooltip_ability_winter_wyvern_splinter_blast_Description: |-
+  脆い氷のボールをユニットに向けて発射する。氷は衝撃で砕け散り、指定した対象には何の影響も与えないが、範囲%split_radius%内にいる近くの敵にダメージを与える破片を飛ばす。これらの破片を受けた敵は%movespeed_slow_tooltip%%%スローを受ける。
+
 DOTA_Tooltip_ability_winter_wyvern_splinter_blast_damage: |-
   ダメージ:
+
+DOTA_Tooltip_ability_winter_wyvern_splinter_blast_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_winter_wyvern_splinter_blast_Note0: |-
+  最初の飛翔体は、%projectile_speed%速度で移動する。
+
+DOTA_Tooltip_ability_winter_wyvern_splinter_blast_Note1: |-
+  最初の飛翔体はディスジョイント出来ず、Winter Wyvern自身を対象とすることもできない。
+
+DOTA_Tooltip_ability_winter_wyvern_cold_embrace: |-
+  Cold Embrace
+
+DOTA_Tooltip_ability_winter_wyvern_cold_embrace_facet_winter_wyvern_winterproof: |-
+  Cold Embranceが建造物に発動可能になる。建造物を回復はしない。味方ユニットが氷の繭から出てきたときにボーナス攻撃ダメージを与えるようになる。建造物がGlyph of FortificationとCold Embraceの両方の効果を受けている間は効果時間を消費しない。
+
+DOTA_Tooltip_ability_winter_wyvern_cold_embrace_shard_description: |-
+  クールダウンを%shard_cooldown_reduction%秒減少させる。氷の繭が開いたとき、味方ユニットにボーナス攻撃ダメージを与えるようになる。
 
 DOTA_Tooltip_ability_winter_wyvern_cold_embrace_abilitydraft_note: |-
   <span class="ADWarning"> <b>Splinter Blast</b>を習得していないとシャードのアップグレードができない。</span>
@@ -20412,14 +20619,230 @@ DOTA_Tooltip_ability_winter_wyvern_cold_embrace_abilitydraft_note: |-
 DOTA_Tooltip_ability_winter_wyvern_cold_embrace_heal_percentage: |-
   %最大秒間体力回復量:
 
+DOTA_Tooltip_ability_winter_wyvern_cold_embrace_damage_buff_pct: |-
+  %ボーナス攻撃ダメージ:
+
+DOTA_Tooltip_ability_winter_wyvern_cold_embrace_damage_buff_duration: |-
+  ダメージバフ効果時間:
+
+DOTA_Tooltip_ability_winter_wyvern_winters_curse: |-
+  Winter's Curse
+
+DOTA_Tooltip_ability_winter_wyvern_winters_curse_Description: |-
+  敵をその場で凍らせ、対象の近くにいる敵に呪いをかけディスペルを与え、凍った味方に攻撃速度を上げて攻撃させる。凍結した味方と呪いをかけられた味方は、自身や自身が支配しているユニットからのダメージを除いて、敵からのダメージを受けない。自身や自身が支配しているユニットからの魔法ダメージは増幅される。敵ヒーローが後から範囲内に入っても呪いの効果を受ける。
+
+DOTA_Tooltip_ability_winter_wyvern_winters_curse_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_winter_wyvern_winters_curse_damage_reduction: |-
+  %ダメージ軽減:
+
+DOTA_Tooltip_ability_winter_wyvern_winters_curse_bonus_attack_speed: |-
+  攻撃速度:
+
+DOTA_Tooltip_ability_winter_wyvern_winters_curse_duration: |-
+  最低効果時間:
+
+DOTA_Tooltip_ability_winter_wyvern_winters_curse_max_duration: |-
+  最大効果時間:
+
+DOTA_Tooltip_ability_winter_wyvern_winters_curse_bonus_duration_per_hero: |-
+  ヒーロー毎ボーナス効果時間:
+
+DOTA_Tooltip_ability_winter_wyvern_winters_curse_bonus_duration_per_creep: |-
+  クリープ毎ボーナス効果時間:
+
+DOTA_Tooltip_ability_winter_wyvern_winters_curse_Note0: |-
+  対象が対象の味方の攻撃によって死亡した場合、Winter Wyvernはキルゴールドを受け取る。
+
 DOTA_Tooltip_ability_winter_wyvern_winters_curse_Note1: |-
   対象の周囲の味方ではなく、対象のスペル耐性のみを貫通する。
+
+DOTA_Tooltip_modifier_winter_wyvern_arctic_burn_flight: |-
+  Arctic Burn Flight
 
 DOTA_Tooltip_modifier_winter_wyvern_arctic_burn_flight_Description: |-
   飛んでいる。攻撃はより遠くへ、より速く移動し、現在の体力の一部を燃焼させて、移動速度を減少させる。
 
+DOTA_Tooltip_modifier_winter_wyvern_arctic_burn_slow: |-
+  Arctic Burn Slow
+
+DOTA_Tooltip_modifier_winter_wyvern_arctic_burn_slow_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%遅くなり、1秒あたりの現在の体力の何割かを失う。
+
+DOTA_Tooltip_modifier_winter_wyvern_splinter_blast_slow: |-
+  Splinter Blast Slow
+
+DOTA_Tooltip_modifier_winter_wyvern_cold_embrace: |-
+  Cold Embrace
+
+DOTA_Tooltip_modifier_winter_wyvern_winterproof: |-
+  Winterproof
+
+DOTA_Tooltip_modifier_winter_wyvern_winterproof_Description: |-
+  基本ダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_modifier_winter_wyvern_winters_curse: |-
+  Winter's Curse
+
+DOTA_Tooltip_modifier_winter_wyvern_winters_curse_aura: |-
+  Winter's Curse Target
+
+DOTA_Tooltip_ability_winter_wyvern_eldwurm_scholar: |-
+  Eldwurm Scholar
+
+DOTA_Tooltip_ability_winter_wyvern_eldwurm_scholar_Description: |-
+  敵ヒーローがWinter Wyvernの周囲%xp_gain_range%以内でアルティメットアビリティを発動するたびに、そのアビリティのマナコストの%mana_to_xp_percentage%%%と等しい経験値を受け取る。
+
+DOTA_Tooltip_ability_winter_wyvern_accelerated_learning: |-
+  Eldwurm Studies
+
+DOTA_Tooltip_ability_winter_wyvern_essence_of_the_blueheart: |-
+  Essence of the Blueheart
+
+DOTA_Tooltip_ability_winter_wyvern_essence_of_the_blueheart_Description: |-
+  Winter Wyvernによる体力回復はマナも回復する。
+
+DOTA_Tooltip_ability_winter_wyvern_essence_of_the_blueheart_restore_pct: |-
+  %マナ化回復:
+
+DOTA_Tooltip_ability_winter_wyvern_dragon_sight: |-
+  Dragon Sight
+
+DOTA_Tooltip_ability_winter_wyvern_dragon_sight_Description: |-
+  Winter Wyvernは攻撃範囲が%attack_range_min%を超えるとボーナスダメージを得る。
+
+DOTA_Tooltip_ability_winter_wyvern_dragon_sight_damage_per_ten_attack_range_tooltip: |-
+  10攻撃範囲毎ダメージ:
+
+DOTA_Tooltip_modifier_winter_wyvern_dragon_sight: |-
+  Dragon Sight
+
+DOTA_Tooltip_modifier_winter_wyvern_dragon_sight_Description: |-
+  攻撃範囲から%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%のボーナスダメージを得ている。
+
+DOTA_Tooltip_Facet_winter_wyvern_winterproof: |-
+  Winterproof
+
+DOTA_Tooltip_Facet_winter_wyvern_winterproof_Description: |-
+  Cold Embraceが建造物に発動可能になる。建造物は回復しない。味方のユニットと建物は氷の繭から出る際にボーナス攻撃ダメージを得る。
+
+DOTA_Tooltip_Facet_winter_wyvern_recursive: |-
+  Recursive
+
+DOTA_Tooltip_Facet_winter_wyvern_recursive_Description: |-
+  Winter's Curseの対象が死んだ場合、最も体力が低い他のヒーローに再発動する。
+
+DOTA_Tooltip_Ability_winter_wyvern_eldwurms_edda: |-
+  Eldwurm's Edda
+
+DOTA_Tooltip_Ability_winter_wyvern_eldwurms_edda_Description: |-
+  Winter WyvernにアイテムEldwurm's Eddaを与える。消費することでアビリティのレベルと最大レベルを1つ上昇させ、基本Intelligenceもその時点での%tooltip_int_pct%%%分増やす。
+
+DOTA_Tooltip_ability_arc_warden_flux_Description: |-
+  孤立している敵ユニットに不安定なエネルギーの渦を注ぎ込み、スローさせ毎秒ダメージを与える。対象のすぐ近くに他の敵ユニットがいる場合、ダメージは与えない。
+
+DOTA_Tooltip_ability_arc_warden_flux_scepter_description: |-
+  Fluxが対象が1人の時サイレンスも与えるようになり、ダメージと持続時間も多くなる。
+
+DOTA_Tooltip_ability_arc_warden_flux_damage_per_second: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_arc_warden_flux_move_speed_slow_pct: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_arc_warden_magnetic_field_Description: |-
+  Arc Wardenは磁気エネルギーでできたドーム状のフィールドを展開する。Magnetic Fieldの中にいる味方にボーナス攻撃速度を与え、フィールドの外側からの攻撃をすべて回避するようになる。また、Magnetic Fieldはルーンを引き寄せ、取り込まれたルーンは自動的に使用される。
+
+DOTA_Tooltip_ability_arc_warden_magnetic_field_Facet_arc_warden_power_capture: |-
+  Magnetic Fieldが近くにあるルーンを引き寄せるようになる。Magnetic Fieldに取り込まれたルーンは自動的に使用される。
+
 DOTA_Tooltip_ability_arc_warden_magnetic_field_shard_slow_pct: |-
   %移動速度減少:
+
+DOTA_Tooltip_ability_arc_warden_magnetic_field_rune_pull_strength: |-
+  ルーンを引っ張る強さ:
+
+DOTA_Tooltip_ability_arc_warden_magnetic_field_rune_pull_radius: |-
+  ルーンを引っ張る範囲:
+
+DOTA_Tooltip_ability_arc_warden_magnetic_field_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_arc_warden_magnetic_field_attack_speed_bonus: |-
+  攻撃速度ボーナス:
+
+DOTA_Tooltip_ability_arc_warden_magnetic_field_evasion_chance: |-
+  %回避ボーナス:
+
+DOTA_Tooltip_ability_arc_warden_spark_wraith_Description: |-
+  少し時間をかけてSpark Wraithを召喚し、周囲に敵が近づくまで監視させる。敵を見つけると、そのユニットに飛びつき魔法ダメージと移動速度減少を与える。
+
+DOTA_Tooltip_ability_arc_warden_spark_wraith_base_activation_delay: |-
+  遅延時間:
+
+DOTA_Tooltip_ability_arc_warden_spark_wraith_spark_damage_base: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_arc_warden_spark_wraith_wraith_speed_base: |-
+  WRAITH速度:
+
+DOTA_Tooltip_ability_arc_warden_spark_wraith_ministun_duration: |-
+  速度減少効果時間:
+
+DOTA_Tooltip_ability_arc_warden_tempest_double_Description: |-
+  分かたれた自らのかけらで一時的に体を構築し、もう1人のArc Wardenを作り出す。クローンはほとんどの消耗品と死亡時に落とすアイテムを除き、本体が持っている全てのアイテムとスペルを使える。本体がアイテムやスペルを使用してもクローンの持つ同じものはクールダウン状態にならず、逆の場合もまた同じ。<br><br>敵によってクローンがキルされた場合、敵はゴールドと経験値を獲得し、このアビリティはクールダウン状態になる。<br><br>Tempest Doubleは時間が経過すると徐々に自我が失われ、移動速度と命中率が下がっていく。
+
+DOTA_Tooltip_ability_arc_warden_tempest_double_Facet_arc_warden_runed_replica: |-
+  Tempest Doubleは%rune_duration%秒間持続するパワールーンの効果を持って召喚されるようになる。<br><br>レベル1 - アルケーン<br><br>レベル2 - アルケーン+インビジビリティ<br><br>レベル3 - アルケーン+インビジビリティ+ヘイスト
+
+DOTA_Tooltip_ability_arc_warden_tempest_double_shard_description: |-
+  Tempest Doubleが構築されたとき、アルケーン、インビジビリティ、ヘイストのルーンの効果を%rune_duration%秒間獲得される。<br><br>これにより、Runic Infusionの効果は発生しない。
+
+DOTA_Tooltip_ability_arc_warden_tempest_double_bounty_gold: |-
+  賞金:
+
+DOTA_Tooltip_ability_arc_warden_tempest_double_max_blind_chance: |-
+  %最大ミス確率:
+
+DOTA_Tooltip_ability_arc_warden_tempest_double_max_slow: |-
+  %最大自己スロー:
+
+DOTA_Tooltip_Facet_arc_warden_runed_replica: |-
+  Runed Replica
+
+DOTA_Tooltip_Facet_arc_warden_runed_replica_Description: |-
+  Tempest Doubleは{s:bonus_rune_duration}秒間持続するパワールーンの効果を持って召喚されるようになる。<br><br>レベル1 - アルケーン<br><br>レベル2 - アルケーン+インビジビリティ<br><br>レベル3 - アルケーン+インビジビリティ+ヘイスト
+
+DOTA_Tooltip_Facet_arc_warden_power_capture: |-
+  Power Capture
+
+DOTA_Tooltip_Facet_arc_warden_power_capture_Description: |-
+  Magnetic Fieldがルーンを引き寄せるようになる。Arc Wardenはパワールーンを起動すると、全ての属性に永続的な+{s:bonus_all_attribute_bonus_per_stack}ボーナスを得る。
+
+DOTA_Tooltip_Facet_arc_warden_order: |-
+  Order
+
+DOTA_Tooltip_Facet_arc_warden_disorder: |-
+  Disorder
+
+DOTA_Tooltip_ability_arc_warden_runic_infusion: |-
+  Runic Infusion
+
+DOTA_Tooltip_ability_arc_warden_runic_infusion_Description: |-
+  パワールーンを自分自身に組み込む。Arc Wardenか、そのTempest Doubleがパワールーンを確保するたびに、自身の全属性に+%all_attribute_bonus_per_stack%ボーナスが永続的に付与される。
+
+DOTA_Tooltip_ability_arc_warden_runic_infusion_Facet_arc_warden_power_capture: |-
+  パワールーンを自身に組み込むようになる。Arc WardenかTempest Doubleがパワールーンを起動するたびに自身の全属性に永続的な+%all_attribute_bonus_per_stack%ボーナスを得る。
+
+DOTA_Tooltip_modifier_arc_warden_runic_infusion: |-
+  Power Capture
+
+DOTA_Tooltip_modifier_arc_warden_runic_infusion_Description: |-
+  自身にパワールーンを取り込んだ。全属性が永続的に+%fMODIFIER_PROPERTY_STATS_AGILITY_BONUS%増加している。
+
+DOTA_Tooltip_modifier_arc_warden_runic_infusion_PostGame: |-
+  自身に取り込んだパワールーン。
 
 DOTA_Tooltip_modifier_arc_warden_flux_Description: |-
   周囲に味方がいない場合、毎秒%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%ダメージと移動速度減少を受けている。
@@ -20433,6 +20856,18 @@ DOTA_Tooltip_modifier_arc_warden_magnetic_field_evasion: |-
 DOTA_Tooltip_modifier_arc_warden_magnetic_field_evasion_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_modifier_arc_warden_tempest_double_debuff: |-
+  Fracturing
+
+DOTA_Tooltip_modifier_arc_warden_tempest_double_debuff_Description: |-
+  自我を失っている。%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%のスローを受けている。攻撃が%dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%の確率でミスする。
+
+DOTA_Tooltip_ability_monkey_king_tree_dance_Description: |-
+  木に飛び乗ってPrimal Springを発動できるようになる。乗っている木が破壊されるとMonkey kingは木から落ち、%unperched_stunned_duration%秒間スタンする。ダメージを受けるとこのアビリティはしばらくクールダウン状態になる。
+
+DOTA_Tooltip_ability_monkey_king_tree_dance_Facet_monkey_king_simian_stride: |-
+  Tree Danceの最大レベルを増やす。レベル%max_level%のTree Danceはクールダウンが無くなる。
+
 DOTA_Tooltip_ability_monkey_king_primal_spring_Description: |-
   チャネリングし、木から跳ね飛び、着陸地点の敵にダメージと移動速度減少を与える。
 
@@ -20442,14 +20877,62 @@ DOTA_Tooltip_ability_monkey_king_primal_spring_impact_slow_duration: |-
 DOTA_Tooltip_Ability_monkey_king_primal_spring_abilitychanneltime: |-
   最大詠唱時間:
 
+DOTA_Tooltip_ability_monkey_king_boundless_strike_Description: |-
+  如意棒を巨大化させて地面を叩きつけ、直線上にいる敵をスタンさせてボーナスダメージ付きの攻撃のクリティカルダメージを与える。この攻撃はトゥルーストライクとなる。
+
+DOTA_Tooltip_ability_monkey_king_boundless_strike_shard_Description: |-
+  Boundless Strikeは最大時間チャネリングしたときの%spring_channel_pct%%%の威力のPrimal Springも与えるようになる。さらに、Boundless Strikeをオルトキャストする事もできるようになり、Monkey Kingが対象にした地点にジャンプしてPrimal Springのダメージを代わりに与えるようにできる。
+
+DOTA_Tooltip_ability_monkey_king_boundless_strike_strike_flat_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_monkey_king_boundless_strike_strike_crit_mult: |-
+  %クリティカルダメージ:
+
+DOTA_Tooltip_ability_monkey_king_jingu_mastery_Description: |-
+  Monkey Kingは如意棒の力を呼び覚ます。同じ敵ヒーローを一定回数攻撃すると如意棒が覚醒し、次の%charges%回の攻撃にダメージボーナスとライフスティールが追加される。
+
 DOTA_Tooltip_ability_monkey_king_jingu_mastery_Note3: |-
   自身へのJingu Masteryバフはディスペル可能。
+
+DOTA_Tooltip_ability_monkey_king_jingu_mastery_Note4: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_monkey_king_jingu_mastery_Note5: |-
+  ブレイクしても既存のスタックからのボーナスを無効にしない。
+
+DOTA_Tooltip_ability_monkey_king_jingu_mastery_bonus_damage: |-
+  ボーナスダメージ:
 
 DOTA_Tooltip_ability_monkey_king_jingu_mastery_lifesteal: |-
   %ライフスティール:
 
+DOTA_Tooltip_ability_monkey_king_jingu_mastery_max_duration: |-
+  バフ効果時間:
+
 DOTA_Tooltip_ability_monkey_king_mischief_movespeed: |-
   %ボーナス移動速度:
+
+DOTA_Tooltip_ability_monkey_king_mischief_AbilityCooldown: |-
+  クールダウン:
+
+DOTA_Tooltip_Facet_monkey_king_simian_stride: |-
+  Simian Stride
+
+DOTA_Tooltip_Facet_monkey_king_simian_stride_Description: |-
+  Tree Danceの最大レベルを増やす。レベル{s:bonus_max_level_tooltip}のTree Danceはクールダウンが無くなる。
+
+DOTA_Tooltip_Facet_monkey_king_wukongs_faithful: |-
+  Wukong's Faithful
+
+DOTA_Tooltip_Facet_monkey_king_wukongs_faithful_Description: |-
+  Monkey Kingの分身はより長い時間持ち、{s:bonus_leadership_time_buffer}秒までエリア外に出続けても消えなくなる。
+
+DOTA_Tooltip_Facet_monkey_king_transfiguration: |-
+  Changing of the Guard
+
+DOTA_Tooltip_Facet_monkey_king_transfiguration_Description: |-
+  Monkey KingがWukong's Commandの分身に変身することができるようになる。
 
 DOTA_Tooltip_ability_monkey_king_wukongs_command_abilitydraft_note: |-
   <b>Mischief</b>も獲得する
