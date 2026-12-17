@@ -1,8 +1,71 @@
+dota_ability_variable_health: |-
+  体力
+
+dota_ability_variable_mana: |-
+  マナ
+
+dota_ability_variable_armor: |-
+  アーマー
+
+dota_ability_variable_str: |-
+  STR
+
+dota_ability_variable_int: |-
+  INT
+
+dota_ability_variable_agi: |-
+  AGI
+
+dota_ability_variable_all: |-
+  全属性
+
+dota_ability_variable_primary_attribute: |-
+  主属性
+
+dota_ability_variable_hp_regen: |-
+  体力自然回復
+
 dota_ability_variable_lifesteal: |-
   ライフスティール
 
 dota_ability_variable_spell_lifesteal: |-
   スペルライフスティール
+
+dota_ability_variable_spell_lifesteal_hero_attacks: |-
+  ヒーローへの攻撃
+
+dota_ability_variable_spell_lifesteal_hero_spells: |-
+  ヒーローへのアビリティ
+
+dota_ability_variable_spell_lifesteal_creep_attacks: |-
+  クリープへの攻撃
+
+dota_ability_variable_spell_lifesteal_creep_spells: |-
+  クリープへのアビリティ
+
+dota_ability_variable_lifesteal_hero_attacks: |-
+  ヒーローへの攻撃
+
+dota_ability_variable_lifesteal_hero_spells: |-
+  ヒーローへのアビリティ
+
+dota_ability_variable_lifesteal_creep_attacks: |-
+  クリープへの攻撃
+
+dota_ability_variable_lifesteal_creep_spells: |-
+  クリープへのアビリティ
+
+dota_ability_variable_attack_range: |-
+  攻撃射程<font color='#7d7d7d'>(レンジのみ)</font>
+
+dota_ability_variable_attack_range_melee: |-
+  攻撃射程<font color='#7d7d7d'>(メレーのみ)</font>
+
+dota_ability_variable_attack_range_all: |-
+  攻撃範囲 <font color='#7d7d7d'>(メレー/レンジ)</font>
+
+dota_ability_variable_status_resist: |-
+  異常耐性
 
 dota_ability_variable_manacost_reduction: |-
   マナコスト減少
@@ -10,8 +73,248 @@ dota_ability_variable_manacost_reduction: |-
 dota_ability_variable_cooldown_reduction: |-
   クールダウン減少
 
+dota_ability_variable_max_mana_percentage: |-
+  最大マナボーナス
+
 dota_ability_variable_slow_resistance: |-
   スロー耐性
+
+dota_ability_variable_aoe_bonus: |-
+  効果範囲ボーナス
+
+dota_ability_variable_exclusive_movespeed: |-
+  ブーツ移動速度
+
+dota_ability_variable_healing_amp: |-
+  回復増幅
+
+dota_ability_variable_restoration_amp: |-
+  体力回復
+
+dota_ability_variable_damage_int_hero: |-
+  ダメージ (INTヒーロー)
+
+dota_ability_variable_damage_agi_hero: |-
+  ダメージ (AGIヒーロー)
+
+dota_ability_variable_damage_str_hero: |-
+  ダメージ (STRヒーロー)
+
+dota_ability_variable_damage_universal_hero: |-
+  ダメージ (UNIヒーロー)
+
+"npc_dota_hero_none:n": |-
+  --
+
+"npc_dota_hero_none__en:n": |-
+  --
+
+"npc_dota_hero_queenofpain:n": |-
+  Queen of Pain
+
+"npc_dota_hero_queenofpain__en:n": |-
+  Queen of Pain
+
+"npc_dota_hero_antimage:n": |-
+  Anti-Mage
+
+"npc_dota_hero_antimage__en:n": |-
+  Anti-Mage
+
+"npc_dota_hero_antimage_persona1:n": |-
+  Anti-Mage (Wei)
+
+"npc_dota_hero_antimage_persona1__en:n": |-
+  Anti-Mage (Wei)
+
+"npc_dota_hero_kunkka:n": |-
+  Kunkka
+
+"npc_dota_hero_kunkka__en:n": |-
+  Kunkka
+
+"npc_dota_hero_lina:n": |-
+  Lina
+
+"npc_dota_hero_lina__en:n": |-
+  Lina
+
+"npc_dota_hero_mirana:n": |-
+  Mirana
+
+"npc_dota_hero_mirana__en:n": |-
+  Mirana
+
+"npc_dota_hero_mirana_persona1:n": |-
+  Mirana (Dragon's Blood)
+
+"npc_dota_hero_mirana_persona1__en:n": |-
+  Mirana (Dragon's Blood)
+
+"npc_dota_hero_slardar:n": |-
+  Slardar
+
+"npc_dota_hero_slardar__en:n": |-
+  Slardar
+
+"npc_dota_hero_lion:n": |-
+  Lion
+
+"npc_dota_hero_lion__en:n": |-
+  Lion
+
+"npc_dota_hero_phantom_assassin:n": |-
+  Phantom Assassin
+
+"npc_dota_hero_phantom_assassin__en:n": |-
+  Phantom Assassin
+
+"npc_dota_hero_phantom_assassin_persona1:n": |-
+  Phantom Assassin (Asan)
+
+"npc_dota_hero_phantom_assassin_persona1__en:n": |-
+  Phantom Assassin (Asan)
+
+"npc_dota_hero_tidehunter:n": |-
+  Tidehunter
+
+"npc_dota_hero_tidehunter__en:n": |-
+  Tidehunter
+
+"npc_dota_hero_tidehunter_carnival:n": |-
+  Tidehunterオートマトン
+
+"npc_dota_hero_tidehunter_carnival__en:n": |-
+  Tidehunterオートマトン
+
+"npc_dota_hero_witch_doctor:n": |-
+  Witch Doctor
+
+"npc_dota_hero_witch_doctor__en:n": |-
+  Witch Doctor
+
+"npc_dota_hero_vengefulspirit:n": |-
+  Vengeful Spirit
+
+"npc_dota_hero_vengefulspirit__en:n": |-
+  Vengeful Spirit
+
+"npc_dota_hero_juggernaut:n": |-
+  Juggernaut
+
+"npc_dota_hero_juggernaut__en:n": |-
+  Juggernaut
+
+"npc_dota_hero_earthshaker:n": |-
+  Earthshaker
+
+"npc_dota_hero_earthshaker__en:n": |-
+  Earthshaker
+
+"npc_dota_hero_pudge:n": |-
+  Pudge
+
+"npc_dota_hero_pudge__en:n": |-
+  Pudge
+
+"npc_dota_hero_pudge_persona1:n": |-
+  Pudge (Toy Butcher)
+
+"npc_dota_hero_pudge_persona1__en:n": |-
+  Pudge (Toy Butcher)
+
+"npc_dota_hero_bane:n": |-
+  Bane
+
+"npc_dota_hero_bane__en:n": |-
+  Bane
+
+"npc_dota_hero_crystal_maiden:n": |-
+  Crystal Maiden
+
+"npc_dota_hero_crystal_maiden__en:n": |-
+  Crystal Maiden
+
+"npc_dota_hero_crystal_maiden_persona1:n": |-
+  Crystal Maiden (Wolf)
+
+"npc_dota_hero_crystal_maiden_persona1__en:n": |-
+  Crystal Maiden (Wolf)
+
+"npc_dota_hero_sven:n": |-
+  Sven
+
+"npc_dota_hero_sven__en:n": |-
+  Sven
+
+"npc_dota_hero_sven_carnival:n": |-
+  Svenオートマトン
+
+"npc_dota_hero_sven_carnival_en:n": |-
+  Svenオートマトン
+
+"npc_dota_hero_skeleton_king:n": |-
+  Wraith King
+
+"npc_dota_hero_skeleton_king__en:n": |-
+  Wraith King
+
+"npc_dota_hero_storm_spirit:n": |-
+  Storm Spirit
+
+"npc_dota_hero_storm_spirit__en:n": |-
+  Storm Spirit
+
+"npc_dota_hero_sand_king:n": |-
+  Sand King
+
+"npc_dota_hero_sand_king__en:n": |-
+  Sand King
+
+"npc_dota_hero_nevermore:n": |-
+  Shadow Fiend
+
+"npc_dota_hero_nevermore__en:n": |-
+  Shadow Fiend
+
+"npc_dota_hero_drow_ranger:n": |-
+  Drow Ranger
+
+"npc_dota_hero_drow_ranger__en:n": |-
+  Drow Ranger
+
+"npc_dota_hero_axe:n": |-
+  Axe
+
+"npc_dota_hero_axe__en:n": |-
+  Axe
+
+"npc_dota_hero_axe_carnival:n": |-
+  Axeオートマトン
+
+"npc_dota_hero_axe_carnival_en:n": |-
+  Axeオートマトン
+
+"npc_dota_hero_bloodseeker:n": |-
+  Bloodseeker
+
+"npc_dota_hero_bloodseeker__en:n": |-
+  Bloodseeker
+
+"npc_dota_hero_phantom_lancer:n": |-
+  Phantom Lancer
+
+"npc_dota_hero_phantom_lancer__en:n": |-
+  Phantom Lancer
+
+"npc_dota_hero_razor:n": |-
+  Razor
+
+"npc_dota_hero_razor__en:n": |-
+  Razor
+
+"npc_dota_hero_morphling:n": |-
+  Morphling
 
 "npc_dota_hero_kez:n": |-
   Kez
