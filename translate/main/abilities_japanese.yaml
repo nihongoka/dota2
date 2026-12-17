@@ -16749,14 +16749,98 @@ DOTA_Tooltip_modifier_rubick_curiosity: |-
 DOTA_Tooltip_modifier_rubick_curiosity_Description: |-
   アビリティを使ったヒーローを倒して得たCuriosity。
 
+DOTA_Tooltip_ability_special_bonus_unique_rubick_curiosity_factor: |-
+  {s:bonus_curiosity_factor}x Curiosityボーナス
+
+DOTA_Tooltip_modifier_rubick_curiosity_from_heroes_tracker: |-
+  Curiosity
+
+DOTA_Tooltip_modifier_rubick_curiosity_from_heroes_tracker_Description: |-
+  敵から獲得したCuriosity。
+
+DOTA_Tooltip_modifier_rubick_curiosity_from_heroes_tracker_PostGame: |-
+  Rubickが敵ヒーローから獲得したCuriosity。
+
+DOTA_Tooltip_ability_rubick_spell_steal: |-
+  Spell Steal
+
+DOTA_Tooltip_ability_rubick_spell_steal_Description: |-
+  Rubickは敵ヒーローの魔法の本質を研究することで、敵ヒーローが最後に使ったスペルの秘密を知ることができる。Rubickは自分のスペルであるかのようにそのスペルを数分間か死ぬまで使うことがでる。
+
+DOTA_Tooltip_ability_rubick_spell_steal_Facet_rubick_frugal_filch: |-
+  盗んだスペルのマナコストが減少する。
+
+DOTA_Tooltip_ability_rubick_spell_steal_scepter_description: |-
+  盗んで保持できるスペルの数が2つに増加する。キャスト範囲が増加し、セプター所持時の効果があればそれも適用される。
+
+DOTA_Tooltip_ability_rubick_spell_steal_shard_description: |-
+  盗んだスキルにシャード所持時の効果があれば適用する。
+
+DOTA_Tooltip_ability_rubick_spell_steal_Note0: |-
+  アイテムのアビリティは盗めない。
+
 DOTA_Tooltip_ability_rubick_spell_steal_Note1: |-
   自身がAghanim's Shardを持っている場合、Aghanim's Shardの能力を盗む。
+
+DOTA_Tooltip_ability_rubick_spell_steal_Note2: |-
+  スペル反射を誘発しない。
+
+DOTA_Tooltip_ability_rubick_spell_steal_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_rubick_spell_steal_cast_range_scepter: |-
   キャスト範囲:
 
+DOTA_Tooltip_ability_rubick_spell_steal_stolen_spell_cooldown_percent: |-
+  %盗んだスペルクールダウン減少:
+
+DOTA_Tooltip_ability_rubick_spell_steal_stolen_mana_reduction: |-
+  %盗んだスペルのマナコスト減少:
+
 DOTA_Tooltip_ability_rubick_empty1: |-
   Stolen Spell
+
+DOTA_Tooltip_ability_rubick_empty1_Description: |-
+  Spell Stealで獲得したスペルはこのスロットに置き換えられる。
+
+DOTA_Tooltip_ability_rubick_empty2: |-
+  Stolen Spell
+
+DOTA_Tooltip_ability_rubick_empty2_Description: |-
+  Spell Stealで獲得したスペルはこのスロットに置き換えられる。
+
+DOTA_Tooltip_ability_rubick_might_and_magus: |-
+  Might and Magus
+
+DOTA_Tooltip_ability_rubick_might_and_magus_Description: |-
+  Rubickがスペルを発動するたびにスタックする効果範囲ボーナスを獲得する。
+
+DOTA_Tooltip_ability_rubick_might_and_magus_aoe_bonus: |-
+  効果範囲:
+
+DOTA_Tooltip_ability_rubick_might_and_magus_magic_resist_bonus: |-
+  %魔法耐性ボーナス:
+
+DOTA_Tooltip_ability_rubick_might_and_magus_aoe_bonus_duration: |-
+  ボーナス効果時間:
+
+DOTA_Tooltip_modifier_rubick_might_and_magus: |-
+  Might and Magus
+
+DOTA_Tooltip_modifier_rubick_might_and_magus_Description: |-
+  スペルの効果範囲が%dMODIFIER_PROPERTY_AOE_BONUS_CONSTANT_STACKING%広くなっており、魔法耐性が%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%増加している。
+
+DOTA_Tooltip_modifier_rubick_arcane_supremacy: |-
+  Arcane Accumulation
+
+DOTA_Tooltip_modifier_rubick_arcane_supremacy_Description: |-
+  スペルの効果範囲が%dMODIFIER_PROPERTY_AOE_BONUS_CONSTANT_STACKING%増加している。
+
+DOTA_Tooltip_modifier_rubick_telekinesis: |-
+  Telekinesis
+
+DOTA_Tooltip_modifier_rubick_telekinesis_Description: |-
+  空中で固定されている。
 
 DOTA_Tooltip_modifier_rubick_telekinesis_stun: |-
   Telekinesis
@@ -16764,11 +16848,44 @@ DOTA_Tooltip_modifier_rubick_telekinesis_stun: |-
 DOTA_Tooltip_modifier_rubick_telekinesis_stun_Description: |-
   スタンを受けている。
 
+DOTA_Tooltip_modifier_rubick_fade_bolt_debuff: |-
+  Fade Bolt
+
+DOTA_Tooltip_modifier_rubick_fade_bolt_debuff_Description: |-
+  攻撃とスペルのダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_modifier_rubick_spell_steal: |-
+  Spell Steal
+
+DOTA_Tooltip_modifier_rubick_spell_steal_Description: |-
+  スペルを盗んだ。
+
+DOTA_Tooltip_Facet_rubick_frugal_filch: |-
+  Frugal Filch
+
+DOTA_Tooltip_Facet_rubick_arcane_accumulation: |-
+  Arcane Accumulation
+
+DOTA_Tooltip_Facet_rubick_arcane_accumulation_Description: |-
+  スペルを発動するとそれ以降のスペルの効果範囲が一時的に増加する。
+
+DOTA_Tooltip_Facet_rubick_frugal_filch_Description: |-
+  盗んだスペルのマナコストが減少する。
+
 DOTA_Tooltip_ability_disruptor_thunder_strike_Description: |-
   対象を雷撃で複数回攻撃する。雷撃のたびに対象とその狭い周囲にダメージを与え、移動速度と攻撃速度を%slow_amount%%%、%slow_duration%秒スローする。対象の視界を得る。
 
+DOTA_Tooltip_ability_disruptor_thunder_strike_Facet_disruptor_thunderstorm: |-
+  Thunder StrikeはKinetic Field内の全ての敵にも命中する。Thunder Strikeのスロー持続時間が%slow_duration%秒に伸びる。
+
 DOTA_Tooltip_ability_disruptor_thunder_strike_shard_description: |-
   Thunder Strikeのキャスト範囲と雷撃回数を増加させる。また、地点指定できるようになり、その場で最大%shard_ground_delay%秒間発動しないまま留まり、範囲内に入った最初の敵に付く。
+
+DOTA_Tooltip_ability_disruptor_glimpse_Description: |-
+  対象ヒーローを%backtrack_time%秒前の位置にテレポートさせる。  対象がイリュージョンの場合は即死させる。移動させた距離に応じたダメージを上限付きで与える。
+
+DOTA_Tooltip_ability_disruptor_glimpse_damage_to_distance_pct: |-
+  %GLIMPSE距離毎のダメージ:
 
 DOTA_Tooltip_ability_disruptor_glimpse_min_damage: |-
   最小ダメージ:
@@ -16776,17 +16893,125 @@ DOTA_Tooltip_ability_disruptor_glimpse_min_damage: |-
 DOTA_Tooltip_ability_disruptor_glimpse_max_damage: |-
   最大ダメージ:
 
+DOTA_Tooltip_Facet_disruptor_thunderstorm: |-
+  Thunderstorm
+
+DOTA_Tooltip_Facet_disruptor_thunderstorm_Description: |-
+  Thunder StrikeはKinetic Field内の全ての敵にも命中する。Thunder Strikeのスロー持続時間が増加する。
+
+DOTA_Tooltip_Facet_disruptor_line_walls: |-
+  Kinetic Fence
+
+DOTA_Tooltip_Facet_disruptor_line_walls_Description: |-
+  Kinetic Fieldを別の通れない壁を作り出すスペルに置き換える。
+
+DOTA_Tooltip_Facet_disruptor_conduit: |-
+  Transference
+
+DOTA_Tooltip_Facet_disruptor_conduit_Description: |-
+  Electromagnetic Repulsionが味方に対して手動で発動できるようになり、更にDisruptorの現在の体力の割合に応じたダメージを与えるようになる。
+
 DOTA_Tooltip_ability_disruptor_kinetic_field_Note0: |-
   デバフ無効を持つユニットはバリアー壁を通り抜けることができる。
+
+DOTA_Tooltip_ability_disruptor_kinetic_field_shard_Description: |-
+  Kinetic Fieldに触れた敵に%strike_knockback_pct_tooltip_only%%%弱いElectromagnetic Repulsionによるノックバックを与えるようになる。
+
+DOTA_Tooltip_ability_disruptor_kinetic_fence: |-
+  Kinetic Fence
+
+DOTA_Tooltip_ability_disruptor_kinetic_fence_Description: |-
+  短時間の間、敵が通り抜けることができないKineticエネルギーで満ちた壁を作り出す。  Kinetic Wallに触れた敵は%strike_knockback_pct_tooltip_only%%%弱いElectromagnetic Repulsionによるノックバックを受ける。
+
+DOTA_Tooltip_ability_disruptor_kinetic_fence_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_disruptor_kinetic_fence_wall_width: |-
+  長さ:
+
+DOTA_Tooltip_ability_disruptor_kinetic_fence_formation_time: |-
+  作成遅延:
+
+DOTA_Tooltip_ability_disruptor_electromagnetic_repulsion: |-
+  Electromagnetic Repulsion
+
+DOTA_Tooltip_ability_disruptor_electromagnetic_repulsion_Description: |-
+  Disruptorが周囲%effect_radius%以内のなにかしらから合計%damage_threshold%ダメージ受けるたびに、周囲のすべての敵に(DisruptorのIntelligence x %damage_per_int%)のダメージを与え、距離%effect_radius%押しのける。
+
+DOTA_Tooltip_ability_disruptor_electromagnetic_repulsion_Note0: |-
+  %damage_reset_interval%秒経つと、ダメージの蓄積はリセットされる。
+
+DOTA_Tooltip_modifier_disruptor_thunder_strike: |-
+  Thunder Strike
+
+DOTA_Tooltip_modifier_disruptor_thunder_strike_Description: |-
+  定期的にダメージを受けている
+
+DOTA_Tooltip_modifier_disruptor_static_storm: |-
+  Static Storm
+
+DOTA_Tooltip_modifier_disruptor_static_storm_Description: |-
+  サイレンスにされた
 
 DOTA_Tooltip_ability_nyx_assassin_impale_Description: |-
   岩のトゲを直線状に生やして敵を打ち上げる。当たった敵ユニットはダメージを受け、真上に飛ばされてスタンを受ける。
 
+DOTA_Tooltip_ability_nyx_assassin_mana_burn: |-
+  Mind Flare
+
+DOTA_Tooltip_ability_nyx_assassin_mana_burn_Description: |-
+  対象の最大マナに応じたダメージを与える。  またそのダメージの一部はマナバーンとして与えられる。
+
+DOTA_Tooltip_ability_nyx_assassin_mana_burn_max_mana_as_damage_pct: |-
+  %ダメージ化最大マナ:
+
+DOTA_Tooltip_ability_nyx_assassin_mana_burn_mana_burn_pct: |-
+  %マナバーン:
+
 DOTA_Tooltip_ability_nyx_assassin_spiked_carapace_Note0: |-
   反射ダメージはアーマー、魔法耐性などで軽減された後の数値を与える。
 
+DOTA_Tooltip_ability_nyx_assassin_spiked_carapace_Note1: |-
+  Spiked Carapaceは他のプレイヤーの操作からの攻撃でのみ発動する。
+
+DOTA_Tooltip_ability_nyx_assassin_spiked_carapace_Note2: |-
+  反射のダメージタイプはNyx Assassinが受けたダメージと同じダメージタイプになる。
+
+DOTA_Tooltip_ability_nyx_assassin_spiked_carapace_Note3: |-
+  このアビリティによるダメージは反射ダメージとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
+
+DOTA_Tooltip_ability_nyx_assassin_vendetta_shard_description: |-
+  クールダウンを%bonus_AbilityCooldown%秒に減少させる。Vendettaを使ってから最初の%free_pathing_duration%秒の間、地形無視とヘイストも獲得するようになる。
+
+DOTA_Tooltip_ability_nyx_assassin_vendetta_Description: |-
+  Nyx Assassinは透明になり、移動速度が増す。Nyx Assassinがこの透明中に通常攻撃で透明を解除した場合、その攻撃に大きなボーナスダメージを追加して、対象にブレイクも与える。この攻撃は追加の%attack_range_bonus%の攻撃範囲を持ち、攻撃アニメーションが%attack_animation_bonus%%%早くなる。
+
+DOTA_Tooltip_ability_nyx_assassin_vendetta_Note0: |-
+  通常攻撃以外で透明化を解除したり時間切れになった場合、ボーナスダメージは失われる。
+
+DOTA_Tooltip_ability_nyx_assassin_vendetta_Note1: |-
+  シャードの効果によるブレイクはダメージの前に適用される。
+
 DOTA_Tooltip_ability_nyx_assassin_vendetta_movement_speed: |-
   %移動速度ボーナス:
+
+DOTA_Tooltip_ability_nyx_assassin_vendetta_break_duration: |-
+  ブレイク効果時間:
+
+DOTA_Tooltip_ability_nyx_assassin_burrow_Description: |-
+  地面に潜り、各種ボーナスを得る。Spiked Carapaceは周囲の敵ユニットをスタンさせるアビリティに変化し、Mana FlareとImpaleの射程が伸び、Impaleのクールダウンと受けるダメージが減少する。また潜っている間、Nyx Assassinは移動、攻撃ができず、透明状態。Nyx Assassinは全てのダメージタイプのダメージ軽減を獲得し、さらに%scarab_metabolism_multiplier%倍の効果のScarab Metabolismも常時獲得する。
+
+DOTA_Tooltip_ability_nyx_assassin_burrow_cast_range: |-
+  BURROWボーナスキャスト範囲:
+
+DOTA_Tooltip_ability_nyx_assassin_burrow_cooldown_reduction: |-
+  %BURROWボーナスクールダウン減少:
+
+DOTA_Tooltip_ability_nyx_assassin_burrow_carapace_radius: |-
+  BURROW SPIKED CARAPACE範囲:
+
+DOTA_Tooltip_ability_nyx_assassin_burrow_scarab_metabolism_multiplier: |-
+  BURROW SCARAB METABOLISM乗数:
 
 DOTA_Tooltip_ability_nyx_assassin_unburrow_Description: |-
   Burrowを解除する。
@@ -16794,11 +17019,77 @@ DOTA_Tooltip_ability_nyx_assassin_unburrow_Description: |-
 DOTA_Tooltip_ability_nyx_assassin_jolt: |-
   Mind Flare
 
+DOTA_Tooltip_ability_nyx_assassin_jolt_Description: |-
+  対象の最大マナの割合に等しいダメージを与え、マナも失わせる。
+
+DOTA_Tooltip_ability_nyx_assassin_jolt_Facet_nyx_assassin_burn_mana: |-
+  Mind Flareは対象の最大マナの割合分のマナを燃やすようになる。
+
+DOTA_Tooltip_ability_nyx_assassin_jolt_max_mana_as_damage_pct: |-
+  %ダメージ化最大マナ:
+
 DOTA_Tooltip_ability_nyx_assassin_jolt_damage_echo_pct: |-
   %ボーナスダメージ:
 
+DOTA_Tooltip_ability_nyx_assassin_jolt_mana_burn_pct: |-
+  %マナバーン:
+
 DOTA_Tooltip_modifier_nyx_assassin_vendetta_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加し、ユニットをすり抜けられる。通常攻撃にボーナスダメージが付与されている。また、攻撃範囲が%attack_range_bonus%増加し、攻撃モーションが%attack_animation_bonus%%%早くなっている。
+
+DOTA_Tooltip_modifier_nyx_assassin_burrow_Description: |-
+  透明だが、動くことも通常攻撃もできない。受けるダメージを軽減しており、強化されたScarab Metabolismの効果を常時受け取っている。
+
+DOTA_Tooltip_ability_nyx_assassin_scarab_metabolism: |-
+  Scarab Metabolism
+
+DOTA_Tooltip_ability_nyx_assassin_scarab_metabolism_Description: |-
+  %out_of_combat_time%秒間ダメージを受けずにいた場合、Nyx Assassinはボーナス移動速度と割合自然回復とマナ自然回復を獲得する。
+
+DOTA_Tooltip_ability_nyx_assassin_scarab_metabolism_health_regen_pct: |-
+  %割合体力自然回復:
+
+DOTA_Tooltip_ability_nyx_assassin_scarab_metabolism_mana_regen_pct: |-
+  %割合マナ自然回復:
+
+DOTA_Tooltip_ability_nyx_assassin_scarab_metabolism_bonus_movement_speed: |-
+  ボーナス移動速度:
+
+DOTA_Tooltip_modifier_nyx_assassin_scarab_metabolism: |-
+  Scarab Metabolism
+
+DOTA_Tooltip_ability_nyx_assassin_nyxth_sense: |-
+  Nyxth Sense
+
+DOTA_Tooltip_ability_nyx_assassin_nyxth_sense_Description: |-
+  Nyx Assassinは周囲%radius%にいる透明な敵ヒーローを看破することができる。
+
+DOTA_Tooltip_ability_nyx_assassin_neuro_sting: |-
+  Mana Burn
+
+DOTA_Tooltip_ability_nyx_assassin_neuro_sting_Description: |-
+  Nyx Assassinがダメージを与えると対象のマナもダメージの割合分燃焼させる。
+
+DOTA_Tooltip_ability_nyx_assassin_neuro_sting_mana_burn_pct: |-
+  %マナバーン:
+
+DOTA_Tooltip_Facet_nyx_assassin_scuttle: |-
+  Scuttle
+
+DOTA_Tooltip_Facet_nyx_assassin_scuttle_Description: |-
+  Vendettaの発動後{s:bonus_free_pathing_duration}秒間はNyx Assassinはヘイストと地形無視を得る。
+
+DOTA_Tooltip_Facet_nyx_assassin_burn_mana: |-
+  Mana Burn
+
+DOTA_Tooltip_Facet_nyx_assassin_burn_mana_Description: |-
+  Mind Flareは対象の最大マナの割合分のマナを燃やすようになる。
+
+DOTA_Tooltip_modifier_nyx_assassin_vendetta_fast: |-
+  Going Fast!
+
+DOTA_Tooltip_modifier_nyx_assassin_vendetta_fast_Description: |-
+  最大速度で移動し、地形を無視している。
 
 DOTA_Tooltip_ability_naga_siren_mirror_image: |-
   Mirror Image
@@ -16832,11 +17123,23 @@ DOTA_Tooltip_ability_naga_siren_mirror_image_images_count: |-
 DOTA_Tooltip_ability_naga_siren_ensnare: |-
   Ensnare
 
+DOTA_Tooltip_ability_naga_siren_ensnare_Description: |-
+  対象のチャネリングを中断させ、網をかけて移動やブリンクを不能にする。Song of the Sirenの効果を受けている対象にも使うことができる
+
 DOTA_Tooltip_ability_naga_siren_ensnare_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_naga_siren_ensnare_scepter_description: |-
+  キャスト範囲と弾速が増加する。デバフ耐性または睡眠状態のユニットにも発動できるようになる。Ensnareがブレイクも与えるようになる。
+
 DOTA_Tooltip_ability_naga_siren_rip_tide: |-
   Rip Tide
+
+DOTA_Tooltip_ability_naga_siren_rip_tide_Description: |-
+  Naga Sirenとそのイリュージョンが%hits%回攻撃するたびにボーナスダメージとアーマー低下を%duration%秒間与える。
+
+DOTA_Tooltip_ability_naga_siren_rip_tide_Note0: |-
+  Rip Tideが発動してもチャネリングは中断されない。
 
 DOTA_Tooltip_ability_naga_siren_rip_tide_armor_reduction: |-
   アーマー減少:
@@ -16847,8 +17150,17 @@ DOTA_Tooltip_ability_naga_siren_rip_tide_damage: |-
 DOTA_Tooltip_ability_naga_siren_song_of_the_siren: |-
   Song of the Siren
 
+DOTA_Tooltip_ability_naga_siren_song_of_the_siren_Description: |-
+  範囲内の全ての敵を、行動ができず、攻撃されることのなくなる魔法の眠りに落とす。 Song of the Sirenを再度使用すると歌うのを中断することができる。
+
+DOTA_Tooltip_ability_naga_siren_song_of_the_siren_shard_description: |-
+  Song of the Sirenの範囲内の味方に体力とマナの割合回復も与えるようになる。
+
 DOTA_Tooltip_ability_naga_siren_song_of_the_siren_Note0: |-
   Song of the Sirenの影響を受けているユニットは無敵になり、いかなる攻撃も受けない。
+
+DOTA_Tooltip_ability_naga_siren_song_of_the_siren_Note1: |-
+  範囲はNaga Sirenに追従し、つまりNaga Sirenがユニットから遠ざかった場合、そのユニットは目を覚ます。
 
 DOTA_Tooltip_ability_naga_siren_song_of_the_siren_duration: |-
   効果時間:
@@ -16856,11 +17168,77 @@ DOTA_Tooltip_ability_naga_siren_song_of_the_siren_duration: |-
 DOTA_Tooltip_ability_naga_siren_song_of_the_siren_radius: |-
   範囲:
 
+DOTA_Tooltip_ability_naga_siren_song_of_the_siren_heal_pct: |-
+  %最大体力あたり毎秒回復:
+
+DOTA_Tooltip_ability_naga_siren_song_of_the_siren_mana_pct: |-
+  %最大マナあたり毎秒回復:
+
 DOTA_Tooltip_ability_naga_siren_song_of_the_siren_cancel: |-
   Song of the Siren End
 
 DOTA_Tooltip_ability_naga_siren_song_of_the_siren_cancel_Description: |-
   敵ユニットを歌から解放し、再び攻撃できるようにする。
+
+DOTA_Tooltip_Facet_naga_siren_active_riptide: |-
+  Deluge
+
+DOTA_Tooltip_Facet_naga_siren_active_riptide_Description: |-
+  Naga Sirenと自身のイリュージョンの周囲に波を発生させ、敵にダメージと最大移動速度の制限を与える。
+
+DOTA_Tooltip_Facet_naga_siren_passive_riptide: |-
+  Rip Tide
+
+DOTA_Tooltip_Facet_naga_siren_passive_riptide_Description: |-
+  Naga Sirenとそのイリュージョンが6回攻撃するたびに、周囲の敵にダメージを与え、アーマーを減少させる。
+
+DOTA_Tooltip_ability_naga_siren_deluge: |-
+  Deluge
+
+DOTA_Tooltip_ability_naga_siren_deluge_Description: |-
+  Naga Sirenとそのイリュージョンの全てがダメージを与え、移動速度の上限を制限する波を起こす。
+
+DOTA_Tooltip_ability_naga_siren_deluge_Note0: |-
+  Delugaをキャストしてもチャネリングは中断されない。
+
+DOTA_Tooltip_ability_naga_siren_deluge_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_naga_siren_deluge_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_naga_siren_deluge_status_resistance: |-
+  %異常耐性減少:
+
+DOTA_Tooltip_ability_naga_siren_deluge_max_movement_speed: |-
+  最大移動速度:
+
+DOTA_Tooltip_ability_naga_siren_deluge_armor_reduction: |-
+  アーマー低下:
+
+DOTA_Tooltip_ability_naga_siren_eelskin: |-
+  Eelskin
+
+DOTA_Tooltip_ability_naga_siren_eelskin_Description: |-
+  Naga Sirenは周囲%radius%以内にいる他のNaga Sirenの数に応じた回避を得る。
+
+DOTA_Tooltip_ability_naga_siren_eelskin_evasion_per_naga: |-
+  %NAGA毎回避:
+
+DOTA_Tooltip_modifier_naga_siren_eelskin: |-
+  Eelskin
+
+DOTA_Tooltip_modifier_naga_siren_eelskin_Description: |-
+  %dMODIFIER_PROPERTY_EVASION_CONSTANT%%%の回避を得ている。
+
+DOTA_Tooltip_ability_naga_siren_slithereen_cutlass: |-
+  Slithereen Cutlass
+
+DOTA_Tooltip_modifier_naga_siren_slithereen_cutlass_miss_chance: |-
+  Slithereen Cutlass
+
+DOTA_Tooltip_modifier_naga_siren_slithereen_cutlass_miss_chance_Description: |-
+  攻撃が%dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%の確率でミスしている。
 
 DOTA_Tooltip_modifier_naga_siren_ensnare: |-
   Ensnare
@@ -16874,6 +17252,12 @@ DOTA_Tooltip_modifier_naga_siren_rip_tide: |-
 DOTA_Tooltip_modifier_naga_siren_rip_tide_Description: |-
   アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
 
+DOTA_Tooltip_modifier_naga_siren_deluge_status_resistance: |-
+  Deluge
+
+DOTA_Tooltip_modifier_naga_siren_deluge_status_resistance_Description: |-
+  移動速度の上限が%dMODIFIER_PROPERTY_MOVESPEED_ABSOLUTE_MAX%になっている。アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%低下している。
+
 DOTA_Tooltip_modifier_naga_siren_song_of_the_siren: |-
   Song of the Siren
 
@@ -16886,6 +17270,9 @@ DOTA_Tooltip_modifier_naga_siren_song_of_the_siren_healing: |-
 DOTA_Tooltip_modifier_naga_siren_song_of_the_siren_aura: |-
   Song of the Siren
 
+DOTA_Tooltip_modifier_naga_siren_song_of_the_siren_aura_Description: |-
+  敵を眠りに落とす
+
 DOTA_Tooltip_modifier_naga_riptide_counter: |-
   Rip Tide
 
@@ -16894,6 +17281,12 @@ DOTA_Tooltip_modifier_naga_riptide_counter_Description: |-
 
 DOTA_Tooltip_ability_naga_siren_reel_in: |-
   Reel In
+
+DOTA_Tooltip_ability_naga_siren_reel_in_Description: |-
+  チャネリング - 最大%AbilityChannelTime%秒間チャネリングし、周囲%radius%内にいるEnsnareを受けた全てのユニットを%pull_strength%の速度で引き寄せる。Ensnareしたユニットが%min_pull_distance%の距離まで近づいたらチャネリングは終了する。
+
+DOTA_Tooltip_ability_naga_siren_reel_in_scepter_description: |-
+  デバフ耐性を持つ敵にも発動することができるようになる。
 
 dota_hud_error_nothing_to_reel: |-
   Reel Inできる敵がいない
@@ -16904,11 +17297,23 @@ DOTA_Tooltip_modifier_naga_siren_reel_in: |-
 DOTA_Tooltip_modifier_naga_siren_reel_in_Description: |-
   Naga Sirenに向かって引き寄せられている
 
+DOTA_Tooltip_ability_keeper_of_the_light_illuminate: |-
+  Illuminate
+
+DOTA_Tooltip_ability_keeper_of_the_light_illuminate_Note0: |-
+  チャネリング時間に比例して視界を広くする。
+
+DOTA_Tooltip_ability_keeper_of_the_light_illuminate_end: |-
+  Release Illuminate
+
 DOTA_Tooltip_ability_keeper_of_the_light_radiant_bind: |-
   Solar Bind
 
 DOTA_Tooltip_ability_keeper_of_the_light_radiant_bind_Description: |-
   敵の魔法耐性を弱め、動けば動くほど強く移動速度減少を与える。
+
+DOTA_Tooltip_ability_keeper_of_the_light_radiant_bind_shard_Description: |-
+  %AbilityCharges%チャージになる。
 
 DOTA_Tooltip_ability_keeper_of_the_light_radiant_bind_duration: |-
   効果時間:
@@ -16919,17 +17324,95 @@ DOTA_Tooltip_ability_keeper_of_the_light_radiant_bind_slow: |-
 DOTA_Tooltip_ability_keeper_of_the_light_radiant_bind_magic_resistance: |-
   %魔法耐性減少:
 
+DOTA_Tooltip_ability_keeper_of_the_light_chakra_magic: |-
+  Chakra Magic
+
 DOTA_Tooltip_ability_keeper_of_the_light_chakra_magic_Description: |-
   対象のユニットのマナを回復し、現在クールダウン中の全ての基本アビリティのクールダウンを一定量減少させる。自身に使用すると効果が%self_bonus%%%増加する。
+
+DOTA_Tooltip_ability_keeper_of_the_light_chakra_magic_Note0: |-
+  Chakra Magicはアルティメットスキルのクールダウンを軽減しない。
+
+DOTA_Tooltip_ability_keeper_of_the_light_will_o_wisp: |-
+  Will-O-Wisp
 
 DOTA_Tooltip_ability_keeper_of_the_light_will_o_wisp_Description: |-
   対象エリアにIgnis Fatuusを召喚し、ONとOFFを交互に繰り返して敵を惹きつける。
 
+DOTA_Tooltip_ability_keeper_of_the_light_will_o_wisp_wisp_duration_tooltip: |-
+  合計持続時間:
+
+DOTA_Tooltip_ability_keeper_of_the_light_will_o_wisp_hit_count: |-
+  目盛り体力:
+
+DOTA_Tooltip_ability_keeper_of_the_light_will_o_wisp_off_duration: |-
+  オフ時間:
+
+DOTA_Tooltip_ability_keeper_of_the_light_will_o_wisp_on_duration: |-
+  オン時間:
+
+DOTA_Tooltip_ability_keeper_of_the_light_will_o_wisp_wisp_damage: |-
+  ダメージ:
+
 DOTA_Tooltip_ability_keeper_of_the_light_will_o_wisp_Note0: |-
   範囲内のすべての敵に、中心に向かって引き寄せる。引き寄せは阻害されることはない。
 
+DOTA_Tooltip_ability_keeper_of_the_light_spirit_form: |-
+  Spirit Form
+
+DOTA_Tooltip_ability_keeper_of_the_light_spirit_form_Description: |-
+  Ezalorは一時的に体を発光させ、キャスト範囲を増やし、Bright Speedの速度ボーナスも増やし、Illuminateがチャネリングを別の残像が担当するようになって味方の回復もするようになる。
+
+DOTA_Tooltip_ability_keeper_of_the_light_spirit_form_Facet_keeper_of_the_light_facet_solar_bind: |-
+  発動中、Solar Bindのアビリティを獲得する。
+
+DOTA_Tooltip_ability_keeper_of_the_light_spirit_form_Facet_keeper_of_the_light_facet_recall: |-
+  発動中、Recallのアビリティを獲得する。
+
+DOTA_Tooltip_ability_keeper_of_the_light_spirit_form_shard_Description: |-
+  Illuminateによる回復量を増加させる。
+
+DOTA_Tooltip_ability_keeper_of_the_light_spirit_form_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_keeper_of_the_light_spirit_form_movement_speed: |-
+  %BRIGHT SPEEDボーナス移動速度:
+
 DOTA_Tooltip_ability_keeper_of_the_light_spirit_form_cast_range: |-
   キャスト範囲ボーナス:
+
+DOTA_Tooltip_ability_keeper_of_the_light_recall: |-
+  Recall
+
+DOTA_Tooltip_ability_keeper_of_the_light_recall_Description: |-
+  短い時間の後、対象の味方ヒーローを自分の場所にテレポートさせる。  対象の味方ヒーローが待機時間中にプレイヤーからダメージを受けるとこのアビリティは中断される。キャストした時点で、テレポートする対象の移動速度が上昇する。テレポート中、移動速度上昇のバフのKeeper of the Lightとテレポートする対象の両方が受ける。テレポートする対象はChakra Magicも受ける。<br><br>オルトキャストした場合、Keeper of the Lightを対象の場所にテレポートさせる。<br><br>アビリティのレベルはSpirit Formのレベルと同じとなる。
+
+DOTA_Tooltip_ability_keeper_of_the_light_recall_Note0: |-
+  Keeper of the Lightが死ぬと、このスペルの効果は中断される。
+
+DOTA_Tooltip_ability_keeper_of_the_light_recall_Note1: |-
+  Recallはスペルのチャネリングを中断させる。
+
+DOTA_Tooltip_ability_keeper_of_the_light_recall_Note2: |-
+  Keeperがあなたにスペルを使って助けるのを無効化することができる。
+
+DOTA_Tooltip_ability_keeper_of_the_light_recall_Note3: |-
+  ミニマップを指定してキャストすることで、一番近い友好的なヒーローを選択することができる。
+
+DOTA_Tooltip_ability_keeper_of_the_light_recall_teleport_delay: |-
+  テレポート遅延:
+
+DOTA_Tooltip_ability_keeper_of_the_light_recall_ally_movespeed_pct: |-
+  %移動速度ボーナス:
+
+DOTA_Tooltip_ability_keeper_of_the_light_blinding_light: |-
+  Blinding Light
+
+DOTA_Tooltip_ability_keeper_of_the_light_blinding_light_Description: |-
+  閃光を対象エリアに放って範囲内の敵ユニットを効果範囲の端にノックバックさせ、攻撃のミス確率も与える。最低ノックバック距離は%knockback_duration%秒で距離%knockback_distance%移動させる。
+
+DOTA_Tooltip_Facet_keeper_of_the_light_facet_solar_bind_Description: |-
+  発動中、Solar Bindのアビリティを獲得する。
 
 DOTA_Tooltip_ability_wisp_tether_slow: |-
   %敵移動/攻撃速度減少:
