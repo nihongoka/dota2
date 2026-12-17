@@ -11535,8 +11535,43 @@ DOTA_Tooltip_Facet_weaver_hivemind_Description: |-
 DOTA_Tooltip_Facet_weaver_skitterstep_Description: |-
   Shukuchiの移動速度が増加し、敵を通過したときにスローを与える。
 
+DOTA_Tooltip_ability_weaver_time_lapse: |-
+  Time Lapse
+
+DOTA_Tooltip_ability_weaver_time_lapse_Description: |-
+  Weaverは自身の場所、体力とマナを5秒前に戻す。効果やクールダウン、所持ゴールドやレベルは戻さない。
+
+  ディスペルタイプ: 強化ディスペル
+
+DOTA_Tooltip_ability_weaver_time_lapse_scepter_description: |-
+  クールダウンを減少させる。
+
+DOTA_Tooltip_ability_weaver_time_lapse_ally: |-
+  Time Lapse(味方)
+
+DOTA_Tooltip_ability_weaver_time_lapse_ally_Description: |-
+  Weaverは味方ヒーローの場所、体力とマナを5秒前に戻す。効果やクールダウン、所持ゴールドやレベルは戻さない。
+  Time Lapseとクールダウンを共有する。
+
+  ディスペルタイプ: 強化ディスペル
+
+DOTA_Tooltip_ability_weaver_time_lapse_ally_Note0: |-
+  対象のほとんどのデバフを取り除く。
+
+DOTA_Tooltip_ability_weaver_time_lapse_ally_Note1: |-
+  投射物をディスジョイントする。
+
+DOTA_Tooltip_ability_weaver_time_lapse_ally_Note2: |-
+  Time Lapseと同じレベルになる。
+
+DOTA_Tooltip_modifier_weaver_swarm_debuff: |-
+  Swarm
+
 DOTA_Tooltip_modifier_weaver_swarm_debuff_Description: |-
   持続ダメージとアーマー減少を与えている。
+
+DOTA_Tooltip_modifier_weaver_shukuchi: |-
+  Shukuchi
 
 DOTA_Tooltip_modifier_shukuchi_slow: |-
   Skitterstep
@@ -11550,6 +11585,84 @@ DOTA_Tooltip_modifier_shukuchi_geminate_attack_mark: |-
 DOTA_Tooltip_modifier_shukuchi_geminate_attack_mark_Description: |-
   Shukuchi終了時、Geminate Attackの攻撃を受ける。
 
+DOTA_Tooltip_ability_weaver_rewoven: |-
+  Rewoven
+
+DOTA_Tooltip_ability_weaver_rewoven_Description: |-
+  Weaverがアビリティを使って敵ヒーローにダメージを与えるたびに%experience_gain%経験値を獲得する。
+
+DOTA_Tooltip_ability_weaver_rewoven_Note0: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_weaver_rewoven_Note1: |-
+  ブレイクしても既存のスタックからのボーナスを無効にしない。
+
+DOTA_Tooltip_modifier_weaver_rewoven: |-
+  Rewoven
+
+DOTA_Tooltip_modifier_weaver_rewoven_Description: |-
+  Weaverの攻撃射程が%dMODIFIER_PROPERTY_ATTACK_RANGE_BONUS%広くなっている。
+
+DOTA_Tooltip_ability_weaver_threads_of_fate: |-
+  Threads of Fate
+
+DOTA_Tooltip_ability_weaver_threads_of_fate_Description: |-
+  Weaverが攻撃やアビリティで敵ヒーローにダメージを与えるたび、その敵ヒーローとWeaverを結びつける。結びつけは%thread_setup_distance%離れると切れるが、%thread_setup_time%秒経つと確立し、その敵ヒーローに一瞬スローを与える。結びつけの確率は%established_thread_duration%秒ごとに何度でも発生する。確立している結びつけの数だけWeaverはダメージボーナスを得る。
+
+DOTA_Tooltip_ability_weaver_threads_of_fate_established_thread_duration: |-
+  結びつけ効果時間:
+
+DOTA_Tooltip_ability_weaver_threads_of_fate_established_thread_break_distance: |-
+  結びつけ切断距離:
+
+DOTA_Tooltip_ability_weaver_threads_of_fate_damage_per_thread_hero: |-
+  %結びつけごとダメージ:
+
+DOTA_Tooltip_ability_weaver_threads_of_fate_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_weaver_threads_of_fate_slow_percent: |-
+  %移動速度スロー:
+
+DOTA_Tooltip_modifier_weaver_threads_of_fate_buff: |-
+  Threads of Fate
+
+DOTA_Tooltip_modifier_weaver_threads_of_fate_buff_Description: |-
+  敵と繋がっているのでダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_modifier_weaver_threads_of_fate: |-
+  Threads of Fate
+
+DOTA_Tooltip_modifier_weaver_threads_of_fate_Description: |-
+  ダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_modifier_weaver_threads_of_fate_established: |-
+  Threads of Fate
+
+DOTA_Tooltip_modifier_weaver_threads_of_fate_established_Description: |-
+  Weaverと繋がっているのでボーナスダメージを与えている。
+
+DOTA_Tooltip_ability_jakiro_dual_breath_Description: |-
+  Jakiroの前方に氷の爆風と炎の波を引き起こす。氷は敵の動きを鈍らせ、炎は時間ごとにダメージを与える。
+
+DOTA_Tooltip_ability_jakiro_dual_breath_Note0: |-
+  距離1025までのユニットに当たる。
+
+DOTA_Tooltip_ability_jakiro_dual_breath_Note1: |-
+  各ブレス攻撃の間には、%fire_delay%秒の間隔がある。
+
+DOTA_Tooltip_ability_jakiro_dual_breath_Note2: |-
+  スペルブロックとスペル反射を誘発させない。
+
+DOTA_Tooltip_ability_jakiro_dual_breath_slow_attack_speed_pct: |-
+  攻撃速度減少:
+
+DOTA_Tooltip_ability_jakiro_ice_path_facet_jakiro_ice_breaker: |-
+  Ice Pathの持続時間が長くなり、効果が切れると爆発するようになり、2回目のダメージを与え敵を更にスタンさせるようになる。Ice Pathを手動で早めに爆発させることもできるようにもなる。
+
+DOTA_Tooltip_ability_jakiro_ice_path_Note0: |-
+  Ice Pathが完全に作られるまでに%path_delay%秒かかる。
+
 DOTA_Tooltip_ability_jakiro_ice_path_Note1: |-
   スタンはIce Pathの効果終了時に解除される。
 
@@ -11559,17 +11672,47 @@ DOTA_Tooltip_ability_jakiro_ice_path_stun_duration: |-
 DOTA_Tooltip_ability_jakiro_ice_path_path_duration: |-
   崩壊時間:
 
+DOTA_Tooltip_ability_jakiro_ice_path_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_jakiro_ice_path_detonate_damage: |-
+  追加ダメージ:
+
+DOTA_Tooltip_ability_jakiro_ice_path_detonate_stun_duration: |-
+  追加スタン効果時間:
+
+DOTA_Tooltip_ability_jakiro_liquid_fire_Description: |-
+  Jakiroの攻撃に効果範囲内の敵を燃やす効果を追加し、その敵に攻撃速度減少を与える。Liquid Frostとクールダウンを共有する。
+
+DOTA_Tooltip_ability_jakiro_liquid_fire_shard_Description: |-
+  JakiroのLiquid Fireのマナコストがなくなり、Liquid Frostとクールダウンを共有しなくなる。
+
 DOTA_Tooltip_ability_jakiro_liquid_fire_building_dmg_pct: |-
   %建造物へのダメージ:
 
 DOTA_Tooltip_ability_jakiro_liquid_fire_abilitydraft_note: |-
   <span class="ADWarning">シャードは<b>Liquid Frost</b>のアビリティは <i>付与しない</i> 。</span>
 
+DOTA_Tooltip_ability_jakiro_liquid_ice_Description: |-
+  Jakiroの攻撃に効果範囲内の敵を凍らせる効果を追加し、その敵に%duration%秒の移動速度減少を与え、その間Jakiroから受ける攻撃とアビリティのダメージを増幅させる。この効果は建造物には適用されない。Liquid Fireとクールダウンを共有する。
+
+DOTA_Tooltip_ability_jakiro_liquid_ice_shard_Description: |-
+  JakiroのLiquid Frostのマナコストがなくなり、Liquid Fireとクールダウンを共有しなくなる。
+
+DOTA_Tooltip_ability_jakiro_liquid_ice_movement_slow: |-
+  %移動速度減少:
+
 DOTA_Tooltip_ability_jakiro_liquid_ice_damage: |-
   衝撃ダメージ:
 
+DOTA_Tooltip_ability_jakiro_macropyre_scepter_description: |-
+  Macropyreの射程が伸び、与えるダメージがピュアダメージとなる。また、Macropyreの両側に氷の壁を生成し、触れている敵の移動速度を%ice_edge_movement_slow%%%減少させる。
+
 DOTA_Tooltip_ability_jakiro_macropyre_Note0: |-
   Macropyreを受けたユニットが範囲の外に出ても効果は%linger_duration%秒間持続する。
+
+DOTA_Tooltip_ability_jakiro_macropyre_damage: |-
+  秒間ダメージ
 
 DOTA_Tooltip_ability_jakiro_macropyre_path_width: |-
   火炎の幅:
@@ -11577,17 +11720,62 @@ DOTA_Tooltip_ability_jakiro_macropyre_path_width: |-
 DOTA_Tooltip_modifier_jakiro_liquid_ice_debuff: |-
   Liquid Frost
 
+DOTA_Tooltip_modifier_jakiro_liquid_ice_debuff_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し、Jakiroの攻撃やアビリティから追加で%fMODIFIER_PROPERTY_TOOLTIP%のダメージを受ける。
+
+DOTA_Tooltip_modifier_jakiro_dual_breath_burn_Description: |-
+  JakiroのDual Breathのダメージを受けている
+
 DOTA_Tooltip_modifier_jakiro_macropyre_ice_edge_slow: |-
   Macropyre
 
 DOTA_Tooltip_modifier_jakiro_macropyre_ice_edge_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_facet_jakiro_fire: |-
+  Liquid Fire Facet
+
+DOTA_Tooltip_facet_jakiro_fire_Description: |-
+  通常攻撃が効果範囲攻撃になり、攻撃速度減少と持続ダメージを与える。
+
+DOTA_Tooltip_facet_jakiro_ice: |-
+  Liquid Frost Facet
+
 DOTA_Tooltip_facet_jakiro_ice_Description: |-
   通常攻撃が移動速度減少と受けるスペルダメージを増幅させるデバフを与える。
 
+DOTA_Tooltip_facet_jakiro_twin_terror: |-
+  Twin Terror
+
+DOTA_Tooltip_facet_jakiro_twin_terror_Description: |-
+  Jakiroの2回攻撃はより多くのダメージを与えるようになる。
+
+DOTA_Tooltip_facet_jakiro_ice_breaker: |-
+  Ice Breaker
+
+DOTA_Tooltip_facet_jakiro_ice_breaker_Description: |-
+  Ice Pathの持続時間が長くなり、効果が切れると爆発するようになり、2回目のダメージを与え敵を更にスタンさせるようになる。Ice Pathを手動で早めに爆発させることもできるようにもなる。
+
+DOTA_Tooltip_ability_jakiro_double_trouble: |-
+  Double Trouble
+
+DOTA_Tooltip_ability_jakiro_double_trouble_Description: |-
+  Jakiroはそれぞれの頭から攻撃を繰り出すが、それぞれが与えるダメージは少なくなる。
+
+DOTA_Tooltip_ability_jakiro_double_trouble_Note0: |-
+  2回目の攻撃はダメージブロックを無視する。
+
+DOTA_Tooltip_ability_jakiro_double_trouble_attack_damage_reduction: |-
+  %攻撃ダメージ軽減:
+
+DOTA_Tooltip_ability_jakiro_double_trouble_facet_jakiro_twin_terror: |-
+  Jakiroの2回攻撃はより多くのダメージを与えるようになる。
+
 DOTA_Tooltip_ability_batrider_sticky_napalm_Description: |-
   指定エリアをオイルまみれにして範囲内の敵の移動速度と振り向き速度を減少させ、小ダメージを与え、Batriderから受けるダメージを増やす。<br>この効果は%max_stacks%回まで重複する。
+
+DOTA_Tooltip_ability_batrider_sticky_napalm_Facet_batrider_arsonist: |-
+  Stickey Napalmの最大レベルを増やす。レベル%max_level_tooltip%のSticky Napalmは全ての攻撃に%napalm_stacks_on_attack_tooltip%のSticky Napalmのスタックを追加するようになる。
 
 DOTA_Tooltip_ability_batrider_sticky_napalm_Note1: |-
   Sticky Napalmは指定地点を向かずに詠唱できる。
@@ -11595,11 +11783,29 @@ DOTA_Tooltip_ability_batrider_sticky_napalm_Note1: |-
 DOTA_Tooltip_ability_batrider_sticky_napalm_Note2: |-
   クリープに対しては%creep_damage_pct%%%のダメージを与える。
 
+DOTA_Tooltip_ability_batrider_sticky_napalm_shard_description: |-
+  Sticky Napalmのスタック数の制限がなくなる。<br><br>Sticky Napalmが建造物にダメージを与えるようになる。
+
+DOTA_Tooltip_ability_batrider_sticky_napalm_stacks_per_cast: |-
+  キャスト毎スタック数:
+
 DOTA_Tooltip_ability_batrider_sticky_napalm_damage: |-
   スタック毎ダメージ:
 
+DOTA_Tooltip_ability_batrider_sticky_napalm_movement_speed_pct: |-
+  %スタックごと移動速度減少:
+
 DOTA_Tooltip_ability_batrider_sticky_napalm_application_damage: |-
   ダメージ:
+
+DOTA_Tooltip_ability_batrider_sticky_napalm_building_damage_pct: |-
+  %建造物ダメージ:
+
+DOTA_Tooltip_Facet_batrider_arsonist: |-
+  Arsonist
+
+DOTA_Tooltip_Facet_batrider_arsonist_Description: |-
+  Stickey Napalmの最大レベルを増やす。レベル{s:bonus_max_level_tooltip}のSticky Napalmは全ての攻撃に{s:bonus_napalm_stacks_on_attack_tooltip}のSticky Napalmのスタックを追加するようになる。
 
 DOTA_Tooltip_ability_batrider_flamebreak_Description: |-
   指定地点に火炎瓶を投げて付近の敵をノックバックし、移動速度減少と持続ダメージを与える。
@@ -11609,6 +11815,12 @@ DOTA_Tooltip_ability_batrider_flamebreak_slow: |-
 
 DOTA_Tooltip_ability_batrider_flamebreak_knockback_distance: |-
   ノックバック距離:
+
+DOTA_Tooltip_ability_batrider_firefly_Description: |-
+  Batriderが空に飛び立ち、移動速度が徐々に増加して通り道に炎の軌跡を残すようになる。炎は触れている敵にダメージを与え、Batriderが通り過ぎた木は破壊される。Fireflyの効果が終了するときに最大の移動速度ボーナスに到達する。
+
+DOTA_Tooltip_ability_batrider_firefly_Facet_batrider_buff_on_displacement: |-
+  FireflyはBatriderをも燃やす。Batriderは移動速度を上昇させ、毎秒ごとに最大体力の一部を燃やす。ボーナスは持続時間終了時に最大値に達する。自己燃焼ダメージは一定で、時間経過による増加はない。
 
 DOTA_Tooltip_ability_batrider_firefly_Note0: |-
   使用中はユニット、木、通過不能地形の上を移動できる。
@@ -11633,8 +11845,61 @@ DOTA_Tooltip_modifier_batrider_sticky_napalm_Description: |-
 DOTA_Tooltip_modifier_batrider_flaming_lasso_self: |-
   Flaming Lasso ディスアーム
 
+DOTA_Tooltip_ability_batrider_smoldering_resin: |-
+  Smoldering Resin
+
+DOTA_Tooltip_ability_batrider_smoldering_resin_Description: |-
+  Batriderの攻撃は%tick_rate%秒毎に攻撃ダメージの%tick_attack_damage_pct%%%を%total_ticks%秒間与えるデバフを適用する。
+
+DOTA_Tooltip_modifier_batrider_smoldering_resin_debuff: |-
+  Smoldering Resin
+
+DOTA_Tooltip_modifier_batrider_smoldering_resin_debuff_Description: |-
+  Batriderの攻撃でゆっくりと燃えている。
+
+DOTA_Tooltip_Facet_batrider_buff_on_displacement: |-
+  Stoked
+
+DOTA_Tooltip_Facet_batrider_buff_on_displacement_Description: |-
+  FireflyはBatriderをも燃やす。Batriderは移動速度を上昇させ、毎秒ごとに最大体力の一部を燃やす。
+
+DOTA_Tooltip_modifier_batrider_displacement_buff: |-
+  Firefly
+
+DOTA_Tooltip_modifier_batrider_displacement_buff_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%ボーナス移動速度を得ている。
+
+DOTA_Tooltip_ability_chen_penitence_Description: |-
+  対象の敵にダメージを与え、移動速度を遅くし、それを攻撃する味方の攻撃速度を早くする。
+
 DOTA_Tooltip_ability_chen_penitence_bonus_movement_speed: |-
   %移動速度減少:
+
+DOTA_Tooltip_ability_chen_penitence_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_chen_divine_favor_Description: |-
+  パッシブで周囲の味方の体力回復を増加するオーラを出す。味方にキャストすることで、そのユニットの体力回復を増幅し、ボーナスアーマーを付与し、体力自然回復も付与する。
+
+  Chen自身にキャストした場合、Chenの支配下にいる全てのユニットにバフを与える。
+
+DOTA_Tooltip_ability_chen_divine_favor_bonus_armor: |-
+  アーマー:
+
+DOTA_Tooltip_ability_chen_divine_favor_heal_rate: |-
+  体力自然回復:
+
+DOTA_Tooltip_ability_chen_divine_favor_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_chen_divine_favor_teleport_delay: |-
+  テレポート遅延:
+
+DOTA_Tooltip_ability_chen_divine_favor_heal_amp: |-
+  %回復増幅:
+
+DOTA_Tooltip_ability_chen_holy_persuasion_Description: |-
+  中立または敵クリープを支配し、倒したとき量のゴールドの一部を得る。このアビリティはグローバルでChenは自身の支配下のクリープに対してそれが最近%unsummon_time%秒以内にダメージを受けていなければ発動でき、支配を解除できる。<br><br>Holy PersuasionをChen自身に対して発動することで数秒後にChenの下へすべての支配下のユニットをテレポートさせる。テレポート中に敵ヒーローからダメージを受けるとテレポートは中断される。
 
 DOTA_Tooltip_ability_chen_holy_persuasion_shard_description: |-
   Holy Persuasionがエンシェントクリープを対象にできるようになり、Hand of Godのレベルに基づいて1/2/3体のエンシェントクリープを支配できるようになる。さらに、いくつかのクリープのアビリティを1段階レベルアップさせる。
@@ -11642,8 +11907,23 @@ DOTA_Tooltip_ability_chen_holy_persuasion_shard_description: |-
 DOTA_Tooltip_ability_chen_holy_persuasion_Note1: |-
   Aghanim's Shardを持たないとエンシェントクリープを支配できない。
 
+DOTA_Tooltip_ability_chen_holy_persuasion_Note2: |-
+  支配下においたときにそのクリープのマナを完全に回復させる。
+
+DOTA_Tooltip_ability_chen_holy_persuasion_gold_pct: |-
+  %ゴールド割合:
+
+DOTA_Tooltip_ability_chen_holy_persuasion_teleport_delay: |-
+  テレポート遅延:
+
 DOTA_Tooltip_ability_chen_hand_of_god_Description: |-
   全ての味方ヒーローと支配しているユニットを回復する。最初は大きく回復し、その後%hot_duration%秒間、時間をかけてゆっくり回復する。
+
+DOTA_Tooltip_ability_chen_hand_of_god_Scepter_Description: |-
+  Hand of Godのクールダウンを%AbilityCooldown%秒に減らし、%AbilityChannelTime%秒のチャネリングスペルにする。チャネリング開始時に通常の回復が発生し、自分以外の周囲の味方に%debuff_immune_resist%%%の魔法耐性付きのデバフ無効を与え、持続回復は%nearby_hot_boost%%%に増幅する。
+
+DOTA_Tooltip_ability_chen_hand_of_god_Note0: |-
+  隠されたり追放されている味方も回復できる。
 
 DOTA_Tooltip_ability_chen_hand_of_god_heal_amount: |-
   初期回復量:
@@ -11651,20 +11931,230 @@ DOTA_Tooltip_ability_chen_hand_of_god_heal_amount: |-
 DOTA_Tooltip_ability_chen_hand_of_god_heal_per_second: |-
   秒間回復量:
 
+DOTA_Tooltip_ability_chen_hand_of_god_debuff_immune_radius: |-
+  チャネリング範囲:
+
 DOTA_Tooltip_ability_chen_hand_of_god_ancient_creeps_scepter: |-
   シャードエンシェントクリープ数:
 
 DOTA_Tooltip_ability_chen_martyrdom: |-
   Martyrdom
 
+DOTA_Tooltip_ability_chen_martyrdom_Description: |-
+  自らの命を代償にして、対象の敵に(%base_value% + %current_hp_pct%%% x このユニットの現在体力)分のダメージを与える。  味方を指定することもでき、その場合ダメージの%heal_factor%%%分回復する。
+
+DOTA_Tooltip_ability_chen_summon_convert: |-
+  Summon Convert
+
+DOTA_Tooltip_ability_chen_summon_convert_Description: |-
+  Chenは自分のために戦うConvertを召喚する。ConvertはHoly Persuasionのボーナスを持っており、Chenが死ぬと死ぬ。最大体力は(%health_min% + Chenのレベル * %bonus_health_per_level%)になる。<br><br>このスペルはConvertが生きてる間はクールダウン状態だが、Chenがリスポーンするたびにリフレッシュする。ConvertはHoly Persuasionの最大ユニット数にカウントされる。
+
+DOTA_Tooltip_ability_chen_summon_convert_convert_hp_tooltip: |-
+  CENVERT体力:
+
+DOTA_Tooltip_Ability_chen_summon_convert_Facet_chen_centaur_convert: |-
+  Summon ConvertはCentaur CourserかCentaur Conquerorを呼び出す。
+
+DOTA_Tooltip_Ability_chen_summon_convert_Facet_chen_wolf_convert: |-
+  Summon ConvertはGiant WolfかAlpha Wolfを呼び出す。
+
+DOTA_Tooltip_Ability_chen_summon_convert_Facet_chen_hellbear_convert: |-
+  Summon ConvertはHellbearかHellbear Smasherを呼び出す。
+
+DOTA_Tooltip_Ability_chen_summon_convert_Facet_chen_troll_convert: |-
+  Summon ConvertはHill TrollかDark Troll Summonerを呼び出す。
+
+DOTA_Tooltip_Ability_chen_summon_convert_Facet_chen_satyr_convert: |-
+  Summon ConvertはSatyr MindstealerかSatyr Tormenterを呼び出す。
+
+DOTA_Tooltip_Ability_chen_summon_convert_Facet_chen_frog_convert: |-
+  Summon ConvertはMarshmage ApprenticeかMarshmageを召喚する。
+
+DOTA_Tooltip_Ability_chen_zealot: |-
+  Zealot
+
+DOTA_Tooltip_Ability_chen_zealot_Description: |-
+  パッシブでChenの支配下の非ヒーローユニットにボーナスの体力、ダメージ、移動速度を付与する。<br><br>また、Chenのすべての支配下のユニットにボーナスダメージを与えるAnoint Zealotスキルを与え、忠誠を誓わせることができる。また、Anoint Zealotは発動するとMartyrdomスキルと置き換わる。Anoint Zealotによって忠誠を誓ったユニットはクリープを即死させるスキルの効果を受けなくなり、さらにChenはZealotスキルを発動することで忠誠を誓ったクリープをリスポーンさせることができる。ゲーム開始時、最初からChenは忠誠を誓ったメレークリープを支配下においている。
+
+DOTA_Tooltip_Ability_chen_zealot_Note0: |-
+  Zealotで忠誠を誓わせることができるユニットは同時に1体まで。
+
+DOTA_Tooltip_Ability_chen_zealot_damage: |-
+  ANOINTボーナス基本ダメージ:
+
+DOTA_Tooltip_Ability_chen_zealot_health_min: |-
+  支配下ユニット最低体力:
+
+DOTA_Tooltip_Ability_chen_zealot_movement_speed_bonus: |-
+  支配下ユニット移動速度ボーナス:
+
+DOTA_Tooltip_Ability_chen_zealot_damage_bonus: |-
+  %支配下ユニット基本ダメージ/スペル増幅:
+
+DOTA_Tooltip_Ability_special_bonus_unique_chen_zealot: |-
+  +{s:bonus_damage}% Zealot体力/ダメージ
+
+DOTA_Tooltip_modifier_chen_zealot_creep: |-
+  Zealot
+
+DOTA_Tooltip_modifier_chen_zealot_creep_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT%上昇し、%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%ボーナス攻撃ダメージと%dMODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE%%%スペル増幅を得ている。
+
+DOTA_Tooltip_ability_chen_anoint: |-
+  Anoint Zealot
+
+DOTA_Tooltip_ability_chen_anoint_Description: |-
+  このクリープをChenへの忠誠を誓わせる。死亡後もChenはZealotを発動することでリスポーンさせることができるようになり、他のクリープがすでに忠誠を誓っていた場合は無効になって通常の支配クリープとなる。
+
 DOTA_Tooltip_modifier_chen_hand_of_god_hot: |-
   Hand of God
+
+DOTA_Tooltip_modifier_chen_hand_of_god_hot_Description: |-
+  毎秒%dMODIFIER_PROPERTY_TOOLTIP%体力回復している。
+
+DOTA_Tooltip_modifier_chen_hand_of_god_invuln_aura: |-
+  Hand of God
+
+DOTA_Tooltip_modifier_chen_hand_of_god_invuln_aura_Description: |-
+  周囲の味方はデバフ無効で、それらへのHand of Godの回復効果が強くなっている。
+
+DOTA_Tooltip_modifier_chen_hand_of_god_invuln: |-
+  Hand of God
+
+DOTA_Tooltip_modifier_chen_hand_of_god_invuln_Description: |-
+  デバフ無効。Hand of Godの持続回復の効果は強化されている。
 
 DOTA_Tooltip_modifier_chen_penitence_self_attack_range: |-
   Penitence
 
 DOTA_Tooltip_modifier_chen_penitence_self_attack_range_Description: |-
   Petience効果中の敵に対して、ボーナス攻撃範囲を得ている。
+
+DOTA_Tooltip_modifier_chen_divine_favor_Description: |-
+  体力自然回復が%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%増加している。
+
+DOTA_Tooltip_modifier_chen_divine_favor_armor_buff: |-
+  Divine Favor アーマー
+
+DOTA_Tooltip_modifier_chen_divine_favor_armor_buff_Description: |-
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%、受ける回復が%dMODIFIER_PROPERTY_HEAL_AMPLIFY_PERCENTAGE_TARGET%%%増加している。
+
+DOTA_Tooltip_modifier_chen_divine_favor_teleport: |-
+  Holy Persuasion
+
+DOTA_Tooltip_modifier_chen_divine_favor_teleport_Description: |-
+  テレポート中。
+
+DOTA_Tooltip_modifier_chen_disciple_attack_speed: |-
+  Convert攻撃速度
+
+DOTA_Tooltip_modifier_chen_disciple_attack_speed_Description: |-
+  攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加している。
+
+DOTA_Tooltip_Facet_chen_centaur_convert: |-
+  Centaur Convert
+
+DOTA_Tooltip_Facet_chen_wolf_convert: |-
+  Wolf Convert
+
+DOTA_Tooltip_Facet_chen_hellbear_convert: |-
+  Hellbear Convert
+
+DOTA_Tooltip_Facet_chen_troll_convert: |-
+  Troll Convert
+
+DOTA_Tooltip_Facet_chen_satyr_convert: |-
+  Satyr Convert
+
+DOTA_Tooltip_Facet_chen_frog_convert: |-
+  Marshmage Convert
+
+DOTA_Tooltip_Facet_chen_centaur_convert_Description: |-
+  Summon ConvertはCentaur CourserかCentaur Conquerorを呼び出す。
+
+DOTA_Tooltip_Facet_chen_hellbear_convert_Description: |-
+  Summon ConvertはHellbearかHellbear Smasherを呼び出す。
+
+DOTA_Tooltip_Facet_chen_satyr_convert_Description: |-
+  Summon ConvertはSatyr MindstealerかSatyr Tormenterを呼び出す。
+
+DOTA_Tooltip_Facet_chen_troll_convert_Description: |-
+  Summon ConvertはHill TrollかDark Troll Summonerを呼び出す。
+
+DOTA_Tooltip_Facet_chen_wolf_convert_Description: |-
+  Summon ConvertはGiant WolfかAlpha Wolfを呼び出す。
+
+DOTA_Tooltip_Facet_chen_frog_convert_Description: |-
+  Summon ConvertはMarshmage ApprenticeかMarshmageを召喚する。
+
+dota_hud_error_disciple_still_alive: |-
+  Convertが生きてる間は発動できない。
+
+dota_hud_error_not_enough_souls: |-
+  魂が足りない
+
+DOTA_Tooltip_ability_spectre_spectral_dagger: |-
+  Spectral Dagger
+
+DOTA_Tooltip_ability_spectre_spectral_dagger_Description: |-
+  影の道を描く短剣を投げてダメージを与え、軌道上にいるすべての敵の移動速度を減少させる。短剣が当たったユニットもまた影の道を残す。道の上を歩いている間、Spectreは加速して、通常は通れない地形を通ることができる。
+
+DOTA_Tooltip_ability_spectre_spectral_dagger_Note0: |-
+  影の道から離れても%dagger_grace_period%秒間は地形を無視して移動できる。
+
+DOTA_Tooltip_ability_spectre_spectral_dagger_Note1: |-
+  スペルブロックとスペル反射を誘発させない。
+
+DOTA_Tooltip_ability_spectre_desolate: |-
+  Desolate
+
+DOTA_Tooltip_ability_spectre_desolate_Description: |-
+  Spectreとそのイリュージョンが周囲%radius%にその味方がいない敵を攻撃するとき追加のピュアダメージを与える。
+
+DOTA_Tooltip_ability_spectre_desolate_bonus_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_spectre_desolate_Facet_spectre_forsaken: |-
+  Spectreはx%bonus_damage_multiplier_tooltip%倍のDesolateのダメージを与えるようになる。SpectreのイリュージョンはDesolateが発動しなくなる。
+
+DOTA_Tooltip_ability_spectre_dispersion: |-
+  Dispersion
+
+DOTA_Tooltip_ability_spectre_dispersion_Description: |-
+  Spectreは受けたダメージを分散し、周囲のすべての敵に反射する。効果は距離に応じて減衰する。
+
+DOTA_Tooltip_ability_spectre_dispersion_Note3: |-
+  このアビリティによるダメージは反射ダメージとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
+
+DOTA_Tooltip_ability_spectre_dispersion_shard_description: |-
+  Dispersionが発動可能になり、発動すると、Dispersionが反射と吸収する量を%activation_duration%秒間の間、%activation_bonus_pct%%%増やす。クールダウンは%activation_cooldown%秒。マナコストは%activation_manacost%。
+
+DOTA_Tooltip_ability_spectre_haunt: |-
+  Haunt
+
+DOTA_Tooltip_ability_spectre_haunt_Description: |-
+  全ての敵ヒーローを攻撃するイリュージョンを作り出す。<br><br>Hauntのイリュージョンは操作不能で、追加のダメージを受け、Spectre自身より少ないダメージを与える。  更に、地形を無視する。<br><br>Realityサブアビリティでイリュージョンを破壊してその位置にテレポートすることができる。
+
+DOTA_Tooltip_ability_spectre_haunt_illusion_effectiveness: |-
+  %イリュージョンアイテム効力:
+
+DOTA_Tooltip_ability_spectre_haunt_scepter_Description: |-
+  SpectreがHauntのイリュージョンに最初にRealityを使ったとき、対象の周囲の%fear_aoe%以内の敵に%fear_duration%秒間の恐怖を与え、移動速度を%fear_movespeed_slow%%%のスローも与える。<br><br>クールダウンを%scepter_cooldown_reduction_tooltip%秒減少させる。
+
+DOTA_Tooltip_ability_special_bonus_unique_spectre_haunt_cooldown: |-
+  -{s:bonus_AbilityCooldown}秒Hauntクールダウン
+
+DOTA_Tooltip_ability_spectre_reality: |-
+  Reality
+
+DOTA_Tooltip_ability_spectre_reality_Description: |-
+  SpectreはShadow StepかHauntによるイリュージョンの位置にてレポートし、それを破壊する。
+
+DOTA_Tooltip_ability_spectre_reality_shard_description: |-
+  Realityがイリュージョンの対象にSpectral Daggerをキャストするようになる。
+
+DOTA_Tooltip_ability_spectre_shadow_step: |-
+  Shadow Step
 
 DOTA_Tooltip_Facet_doom_bringer_gluttony_Description: |-
   Devourは{s:bonus_AbilityCharges}チャージを持つようになり、盗まれたクリープ能力は1レベル増加する。
