@@ -36313,6 +36313,491 @@ DOTA_Tooltip_ability_item_enhancement_vast_bonus_armor: |-
 DOTA_Tooltip_ability_item_enhancement_quickened_movement_speed: |-
   +$move_speed
 
+DOTA_Tooltip_ability_item_enhancement_quickened_max_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_enhancement_quickened_evasion: |-
+  %+$evasion
+
+DOTA_Tooltip_ability_item_enhancement_audacious_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_enhancement_audacious_magic_damage: |-
+  +魔法攻撃ダメージ
+
+DOTA_Tooltip_ability_item_enhancement_audacious_incoming_damage: |-
+  %+<font color='#e03e2e'>受けるダメージ</font>
+
+DOTA_Tooltip_ability_item_enhancement_mystical_max_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_enhancement_mystical_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_enhancement_mystical_magic_res: |-
+  %+$spell_resist
+
+DOTA_Tooltip_ability_item_enhancement_mystical_bonus_cast_range: |-
+  +$cast_range
+
+DOTA_Tooltip_ability_item_enhancement_mystical_manacost_reduction: |-
+  %+マナコスト/マナ消失減少
+
+DOTA_Tooltip_ability_item_enhancement_alert_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_enhancement_alert_bonus_night_vision: |-
+  +ボーナス夜間視界
+
+DOTA_Tooltip_ability_item_enhancement_alert_bonus_attack_range: |-
+  +$attack_range
+
+DOTA_Tooltip_ability_item_enhancement_alert_bonus_attack_range_melee: |-
+  +$attack_range_melee
+
+DOTA_Tooltip_ability_item_enhancement_brawny_health_bonus: |-
+  +$health
+
+DOTA_Tooltip_ability_item_enhancement_brawny_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_enhancement_brawny_lifesteal: |-
+  %+$lifesteal
+
+DOTA_Tooltip_ability_item_enhancement_tough_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_enhancement_tough_armor: |-
+  +$armor
+
+DOTA_Tooltip_Ability_item_enhancement_tough_knockback_resist: |-
+  %+ノックバック耐性
+
+DOTA_Tooltip_Ability_item_enhancement_feverish_cooldown_reduction: |-
+  %+$cooldown_reduction
+
+DOTA_Tooltip_Ability_item_enhancement_feverish_max_mana: |-
+  %-<font color='#e03e2e'>最大マナ</font>
+
+DOTA_Tooltip_Ability_item_enhancement_fleetfooted_movespeed: |-
+  +$move_speed
+
+DOTA_Tooltip_Ability_item_enhancement_fleetfooted_Note0: |-
+  靴による移動速度ボーナスと重ならない
+
+DOTA_Tooltip_ability_item_enhancement_crude_health_restoration: |-
+  %+体力回復
+
+DOTA_Tooltip_ability_item_enhancement_crude_bat_reduce: |-
+  %-基本攻撃間隔
+
+DOTA_Tooltip_ability_item_enhancement_crude_intelligence_pct: |-
+  %-<font color='#e03e2e'>INT</font>
+
+DOTA_Tooltip_ability_item_enhancement_greedy_bonus_gpm: |-
+  +ゴールド毎分
+
+DOTA_Tooltip_ability_item_enhancement_greedy_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_enhancement_greedy_bonus_damage: |-
+  -<font color='#e03e2e'>攻撃ダメージ</font>
+
+DOTA_Tooltip_ability_item_enhancement_vampiric_attack_lifesteal: |-
+  %+$lifesteal
+
+DOTA_Tooltip_ability_item_enhancement_vampiric_spell_lifesteal: |-
+  %+$spell_lifesteal
+
+DOTA_Tooltip_ability_item_enhancement_vampiric_bonus_night_vision: |-
+  +夜間視界
+
+DOTA_Tooltip_Ability_item_enhancement_keen_eyed_cast_range_bonus: |-
+  +$cast_range
+
+DOTA_Tooltip_Ability_item_enhancement_keen_eyed_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_Ability_item_enhancement_keen_eyed_mana_reduction_pct: |-
+  %-<font color='#e03e2e'>最大マナ</font>
+
+DOTA_Tooltip_Ability_item_enhancement_evolved_bonus_potency: |-
+  %+アイテム効力
+
+DOTA_Tooltip_Ability_item_enhancement_evolved_primary_stat: |-
+  +$primary_attribute
+
+DOTA_Tooltip_Ability_item_enhancement_evolved_Note0: |-
+  Universalヒーローの場合、全ての属性に+%primary_stat_universal%。
+
+DOTA_Tooltip_Ability_item_enhancement_titanic_base_attack_damage: |-
+  %+基本攻撃ダメージ
+
+DOTA_Tooltip_Ability_item_enhancement_titanic_status_resistance: |-
+  %+$status_resist
+
+DOTA_Tooltip_ability_item_enhancement_titanic_attack_speed: |-
+  %-<font color='#e03e2e'>攻撃速度</font>
+
+DOTA_Tooltip_ability_item_enhancement_timeless_debuff_amp: |-
+  %+$debuff_amp
+
+DOTA_Tooltip_ability_item_enhancement_timeless_spell_amp: |-
+  %+スペル増幅
+
+DOTA_Tooltip_ability_item_unrelenting_eye_Description: |-
+  <h1>パッシブ: Relentless</h1>スロー耐性を%max_slow_res%%%得る。この効果は着用者の攻撃範囲内にいる敵ヒーロー1体毎に%hero_reduction%%%減少する。
+
+DOTA_Tooltip_modifier_item_unrelenting_eye: |-
+  Unrelenting Eye
+
+DOTA_Tooltip_modifier_item_unrelenting_eye_Description: |-
+  スロー耐性を%dMODIFIER_PROPERTY_SLOW_RESISTANCE%%%得ている。
+
+DOTA_Tooltip_ability_item_enhancement_boundless_bonus_attack_range: |-
+  +$attack_range_all
+
+DOTA_Tooltip_ability_item_enhancement_boundless_bonus_cast_range: |-
+  +$cast_range
+
+DOTA_tooltip_ability_item_enhancement_wise_bonus_xpm: |-
+  +経験値毎分
+
+DOTA_Tooltip_Ability_item_enhancement_wise_max_mana_pct: |-
+  %+$max_mana_percentage
+
+DOTA_Tooltip_Ability_item_enhancement_fierce_movement_speed: |-
+  +$move_speed
+
+DOTA_Tooltip_Ability_item_enhancement_fierce_bonus_night_vision: |-
+  +ボーナス夜間視界
+
+DOTA_Tooltip_Ability_item_enhancement_fierce_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_Ability_item_enhancement_dominant_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_Ability_item_enhancement_dominant_magic_resist: |-
+  %+$spell_resist
+
+DOTA_Tooltip_Ability_item_enhancement_dominant_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_Ability_item_enhancement_restorative_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_Ability_item_enhancement_restorative_bonus_hp_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_Ability_item_enhancement_restorative_heal_amp: |-
+  %+$healing_amp
+
+DOTA_Tooltip_Ability_item_enhancement_thick_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_Ability_item_enhancement_thick_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_Ability_item_enhancement_thick_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_Ability_item_enhancement_vital_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_enhancement_vital_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_Ability_item_enhancement_hulking_max_health: |-
+  %+$health
+
+DOTA_Tooltip_Ability_item_enhancement_hulking_max_health_regen: |-
+  %+割合体力自然回復
+
+DOTA_Tooltip_Ability_item_enhancement_hulking_attack_speed: |-
+  %-<font color='#e03e2e'>攻撃速度</font>
+
+DOTA_Tooltip_Ability_item_enhancement_manic_bat_reduce: |-
+  %-基本攻撃間隔
+
+DOTA_Tooltip_Ability_item_enhancement_manic_cast_speed: |-
+  %+キャスト速度ボーナス
+
+DOTA_Tooltip_Ability_item_enhancement_manic_vision_reduce: |-
+  %-<font color='#e03e2e'>視界</font>
+
+DOTA_Tooltip_Ability_item_enhancement_nimble_movespeed_pct: |-
+  %+$move_speed
+
+DOTA_Tooltip_Ability_item_enhancement_nimble_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_Ability_item_enhancement_nimble_hp_regen_reduce: |-
+  -<font color='#e03e2e'>体力自然回復</font>
+
+"DOTA_Tooltip_ability_item_foragers_kit:n": |-
+  Forager's Kit
+
+DOTA_Tooltip_ability_item_foragers_kit_Description: |-
+  <h1>パッシブ: Forage</h1>クールダウン状態でないとき、採集可能な周囲の木がわかるようになる。その木のそばに%AbilityChannelTime%秒間とどまることで、木から植物かキノコか%gold_amount%ゴールド入った袋を採集することができる。
+
+DOTA_Tooltip_modifier_foragers_kit: |-
+  Forager's Kit
+
+DOTA_Tooltip_modifier_foragers_kit_Description: |-
+  木に近づいて採集の時間!
+
+DOTA_Tooltip_Ability_item_foragers_health: |-
+  Vital Toadstool
+
+DOTA_Tooltip_Ability_item_foragers_health_Description: |-
+  <h1>使用: Munch</h1>%health_regen_pct%%%の割合体力自然回復を%buff_duration%秒間獲得する。<br><br>ユニットが敵ヒーローかRoshanに攻撃されるとこの効果は失われる。
+
+DOTA_Tooltip_ability_item_foragers_health_subability_Description: |-
+  %health_regen_pct%%%の割合体力自然回復を%buff_duration%秒間獲得する。  所持している間は%bonus_damage%ボーナスダメージを獲得する。
+
+DOTA_Tooltip_Ability_item_foragers_health_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_foragers_health_Note0: |-
+  Ctrlキーを押しながら味方ヒーローを指定することで、対象に使用できます。
+
+DOTA_Tooltip_Ability_item_foragers_stats: |-
+  Ironwood Nut
+
+DOTA_Tooltip_Ability_item_foragers_stats_Description: |-
+  <h1>使用: Munch</h1>永続的に主属性を%bonus_stat%増やす。
+
+DOTA_Tooltip_ability_item_foragers_stats_subability_Description: |-
+  消費することで、永続的に主属性を%bonus_stat%獲得する。所持している間は移動速度を%bonus_move_speed%獲得する。
+
+DOTA_Tooltip_Ability_item_foragers_stats_Note0: |-
+  Universalヒーローは全属性を%bonus_stat_uni%獲得する。
+
+DOTA_Tooltip_Ability_item_foragers_stats_bonus_move_speed: |-
+  +$move_speed
+
+DOTA_Tooltip_Ability_item_foragers_mana: |-
+  Tomo'kan Ringcap
+
+DOTA_Tooltip_Ability_item_foragers_mana_Description: |-
+  <h1>使用: Munch</h1>消費すると即座に(%replenish_amount% + 対象の最大マナの%mana_pct%%%)分のマナを回復する。
+
+DOTA_Tooltip_ability_item_foragers_mana_subability_Description: |-
+  消費すると、即座に(%replenish_amount% + 対象の最大マナの%mana_pct%%%)分のマナを回復する。  所持している間は%bonus_int%のIntelligenceを獲得する。
+
+DOTA_Tooltip_ability_item_foragers_mana_Note0: |-
+  Ctrlキーを押しながら味方ヒーローを指定することで、対象に使用できます。
+
+DOTA_Tooltip_Ability_item_foragers_mana_bonus_int: |-
+  +$int
+
+DOTA_Tooltip_modifier_foragers_health_buff: |-
+  Vital Toadstool
+
+DOTA_Tooltip_modifier_foragers_health_buff_Description: |-
+  おいしいToadstoolを食べている。
+
+DOTA_Tooltip_modifier_item_foragers_nuts_consumed: |-
+  Ironwood Nut
+
+DOTA_Tooltip_Ability_item_partisans_brand_Description: |-
+  <h1>パッシブ: Brand</h1>プレイヤーの操作する対象に対するスペルダメージが%bonus_damage_pct%%%増加する。
+
+DOTA_Tooltip_Ability_item_partisans_brand_Note0: |-
+  プレイヤーの操作する対象とは、ヒーローやそれらが召喚したり支配下に置いたクリープも含まれる。
+
+DOTA_Tooltip_Ability_item_enhancement_curious_item_potency: |-
+  %+アーティファクトの効果
+
+DOTA_Tooltip_ability_item_mana_draught_Description: |-
+  <h1>アクティブ: Bottoms Up</h1>(%mana_restore% + 使用者の最大マナの%mana_restore_pct%%%)マナを%heal_duration%秒かけて回復する。敵ヒーローやRoshanに攻撃されるとこの効果は中断される。<br><br>Ctrlを押しながら使うことで味方ヒーローにも使用できる。
+
+  <h1>パッシブ: Fill Up</h1>水の上にいる間、Mana Draughtのクールダウンは%water_acceleration%%%促進される。
+
+DOTA_Tooltip_ability_item_rippers_lash_Description: |-
+  <h1>アクティブ: Flay</h1>範囲%thorn_area%の全ての敵ユニットに棘を絡める。%duration%秒持続し、効果を受けたユニットが攻撃されると追加ダメージを受ける。
+
+DOTA_Tooltip_ability_item_rippers_lash_bonus_damage_hero: |-
+  ボーナスダメージ(ヒーロー):
+
+DOTA_Tooltip_ability_item_rippers_lash_bonus_damage_creep: |-
+  ボーナスダメージ (クリープ):
+
+DOTA_Tooltip_ability_item_crippling_crossbow_Description: |-
+  <h1>アクティブ: Hobble</h1>敵に発射し、%damage%ダメージを与え、%slow_pct%%%のスローと%heal_reduce%%%の回復阻害を%duration%秒間与える。このスローは時間経過で徐々になくなっていく。
+
+DOTA_Tooltip_modifier_mana_draught_regeneration: |-
+  Mana Draught
+
+DOTA_Tooltip_modifier_mana_draught_regeneration_Description: |-
+  マナ自然回復が%dMODIFIER_PROPERTY_MANA_REGEN_CONSTANT%上昇している。
+
+DOTA_Tooltip_ability_item_brick_Description: |-
+  <h1>アクティブ: Brick</h1>対象の敵にレンガを投げつけ、バリアを%barrier_damage%削ったあと、%damage%物理ダメージを与える。
+
+DOTA_Tooltip_ability_item_brick_Note0: |-
+  バリアへのダメージはあらゆる軽減効果を無視し、以下の優先度で影響を与える: 魔法バリア、物理バリア、全ダメージバリア。
+
+DOTA_Tooltip_ability_item_brick_Note1: |-
+  バリアへのダメージは何か1種類のバリアを完全に破壊した場合、残ったダメージは次のバリアにダメージを与える。ただし、ダメージが残っていてもプレイヤーの体力にダメージは通らない。
+
+DOTA_Tooltip_ability_item_balmhook_Description: |-
+  <h1>パッシブ: Shepherd's Protection</h1>味方を対象としたスペルは対象に%bonus_health_regen%自然回復を%buff_duration%秒間与える。
+
+DOTA_Tooltip_modifier_item_balmhook_protection: |-
+  Shepherd's Protection
+
+DOTA_Tooltip_modifier_item_balmhook_protection_Description: |-
+  体力自然回復が%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%増加している。
+
+DOTA_Tooltip_modifier_item_rippers_lash: |-
+  Ripper's Lash
+
+DOTA_Tooltip_modifier_item_rippers_lash_Description: |-
+  攻撃されると追加ダメージを受ける。
+
+DOTA_Tooltip_Ability_item_gale_guard_Description: |-
+  <h1>アクティブ: Cyclonic Shield</h1> 受けるダメージの%barrier_pct%%%を最大%barrier_amount%まで吸収する全ダメージバリアで発動者を包み込む。最大%barrier_duration%秒間持続し、バリアが有効な間%slow_resist%%%のスロー耐性を得る。
+
+DOTA_Tooltip_Modifier_item_gale_guard: |-
+  Cyclonic Shield
+
+DOTA_Tooltip_Modifier_item_gale_guard_Description: |-
+  スロー耐性が%dMODIFIER_PROPERTY_SLOW_RESISTANCE_STACKING%%%上昇している。受けるダメージの一部を吸収している。
+
+DOTA_Tooltip_Ability_item_gunpowder_gauntlets_Description: |-
+  <h1>パッシブ: Beat the Crowd</h1> 次の攻撃が追加で%bonus_damage%の魔法ダメージを与え、元の攻撃ダメージの%splash_pct%%%を追加魔法ダメージを与えたユニットの周囲%splash_radius%以内の敵に与える。
+
+DOTA_Tooltip_Ability_item_searing_signet_Description: |-
+  <h1>パッシブ: Burn Through</h1>%damage_threshold%以上の魔法ダメージは相手を燃焼させるようになり、合計%burn_damage%の魔法ダメージを%burn_duration%秒かけて与える。非ヒーローユニットに対する燃焼ダメージは%creep_penalty%%%分に減少する。
+
+DOTA_Tooltip_Ability_item_searing_signet_Note0: |-
+  距離%max_range%以上離れている敵は燃やさない。
+
+DOTA_Tooltip_Ability_item_serrated_shiv_Description: |-
+  <h1>パッシブ: Gut 'Em</h1> 攻撃が%proc_chance%%%の確率でトゥルーストライクと%hp_dmg%%%のボーナス割合ダメージを物理ダメージで与える。代わりにRoshanに対しては%hp_dmg_rosh%の固定ダメージを与える。
+
+DOTA_Tooltip_Ability_item_polliwog_charm_Description: |-
+  <h1>アクティブ: Ribbit</h1>対象の味方に%duration%秒間、%regen_boost%の体力自然回復を与える。また、水の上にいる時%water_movespeed%%%早く移動できる。
+
+DOTA_Tooltip_Ability_item_magnifying_monocle_Description: |-
+  <h1>パッシブ: Keen Eye</h1> キャスト範囲を%bonus_cast_range%、攻撃射程を%bonus_attack_range%(メレーレンジ共に)伸ばす。%damage_threshold%以上のダメージをプレイヤーかその支配下のユニットかRoshanから受けた時、この効果は%damage_disable%秒間無効になる。
+
+DOTA_Tooltip_Ability_item_pyrrhic_cloak_Description: |-
+  <h1>アクティブ: Retribution</h1>発動後%damage_time%秒間、ダメージを受けるたびに対象との距離が%max_distance%以上離れていれば、そのダメージの%damage_pct%%%を対象に物理ダメージで反射する。
+
+DOTA_Tooltip_Ability_item_pyrrhic_cloak_Note0: |-
+  このアイテムによるダメージは反射ダメージとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
+
+DOTA_Tooltip_modifier_item_pyrrhic_cloak: |-
+  Pyrrhic Cloak
+
+DOTA_Tooltip_modifier_item_pyrrhic_cloak_Description: |-
+  受けたダメージの割合を物理ダメージでマークしたユニットに反射する。
+
+DOTA_Tooltip_modifier_item_pyrrhic_cloak_target: |-
+  Pyrrhic Cloak
+
+DOTA_Tooltip_modifier_item_pyrrhic_cloak_target_Description: |-
+  誰かに道連れにされようとしている!
+
+DOTA_Tooltip_modifier_item_crippling_crossbow: |-
+  Hobbled
+
+DOTA_Tooltip_modifier_item_crippling_crossbow_Description: |-
+  移動速度と回復が減少している。
+
+DOTA_Tooltip_ability_item_red_ledger_Description: |-
+  <h1>アクティブ: Most Wanted</h1>賞金首のリストを作る。リストに載っているヒーローを倒すと、%base_gold%ゴールドに加えてそのヒーローのレベルが自分のレベルより高ければその高さのボーナス%gold_per_level_difference%ゴールドを獲得する。アシストの場合は獲得ゴールドは%assist_gold_pct%%%分となる。
+
+DOTA_Tooltip_ability_item_red_ledger_Note0: |-
+  すべての賞金首を倒すと新しいリストが自動的に作成される。
+
+DOTA_Tooltip_ability_item_red_ledger_Note1: |-
+  クールダウンでないならば手動で新しいリストを作成することもできる。
+
+DOTA_Tooltip_item_red_ledger_hit_list: |-
+  賞金首: %s1
+
+DOTA_Tooltip_modifier_item_red_ledger_bounty: |-
+  Red Ledger
+
+DOTA_Tooltip_modifier_item_red_ledger_bounty_Description: |-
+  このヒーローを倒すかアシストして賞金を獲得せよ。
+
+DOTA_Tooltip_modifier_item_red_ledger_gold: |-
+  Red Ledger
+
+DOTA_Tooltip_modifier_item_red_ledger_gold_PostGame: |-
+  賞金稼ぎで獲得したゴールド。
+
+DOTA_Tooltip_ability_item_vile_phial_Description: |-
+  <h1>パッシブ: Toxic Tincture</h1>%counter_duration%秒以内に同じ敵を%required_hits%回攻撃すると対象に%poison_duration%秒間毒を付与し、%heal_reduce%%%の回復阻害と毎秒%damage_per_second%ダメージを与える。
+
+DOTA_Tooltip_modifier_item_vile_phial_counter: |-
+  Toxic Tincture
+
+DOTA_Tooltip_modifier_item_vile_phial_counter_Description: |-
+  毒が塗られた刃で切りつけられている。さらに一定回数切りつけられると毒が回ってしまう。
+
+DOTA_Tooltip_ability_item_revenants_brooch_Description: |-
+  <h1>パッシブ: Ghastly Strike</h1>攻撃時、%crit_chance%%%の確率で追加で攻撃ダメージの%crit_multiplier%%%分のボーナス魔法ダメージも与える。
+
+DOTA_Tooltip_ability_item_revenants_brooch_Note0: |-
+  このダメージはクリティカル扱いで、他のクリティカルと重複しない。
+
+DOTA_Tooltip_ability_item_revenants_brooch_Note1: |-
+  建造物に対しては効果はない。
+
+DOTA_Tooltip_modifier_item_vile_phial_poison: |-
+  Poisoned
+
+DOTA_Tooltip_modifier_item_vile_phial_poison_Description: |-
+  毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージと%dMODIFIER_PROPERTY_RESTORATION_AMPLIFICATION%%%の回復阻害を受けている。
+
+DOTA_HeroAdjective_Aquatic: |-
+  水棲の
+
+DOTA_HeroAdjective_Arachnophobic: |-
+  クモ嫌いの
+
+DOTA_HeroAdjective_BadTeeth: |-
+  歯並びが悪い
+
+DOTA_HeroAdjective_Bearded: |-
+  ヒゲを生やした
+
+DOTA_HeroAdjective_Beefy: |-
+  デブな
+
+DOTA_HeroAdjective_Blue: |-
+  青い
+
+DOTA_HeroAdjective_Brown: |-
+  茶色い
+
+DOTA_HeroAdjective_Cape: |-
+  ケープを被った
+
+DOTA_HeroAdjective_Cute: |-
+  かわいい
+
+DOTA_HeroAdjective_Demon: |-
+  悪魔の
+
+DOTA_HeroAdjective_Female: |-
+  女の
+
+DOTA_HeroAdjective_Fiery: |-
+  燃えるような
+
+DOTA_HeroAdjective_Flying: |-
+  飛んでいる
+
+DOTA_HeroAdjective_Fuzzy: |-
+  もふもふな
+
 DOTA_Tooltip_Ability_item_halloween_candy_corn: |-
   Greevil Taffy
 
