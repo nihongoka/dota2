@@ -4812,11 +4812,83 @@ DOTA_Tooltip_ability_skeleton_king_spectral_blade_curse_delay: |-
 DOTA_Tooltip_ability_skeleton_king_mortal_strike_Description: |-
   Wraith Kingの攻撃は、クールダウンごとに1回ボーナスダメージを与える。
 
+DOTA_Tooltip_ability_skeleton_king_mortal_strike_Shard_Description: |-
+  Mortal Strike付きの攻撃は対象を呪い、攻撃の%curse_delay%秒後に攻撃ダメージの%curse_damage_pct%%%分のダメージを<font color="#d8ae53">ピュア</font>ダメージで受けるようになる。この追加ダメージでVampiric Spiritによるライフスティールも発生する。
+
+DOTA_Tooltip_ability_skeleton_king_reincarnation_Description: |-
+  Wraith Kingの肉体は死亡後再構築され、戦闘で倒されたときに復活する。死亡時、周囲%slow_radius%以内の敵ユニットの移動速度を減少させる。その時、周囲にSkeletonが召喚され、周囲の敵ヒーローを攻撃しだす。また、セルフキャストすることでその場で自殺することができる。
+
+DOTA_Tooltip_ability_skeleton_king_reincarnation_Scepter_Description: |-
+  クールダウン減少。
+
+DOTA_Tooltip_ability_skeleton_king_reincarnation_Facet_skeleton_king_facet_bone_guard: |-
+  Reincarnationの発動時、%shard_skeleton_count%体のSkeletonが召喚され、周囲の敵ヒーローを攻撃しだす。
+
+DOTA_Tooltip_ability_skeleton_king_reincarnation_Facet_skeleton_king_facet_cursed_blade: |-
+  Reincarnationの発動時、周囲の敵ヒーローの呪いのクールダウンをリセットする。
+
+DOTA_Tooltip_ability_skeleton_king_reincarnation_Note0: |-
+  十分なマナがなかった場合、Wraith Kingは復活しない。
+
+DOTA_Tooltip_ability_skeleton_king_reincarnation_Note1: |-
+  Wraith KingがAegisを所持し、かつReincarnationのクールダウンも完了している場合、Reincarnationが先に発動する。
+
+DOTA_Tooltip_ability_skeleton_king_reincarnation_Note2: |-
+  体力とマナは満タンで復活する。
+
+DOTA_Tooltip_ability_skeleton_king_reincarnation_reincarnate_time: |-
+  復活にかかる時間:
+
 DOTA_Tooltip_ability_skeleton_king_reincarnation_movespeed: |-
   %移動速度減少:
 
 DOTA_Tooltip_ability_skeleton_king_reincarnation_attackslow: |-
   攻撃速度減少:
+
+DOTA_Tooltip_ability_skeleton_king_reincarnation_slow_duration: |-
+  速度減少効果時間:
+
+DOTA_Tooltip_ability_skeleton_king_reincarnation_shard_skeleton_count: |-
+  ヒーローごとSKELETON数:
+
+DOTA_Tooltip_ability_skeleton_king_reincarnation_AbilityCooldown: |-
+  クールダウン:
+
+DOTA_Tooltip_ability_skeleton_king_vampiric_spirit_scepter_description: |-
+  Wraith KingはVampiric Spiritのオーラを作り出し、そのオーラの中で味方が死ぬとその味方は一時的に亡霊としてこの世に生をとどめる。
+
+DOTA_Tooltip_ability_skeleton_king_vampiric_spirit: |-
+  Vampiric Spirit
+
+DOTA_Tooltip_ability_skeleton_king_vampiric_spirit_Description: |-
+  Wraith Kingにライフスティールを与える。Wraith Kingが倒されたとき、攻撃力と移動速度にボーナスを持ち、地形無視できる亡霊となり、死亡を遅らせる。Wraith KingはWraithの効果を受けた後にこれで復活できない。
+
+DOTA_Tooltip_ability_skeleton_king_vampiric_spirit_vampiric_aura: |-
+  %ライフスティール:
+
+DOTA_Tooltip_ability_skeleton_king_vampiric_spirit_duration: |-
+  WRAITH効果時間:
+
+DOTA_Tooltip_ability_skeleton_king_vampiric_spirit_scepter_attack_speed: |-
+  ボーナス攻撃速度:
+
+DOTA_Tooltip_ability_skeleton_king_vampiric_spirit_scepter_move_speed_pct: |-
+  %ボーナス移動速度:
+
+DOTA_Tooltip_ability_skeleton_king_vampiric_spirit_scepter_aura_radius: |-
+  オーラ半径:
+
+DOTA_Tooltip_ability_skeleton_king_vampiric_spirit_Note0: |-
+  このキルはこのスキルを発動させたダメージの所有者が獲得する。
+
+DOTA_Tooltip_ability_skeleton_king_vampiric_spirit_Note1: |-
+  Reincarnateがある状態のデスでは発生しない。
+
+DOTA_Tooltip_ability_skeleton_king_vampiric_spirit_Note2: |-
+  ブレイクはパッシブのライフスティールのみ無効化する。
+
+DOTA_Tooltip_ability_skeleton_king_vampiric_spirit_Note3: |-
+  Wraithの効果時間はリスポーン時間も短くする。
 
 DOTA_Tooltip_modifier_skeleton_king_hellfire_blast_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し、継続的にダメージを受ける
@@ -4827,14 +4899,56 @@ DOTA_Tooltip_modifier_skeleton_king_reincarnate_slow_Description: |-
 DOTA_Tooltip_modifier_skeleton_king_reincarnation_scepter_active: |-
   Death Delay
 
+DOTA_Tooltip_modifier_skeleton_king_bone_guard: |-
+  Bone Guard Skeleton チャージ数
+
+DOTA_Tooltip_modifier_skeleton_king_bone_guard_Description: |-
+  Skeletonの現在の数。
+
+DOTA_Tooltip_modifier_skeleton_king_bone_guard_summon: |-
+  Bone Guardにより召喚済み
+
 DOTA_Tooltip_modifier_skeleton_king_hellfire_blast_skeleton_buff: |-
   Wraithfire Blast
 
 DOTA_Tooltip_modifier_skeleton_king_hellfire_blast_skeleton_buff_Description: |-
   移動速度と攻撃速度が増加している。
 
+DOTA_Tooltip_modifier_skeleton_king_curse: |-
+  Ostarion's Curse
+
+DOTA_Tooltip_modifier_skeleton_king_curse_Description: |-
+  このデバフがなくなったときダメージを受ける。
+
+DOTA_Tooltip_modifier_skeleton_king_curse_cooldown: |-
+  Curse Ward
+
+DOTA_Tooltip_modifier_skeleton_king_curse_cooldown_Description: |-
+  Wraith Kingの呪いを受けない。
+
+DOTA_Tooltip_Facet_skeleton_king_facet_bone_guard: |-
+  Bone Guard
+
+DOTA_Tooltip_Facet_skeleton_king_facet_bone_guard_Description: |-
+  Wraith KingはしもべのSkeleton達を召喚して戦わせることができる。
+
+DOTA_Tooltip_Facet_skeleton_king_facet_cursed_blade: |-
+  Spectral Blade
+
+DOTA_Tooltip_Facet_skeleton_king_facet_cursed_blade_Description: |-
+  Wraith Kingの攻撃は敵を呪い、短時間の後ダメージを与えるようになる。
+
+DOTA_Tooltip_ability_drow_ranger_frost_arrows: |-
+  Frost Arrows
+
 DOTA_Tooltip_ability_drow_ranger_frost_arrows_Description: |-
   通常攻撃に凍結効果を付与して、敵をスローしボーナスダメージを与える。<br>スローは%abilityduration%秒続く。
+
+DOTA_Tooltip_ability_drow_ranger_frost_arrows_scepter_description: |-
+  Frost Arrowsは敵にHypothermiaのスタックを与えるようになり、1スタックごとに体力回復を阻害し、Frost Arrowsから受けるダメージを増加させる。スタックの付いた敵が死亡した場合、破裂して周囲の敵にスローと、スタック数に応じた魔法ダメージを与える。
+
+DOTA_Tooltip_ability_drow_ranger_frost_arrows_shard_regen_reduction_pct_per_stack: |-
+  %スタックごと回復阻害:
 
 DOTA_Tooltip_ability_drow_ranger_frost_arrows_shard_bonus_damage_per_stack: |-
   スタック毎ボーナスダメージ:
@@ -4860,8 +4974,26 @@ DOTA_Tooltip_ability_drow_ranger_frost_arrows_shard_max_stacks: |-
 DOTA_Tooltip_ability_drow_ranger_frost_arrows_Lore: |-
   氷に包まれた矢が静寂を破り、犠牲者を芯まで凍らせる。
 
+DOTA_Tooltip_ability_drow_ranger_frost_arrows_Note0: |-
+  連続でキャストするとスローの効果は延長される。
+
+DOTA_Tooltip_ability_drow_ranger_frost_arrows_frost_arrows_movement_speed: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_drow_ranger_frost_arrows_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_drow_ranger_multishot: |-
+  Multishot
+
+DOTA_Tooltip_ability_drow_ranger_multishot_Description: |-
+  チャネリング - (Drow Rangerの攻撃射程+%arrow_range_base%)まで届く大量の矢を一斉発射し、命中した敵に追加ダメージとFrost Arrowsを適用する。%abilitychanneltime%秒間持続する。<br><br>Dorw RangerはMultishotのチャネリング中にゆっくり移動したりアイテムを使ったりすることができる。
+
 DOTA_Tooltip_ability_drow_ranger_multishot_Lore: |-
   若かりし頃、一度に複数の矢を放つことを学ぶことは、気晴らしの軽薄な行為と考えていた。古代人の戦争では、その技術は奇妙にも必須なものとなった。
+
+DOTA_Tooltip_ability_drow_ranger_multishot_multishot_movespeed: |-
+  %移動速度ペナルティ:
 
 DOTA_Tooltip_ability_drow_ranger_multishot_arrow_count_per_wave: |-
   ウェーブあたりの矢数:
@@ -4875,20 +5007,80 @@ DOTA_Tooltip_ability_drow_ranger_multishot_Note0: |-
 DOTA_Tooltip_ability_drow_ranger_multishot_Note1: |-
   Frost Arrowのダメージとスローはスペル耐性を貫通しない。
 
+DOTA_Tooltip_ability_drow_ranger_wave_of_silence: |-
+  Gust
+
+DOTA_Tooltip_ability_drow_ranger_wave_of_silence_Description: |-
+  敵ユニットをサイレンスにし、ノックバックさせ、透明を看破する吐息を放つ。ノックバック距離はDrow Rangerに近いほど長くなる。
+
 DOTA_Tooltip_ability_drow_ranger_wave_of_silence_Lore: |-
   Traxexはむしろ物理的な戦闘の静けさを好み、敵対する魔術師の呪文を終わらせるために血統を呼び起こす。
+
+DOTA_Tooltip_ability_drow_ranger_wave_of_silence_wave_width: |-
+  幅:
+
+DOTA_Tooltip_ability_drow_ranger_wave_of_silence_silence_duration: |-
+  サイレンス効果時間:
+
+DOTA_Tooltip_ability_drow_ranger_wave_of_silence_knockback_duration: |-
+  ノックバック時間:
+
+DOTA_Tooltip_ability_drow_ranger_wave_of_silence_knockback_distance_max: |-
+  ノックバック最大距離:
+
+DOTA_Tooltip_ability_drow_ranger_trueshot_Description: |-
+  Drow Rangerに現在のレベルを元としたボーナスAgilityを与える。周囲のレンジヒーローも%trueshot_agi_bonus_allies_pct%%%のボーナスAgilityを獲得する。
+
+DOTA_Tooltip_ability_drow_ranger_trueshot_trueshot_agi_bonus: |-
+  %AGIボーナス:
+
+DOTA_Tooltip_ability_drow_ranger_marksmanship: |-
+  Marksmanship
+
+DOTA_Tooltip_ability_drow_ranger_marksmanship_Description: |-
+  戦闘経験を活かし、信じられない正確さで矢を放つことができる。敵の基本アーマーを無視して装甲を貫通する。また、現在のAgilityに応じて、ボーナスAgilityを得る。このアビリティは半径%disable_range%以内に敵ヒーローがいるとき無効化される。
 
 DOTA_Tooltip_ability_drow_ranger_marksmanship_Lore: |-
   Drow Rangerはアーチェリーの腕前を要約するような存在である。
 
+DOTA_Tooltip_ability_drow_ranger_marksmanship_Note0: |-
+  Marksmanshipはトゥルーストライクを持っている。
+
+DOTA_Tooltip_ability_drow_ranger_marksmanship_chance: |-
+  %確率:
+
+DOTA_Tooltip_ability_drow_ranger_marksmanship_bonus_damage: |-
+  ボーナス追加ダメージ:
+
+DOTA_Tooltip_ability_drow_ranger_vantage_point: |-
+  Vantage Point
+
+DOTA_Tooltip_ability_drow_ranger_vantage_point_Description: |-
+  高い位置から攻撃することでDrow Rangerは%damage_bonus%%%多くダメージを与える。
+
+DOTA_Tooltip_Facet_drow_ranger_sidestep: |-
+  Sidestep
+
+DOTA_Tooltip_Facet_drow_ranger_sidestep_Description: |-
+  Multishot中にDrow Rangerはゆっくり移動したりアイテムを使用することができる。
+
 DOTA_Tooltip_ability_drow_ranger_glacier: |-
   Glacier
+
+DOTA_Tooltip_ability_drow_ranger_glacier_Description: |-
+  Drow Rangerの足元に氷の丘を作って周囲の敵を押しのける。丘の上にいるユニットは上空視界を確保し、Drow Rangerかそのレンジの味方ならボーナス攻撃射程も得る。更にDrow RangerはGlacierの上にいて下にいる敵に攻撃する際、ダメージが多くなる。<br><br>この丘は視界を遮り、Drow Ranger以外は自由に乗り降りすることもできない。Multishot中にこのスキルを使ってもMultishotを中断させない。
 
 DOTA_Tooltip_ability_drow_ranger_glacier_shard_duration: |-
   効果時間:
 
 DOTA_Tooltip_ability_drow_ranger_glacier_attack_range_bonus: |-
   ボーナス攻撃範囲:
+
+DOTA_Tooltip_ability_drow_ranger_glacier_multishot_arrow_bonus: |-
+  MULTISHOTボーナス本数:
+
+DOTA_Tooltip_ability_drow_ranger_glacier_damage_bonus: |-
+  %上層ダメージボーナス:
 
 DOTA_Tooltip_modifier_drowranger_wave_of_silence: |-
   Gust
@@ -4902,8 +5094,17 @@ DOTA_Tooltip_modifier_drow_ranger_wave_of_silence_buff: |-
 DOTA_Tooltip_modifier_drow_ranger_wave_of_silence_buff_Description: |-
   %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度を得ている。
 
+DOTA_Tooltip_modifier_drow_ranger_frost_arrows_slow: |-
+  Frost Arrow スロー
+
+DOTA_Tooltip_modifier_drow_ranger_frost_arrows_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している
+
 DOTA_Tooltip_modifier_drow_ranger_frost_arrows_hypothermia: |-
   低体温症
+
+DOTA_Tooltip_modifier_drow_ranger_frost_arrows_hypothermia_Description: |-
+  回復が%dMODIFIER_PROPERTY_RESTORATION_AMPLIFICATION%%%減少している。
 
 DOTA_Tooltip_modifier_drow_ranger_frost_arrows_shard_slow: |-
   Hypothermia
@@ -4911,23 +5112,295 @@ DOTA_Tooltip_modifier_drow_ranger_frost_arrows_shard_slow: |-
 DOTA_Tooltip_modifier_drow_ranger_frost_arrows_shard_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_modifier_drow_ranger_multishot: |-
+  Multishot
+
+DOTA_Tooltip_modifier_drow_ranger_multishot_Description: |-
+  チャネリング攻撃中
+
+DOTA_Tooltip_modifier_drow_ranger_marksmanship_aura_bonus: |-
+  Precision Aura
+
+DOTA_Tooltip_modifier_drow_ranger_marksmanship_aura_bonus_Description: |-
+  ボーナス%dMODIFIER_PROPERTY_STATS_AGILITY_BONUS%Agilityを得ている。
+
+DOTA_Tooltip_ability_morphling_waveform: |-
+  Waveform
+
+DOTA_Tooltip_ability_morphling_waveform_Description: |-
+  Morphlingは液状化して前方に高速移動し、進路上にいる敵ユニットにダメージを与える。Waveform中Morphlingは無敵。
+
+DOTA_Tooltip_ability_morphling_waveform_Facet_morphling_agi: |-
+  Waveformは経路上の敵を攻撃する。アタックモディファイアは発動しない。
+
+DOTA_Tooltip_ability_morphling_adaptive_strike_agi: |-
+  Adaptive Strike
+
+DOTA_Tooltip_ability_morphling_adaptive_strike_agi_Description: |-
+  敵ユニットに向けて水の波動を発射し、スタンさせてノックバックも与え、基本ダメージに加えてMorphlingのAgilityの倍率に基づいた追加ダメージも与える。  MorphlingのAgilityがStrengthより50%高い場合、最大のAgility倍率が適用される。
+
+  ノックバック距離とスタンの効果時間はMorphlingのStrength量に依存する。もし、MorphlingのAgilityよりStrengthのほうが50%多ければ最大距離のノックバックとスタンが発動する。
+
+DOTA_Tooltip_ability_morphling_adaptive_strike_agi_Note0: |-
+  飛翔体は速度%projectile_speed%で移動する。
+
 DOTA_Tooltip_ability_morphling_adaptive_strike_agi_damage_base: |-
   基本ダメージ:
+
+DOTA_Tooltip_ability_morphling_adaptive_strike_agi_damage_max: |-
+  最大AGI乗数ダメージ:
+
+DOTA_Tooltip_ability_morphling_adaptive_strike_agi_damage_min: |-
+  最小AGI乗数ダメージ:
+
+DOTA_Tooltip_ability_morphling_adaptive_strike_agi_stun_max: |-
+  最長スタン:
+
+DOTA_Tooltip_ability_morphling_adaptive_strike_agi_stun_min: |-
+  最短スタン:
+
+DOTA_Tooltip_ability_morphling_adaptive_strike_agi_knockback_max: |-
+  最長ノックバック:
+
+DOTA_Tooltip_ability_morphling_adaptive_strike_agi_knockback_min: |-
+  最短ノックバック:
+
+DOTA_Tooltip_ability_morphling_syntropy: |-
+  Syntropy
+
+DOTA_Tooltip_ability_morphling_syntropy_slow_duration: |-
+  デバフ効果時間:
+
+DOTA_Tooltip_ability_morphling_syntropy_attack_range_bonus: |-
+  ボーナス攻撃射程:
+
+DOTA_Tooltip_ability_morphling_syntropy_movement_slow_max: |-
+  %最大移動速度スロー:
+
+DOTA_Tooltip_ability_morphling_syntropy_movement_slow_min: |-
+  %最小移動速度スロー:
+
+DOTA_Tooltip_ability_morphling_syntropy_attack_slow_max: |-
+  最大攻撃スロー:
+
+DOTA_Tooltip_ability_morphling_syntropy_attack_slow_min: |-
+  最小攻撃スロー
+
+DOTA_Tooltip_ability_morphling_ebb_and_flow: |-
+  Ebb and Flow
+
+DOTA_Tooltip_ability_morphling_ebb_and_flow_Description: |-
+  Morphlingは自身のStrength量からボーナスキャスト範囲とスロー耐性を獲得し、自身のAgility量から攻撃射程と移動速度を獲得する。このボーナスはMorphを使って別のヒーローに変身している間も保持される。
+
+DOTA_Tooltip_ability_morphling_ebb_and_flow_Note0: |-
+  Morph中に攻撃射程ボーナスが適用されるのはレンジヒーローに変身したときのみ。
+
+DOTA_Tooltip_ability_morphling_ebb_and_flow_attack_range_per_agi: |-
+  %AGIから攻撃射程:
+
+DOTA_Tooltip_ability_morphling_ebb_and_flow_move_speed_per_agi: |-
+  %AGIから移動速度:
+
+DOTA_Tooltip_ability_morphling_ebb_and_flow_cast_range_per_str: |-
+  %STRからキャスト範囲:
+
+DOTA_Tooltip_ability_morphling_ebb_and_flow_slow_resist_per_str: |-
+  %STRからスロー耐性:
+
+DOTA_Tooltip_modifier_morphling_ebb_and_flow: |-
+  Ebb and Flow
+
+DOTA_Tooltip_modifier_morphling_ebb_and_flow_Description: |-
+  一時的にStrengthが%dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%、Agilityが%dMODIFIER_PROPERTY_STATS_AGILITY_BONUS%増加している 
+
+DOTA_Tooltip_ability_morphling_morph_agi: |-
+  Attribute Shift (AGI増加)
+
+DOTA_Tooltip_ability_morphling_morph_agi_Description: |-
+  Morphlingは形態を変化させ、毎秒%morph_rate%あたりの速度でStrengthを減少させてAgilityに変換する。逆の変換も行える。
+
+DOTA_Tooltip_ability_morphling_morph_agi_shard_description: |-
+  スタン中でも属性を変換できるようになる。マナコストを減少させる。
+
+DOTA_Tooltip_ability_morphling_morph_agi_Note0: |-
+  Attribute Shiftはアイテムによるステータスは変換できない。
+
+DOTA_Tooltip_ability_morphling_morph_agi_Note1: |-
+  Agility増加版のレベルを上げるとStrength増加版のレベルも上がる。
 
 DOTA_Tooltip_ability_morphling_morph_agi_mana_cost: |-
   秒間マナコスト:
 
+DOTA_Tooltip_ability_morphling_morph_str: |-
+  Attribute Shift (STR増加)
+
+DOTA_Tooltip_ability_morphling_morph_str_Description: |-
+  Morphlingは形態を変化させ、毎秒%morph_rate%あたりの速度でAgilityを減少させてStrengthに変換する。逆の変換も行える。
+
+DOTA_Tooltip_ability_morphling_morph_str_shard_description: |-
+  スタン中でも属性を変換できるようになる。マナコストを減少させる。
+
+DOTA_Tooltip_ability_morphling_morph_str_Note0: |-
+  Attribute Shiftはアイテムによるステータスは変換できない。
+
+DOTA_Tooltip_ability_morphling_morph_str_Note1: |-
+  Strength増加版のレベルを上げるとAgility増加版のレベルも上がる。
+
 DOTA_Tooltip_ability_morphling_morph_str_mana_cost: |-
   秒間マナコスト:
+
+DOTA_Tooltip_ability_morphling_replicate: |-
+  Morph
+
+DOTA_Tooltip_ability_morphling_replicate_Description: |-
+  Morphlingは対象の敵に変身し、対象の基本のアビリティが使えるようになり、主属性を変身対象のものに変える。アビリティの効果時間中は自由に入れ替わることができる。
+
+DOTA_Tooltip_ability_morphling_replicate_scepter_description: |-
+  Morphの発動中、Morphlingがユニット対象のスキルを発動するたびに%scepter_echo_count%体の小さなコピーが現れ、%scepter_echo_cast_delay%秒後に周囲の別の対象か、いなければ同じ対象に同一のスキルを再発動するようになる。このコピーによるスキルは再発動するたびにダメージ、回復、デバフとバフの効果時間の効果が徐々に弱くなっていく。
+
+DOTA_Tooltip_ability_morphling_replicate_Note0: |-
+  自分自身をMorphの対象にすることはできない。
 
 DOTA_Tooltip_ability_morphling_replicate_Note1: |-
   シャードやセプターを持っていない場合、Morphはそれらによる能力をコピーできない。
 
+DOTA_Tooltip_ability_morphling_replicate_Note2: |-
+  スペル反射を誘発しない。
+
+DOTA_Tooltip_ability_morphling_replicate_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_morphling_replicate_scepter_echo_count: |-
+  コピー数:
+
+DOTA_Tooltip_ability_morphling_replicate_scepter_echo_cast_delay: |-
+  コピーの遅延:
+
+DOTA_Tooltip_ability_morphling_replicate_scepter_echo_damage_outgoing_pct: |-
+  %1回目の効力:
+
+DOTA_Tooltip_ability_morphling_replicate_scepter_echo_damage_second_tooltip_only: |-
+  %2回目の効力:
+
+DOTA_Tooltip_ability_morphling_accumulation: |-
+  Accumulation
+
+DOTA_Tooltip_ability_morphling_accumulation_Description: |-
+  Morphlingはレベル上昇によるステータス増加を0.5レベル毎に%percent_to_increment%%%分受け取る。タレントが取得可能になるスキルポイントによる属性値ボーナスは更にMorphlingの主属性に+%bonus_primary_stat_per_level_of_attributes%与える。
+
+DOTA_Tooltip_modifier_morphling_accumulation: |-
+  Accumulation
+
+DOTA_Tooltip_modifier_morphling_accumulation_Description: |-
+  ボーナスステータスを得ている。
+
+DOTA_Tooltip_Facet_morphling_agi: |-
+  Ebb
+
+DOTA_Tooltip_Facet_morphling_agi_Description: |-
+  Morphlingの主属性は<font color='#9acd32'>Agility</font>となる。Waveformが経路上の敵を攻撃する。
+
+DOTA_Tooltip_ability_morphling_ebb: |-
+  Ebb
+
+DOTA_Tooltip_ability_morphling_ebb_Description: |-
+  Morphlingの主属性が<font color='#9acd32'>Agility</font>となる。
+
+DOTA_Tooltip_ability_morphling_flow: |-
+  Flow
+
+DOTA_Tooltip_ability_morphling_flow_Description: |-
+  Morphlingの主属性は<font color='#ff0000'>Strength</font>となる。Morphlingの%agi_per_one_spell_amp% Agilityごとに%one_percent_tooltip%%%のスペル増幅を得る。
+
+DOTA_Tooltip_ability_morphling_flow_Note0: |-
+  ブレイクするとAgilityによるスペル増幅が無効化される。
+
+DOTA_Tooltip_ability_morphling_flow_spell_amp_tooltip: |-
+  %スペル増幅:
+
+DOTA_Tooltip_modifier_morphling_morph_str: |-
+  Attribute Shift (STR)
+
+DOTA_Tooltip_modifier_morphling_morph_str_Description: |-
+  Agilityを対価にStrengthを増加させている
+
+DOTA_Tooltip_modifier_morphling_morph_agi: |-
+  Attribute Shift (AGI)
+
+DOTA_Tooltip_modifier_morphling_morph_agi_Description: |-
+  Strengthを対価にAgilityを増加させている
+
+DOTA_Tooltip_modifier_morphling_morph: |-
+  Attribute Shift
+
+DOTA_Tooltip_modifier_morphling_replicate_manager: |-
+  Morphタイマー
+
+DOTA_Tooltip_modifier_morphling_replicate_manager_Description: |-
+  Morphlingが自身の姿に戻るまでの時間。
+
 DOTA_Tooltip_modifier_morphling_adaptive_strike: |-
   Adaptive Strike
 
+DOTA_Tooltip_modifier_morphling_adaptive_strike_Description: |-
+  ノックバック中。
+
+DOTA_Tooltip_ability_bloodseeker_bloodrage: |-
+  Bloodrage
+
+DOTA_Tooltip_ability_bloodseeker_bloodrage_Description: |-
+  Bloodseeker血に飢えた逆上状態にして攻撃速度を増加させ、毎秒体力の割合を対価にスペルダメージを増加させる。
+
+DOTA_Tooltip_ability_bloodseeker_bloodrage_Note0: |-
+  Bloodrageの自己ダメージによって死ぬことはない。
+
+DOTA_Tooltip_ability_bloodseeker_bloodrage_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_bloodseeker_bloodrage_attack_speed: |-
+  攻撃速度:
+
+DOTA_Tooltip_ability_bloodseeker_bloodrage_spell_amp: |-
+  %スペルダメージ増幅:
+
+DOTA_Tooltip_ability_bloodseeker_bloodrage_damage_pct: |-
+  %毎秒受ける割合ダメージ:
+
+DOTA_Tooltip_ability_bloodseeker_bloodrage_shard_description: |-
+  BloodseekerのBloodrageの攻撃は対象の体力に対する%max_health_dmg_pct%%%の割合ダメージを<font color="#d8ae53">ピュア</font>で与えるようになる。
+
+DOTA_Tooltip_ability_bloodseeker_blood_bath: |-
+  Blood Rite
+
+DOTA_Tooltip_ability_bloodseeker_blood_bath_Description: |-
+  Bloodseekerは辺り一帯に神聖な血の洗礼を行う。%delay_plus_castpoint_tooltip%秒後に儀式が完了し、範囲内の全ての敵にダメージとサイレンスを与える。
+
+DOTA_Tooltip_ability_bloodseeker_blood_bath_silence_duration: |-
+  サイレンス時間:
+
+DOTA_Tooltip_ability_bloodseeker_blood_bath_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_bloodseeker_blood_bath_radius: |-
+  儀式の広さ:
+
+DOTA_Tooltip_ability_bloodseeker_blood_bath_Note0: |-
+  発動するまでの総時間は%delay%秒の遅延+%abilitycastpoint%秒のキャストタイムとなる。
+
+DOTA_Tooltip_ability_bloodseeker_thirst: |-
+  Thirst
+
 DOTA_Tooltip_ability_bloodseeker_thirst_Description: |-
   Bloodseekerは傷ついた敵により強化され、敵ヒーローの体力が%min_bonus_pct%%%以下になるとボーナス移動速度を得る。さらに、敵ヒーローの体力が%invis_threshold_pct%%%以下になるとそのヒーローが見えるようになり、透明を看破する。ボーナスはヒーロー毎にスタックする。また、Bloodseekerの最大移動速度を超えることができる。
+
+DOTA_Tooltip_ability_bloodseeker_thirst_Facet_bloodseeker_bloodrush: |-
+  発動可能になり、発動することで短い間移動速度とSanguivore回復ボーナスをx%sanguivore_multiplier%倍得る。クールダウン中はThirstの移動速度ボーナスが%inactive_penalty_pct%%%減少する。全ての敵ヒーローの体力が満タンの時は発動できない。
+
+DOTA_Tooltip_ability_bloodseeker_thirst_Note0: |-
+  イリュージョンに対しては動作しない。
+
+DOTA_Tooltip_ability_bloodseeker_thirst_Note2: |-
+  対象が死亡しても、%linger_duration%秒の間は効果が持続する。
 
 DOTA_Tooltip_ability_bloodseeker_thirst_min_bonus_pct: |-
   %Thirst 体力の閾値:
@@ -4944,14 +5417,26 @@ DOTA_Tooltip_ability_bloodseeker_thirst_active_duration: |-
 DOTA_Tooltip_ability_bloodseeker_sanguivore: |-
   Sanguivore
 
+DOTA_Tooltip_ability_bloodseeker_sanguivore_Description: |-
+  Bloodseekerはユニットを倒したとき、(%base_heal% + 倒したユニットの最大体力の割合)に等しい体力を回復する。<br><br>味方が付近の敵ヒーローを倒した場合、半分回復する。
+
+DOTA_Tooltip_ability_bloodseeker_sanguivore_heal_hp_pct: |-
+  %体力回復割合:
+
 DOTA_Tooltip_ability_bloodseeker_sanguivore_Note0: |-
   クリープに対してはライフスティール効果が%creep_lifesteal_reduction_pct%%%減少する。
 
 DOTA_Tooltip_ability_bloodseeker_sanguivore_half_bonus_aoe: |-
   半減された回復効果の範囲:
 
+DOTA_Tooltip_ability_bloodseeker_sanguivore_max_hp_percent_heal_tooltip: |-
+  %最大体力回復:
+
 DOTA_Tooltip_Facet_bloodseeker_arterial_spray: |-
   Arterial Spray
+
+DOTA_Tooltip_Facet_bloodseeker_arterial_spray_Description: |-
+  Bloodseekerの攻撃はRupture効果中のユニットを押し出す。
 
 DOTA_Tooltip_Facet_bloodseeker_bloodrush: |-
   Bloodrush
