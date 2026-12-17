@@ -3040,6 +3040,9 @@ DOTA_Tooltip_modifier_life_stealer_feast_PostGame: |-
 DOTA_Tooltip_ability_life_stealer_consume_Description: |-
   宿主の体を食い破り外に出る。食い破る際には爆発を伴う。
 
+DOTA_Tooltip_modifier_life_stealer_infest: |-
+  宿主への侵入
+
 DOTA_Tooltip_modifier_life_stealer_infest_enemy_hero: |-
   Infested
 
@@ -3063,6 +3066,9 @@ DOTA_Tooltip_modifier_life_stealer_unfettered_Description: |-
 
 DOTA_Tooltip_modifier_life_stealer_open_wounds_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_ability_furion_sprout: |-
+  Sprout
 
 DOTA_Tooltip_ability_furion_sprout_Description: |-
   対象ユニットの周りを取り囲むように木を生やして囲み、ダメージを与え、範囲 %vision_range%の視界を得る。
@@ -3108,6 +3114,9 @@ DOTA_Tooltip_ability_furion_teleportation_barrier: |-
 
 DOTA_Tooltip_ability_furion_teleportation_buff_duration: |-
   効果時間:
+
+DOTA_Tooltip_ability_furion_force_of_nature: |-
+  Nature's Call
 
 DOTA_Tooltip_ability_furion_force_of_nature_Description: |-
   指定範囲内の木を、Nature's Prophetの支配下におかれたTreantに変身させる。
@@ -3171,6 +3180,9 @@ DOTA_Tooltip_ability_furion_curse_of_the_forest_treant_damage_per_second: |-
 
 DOTA_Tooltip_ability_furion_curse_of_the_forest_treant_slow: |-
   %TREANTスロー:
+
+DOTA_Tooltip_ability_furion_wrath_of_nature: |-
+  Wrath of Nature
 
 DOTA_Tooltip_ability_furion_wrath_of_nature_Description: |-
   マップ全体を飛び跳ねるエネルギーの玉で攻撃する。エネルギーの玉はキャスト地点の視界内の近くにいる敵から順番にぶつかっていく。最初の敵に当たってから、敵にぶつかるごとにダメージは増し、%max_targets%回命中した時点で最大ダメージになる。
@@ -3328,6 +3340,9 @@ DOTA_Tooltip_ability_windrunner_focusfire_focusfire_attack_effectiveness: |-
 DOTA_Tooltip_ability_windrunner_focusfire_abilityduration: |-
   持続時間:
 
+DOTA_Tooltip_ability_windrunner_focusfire_cancel: |-
+  Focus Fire 中断
+
 DOTA_Tooltip_ability_windrunner_focusfire_cancel_Description: |-
   Focus Fireを早めに終わらせる。
 
@@ -3420,6 +3435,9 @@ DOTA_Tooltip_modifier_windrunner_windrun: |-
 
 DOTA_Tooltip_modifier_windrunner_windrun_Description: |-
   %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% の移動速度増加と、物理攻撃回避を得る
+
+DOTA_Tooltip_modifier_windrunner_windrun_invis: |-
+  Windrun 不可視化
 
 DOTA_Tooltip_modifier_windrunner_windrun_invis_Description: |-
   姿は見えないが、自身の周りの突風は見える。
@@ -3575,6 +3593,9 @@ DOTA_Tooltip_ability_lion_mana_drain_Lore: |-
 
 DOTA_Tooltip_ability_lion_mana_drain_Note0: |-
   透明な敵を看破する。
+
+DOTA_Tooltip_ability_lion_mana_drain_duration: |-
+  詠唱時間:
 
 DOTA_Tooltip_ability_lion_mana_drain_break_distance: |-
   キャンセル距離:
@@ -6874,6 +6895,9 @@ DOTA_Tooltip_Facet_phantom_lancer_lancer: |-
 DOTA_Tooltip_Facet_phantom_lancer_lancer_Description: |-
   このファセットはまだ何もしない。Azwraithはモリで魚を獲っている...
 
+DOTA_Tooltip_ability_razor_plasma_field: |-
+  Plasma Field
+
 DOTA_Tooltip_ability_razor_plasma_field_Description: |-
   円状のプラズマの波を放ち、触れた敵ユニットにダメージを与え、移動速度を減少させる。ダメージと移動速度減少量はRazorから離れているほど増加する。Plasma Fieldは行きと帰りで1回ずつ、各ユニットに2回命中する。
 
@@ -6885,6 +6909,9 @@ DOTA_Tooltip_ability_razor_plasma_field_slow_max: |-
 
 DOTA_Tooltip_ability_razor_plasma_field_slow_duration: |-
   速度減少効果時間:
+
+DOTA_Tooltip_ability_razor_static_link: |-
+  Static Link
 
 DOTA_Tooltip_ability_razor_static_link_Description: |-
   Razorと対象の敵ヒーローを繋ぎとめ、対象の攻撃力を奪ってRazorに与える。繋ぎとめている間、その対象に攻撃し続ける。
@@ -6931,8 +6958,14 @@ DOTA_Tooltip_ability_razor_storm_surge_strike_internal_cd: |-
 DOTA_Tooltip_ability_razor_storm_surge_Note0: |-
   このアビリティによるダメージは反射ダメージとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
 
+DOTA_Tooltip_ability_razor_eye_of_the_storm: |-
+  Eye of the Storm
+
 DOTA_Tooltip_ability_razor_eye_of_the_storm_scepter_description: |-
   Eye of the Stormが2つの異なるユニットを攻撃するようになり、建造物も攻撃するようになる。建造物を攻撃する場合、タワーとバラックとエンシェントが対象となる。
+
+DOTA_Tooltip_ability_razor_eye_of_the_storm_Note0: |-
+  それぞれの雷撃は範囲内にいるもっとも体力の低い敵ユニットを狙う。
 
 DOTA_Tooltip_ability_razor_eye_of_the_storm_Note1: |-
   Eye of the Storm使用中にStatic Linkを使用すると繋ぎとめた敵ヒーローを優先して攻撃するようになる。
@@ -11160,6 +11193,9 @@ DOTA_Tooltip_ability_death_prophet_silence_abilityduration: |-
 DOTA_Tooltip_ability_death_prophet_silence_movement_slow: |-
   %移動速度減少:
 
+DOTA_Tooltip_ability_death_prophet_spirit_siphon: |-
+  Spirit Siphon
+
 DOTA_Tooltip_ability_death_prophet_spirit_siphon_Description: |-
   Death Prophetと敵ユニットの間で魂を繋ぎ止め、継続的にダメージを与えて自身は回復し続ける。
 
@@ -11177,6 +11213,9 @@ DOTA_Tooltip_ability_death_prophet_spirit_siphon_damage: |-
 
 DOTA_Tooltip_ability_death_prophet_spirit_siphon_haunt_duration: |-
   効果時間:
+
+DOTA_Tooltip_ability_death_prophet_exorcism: |-
+  Exorcism
 
 DOTA_Tooltip_ability_death_prophet_exorcism_Description: |-
   悪霊を解き放ち、近くの敵ユニットや建造物の生命力を奪う。一度攻撃した悪霊は、一度自身の元に戻らないと再び攻撃できない。スペル終了時、自身は与えたダメージに比例して回復する。建造物に対しては50%%のダメージを与える。 %abilityduration%秒続く。
@@ -11211,6 +11250,9 @@ DOTA_Tooltip_ability_death_prophet_exorcism_hero_spirit_min_damage: |-
 DOTA_Tooltip_ability_death_prophet_exorcism_hero_spirit_max_damage: |-
   ヒーローSPIRIT最大ダメージ:
 
+DOTA_Tooltip_modifier_death_prophet_exorcism: |-
+  Exorcism
+
 DOTA_Tooltip_modifier_death_prophet_spirit_siphon_slow: |-
   Spirit Siphonスロー
 
@@ -11222,6 +11264,9 @@ DOTA_Tooltip_modifier_death_prophet_silence: |-
 
 DOTA_Tooltip_modifier_death_prophet_silence_Description: |-
   サイレンスを受けている。
+
+DOTA_Tooltip_modifier_death_prophet_spirit_siphon: |-
+  Spirit Siphon
 
 DOTA_Tooltip_modifier_death_prophet_spirit_siphon_Description: |2-
    
@@ -12685,6 +12730,9 @@ DOTA_Tooltip_ability_enchantress_untouchable_Note0: |-
 DOTA_Tooltip_ability_enchantress_untouchable_Note1: |-
   ダメージを受けた時点ではなく、ユニットが通常攻撃を始めた時点で減速が適用される。
 
+DOTA_Tooltip_ability_enchantress_untouchable_slow_attack_speed: |-
+  攻撃速度減少:
+
 DOTA_Tooltip_ability_enchantress_enchant: |-
   Enchant
 
@@ -12863,6 +12911,18 @@ DOTA_Tooltip_modifier_enchantress_rabblerouser: |-
 DOTA_Tooltip_modifier_enchantress_rabblerouser_Description: |-
   Enchantressの敵に与えるダメージが%dMODIFIER_PROPERTY_TOTALDAMAGEOUTGOING_PERCENTAGE%%%増えている。
 
+DOTA_Tooltip_ability_omniknight_purification: |-
+  Purification
+
+DOTA_Tooltip_ability_omniknight_purification_Description: |-
+  味方ユニットを瞬時に回復し、その周辺にいる敵ユニットにダメージを与える。
+
+DOTA_Tooltip_ability_omniknight_purification_heal: |-
+  回復/ダメージ:
+
+DOTA_Tooltip_ability_omniknight_purification_radius: |-
+  ダメージ範囲:
+
 DOTA_Tooltip_ability_omniknight_purification_shard_Description: |-
   %recast_delay%秒の遅延の後、対象はもう一度75%の効果を持つPurificationを受ける。
 
@@ -12884,6 +12944,9 @@ DOTA_Tooltip_Facet_omniknight_omnipresent: |-
 DOTA_Tooltip_Facet_omniknight_omnipresent_Description: |-
   OmniknightはDegen Auraの中にいるヒーローにより多くダメージを与える。
 
+DOTA_Tooltip_ability_omniknight_degen_aura: |-
+  Degen Aura
+
 DOTA_Tooltip_ability_omniknight_degen_aura_Description: |-
   自身の周囲にいる敵ユニットの最高移動速度を制限し、移動速度も減少させる。
 
@@ -12893,8 +12956,14 @@ DOTA_Tooltip_ability_omniknight_degen_aura_Facet_omniknight_omnipresent: |-
 DOTA_Tooltip_ability_omniknight_degen_aura_Note0: |-
   デバフ無効を持つユニットには効果がない。
 
+DOTA_Tooltip_ability_omniknight_degen_aura_radius: |-
+  範囲:
+
 DOTA_Tooltip_ability_omniknight_degen_aura_max_stacks: |-
   %最大ボーナスダメージ:
+
+DOTA_Tooltip_ability_omniknight_degen_aura_speed_bonus: |-
+  %移動速度減少:
 
 DOTA_Tooltip_ability_omniknight_martyr: |-
   Repel
@@ -12911,8 +12980,14 @@ DOTA_Tooltip_ability_omniknight_martyr_magic_resist: |-
 DOTA_Tooltip_ability_omniknight_martyr_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_omniknight_guardian_angel: |-
+  Guardian Angel
+
 DOTA_Tooltip_ability_omniknight_guardian_angel_Description: |-
   OmniknightはGuardian Angelを呼び出し、Omniknightの周囲の味方に物理ダメージを無効化を付与する。
+
+DOTA_Tooltip_ability_omniknight_guardian_angel_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_omniknight_guardian_angel_radius: |-
   範囲:
@@ -12946,6 +13021,9 @@ DOTA_Tooltip_ability_omniknight_hammer_of_purity_duration: |-
 
 DOTA_Tooltip_ability_omniknight_hammer_of_purity_attack_range_bonus: |-
   射程ボーナス:
+
+DOTA_Tooltip_modifier_omniknight_degen_aura_effect: |-
+  Degen Aura
 
 DOTA_Tooltip_modifier_omniknight_degen_aura_effect_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
@@ -16142,6 +16220,11 @@ DOTA_Tooltip_ability_invoker_ghost_walk_shard_description: |-
 DOTA_Tooltip_ability_invoker_tornado: |-
   Tornado
 
+DOTA_Tooltip_ability_invoker_tornado_Description: |-
+  高速で移動する竜巻を放ち、通り道の敵ユニットを拾い上げ、無力にも空中に吊るしてから間もなく運命に急落させる。<font color='#d671a9'>Wex</font>のレベルに応じて遠くまで移動する。<font color='#7998b5'>Quas</font>のレベルに基づいて敵を空中に保持する。基本ダメージに加え、<font color='#d671a9'>Wex</font>のレベルに応じた追加ダメージを与える。
+
+  ディスペルタイプ: 基本ディスペル
+
 DOTA_Tooltip_ability_invoker_tornado_Note0: |-
   Tornadoの影響を受けているユニットは無敵であり、着地と同時にダメージを受ける。
 
@@ -17294,6 +17377,9 @@ DOTA_Tooltip_ability_lycan_shapeshift_speed: |-
 
 DOTA_Tooltip_ability_lycan_shapeshift_bonus_night_vision: |-
   ボーナス夜間視界:
+
+DOTA_Tooltip_ability_lycan_shapeshift_health_bonus: |-
+  体力ボーナス:
 
 DOTA_Tooltip_ability_lycan_shapeshift_crit_chance: |-
   %クリティカル率:
@@ -18542,6 +18628,9 @@ DOTA_Tooltip_ability_chaos_knight_reality_rift: |-
 DOTA_Tooltip_ability_chaos_knight_reality_rift_Description: |-
   Chaos Knight自身とそのイリュージョン、そして対象をChaos Knightと対象がいた地点を繋ぐ直線上のどこかにテレポートさせる。敵のアーマーは%duration%間減少する。
 
+DOTA_Tooltip_ability_chaos_knight_reality_rift_shard_description: |-
+  自身と自身のイリュージョンの範囲1200以内にいる敵のヒーローにReality Riftを使用できるようにする。自身と自身のイリュージョンが対象のいる地点にテレポートする。
+
 DOTA_Tooltip_ability_chaos_knight_reality_rift_facet_chaos_knight_irrationality: |-
   Reality Riftは、デバフ効果時間の%additional_debuff_duration_percent%%%の効果時間を持つ、ブレイク、ディスアーム、またはサイレンスのうちどれか1つもランダムで与えるようになる。
 
@@ -18843,6 +18932,9 @@ DOTA_Tooltip_ability_ogre_magi_smash_damage_absorb_pct: |-
 DOTA_Tooltip_ability_ogre_magi_smash_Note0: |-
   Multicastが発動した場合、範囲%multicast_fireshield_aoe%内にいるランダムな味方にFire Shieldを付与する。
 
+DOTA_Tooltip_modifier_ogre_magi_smash_buff: |-
+  Fire Shield
+
 DOTA_Tooltip_Facet_ogre_magi_fat_chance: |-
   Fat Chance
 
@@ -18930,6 +19022,15 @@ DOTA_Tooltip_ability_treant_natures_grasp_Description: |-
 DOTA_Tooltip_ability_treant_natures_grasp_damage_per_second: |-
   秒間ダメージ:
 
+DOTA_Tooltip_ability_treant_natures_grasp_movement_slow: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_treant_natures_grasp_vines_duration: |-
+  つるの持続時間:
+
+DOTA_Tooltip_ability_treant_leech_seed: |-
+  Leech Seed
+
 DOTA_Tooltip_ability_treant_leech_seed_Description: |-
   Treant Protectorの攻撃で敵ユニットに体力を吸い取る種を植え付ける。植え付けられたユニットは追加の魔法ダメージを受け、短時間ルートとディスアームを受け、Treant Protectorの周囲%max_heal_units%以内の味方に対して攻撃ダメージの割合分の回復パルスを%healing_pulse_count%回放出する。
 
@@ -18947,6 +19048,12 @@ DOTA_Tooltip_ability_treant_leech_seed_leech_damage: |-
 
 DOTA_Tooltip_ability_treant_leech_seed_radius: |-
   回復範囲:
+
+DOTA_Tooltip_ability_treant_leech_seed_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_treant_living_armor: |-
+  Living Armor
 
 DOTA_Tooltip_ability_treant_living_armor_Description: |-
   ヒーローや構造物を保護膜で覆うことで、対象に体力回復効果とプレイヤー操作によるダメージをブロックする効果を付与する。ダメージブロックが発動するたびにブロック量は減少する。ブロック量が完全になくなったとき、このバフは効果時間前になくなる。
@@ -18969,11 +19076,20 @@ DOTA_Tooltip_ability_treant_living_armor_damage_block_loss: |-
 DOTA_Tooltip_ability_treant_living_armor_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_treant_overgrowth: |-
+  Overgrowth
+
+DOTA_Tooltip_ability_treant_overgrowth_Description: |-
+  蔓や枝を召喚し、敵にダメージを与え、敵の移動、ブリンク、透明化、攻撃を不能にする。
+
 DOTA_Tooltip_ability_treant_overgrowth_Scepter_description: |-
   クールダウンを%AbilityCooldown%秒に減らす。Overgrowthをキャストしたとき、Treant Protectorは大地からの力を吸い上げ、%bloom_duration%秒間バフを得て体のサイズを巨大化させる。巨大化している間はすり抜け移動ができ、移動速度が%movement_speed%に固定化され、%strength_bonus%%%のStrengthボーナスを得て、攻撃が範囲攻撃となって攻撃対象の周囲%splash_radius%以内の敵に攻撃ダメージの%splash_pct%%%分のダメージを与えるようになる。
 
 DOTA_Tooltip_ability_treant_overgrowth_Note0: |-
   デバフ無効を持つユニットにも有効だが、効果発動後にユニットがデバフ無効を得た場合、解除される。
+
+DOTA_Tooltip_ability_treant_overgrowth_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_treant_overgrowth_radius: |-
   半径:
@@ -18981,11 +19097,20 @@ DOTA_Tooltip_ability_treant_overgrowth_radius: |-
 DOTA_Tooltip_ability_treant_overgrowth_damage: |-
   秒間ダメージ:
 
+DOTA_Tooltip_ability_treant_eyes_in_the_forest: |-
+  Eyes In The Forest
+
 DOTA_Tooltip_ability_treant_eyes_in_the_forest_Description: |-
   Treant Protectorは木に魔法をかけ、その周辺の視界を獲得する。この視界は%duration%秒間有効で、透明だが、魔法をかけた木が破壊されるか、直接攻撃されると効果が失われる。
 
 DOTA_Tooltip_ability_treant_eyes_in_the_forest_hits_to_kill: |-
   目盛り体力:
+
+DOTA_Tooltip_ability_treant_eyes_in_the_forest_Note0: |-
+  Eyes In The Forestを使用された木を介してOvergrowthによるダメージを受ける。
+
+DOTA_Tooltip_ability_treant_eyes_in_the_forest_Note1: |-
+  敵がトゥルーサイトを持っている場合、どの木にEyes In The Forestが使用されているかわかるようになる。
 
 DOTA_Tooltip_ability_treant_super_bloom: |-
   Super Bloom
@@ -19002,6 +19127,15 @@ DOTA_Tooltip_modifier_treant_leech_seed_slow: |-
 DOTA_Tooltip_modifier_treant_leech_seed_slow_Description: |-
   ルートされ、ディスアームもされている。
 
+DOTA_Tooltip_modifier_treant_leech_seed: |-
+  Leech Seed
+
+DOTA_Tooltip_modifier_treant_leech_seed_Description: |-
+  敵ユニットに移動速度減少と持続ダメージを与え、周辺にいる味方ユニットを回復する。
+
+DOTA_Tooltip_modifier_treant_living_armor: |-
+  Living Armor
+
 DOTA_Tooltip_modifier_treant_living_armor_Description: |-
   回復しており、プレイヤー操作のダメージもブロックしている。
 
@@ -19010,6 +19144,24 @@ DOTA_Tooltip_modifier_treant_living_armor_permanent: |-
 
 DOTA_Tooltip_modifier_treant_living_armor_permanent_Description: |-
   回復し、プレイヤーからのダメージをブロックしている。
+
+DOTA_Tooltip_modifier_treant_overgrowth: |-
+  Overgrowth
+
+DOTA_Tooltip_modifier_treant_overgrowth_Description: |-
+  移動、攻撃、ブリンクができない。
+
+DOTA_Tooltip_modifier_treant_natures_guise_root_Description: |-
+  ルート中は移動できない。
+
+DOTA_Tooltip_modifier_treant_natures_grasp_damage: |-
+  Nature's Grasp
+
+DOTA_Tooltip_modifier_treant_natures_grasp_damage_bonus: |-
+  Nature's Grasp
+
+DOTA_Tooltip_modifier_treant_natures_grasp_damage_bonus_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度減少と持続ダメージを受けている。
 
 DOTA_Tooltip_modifier_treant_natures_guise_damage_cooldown: |-
   Nature's Guise
@@ -19023,8 +19175,26 @@ DOTA_Tooltip_modifier_treant_natures_guise_invis: |-
 DOTA_Tooltip_modifier_treant_natures_guise_invis_Description: |-
   木の近くにいる限り透明。
 
+DOTA_Tooltip_ability_meepo_earthbind: |-
+  Earthbind
+
+DOTA_Tooltip_ability_meepo_earthbind_Description: |-
+  指定地点にネットを投げ、その周辺にいる全ての敵ユニットをルートにする。
+
+DOTA_Tooltip_ability_meepo_earthbind_Note0: |-
+  視界外のユニットにヒットした場合ユニットを可視化する。
+
 DOTA_Tooltip_ability_meepo_earthbind_Note1: |-
   デバフ無効を持つユニットやRoshanには効果が無い。
+
+DOTA_Tooltip_ability_meepo_earthbind_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_meepo_earthbind_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_meepo_poof: |-
+  Poof
 
 DOTA_Tooltip_ability_meepo_poof_Description: |-
   地球の神秘的エネルギーを使って%cast_duration%秒の詠唱後に指定した地点の一番近くのMeepoにテレポートし、テレポート前と後の地点の範囲内にいる敵ユニットにダメージを与える。<br><br>オルトキャストを有効にすると、一度にすべてのMeepoが対象にPoofを発動するようになる。地点を指定して発動した場合、選択した1体を除くすべてのMeepoが指定地点に最も近くなるようにPoofを発動する。
@@ -19032,11 +19202,32 @@ DOTA_Tooltip_ability_meepo_poof_Description: |-
 DOTA_Tooltip_ability_meepo_poof_abilitydraft_note: |-
   アビリティドラフトでは、範囲2000以内の味方ユニットにPoofを使用できる。
 
+DOTA_Tooltip_ability_meepo_poof_Note0: |-
+  ミニマップからキャストする事ができる。
+
+DOTA_Tooltip_ability_meepo_poof_Note1: |-
+  Meepoのイリュージョンにもテレポートできる。
+
+DOTA_Tooltip_ability_meepo_poof_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_meepo_poof_poof_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_meepo_ransack: |-
+  Ransack
+
 DOTA_Tooltip_ability_meepo_ransack_Description: |-
   通常攻撃の度に敵から体力を奪い、全てのMeepoを回復させる。<br><br>クリープに対しては<span class="GameplayVariable">60%</span>効果が減少する。
 
+DOTA_Tooltip_ability_meepo_ransack_health_steal_heroes: |-
+  盗む体力(対ヒーロー):
+
 DOTA_Tooltip_ability_meepo_ransack_Note0: |-
   この回復は回復増幅で増幅する。
+
+DOTA_Tooltip_ability_meepo_divided_we_stand: |-
+  Divided We Stand
 
 DOTA_Tooltip_ability_meepo_divided_we_stand_Description: |-
   Meepoは一緒にレベルアップし、アイテムを本体と共有する別のMeepoを召喚する。Meepo間でアビリティのクールダウンは個別だが、Teleport Scroll以外のアイテムのクールダウンは共有する。<br><br>アイテムからのダメージ、攻撃速度、体力、マナ、自然回復、マナバーン、発動確率のボーナスは、それぞれのMeepoに均等に分配するので1体のMeepoが得られるボーナスは%dps_penalty_pct%%%少なくなる。<br><br>Meepoが誰か1人でも死ぬと、残り全員も死ぬ。<br><br>どれかのMeepoが獲得した経験値は過去%xp_penalty_time%秒以内に経験値を獲得したMeepoの数に応じて減少する。
@@ -19091,6 +19282,12 @@ DOTA_Tooltip_ability_meepo_cancel_dig: |-
 
 DOTA_Tooltip_ability_meepo_cancel_dig_Description: |-
   Digを早めに終わらせる。
+
+DOTA_Tooltip_modifier_meepo_earthbind: |-
+  Earthbind
+
+DOTA_Tooltip_modifier_meepo_earthbind_Description: |-
+  Meepoの網の中に閉じ込められていて移動、ブリンクができない。
 
 DOTA_Tooltip_modifier_meepo_petrify: |-
   Dig
@@ -20660,6 +20857,9 @@ DOTA_Tooltip_ability_keeper_of_the_light_spirit_form_duration: |-
 DOTA_Tooltip_ability_keeper_of_the_light_spirit_form_movement_speed: |-
   %BRIGHT SPEEDボーナス移動速度:
 
+DOTA_Tooltip_ability_keeper_of_the_light_spirit_form_illuminate_heal: |-
+  %ILLUMINATE HEAL:
+
 DOTA_Tooltip_ability_keeper_of_the_light_spirit_form_cast_range: |-
   キャスト範囲ボーナス:
 
@@ -21135,6 +21335,9 @@ DOTA_Tooltip_modifier_slark_saltwater_shiv_effect: |-
 
 DOTA_Tooltip_modifier_slark_saltwater_shiv_effect_Description: |-
   体力回復が%dMODIFIER_PROPERTY_RESTORATION_AMPLIFICATION%%%変化し、体力自然回復が%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%変化し、移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT%変化している。
+
+DOTA_Tooltip_ability_slark_depth_shroud: |-
+  Depth Shroud
 
 DOTA_Tooltip_ability_slark_depth_shroud_Description: |-
   指定した地点に暗雲を生成する。範囲内の味方は透明化し、一時的にShadow Danceを得る。
@@ -25200,6 +25403,9 @@ DOTA_Tooltip_modifier_winter_wyvern_splinter_blast_slow_Description: |-
 DOTA_Tooltip_modifier_winter_wyvern_cold_embrace: |-
   Cold Embrace
 
+DOTA_Tooltip_modifier_winter_wyvern_cold_embrace_Description: |-
+  物理攻撃の耐性を得て、同時に体力が自然回復している。
+
 DOTA_Tooltip_modifier_winter_wyvern_winterproof: |-
   Winterproof
 
@@ -25721,6 +25927,9 @@ DOTA_Tooltip_ability_dark_willow_cursed_crown_Description: |-
 
 DOTA_Tooltip_ability_dark_willow_cursed_crown_shard_description: |-
   Cursed Crownはカウント終了後、対象の周囲%shard_spawn_radius%に%shard_bramble_amount%つの茨を生成するようになる。ディスペル時にも発動する。Cursed Crownのクールダウンが1.5秒減る。
+
+DOTA_Tooltip_ability_dark_willow_cursed_crown_delay: |-
+  遅延:
 
 DOTA_Tooltip_ability_dark_willow_cursed_crown_stun_duration: |-
   スタン時間:
@@ -26740,14 +26949,29 @@ DOTA_Tooltip_ability_special_bonus_unique_void_spirit_dissimilate_outerring_Desc
 DOTA_Tooltip_ability_special_bonus_unique_void_spirit_resonant_pulse_barrier: |-
   +{s:bonus_base_absorb_amount}% Resonant Pulseバリア
 
+DOTA_Tooltip_ability_snapfire_scatterblast: |-
+  Scatterblast
+
 DOTA_Tooltip_ability_snapfire_scatterblast_Description: |-
   広い幅を持つ散弾を放ち、ダメージと移動速度と攻撃速度を減少させる。至近距離にいる敵に対してはダメージが%point_blank_dmg_bonus_pct%%%増加し、移動速度スローと攻撃速度スローとそれらのスロー効果時間も%point_blank_debuff_duration_pct%%%強力になる。
 
 DOTA_Tooltip_ability_snapfire_scatterblast_Facet_snapfire_full_bore: |-
   Scatterblastの拡散角度が狭くなるが射程は伸びるようになる。ダメージとスローのボーナスは、逆に敵から離れているときに発生するようになる。
 
+DOTA_Tooltip_ability_snapfire_scatterblast_damage: |-
+  ダメージ:
+
 DOTA_Tooltip_ability_snapfire_scatterblast_debuff_duration: |-
   スロー効果時間:
+
+DOTA_Tooltip_ability_snapfire_scatterblast_point_blank_range: |-
+  追加ダメージ距離:
+
+DOTA_Tooltip_ability_snapfire_scatterblast_movement_slow_pct: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_snapfire_scatterblast_attack_slow_pct: |-
+  攻撃速度減少:
 
 DOTA_Tooltip_modifier_snapfire_scatterblast_slow: |-
   Scatterblast スロー
@@ -26755,11 +26979,29 @@ DOTA_Tooltip_modifier_snapfire_scatterblast_slow: |-
 DOTA_Tooltip_modifier_snapfire_scatterblast_slow_Description: |-
   移動速度と攻撃速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_ability_snapfire_firesnap_cookie: |-
+  Firesnap Cookie
+
 DOTA_Tooltip_ability_snapfire_firesnap_cookie_Description: |-
   自身や味方に強力なクッキーを食べさせ、短距離を跳躍させる。跳躍したユニットは着地地点の周囲にいる敵にスタンとダメージを与える。
 
 DOTA_Tooltip_ability_snapfire_firesnap_cookie_shard_description: |-
   Firesnap Cookieがより強力になり、対象を回復するようになり、同じ方向に%shard_damage_multiplier_tooltip%%%のダメージを与えるMortimer Kissを1つ発射するようになる。
+
+DOTA_Tooltip_ability_snapfire_firesnap_cookie_Note0: |-
+  クッキーは%projectile_speed%の移動速度を持つ。
+
+DOTA_Tooltip_ability_snapfire_firesnap_cookie_jump_horizontal_distance: |-
+  跳躍距離:
+
+DOTA_Tooltip_ability_snapfire_firesnap_cookie_impact_radius: |-
+  ダメージ･スタン範囲:
+
+DOTA_Tooltip_ability_snapfire_firesnap_cookie_impact_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_snapfire_firesnap_cookie_impact_stun_duration: |-
+  スタン時間:
 
 DOTA_Tooltip_ability_snapfire_firesnap_cookie_target_heal: |-
   回復量:
@@ -26809,11 +27051,20 @@ DOTA_Tooltip_Facet_snapfire_ricochet_ii_Description: |-
 dota_hud_error_cookie_target_is_channeling: |-
   対象はチャネリング中
 
+DOTA_Tooltip_ability_snapfire_lil_shredder: |-
+  Lil' Shredder
+
 DOTA_Tooltip_ability_snapfire_lil_shredder_Description: |-
   搭載した砲台から、%buffed_attacks%回、(固定ダメージ+元々の攻撃ダメージの割合)分のダメージの攻撃を素早く発射する。各攻撃は敵のアーマーを減少させる。また、攻撃範囲ボーナスを得る。
 
 DOTA_Tooltip_ability_snapfire_lil_shredder_Note0: |-
   効果時間中は基本攻撃時間が%base_attack_time%秒に固定される。
+
+DOTA_Tooltip_ability_snapfire_lil_shredder_Note1: |-
+  Lil' Shredderによる攻撃時も攻撃モディファイアが発動する可能性がある。
+
+DOTA_Tooltip_ability_snapfire_lil_shredder_attack_range_bonus: |-
+  ボーナス射程:
 
 DOTA_Tooltip_ability_snapfire_lil_shredder_damage: |-
   1発毎基本ダメージ:
@@ -26821,8 +27072,26 @@ DOTA_Tooltip_ability_snapfire_lil_shredder_damage: |-
 DOTA_Tooltip_ability_snapfire_lil_shredder_damage_pct: |-
   %攻撃ダメージ:
 
+DOTA_Tooltip_ability_snapfire_lil_shredder_armor_reduction_per_attack: |-
+  1スタックあたりのアーマー減少:
+
+DOTA_Tooltip_ability_snapfire_lil_shredder_armor_duration: |-
+  アーマー減少効果時間:
+
+DOTA_Tooltip_modifier_snapfire_lil_shredder_buff: |-
+  Lil' Shredder
+
 DOTA_Tooltip_modifier_snapfire_lil_shredder_buff_Description: |-
   攻撃範囲が%dMODIFIER_PROPERTY_ATTACK_RANGE_BONUS%増加しており、攻撃時にアーマー減少を与える。
+
+DOTA_Tooltip_modifier_snapfire_lil_shredder_debuff: |-
+  Lil' Shredder
+
+DOTA_Tooltip_modifier_snapfire_lil_shredder_debuff_Description: |-
+  アーマーが減少している。
+
+DOTA_Tooltip_ability_snapfire_mortimer_kisses: |-
+  Mortimer Kisses
 
 DOTA_Tooltip_ability_snapfire_mortimer_kisses_Description: |-
   Mortimerは、%duration_tooltip%秒の間、火の玉を吐き続ける。火の玉は範囲ダメージを与え、火の海を作成し、持続ダメージと移動速度減少を与える。Snapfireは、効果時間中振り向き速度が減少し、最小発射範囲が%min_range%になる。各火の玉は右クリックで発射地点を指定できる。
@@ -26830,11 +27099,68 @@ DOTA_Tooltip_ability_snapfire_mortimer_kisses_Description: |-
 DOTA_Tooltip_ability_snapfire_mortimer_kisses_Note0: |-
   ストップキーかホールドポジションキーを押すか他のアビリティを使用する事で中断できる。
 
+DOTA_Tooltip_ability_snapfire_mortimer_kisses_Note1: |-
+  最小射程%min_lob_travel_time%と最大射程 %max_lob_travel_time% を持っている。
+
+DOTA_Tooltip_ability_snapfire_mortimer_kisses_damage_per_impact: |-
+  火の玉一つあたりのダメージ:
+
+DOTA_Tooltip_ability_snapfire_mortimer_kisses_projectile_count: |-
+  火の玉の数:
+
+DOTA_Tooltip_ability_snapfire_mortimer_kisses_impact_radius: |-
+  火の玉の範囲:
+
 DOTA_Tooltip_ability_snapfire_mortimer_kisses_burn_damage: |-
   秒間燃焼ダメージ:
 
+DOTA_Tooltip_ability_snapfire_mortimer_kisses_move_slow_pct: |-
+  %敵の移動速度減少:
+
+DOTA_Tooltip_ability_snapfire_mortimer_kisses_burn_ground_duration: |-
+  火の海持続時間:
+
+DOTA_Tooltip_modifier_snapfire_mortimer_kisses: |-
+  Mortimer Kisses
+
+DOTA_Tooltip_modifier_snapfire_mortimer_kisses_Description: |-
+  愛の球をデリバリー中。
+
+DOTA_Tooltip_modifier_snapfire_magma_burn_slow: |-
+  Mortimer Kisses
+
+DOTA_Tooltip_modifier_snapfire_magma_burn_slow_Description: |-
+  移動速度が減少し、持続ダメージを受けている。
+
+DOTA_Tooltip_ability_snapfire_gobble_up: |-
+  Gobble Up
+
+DOTA_Tooltip_ability_snapfire_gobble_up_Description: |-
+  Mortimerはクリープか味方のヒーローを飲み込み、指定した地点に吐き出す事ができる。飲み込んでいられる時間は最大%max_time_in_belly%秒である。
+
+DOTA_Tooltip_ability_snapfire_gobble_up_Note0: |-
+  クリープが吐き出されて死んだ後にクリープゴールドを得る。
+
+DOTA_Tooltip_modifier_snapfire_gobble_up_belly_has_unit: |-
+  Gobble Up
+
+DOTA_Tooltip_modifier_snapfire_gobble_up_belly_has_unit_Description: |-
+  ユニットを飲み込んでいる。Spit Outを使用しなくても効果時間が経過するとユニットが排出される。
+
+DOTA_Tooltip_modifier_snapfire_gobble_up_creep: |-
+  Gobble Up
+
+DOTA_Tooltip_modifier_snapfire_gobble_up_creep_Description: |-
+  Mortimerの腹の中にいる。
+
+DOTA_Tooltip_ability_snapfire_spit_creep: |-
+  Spit Out
+
 DOTA_Tooltip_ability_snapfire_spit_creep_Description: |-
   Mortimerは口に含んだユニットを吐き出し、範囲ダメージとスタンを与える。火の玉は火の海を作り、現在のレベルのMortimer Kissesの持続ダメージと移動速度減少を与える。Spit Outには最小発射距離が無い。
+
+DOTA_Tooltip_ability_snapfire_spit_creep_impact_radius: |-
+  火の玉の範囲:
 
 DOTA_Tooltip_ability_snapfire_spit_creep_stun_duration: |-
   スタン時間:
@@ -35334,6 +35660,9 @@ DOTA_Tooltip_Ability_item_point_booster: |-
 DOTA_Tooltip_Ability_item_power_treads: |-
   Power Treads
 
+DOTA_Tooltip_Ability_item_power_treads_str: |-
+  Strength
+
 DOTA_Tooltip_Ability_item_echo_sabre: |-
   Echo Sabre
 
@@ -38762,6 +39091,9 @@ DOTA_Tooltip_ability_item_broadsword_bonus_damage: |-
 
 DOTA_Tooltip_ability_item_buckler_Description: |-
   <h1>パッシブ: Buckler Aura</h1> 近くのプレイヤーユニットに%bonus_aoe_armor%アーマーを付与する。<br><br>範囲: %bonus_aoe_radius%
+
+DOTA_Tooltip_ability_item_buckler_armor: |-
+  +$armor
 
 DOTA_Tooltip_modifier_item_buckler_effect: |-
   Buckler アーマーボーナス

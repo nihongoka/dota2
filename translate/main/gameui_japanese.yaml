@@ -1,5 +1,11 @@
+GameUI_ReverseMouseLabel: |-
+  マウスの上下軸を反転する
+
 GameUI_MouseLook: |-
   視点変更にマウスを使う
+
+GameUI_MouseLookLabel: |-
+  マウスを使って周りを見る
 
 GameUI_ReverseJoystick: |-
   コントローラーの上下軸を反転する
@@ -70,6 +76,9 @@ GameUI_Low: |-
 GameUI_UseDefaults: |-
   デフォルトを使用
 
+GameUI_GameMenu_PlayerList: |-
+  プレイヤーをミュート
+
 GameUI_Time: |-
   時間
 
@@ -85,6 +94,9 @@ GameUI_OptionsRestart_CancelButton: |-
 
 GameUI_Spray_Import_Error_TGA_Format_Not_Supported: |-
   このファイルのTGAフォーマットはサポートされていません。 サポートされているTGAフォーマットは24ビットRGBと32ビットRGBAです。
+
+GameUI_Spray_Import_Error_Writing_Temp_Output: |-
+  一時ファイルの作成でエラーが発生しました。
 
 GameUI_Console_FileCorrupt: |-
   選択したストレージデバイスに、破損しているか開けないファイルがあります。 別のストレージデバイスを選択するか、破損したファイルを削除してください。

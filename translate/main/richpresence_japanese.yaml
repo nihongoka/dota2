@@ -196,6 +196,9 @@
 "#DOTA_RP_PLAYING_DIRETIDE_MATCH_PREGAME": |-
   Diretide: ヒーロー選択
 
+"#DOTA_RP_PLAYING_AGHANIMS_MATCH": |-
+  Aghanim's Labyrinth: Act %param0% as {%param1%}
+
 "#DOTA_RP_PLAYING_AGHANIMS_MATCH_PREGAME": |-
   Aghanim's Labyrinth: ヒーロー選択
 
@@ -588,6 +591,9 @@
 
 "#npc_dota_hero_marci": |-
   Marci
+
+"#npc_dota_hero_primal_beast": |-
+  Primal Beast
 
 "#DOTA_lobby_type_name_lobby": |-
   ロビー

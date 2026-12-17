@@ -723,11 +723,53 @@ dota_chatwheel_label_GetBack: |-
 dota_chatwheel_label_NeedWards: |-
   ワードが必要
 
+dota_chatwheel_label_Stun: |-
+  スタン
+
+dota_chatwheel_label_Help: |-
+  ヘルプ
+
+dota_chatwheel_label_Push: |-
+  プッシュ
+
+dota_chatwheel_label_GoodJob: |-
+  よくやった
+
+dota_chatwheel_label_Missing: |-
+  見失った
+
+dota_chatwheel_label_Missing_Top: |-
+  トップで見失った
+
+dota_chatwheel_label_Missing_Mid: |-
+  ミッドで見失った
+
+dota_chatwheel_label_Missing_Bottom: |-
+  ボトムで見失った
+
+dota_chatwheel_label_Go: |-
+  行け！
+
 dota_chatwheel_label_Initiate: |-
   戦闘を始めろ！
 
+dota_chatwheel_label_Follow: |-
+  ついてきて
+
 dota_chatwheel_label_Group_Up: |-
   固まって行動しよう
+
+dota_chatwheel_label_Spread_Out: |-
+  散らばろう
+
+dota_chatwheel_label_Split_Farm: |-
+  分かれてファームしよう
+
+dota_chatwheel_label_Attack: |-
+  攻撃しよう！
+
+dota_chatwheel_label_BRB: |-
+  すぐに戻る
 
 dota_chatwheel_label_Dive: |-
   突っ込め！
@@ -2130,6 +2172,12 @@ DOTA_Alert_Radar_Wait: |-
 DOTA_KillcamDamage_Alert: |-
   <font color='%s3'>%s4</font>から%s1ダメージ受けた
 
+DOTA_KillcamDamage_Alert_Attacks: |-
+  <font color='%s3'>%s4</font>から%s1攻撃ダメージを受けた
+
+DOTA_AlliedCoach: |-
+  コーチ
+
 DOTA_EnemyCoach: |-
   敵のコーチ
 
@@ -2582,6 +2630,9 @@ DOTA_LaneNameTop: |-
 
 DOTA_LaneNameMiddle: |-
   ミッド
+
+DOTA_LaneNameBottom: |-
+  ボトム
 
 DOTA_Chat_ActionItemReason_Unknown: |-
   現在使えません
@@ -16279,6 +16330,9 @@ DOTA_GameMode_AllRandomDeathMatch: |-
 DOTA_GameMode_Colosseum: |-
   ジャングルコロッセウム
 
+DOTA_GameMode_AllDraft: |-
+  オールピック
+
 DOTA_GameMode_Turbo: |-
   ターボ
 
@@ -21688,6 +21742,9 @@ DOTA_Settings_Tooltip_InvertToggle: |-
 DOTA_Settings_Tooltip_MinimapDrawHeroes: |-
   Altキーを押したとき、ヒーローの名前ではなくアイコンを表示します。
 
+DOTA_Settings_Tooltip_MinimapNamesIcon: |-
+  常にミニマップにヒーローのアイコンか名前を表示して、AltキーでXとOを一時的に切り替えます。
+
 DOTA_Settings_Tooltip_ShopHotkeys: |-
   ショップを開いているとき、ショップ用のホットキーを使用するようになります。
 
@@ -21723,6 +21780,9 @@ DOTA_Settings_Tooltip_BroadcastChannelChat: |-
 
 DOTA_Settings_Tooltip_EnglishHeroNames: |-
   翻訳されたヒーロー名と元の英語名を切り替える。
+
+DOTA_Settings_Tooltip_ALTHero: |-
+  Altキーを押している間、自分のヒーローの上に緑色の矢印が表示されます。
 
 DOTA_Settings_Tooltip_ALTNeutral: |-
   Altキーを押している間、中立キャンプのスポーンボックスを表示します。
@@ -30639,6 +30699,9 @@ DOTA_Armory_Category_StreakEffects: |-
 
 streak_effect: |-
   連続キルエフェクト
+
+DOTA_GlobalItems_KillEffects: |-
+  キルエフェクト
 
 DOTA_Armory_Category_KillEffects: |-
   キルエフェクト

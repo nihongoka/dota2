@@ -148,6 +148,9 @@ SelectHero_Button: |-
 LevelUpEnemy_Button: |-
   敵レベルアップ
 
+MaxLevelEnemy_Button: |-
+  敵レベル最大
+
 Ally_Button: |-
   +味方
 
