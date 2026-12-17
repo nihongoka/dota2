@@ -3058,6 +3058,9 @@ DOTA_Tooltip_modifier_life_stealer_feast_Description: |-
 DOTA_Tooltip_modifier_life_stealer_feast_PostGame: |-
   食べた敵の死体から得た永続的な追加体力。
 
+DOTA_Tooltip_ability_life_stealer_consume: |-
+  Consume
+
 DOTA_Tooltip_ability_life_stealer_consume_Description: |-
   宿主の体を食い破り外に出る。食い破る際には爆発を伴う。
 
