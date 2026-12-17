@@ -3360,6 +3360,9 @@ DOTA_Tooltip_ability_witch_doctor_death_ward_Description: |-
 DOTA_Tooltip_ability_witch_doctor_death_ward_facet_witch_doctor_cleft_death: |-
   Death Wardが同時に%initial_target_count%体の敵を攻撃するようになるが、ダメージは減少する。2番目の対象は%secondary_attack_damage_pct%%%のダメージを受ける。
 
+DOTA_Tooltip_ability_witch_doctor_death_ward_scepter_description: |-
+  Death Wardの攻撃が近くの敵の間で跳ねるようになる。
+
 DOTA_Tooltip_ability_witch_doctor_death_ward_Lore: |-
   Witch Doctorは儀式の踊りを披露し、それを語るために生きている人々の夢に出没する。
 
@@ -3375,6 +3378,9 @@ DOTA_Tooltip_ability_witch_doctor_voodoo_switcheroo_attack_speed_reduction: |-
 DOTA_Tooltip_ability_witch_doctor_gris_gris: |-
   Gris-Gris
 
+DOTA_Tooltip_ability_witch_doctor_gris_gris_Description: |-
+  Witch Doctorはドロップしたりバックパックに入れたりできないGris-Grisというアイテムを獲得する。持ち主が死亡すると、死亡によって失われたゴールドの%death_gold_lost_reduction_pct_tooltip%%%がアイテムに加算され、アイテムを消費すると払い戻される。Gris-Grisの価値は%gold_tick_interval_tooltip%秒ごとに1ずつ増加する。<br><br> 右クリックからアイテムを消費することができ、消費すると永久に消去される。
+
 DOTA_Tooltip_Facet_witch_doctor_voodoo_festeration: |-
   Voodoo Festeration
 
@@ -3384,11 +3390,38 @@ DOTA_Tooltip_Facet_witch_doctor_cleft_death: |-
 DOTA_Tooltip_Facet_witch_doctor_headhunter: |-
   Headhunter
 
+DOTA_Tooltip_Facet_witch_doctor_cleft_death_Description: |-
+  Death Wardが同時に複数の敵を少ないダメージで攻撃するようになる。
+
+DOTA_Tooltip_Facet_witch_doctor_headhunter_Description: |-
+  Paralyzing Caskがバウンドするたびにより多いダメージを与えるようになる。
+
+DOTA_Tooltip_Facet_witch_doctor_voodoo_festeration_Description: |-
+  Voodoo Restorationは敵にダメージを与える。回復はWitch Doctorだけに作用するようになる。
+
+DOTA_Tooltip_Facet_witch_doctor_malpractice_Description: |-
+  Maledictを受けている敵は死亡したら爆発する。
+
 DOTA_Tooltip_ability_item_grisgris: |-
   Gris-Gris
 
+DOTA_Tooltip_ability_item_grisgris_Description: |-
+  落とすことやバックパックに入れることができないが普通のスロットには入れることができるアイテム。持ち主が死亡すると、死亡によって失われたゴールドの%death_gold_lost_reduction_pct%%%がこのアイテムに蓄積され、アイテムを消費すると払い戻される。右クリックすることでアイテムを消費し、永久に削除することができる。
+
 DOTA_Tooltip_modifier_item_grisgris_counter: |-
   Gris-Gris Gold
+
+DOTA_Tooltip_modifier_item_grisgris_counter_Description: |-
+  所有者はGris-Gris消費時に保存された%dMODIFIER_PROPERTY_TOOLTIP%ゴールドを受け取る。
+
+DOTA_Tooltip_modifier_voodoo_restoration_heal_Description: |-
+  Witch Doctorは味方を回復している!
+
+DOTA_Tooltip_modifier_voodoo_restoration_heal_Description_facet_witch_doctor_voodoo_festeration: |-
+  Witch Doctorにいじめられている！
+
+DOTA_Tooltip_modifier_maledict_Description: |-
+  呪われている。徐々にダメージを受け、開始時点の体力に基づいて4秒ごとに追加ダメージを受ける。
 
 DOTA_Tooltip_ability_leshrac_split_earth_shard_description: |-
   指定した場所に追加で%shard_max_count%回、%shard_secondary_delay%秒ごとに範囲が%shard_radius_increase%増加した追加のSplit Earthを発動する。再発動する範囲の予告線は両チームともに確認できる。
@@ -3396,8 +3429,17 @@ DOTA_Tooltip_ability_leshrac_split_earth_shard_description: |-
 DOTA_Tooltip_ability_leshrac_split_earth_Lore: |-
   彼の邪悪な意志によってねじ曲げられ、変化する大地は、不幸にもLeshracの道を通った人々を食い潰していく。
 
+DOTA_Tooltip_ability_leshrac_split_earth_Note1: |-
+  効果が発生するまでに%delay%秒の遅延がある。
+
+DOTA_Tooltip_ability_leshrac_split_earth_delay: |-
+  スタン遅延:
+
 DOTA_Tooltip_ability_leshrac_diabolic_edict_Description: |-
   Leshracの周囲を魔力の爆発で満たし、敵ユニットと建造物にピュアダメージを与える。範囲内の攻撃可能ユニット数が少なくなるほど、ダメージは大きくなる。
+
+DOTA_Tooltip_ability_leshrac_diabolic_edict_Facet_leshrac_misanthropy: |-
+  Diabolic Edictが敵に当たるたびに爆発レートが上がるが、建造物にダメージを与えなくなる。
 
 DOTA_Tooltip_ability_leshrac_diabolic_edict_Lore: |-
   クロノプティックエネルギーは、ある平面から別の平面へと破裂し、触れたものを蒸発させる。
@@ -3414,8 +3456,17 @@ DOTA_Tooltip_ability_leshrac_diabolic_edict_targets: |-
 DOTA_Tooltip_ability_leshrac_diabolic_edict_AbilityDuration: |-
   効果時間:
 
+DOTA_Tooltip_ability_leshrac_lightning_storm_Description: |-
+  対象の敵ユニットに雷を落とし、その後近くの敵ユニットにも命中する。攻撃を受けた敵は移動速度が減少する。
+
 DOTA_Tooltip_ability_leshrac_lightning_storm_Lore: |-
   苦しめる魂がこの元素を巧みに操っていることは、目の前の軍隊を襲う巨大な嵐からも明らかだ。
+
+DOTA_Tooltip_ability_leshrac_lightning_storm_movespeed_slow: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_leshrac_greater_lightning_storm_Description: |-
+  Leshracは周囲の敵ユニットにディスアームと継続的なディスペルを付与するオーラを展開する。ディスペルはLeshrac自身にも付与される。<br><br>ディスペルタイプ: 基本ディスペル
 
 DOTA_Tooltip_ability_leshrac_greater_lightning_storm_radius: |-
   範囲:
@@ -3426,50 +3477,250 @@ DOTA_Tooltip_ability_leshrac_pulse_nova_Lore: |-
 DOTA_Tooltip_ability_leshrac_defilement: |-
   Defilement
 
+DOTA_Tooltip_ability_leshrac_defilement_description: |-
+  Intelligence毎に%aoe_per_int%効果範囲ボーナスを得る。
+
+DOTA_Tooltip_ability_leshrac_defilement_current_aoe_bonus: |-
+  ボーナス効果範囲:
+
+DOTA_Tooltip_modifier_leshrac_lightning_storm_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
 DOTA_Tooltip_modifier_leshrac_decrepify_aura: |-
   Nihilism
+
+DOTA_Tooltip_modifier_leshrac_decrepify_aura_Description: |-
+  敵の力を引き裂いている。周囲の敵ユニットはディスアームを受けている。周囲の敵と自身を継続的にディスペルしている。
 
 DOTA_Tooltip_modifier_leshrac_decrepify: |-
   Nihilism
 
+DOTA_Tooltip_modifier_leshrac_decrepify_Description: |-
+  ディスアームを受けている。継続的にディスペルされている。
+
+DOTA_Tooltip_ability_juggernaut_blade_fury: |-
+  Blade Fury
+
+DOTA_Tooltip_ability_juggernaut_blade_fury_Description: |-
+  Juggernautの周りに壊滅的な刃嵐を発生させ、デバフ無効と%immunity_resist%%%の魔法耐性を得るとともに周囲の敵ユニットに%blade_fury_damage_tick%秒毎にダメージを与え続ける。回転の最初と最後に基本ディスペルを得る。
+
+DOTA_Tooltip_ability_juggernaut_blade_fury_scepter_description: |-
+  Blade Furyで回転中に敵に攻撃ができるようになる。この攻撃のダメージとアイテム効力は%scepter_attack_damage_pct%%%となる。
+
 DOTA_Tooltip_ability_juggernaut_blade_fury_Lore: |-
   Yurneroの得意とする刀技は、戦士や魔術師から恐れられている。
+
+DOTA_Tooltip_ability_juggernaut_blade_fury_Note0: |-
+  Blade Fury中はアイテムを使用可能。
+
+DOTA_Tooltip_ability_juggernaut_blade_fury_blade_fury_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_juggernaut_blade_fury_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_juggernaut_blade_fury_blade_fury_damage_tick: |-
+  ダメージ発生間隔:
+
+DOTA_Tooltip_ability_juggernaut_blade_fury_scepter_attack_damage_pct: |-
+  回転中攻撃力:
+
+DOTA_Tooltip_ability_juggernaut_healing_ward: |-
+  Healing Ward
+
+DOTA_Tooltip_ability_juggernaut_healing_ward_Description: |-
+  Healing Wardを召喚し、周囲の味方ユニットの最大体力に応じた体力を回復させる。<br>Healing Wardは移動速度%healing_ward_movespeed_tooltip%で移動する。  %abilityduration%秒続く。
+
+DOTA_Tooltip_ability_juggernaut_healing_ward_shard_Description: |-
+  Healing Wardの回復量と体力が増える。
 
 DOTA_Tooltip_ability_juggernaut_healing_ward_Lore: |-
   仮面の島で学んだ儀式のうち、ブードゥー教の魔術を使った傷の手当てがかなり役に立つことを発見した。
 
+DOTA_Tooltip_ability_juggernaut_healing_ward_Note0: |-
+  Healing Wardは操作可能。
+
+DOTA_Tooltip_ability_juggernaut_healing_ward_Note1: |-
+  複数のHealing Wardから同時に回復できない。
+
+DOTA_Tooltip_ability_juggernaut_healing_ward_healing_ward_heal_amount: |-
+  %秒間最大回復:
+
 DOTA_Tooltip_ability_juggernaut_healing_ward_healing_ward_aura_radius: |-
   範囲:
+
+DOTA_Tooltip_ability_juggernaut_healing_ward_healing_ward_hits_to_kill_tooltip: |-
+  離散体力:
+
+DOTA_Tooltip_ability_juggernaut_blade_dance: |-
+  Blade Dance
 
 DOTA_Tooltip_ability_juggernaut_blade_dance_Lore: |-
   Yurneroは、伝統的な刃技を確実に継承している。
 
+DOTA_Tooltip_ability_juggernaut_blade_dance_blade_dance_crit_mult: |-
+  %クリティカルダメージ:
+
+DOTA_Tooltip_ability_juggernaut_blade_dance_blade_dance_crit_chance: |-
+  %クリティカル確率:
+
+DOTA_Tooltip_ability_juggernaut_omni_slash: |-
+  Omnislash
+
+DOTA_Tooltip_ability_juggernaut_omni_slash_Description: |-
+  Juggernautは対象の敵ユニットに飛びつき、斬りつける。効果時間が終了するか、近くに敵がいなくなるまで、連続して周囲のランダムな敵(前回切りつけた敵を含む)の間を跳ね回り続けながら切りつけ続ける。この跳ね回りの頻度はJuggernautの攻撃速度に依存する。Omnislash発動中、Juggernautは無敵となり、攻撃速度も上昇する。
+
+  ディスペルタイプ: 基本ディスペル
+
 DOTA_Tooltip_ability_juggernaut_omni_slash_Lore: |-
   「鍛錬の賜物。修行すればそれだけ強くなれる。」
+
+DOTA_Tooltip_ability_juggernaut_omni_slash_Note0: |-
+  Omnislash中にアイテムを使用することができる。
+
+DOTA_Tooltip_ability_juggernaut_omni_slash_attack_rate_multiplier: |-
+  斬りつけ速度乗数:
+
+DOTA_Tooltip_ability_juggernaut_omni_slash_bonus_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_juggernaut_omni_slash_bonus_attack_speed: |-
+  ボーナス攻撃速度:
+
+DOTA_Tooltip_ability_juggernaut_omni_slash_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_juggernaut_omni_slash_omni_slash_radius: |-
+  斬りつけジャンプ距離:
+
+DOTA_Tooltip_ability_juggernaut_swift_slash: |-
+  Swiftslash
 
 DOTA_Tooltip_ability_juggernaut_swift_slash_Description: |-
   %duration%秒間の短いOmnislashを発動する。
 
+DOTA_Tooltip_ability_juggernaut_swift_slash_Lore: |-
+  栄誉に値しない者たちへの、手短な襲撃。
+
 DOTA_Tooltip_ability_juggernaut_swift_slash_duration: |-
   効果時間:
+
+DOTA_Tooltip_Facet_juggernaut_bladestorm: |-
+  Bladestorm
+
+DOTA_Tooltip_Facet_juggernaut_bladestorm_Description: |-
+  Blade FuryはBlade Danceのレベルに応じたクリティカルダメージを与えるようになる。
+
+DOTA_Tooltip_ability_juggernaut_duelist: |-
+  Duelist
+
+DOTA_Tooltip_ability_juggernaut_duelist_Description: |-
+  Juggernautは対面している敵に対して%front_damage_increase%%%多くダメージを与える。Omnislashは常にこのボーナスを与える。
+
+DOTA_Tooltip_ability_juggernaut_bladeform: |-
+  Bladeform
+
+DOTA_Tooltip_ability_juggernaut_bladeform_Description: |-
+  Juggernautがダメージを受けずにいると、%stack_gain_time%秒ごとにBladeformスタックを獲得する。それぞれのスタックはボーナス基本Agilityと移動速度を増やす。ダメージを受けると%linger_duration%秒後にスタックはなくなる。
+
+DOTA_Tooltip_ability_juggernaut_bladeform_max_stacks: |-
+  最大スタック数:
+
+DOTA_Tooltip_ability_juggernaut_bladeform_agi_bonus_pct_per_stack: |-
+  %スタックごと基本AGI:
+
+DOTA_Tooltip_ability_juggernaut_bladeform_movement_speed_pct_per_stack: |-
+  %スタックごと移動速度:
+
+DOTA_Tooltip_ability_juggernaut_bladeform_linger_duration: |-
+  消失時間:
+
+DOTA_Tooltip_ability_juggernaut_bladeform_Note0: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_juggernaut_bladeform_Note1: |-
+  ブレイクしても既存のスタックからのボーナスを無効にしない。
+
+DOTA_Tooltip_modifier_juggernaut_bladeform: |-
+  Bladeform
+
+DOTA_Tooltip_modifier_juggernaut_bladeform_Description: |-
+  %dMODIFIER_PROPERTY_STATS_AGILITY_BONUS%ボーナスAgilityと%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度を得ている。
+
+DOTA_Tooltip_modifier_juggernaut_bladeform_linger: |-
+  Bladeform
+
+DOTA_Tooltip_modifier_juggernaut_bladeform_linger_Description: |-
+  %dMODIFIER_PROPERTY_STATS_AGILITY_BONUS%ボーナスAgilityと%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度が上昇している。
+
+DOTA_Tooltip_modifier_juggernaut_blade_fury: |-
+  Blade Fury
 
 DOTA_Tooltip_modifier_juggernaut_blade_fury_Description: |-
   デバフ無効を得ており、毎秒ダメージを与えている
 
+DOTA_Tooltip_modifier_juggernaut_healing_ward_aura: |-
+  Healing Ward
+
+DOTA_Tooltip_modifier_juggernaut_healing_ward_heal: |-
+  Healing Wardオーラ
+
+DOTA_Tooltip_modifier_juggernaut_omnislash_Description: |-
+  無敵。周囲の敵ユニットを攻撃し続けている。
+
 DOTA_Tooltip_ability_pudge_meat_hook_Description: |-
   右手のフックを前方の指定した地点に放つ。フックは当たった最初のユニットを引っ掛け、Pudgeのもとに引き寄せる。エンシェントクリープを除くクリープの場合は殺し、それ以外の敵の場合はダメージも与える。
+
+DOTA_Tooltip_ability_pudge_meat_hook_shard_description: |-
+  キャスト範囲が伸びる。更に、Meat Hookが敵に命中すると引き寄せた距離に応じたボーナスダメージも与えるようになる。
 
 DOTA_Tooltip_ability_pudge_meat_hook_Lore: |-
   肉屋のフックは悪夢の象徴であり、その湾曲した刃は彼の殺意を恐ろしく思い起こさせる。
 
+DOTA_Tooltip_ability_pudge_meat_hook_Note0: |-
+  最初に当たったユニットが敵だった場合、チャネリングを中断させる。
+
+DOTA_Tooltip_ability_pudge_meat_hook_Note2: |-
+  Meat Hookは木、高低差、建造物、Ancientクリープ、Roshanを無視する。
+
+DOTA_Tooltip_ability_pudge_meat_hook_Note4: |-
+  Meat Hookはルーンも引っ張ることができ、その場合のマナコストは返還される。
+
+DOTA_Tooltip_ability_pudge_meat_hook_AbilityCastRange: |-
+  キャスト範囲:
+
+DOTA_Tooltip_ability_pudge_meat_hook_distance_to_damage: |-
+  %距離毎ダメージ:
+
 DOTA_Tooltip_ability_pudge_rot_Description: |-
   立ち込める毒で強烈なダメージを与え移動速度を減少させるが、敵ユニットだけでなくPudge自身もダメージを受ける。
+
+DOTA_Tooltip_ability_pudge_rot_scepter_description: |-
+  Rotの範囲が%bonus_rot_radius%とダメージが%bonus_rot_damage%増加し、敵の体力回復を%scepter_rot_regen_reduction_pct%%%阻害させるようになる。
 
 DOTA_Tooltip_ability_pudge_rot_Lore: |-
   Pudgeの腐敗した塊は常に膨張し、悪臭とともに有毒なガスが発生している。
 
+DOTA_Tooltip_ability_pudge_rot_Note0: |-
+  Rotを使用してもPudgeのチャネリングは中断しない。
+
 DOTA_Tooltip_ability_pudge_rot_Note3: |-
   自身へのダメージで死ぬことはない。
+
+DOTA_Tooltip_ability_pudge_rot_scepter_rot_regen_reduction_pct: |-
+  %体力回復阻害:
+
+DOTA_Tooltip_ability_pudge_rot_time_for_max_stacks_tooltip: |-
+  最大ボーナス到達時間:
+
+DOTA_Tooltip_ability_pudge_rot_max_bonus_damage_tooltip: |-
+  %最大ボーナス攻撃ダメージ:
+
+DOTA_Tooltip_ability_pudge_flesh_heap: |-
+  Meat Shield
+
+DOTA_Tooltip_ability_pudge_flesh_heap_Description: |-
+  Pudgeは自身を大量の肉の層で包むことであらゆるタイプのダメージを軽減できるようになる。
 
 DOTA_Tooltip_ability_pudge_flesh_heap_Lore: |-
   ブッチャーはミートシールドという言葉に新しい意味を与えた。
@@ -3480,8 +3731,14 @@ DOTA_Tooltip_ability_pudge_flesh_heap_damage_block: |-
 DOTA_Tooltip_ability_pudge_flesh_heap_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_pudge_innate_graft_flesh: |-
+  Flesh Heap
+
 DOTA_Tooltip_modifier_pudge_innate_graft_flesh: |-
   Flesh Heap
+
+DOTA_Tooltip_modifier_pudge_innate_graft_flesh_Description: |-
+  %fMODIFIER_PROPERTY_STATS_STRENGTH_BONUS% Strengthを得ている。
 
 DOTA_Tooltip_ability_pudge_dismember_Description: |-
   チャネリング - 指定した敵ユニットに噛みつき行動不能にし、時間の経過とともにダメージを与える。ダメージは自身のStrengthによって増加し、与えたダメージ分だけ体力を回復する。また、指定したユニットを%pull_units_per_second%の速度で、最大距離%pull_distance_limit%まで引き寄せる。
@@ -3491,6 +3748,9 @@ DOTA_Tooltip_ability_pudge_dismember_Facet_pudge_fresh_meat: |-
 
 DOTA_Tooltip_ability_pudge_dismember_Lore: |-
   「奴らにはパイがお似合いだ！」
+
+DOTA_Tooltip_ability_pudge_dismember_dismember_damage: |-
+  秒間ダメージ:
 
 DOTA_Tooltip_ability_pudge_dismember_AbilityCooldown: |-
   クールダウン:
@@ -3504,8 +3764,26 @@ DOTA_Tooltip_ability_pudge_dismember_glutton_strength_stack_duration: |-
 DOTA_Tooltip_modifier_pudge_dismember_gluttony_strength_buff_counter: |-
   Fresh Meat
 
+DOTA_Tooltip_modifier_pudge_dismember_gluttony_strength_buff_counter_Description: |-
+  Strengthが一時的に%dMODIFIER_PROPERTY_TOOLTIP%増加している。
+
+DOTA_Tooltip_Facet_pudge_flayers_hook: |-
+  Flayer's Hook
+
 DOTA_Tooltip_Facet_pudge_fresh_meat: |-
   Fresh Meat
+
+DOTA_Tooltip_Facet_pudge_fresh_meat_Description: |-
+  Dismemberでヒーローにダメージを与えた際、Strengthが増加する。
+
+DOTA_Tooltip_Facet_pudge_flayers_hook_Description: |-
+  Meat Hookは引き寄せた距離に応じてボーナスダメージを得るが、基本ダメージは減少する。
+
+DOTA_Tooltip_Facet_pudge_rotten_core: |-
+  Rotten Core
+
+DOTA_Tooltip_Facet_pudge_rotten_core_Description: |-
+  Rotの発動中に、Pudgeは徐々にボーナス攻撃ダメージを得るようになる。
 
 DOTA_Tooltip_ability_pudge_eject_Lore: |-
   味方は永遠のものとなる。
@@ -3515,6 +3793,15 @@ DOTA_Tooltip_modifier_pudge_flesh_heap_block: |-
 
 DOTA_Tooltip_modifier_pudge_flesh_heap_block_Description: |-
   受けるダメージを%dMODIFIER_PROPERTY_TOTAL_CONSTANT_BLOCK%ブロックする。
+
+DOTA_Tooltip_modifier_pudge_rotten_core: |-
+  Rotten Core
+
+DOTA_Tooltip_modifier_pudge_rotten_core_Description: |-
+  基本ダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_ability_bane_enfeeble: |-
+  Enfeeble
 
 DOTA_Tooltip_ability_bane_enfeeble_Description: |-
   毎秒ダメージを与え、敵の攻撃力とキャスト範囲を減少させる。
@@ -3528,14 +3815,35 @@ DOTA_Tooltip_ability_bane_enfeeble_damage_reduction: |-
 DOTA_Tooltip_ability_bane_enfeeble_cast_reduction: |-
   %キャスト範囲減少:
 
+DOTA_Tooltip_ability_bane_enfeeble_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_bane_enfeeble_enfeeble_tick_damage: |-
   ダメージ:
+
+DOTA_Tooltip_ability_bane_brain_sap: |-
+  Brain Sap
+
+DOTA_Tooltip_ability_bane_brain_sap_Description: |-
+  敵ユニットの生命力を喰らうことで、Baneは回復しつつダメージを与える。
 
 DOTA_Tooltip_ability_bane_brain_sap_brain_sap_damage: |-
   回復量/ダメージ:
 
 DOTA_Tooltip_ability_bane_brain_sap_Lore: |-
   アトロポスは自分が作り出した恐怖を収穫することほど大きな喜びはない。
+
+DOTA_Tooltip_ability_bane_brain_sap_shard_description: |-
+  クールダウンを%bonus_AbilityCooldown%秒減らす。Brain Sapの効果を、対象から効果範囲%shard_radius%内にいる敵にも与える。指定した対象以外のユニットからは%shard_secondary_target_heal_pct%%%分しか回復しない。
+
+DOTA_Tooltip_ability_bane_nightmare: |-
+  Nightmare
+
+DOTA_Tooltip_ability_bane_nightmare_abilitydraft_note: |-
+  Nightmareを獲得したヒーローはNightmareを受けているユニットを攻撃することができる。Baneもこのアビリティを獲得していなくても攻撃できる。
+
+DOTA_Tooltip_ability_bane_nightmare_Description: |-
+  敵か味方のヒーローを眠らせる。眠っているユニットはBaneの選択した方向に向かって歩き続け、ダメージを受けると目を覚ます。もし対象が直接攻撃を受けた場合、Nightmareは攻撃したユニットに移る。BaneはNightmareを受けている対象を起こさずに攻撃できる。<br><br>オルトキャストすることで、対象を歩かせずに眠らせることができる。
 
 DOTA_Tooltip_ability_bane_nightmare_Facet_bane_dream_stalker: |-
   Nightmare効果中の敵を攻撃する際、攻撃速度を得る。
@@ -3549,14 +3857,44 @@ DOTA_Tooltip_ability_bane_nightmare_Lore: |-
 DOTA_Tooltip_ability_bane_nightmare_walk_speed: |-
   歩く速度:
 
+DOTA_Tooltip_ability_bane_nightmare_Note0: |-
+  Nightmareを受けたユニットは最初の1秒間無敵になる。
+
+DOTA_Tooltip_ability_bane_nightmare_Note1: |-
+  Baneは自力でNightmareから目を覚ますことができる。
+
+DOTA_Tooltip_ability_bane_nightmare_Note2: |-
+  発動するとNightmare Endに置き換えられる。Nightmare Endを発動すると悪夢を見ているユニットを起こすことができる。
+
 DOTA_Tooltip_ability_bane_nightmare_AbilityDuration: |-
   効果時間:
 
 DOTA_Tooltip_ability_bane_nightmare_bonus_attack_speed: |-
   攻撃速度ボーナス:
 
+DOTA_Tooltip_ability_bane_nightmare_end: |-
+  Nightmare End
+
+DOTA_Tooltip_ability_bane_nightmare_end_Description: |-
+  全ての悪夢を終わらせる。
+
 DOTA_Tooltip_ability_bane_ichor_of_nyctasha: |-
   Ichor of Nyctasha
+
+DOTA_Tooltip_ability_bane_ichor_of_nyctasha_Description: |-
+  敵ヒーローが、Baneによって倒されるか、Baneのデバフを受けている状態で死ぬたびに、その敵はTerrorを受け、以降Baneからのデバフに対する異常耐性が減少する。
+
+DOTA_Tooltip_ability_bane_ichor_of_nyctasha_max_terrors: |-
+  ヒーローごとTERROR最大数:
+
+DOTA_Tooltip_ability_bane_ichor_of_nyctasha_status_resistance: |-
+  %TERRORごと異常耐性:
+
+DOTA_Tooltip_modifier_bane_ichor_of_nyctasha_debuff: |-
+  Ichor of Nyctasha
+
+DOTA_Tooltip_modifier_bane_ichor_of_nyctasha_debuff_Description: |-
+  Baneに倒されたことで恐怖に取り憑かれている。Baneからのデバフに対する異常耐性が%dMODIFIER_PROPERTY_TOOLTIP%%%減少している。
 
 DOTA_Tooltip_Facet_bane_dream_stalker: |-
   Dream Stalker
@@ -3564,11 +3902,23 @@ DOTA_Tooltip_Facet_bane_dream_stalker: |-
 DOTA_Tooltip_Facet_bane_sleepwalk: |-
   Sleepwalk
 
+DOTA_Tooltip_Facet_bane_dream_stalker_Description: |-
+  Nightmare効果中の敵を攻撃する際、攻撃速度を得る。
+
+DOTA_Tooltip_Facet_bane_sleepwalk_Description: |-
+  Nightmare効果中のユニットが指定した方向へ歩くようになる。
+
 DOTA_Tooltip_modifier_bane_nightmare_attackspeed_bonus: |-
   Dream Stalker
 
 DOTA_Tooltip_modifier_bane_nightmare_attackspeed_bonus_Description: |-
   Nightmare効果中の敵を攻撃中。攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加している。
+
+DOTA_Tooltip_ability_bane_fiends_grip: |-
+  Fiend's Grip
+
+DOTA_Tooltip_ability_bane_fiends_grip_Description: |-
+  チャネリング - 敵ユニットを鷲掴みにし、無力化して大きな継続ダメージを与え続ける、対象の最大マナの一定割合を%fiend_grip_tick_interval%秒間隔で盗み続ける。
 
 DOTA_Tooltip_ability_bane_fiends_grip_scepter_description: |-
   Fiend's Gripのクールダウンを%bonus_AbilityCooldown%秒減少させる。Fiend's Grip詠唱中、対象に対してFiend's Gripをチャネリングしている2つの操作不能なイリュージョンを作り出すようになる。イリュージョンは%scepter_incoming_illusion_damage%%%のダメージを受け、詠唱が中断されると消滅する。ダメージは重複しない。
@@ -3576,11 +3926,26 @@ DOTA_Tooltip_ability_bane_fiends_grip_scepter_description: |-
 DOTA_Tooltip_ability_bane_fiends_grip_Lore: |-
   アトロポスの犠牲者は、しばしば自分自身の悪夢を鮮明に思い起こし、引き裂かれる。
 
+DOTA_Tooltip_ability_bane_fiends_grip_fiend_grip_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_bane_fiends_grip_abilitychanneltime: |-
+  効果時間:
+
 DOTA_Tooltip_ability_bane_fiends_grip_fiend_grip_mana_drain: |-
   %毎秒マナ吸収:
 
+DOTA_Tooltip_modifier_bane_enfeeble_effect: |-
+  Enfeeble
+
 DOTA_Tooltip_modifier_bane_enfeeble_effect_Description: |-
   攻撃力が%dMODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE%%%、キャスト範囲が%dMODIFIER_PROPERTY_CAST_RANGE_BONUS_PERCENTAGE%%%、減少している。
+
+DOTA_Tooltip_modifier_bane_nightmare: |-
+  Nightmare
+
+DOTA_Tooltip_modifier_bane_nightmare_Description: |-
+  眠っている
 
 DOTA_Tooltip_modifier_bane_nightmare_Description_Facet_bane_sleepwalk: |-
   Sleepwalking
@@ -3591,6 +3956,9 @@ DOTA_Tooltip_modifier_bane_nightmare_invulnerable: |-
 DOTA_Tooltip_modifier_bane_nightmare_invulnerable_Description: |-
   無敵
 
+DOTA_Tooltip_modifier_bane_fiends_grip: |-
+  Fiend's Grip
+
 DOTA_Tooltip_modifier_bane_fiends_grip_Description: |-
   無力化され、ダメージを受けている。%fMODIFIER_PROPERTY_TOOLTIP%%%分のマナを%fMODIFIER_PROPERTY_TOOLTIP%秒ごとに失っている。
 
@@ -3600,8 +3968,29 @@ DOTA_Tooltip_modifier_bane_fiends_grip_cast_illusion: |-
 DOTA_Tooltip_modifier_bane_fiends_grip_cast_illusion_Description: |-
   行動不能。
 
+DOTA_Tooltip_ability_earthshaker_fissure: |-
+  Fissure
+
+DOTA_Tooltip_ability_earthshaker_fissure_Description: |-
+  強大なトーテムで地面を叩いて、直線上の敵ユニットにスタンとダメージを与え、通行不能な岩の壁を作り出す。
+
 DOTA_Tooltip_ability_earthshaker_fissure_fissure_damage: |-
   ダメージ:
+
+DOTA_Tooltip_ability_earthshaker_fissure_fissure_duration: |-
+  FISSURE効果時間:
+
+DOTA_Tooltip_ability_earthshaker_fissure_stun_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_earthshaker_fissure_Note0: |-
+  クリープはFissureが消えるのを待つ。避けて歩こうとはしない。
+
+DOTA_Tooltip_ability_earthshaker_fissure_Note1: |-
+  FissureはLinken's Sphereでブロックされない。
+
+DOTA_Tooltip_ability_earthshaker_fissure_shard_description: |-
+  Fissureのクールダウンが短縮され、Earthshakerがアビリティを発動するたびに設置されたFissureの周りにスタンの効果時間が短いAftershockが放たれる。
 
 DOTA_Tooltip_ability_earthshaker_fissure_shard_aftershock_stun_duration_pct: |-
   %AFTERSHOCKスタン効果:
@@ -3612,6 +4001,9 @@ DOTA_Tooltip_ability_earthshaker_fissure_abilitydraft_note: |-
 DOTA_Tooltip_ability_earthshaker_fissure_AbilityCooldown: |-
   クールダウン:
 
+DOTA_Tooltip_ability_earthshaker_enchant_totem: |-
+  Enchant Totem
+
 DOTA_Tooltip_ability_earthshaker_enchant_totem_scepter_description: |-
   Enchant Totemが地点指定スペルになる。Earthshakerがジャンプして目標地点に着地し、そこにEnchant Totemをキャストするようになる。この能力をセルフキャストすると、ジャンプせずに元の形で動作する。Enchant Totemの効果でクリーブが付与されるようになる。
 
@@ -3621,23 +4013,116 @@ DOTA_Tooltip_ability_earthshaker_enchant_totem_scepter_cleave_pct: |-
 DOTA_Tooltip_ability_earthshaker_enchant_totem_scepter_cleave_distance: |-
   クリーブ範囲:
 
+DOTA_Tooltip_ability_earthshaker_enchant_totem_Description: |-
+  Earthshakerのトーテムを強化して、次の攻撃に追加のダメージと距離%bonus_attack_range%の追加射程を加える。
+
 DOTA_Tooltip_ability_earthshaker_enchant_totem_Lore: |-
   Raigorのゴリラのような強さは山でも破壊できる。
 
 DOTA_Tooltip_ability_earthshaker_enchant_totem_Note0: |-
   ボーナスダメージは基本ダメージと第一属性に基づく。
 
+DOTA_Tooltip_ability_earthshaker_enchant_totem_totem_damage_percentage: |-
+  %ボーナス:
+
+DOTA_Tooltip_ability_earthshaker_enchant_totem_abilityduration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_earthshaker_enchant_totem_distance_scepter: |-
   ジャンプ距離:
+
+DOTA_Tooltip_ability_earthshaker_aftershock: |-
+  Aftershock
+
+DOTA_Tooltip_ability_earthshaker_aftershock_Description: |-
+  Earthshakerがアビリティをキャストするたびに足元を揺らすことで、周囲の敵ユニットにダメージとスタンを与えるようになる。
+
+DOTA_Tooltip_ability_earthshaker_aftershock_Note0: |-
+  アイテムを使用してもAftershockは発動しない。
+
+DOTA_Tooltip_ability_earthshaker_aftershock_aftershock_range: |-
+  範囲:
 
 DOTA_Tooltip_ability_earthshaker_aftershock_aftershock_damage: |-
   ダメージ:
 
+DOTA_Tooltip_ability_earthshaker_aftershock_abilityduration: |-
+  効果時間:
+
 DOTA_Tooltip_Facet_earthshaker_tectonic_buildup: |-
   Tectonic Buildup
 
+DOTA_Tooltip_Facet_earthshaker_slugger_Description: |-
+  Enchant Totemか、ほかのEarthshakerのアビリティで倒した敵を吹っ飛ばし、当たった敵にダメージを与える。
+
+DOTA_Tooltip_Facet_earthshaker_slugger: |-
+  Sluggerファセット
+
+DOTA_Tooltip_Facet_earthshaker_tectonic_buildup_Description: |-
+  Aftershockの範囲がEcho Slamのレベル毎に{s:bonus_aftershock_range_increase_per_level_interval}広くなる。
+
+DOTA_Tooltip_Facet_earthshaker_reverberating_ridge: |-
+  Resonating Ridge
+
+DOTA_Tooltip_Facet_earthshaker_reverberating_ridge_Description: |-
+  Fissureによってスタンした敵ヒーローは周囲にEcho Slamのダメージをばらまくようになる。
+
+DOTA_Tooltip_ability_earthshaker_slugger: |-
+  Slugger
+
+DOTA_Tooltip_ability_earthshaker_slugger_Description: |-
+  Enchant Totemによる攻撃やEarthshakerの他のアビリティで敵を殺すと、その死体は吹き飛び、当たった敵にダメージを与える。
+
+DOTA_Tooltip_ability_earthshaker_slugger_projectile_body_damage_creep: |-
+  ダメージ(クリープ):
+
+DOTA_Tooltip_ability_earthshaker_slugger_projectile_body_damage_hero: |-
+  ダメージ(ヒーロー):
+
+DOTA_Tooltip_ability_earthshaker_echo_slam: |-
+  Echo Slam
+
+DOTA_Tooltip_ability_earthshaker_echo_slam_Description: |-
+  地面に衝撃波を発生させて近くの敵ユニットにダメージを与える。<br>それぞれの敵に命中するたびにEchoが発生し、追加で近くの敵にダメージを与える。偽物ではないヒーローからは2つのEchoが出る。
+
+DOTA_Tooltip_ability_earthshaker_echo_slam_echo_slam_echo_damage: |-
+  ECHOダメージ:
+
+DOTA_Tooltip_ability_earthshaker_echo_slam_echo_slam_damage_range: |-
+  範囲:
+
+DOTA_Tooltip_ability_earthshaker_echo_slam_echo_slam_initial_damage: |-
+  初期ダメージ:
+
+DOTA_Tooltip_modifier_earthshaker_enchant_totem: |-
+  Enchant Totem
+
 DOTA_Tooltip_modifier_earthshaker_enchant_totem_Description: |-
   次の攻撃のダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%増加する
+
+DOTA_Tooltip_modifier_earthshaker_fissure_stun: |-
+  Fissure
+
+DOTA_Tooltip_modifier_earthshaker_fissure_stun_Description: |-
+  EarthshakerのFissureによりスタンしている。
+
+DOTA_Tooltip_ability_sandking_burrowstrike_Description: |-
+  Sand Kingは地中に潜り、素早くトンネルを掘り進みながら上にいる敵にダメージを与えスタンさせる。また、命中したヒーローにCaustic Finaleの毒を与える。<br><br>オルトキャストにすることで、指定した地点の方向へ歩かず、すぐに指定した方向にキャストするようにできる。
+
+DOTA_Tooltip_ability_sandking_burrowstrike_Note0: |-
+  スペルブロックとスペル反射を誘発させない。
+
+DOTA_Tooltip_ability_sandking_burrowstrike_AbilityCastRange: |-
+  キャスト範囲:
+
+DOTA_Tooltip_ability_sandking_sand_storm_Description: |-
+  敵ユニットを攻撃する恐ろしい砂嵐を作り出し、中にいるSand Kingを透明にする。Sand Kingが範囲を離れると砂嵐は消える。
+
+DOTA_Tooltip_ability_sandking_sand_storm_Facet_sand_king_dust_devil: |-
+  Sand StormはSand Kingの移動速度の%sand_storm_move_speed_pct%%%の速度でSand Kingに追従し、距離%sand_storm_max_distance_from_caster%離れても消えない。
+
+DOTA_Tooltip_ability_sandking_sand_storm_Note1: |-
+  攻撃や、スペルを唱える際にはSand Kingは短い時間ではあるが姿を現してしまう。一度姿を現すと再び不可視状態を得るのに%fade_delay%秒かかる。
 
 DOTA_Tooltip_ability_sandking_epicenter_shard_radius: |-
   範囲:
