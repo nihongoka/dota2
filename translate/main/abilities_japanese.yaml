@@ -27278,6 +27278,9 @@ DOTA_Tooltip_modifier_pangolier_gyroshell_ricochet: |-
 DOTA_Tooltip_modifier_pangolier_gyroshell_ricochet_Description: |-
   壁にぶつかり、一瞬移動できなくなっている。
 
+DOTA_Tooltip_modifier_pangolier_luckyshot_disarm: |-
+  Lucky Shot
+
 DOTA_Tooltip_modifier_pangolier_luckyshot_disarm_Description: |-
   攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少しており、アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
 
@@ -45623,6 +45626,9 @@ DOTA_Tooltip_rune_regeneration: |-
 DOTA_Tooltip_rune_regeneration_description: |-
   効果時間中、体力とマナを最大値まで回復する。 回復中に敵ヒーローから攻撃を受けると、毎秒1%の回復になってしまう。
 
+DOTA_Tooltip_rune_bounty: |-
+  バウンティー
+
 DOTA_Tooltip_rune_bounty_description: |-
   ボーナスゴールドを獲得する。
 
@@ -45638,6 +45644,12 @@ DOTA_Tooltip_rune_xp: |-
 DOTA_Tooltip_rune_xp_description: |-
   獲得したヒーローとチーム内で最もレベルの低いヒーローにボーナス経験値を与える。
 
+DOTA_Tooltip_rune_unknown: |-
+  不明
+
+DOTA_Tooltip_rune_unknown_description: |-
+  不明なルーン
+
 DOTA_Tooltip_modifier_rune_doubledamage: |-
   アンプダメージ
 
@@ -45649,6 +45661,9 @@ DOTA_Tooltip_modifier_rune_regen: |-
 
 DOTA_Tooltip_modifier_rune_regen_Description: |-
   毎秒%dMODIFIER_PROPERTY_HEALTH_REGEN_PERCENTAGE%%%体力、%dMODIFIER_PROPERTY_MANA_REGEN_TOTAL_PERCENTAGE%%%マナを回復している。
+
+DOTA_Tooltip_modifier_rune_arcane: |-
+  アルケーン
 
 DOTA_Tooltip_modifier_rune_arcane_Description: |-
   クールダウンとマナコストが25%%減少する。
