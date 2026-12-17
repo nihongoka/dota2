@@ -20934,8 +20934,29 @@ DOTA_Tooltip_Facet_monkey_king_transfiguration: |-
 DOTA_Tooltip_Facet_monkey_king_transfiguration_Description: |-
   Monkey KingがWukong's Commandの分身に変身することができるようになる。
 
+DOTA_Tooltip_ability_monkey_king_transfiguration: |-
+  Changing of the Guard
+
+DOTA_Tooltip_ability_monkey_king_transfiguration_Description: |-
+  Monkey KingがWukong's Commandの兵士に%transfiguration_duration%秒間かけて、変身することができるようになる。変身中は他の兵士と区別がつかなくなり、別の兵士を残す。変身中Monkey Kingは無敵になるが、攻撃したりスペルを発動することはできない。
+
 DOTA_Tooltip_ability_monkey_king_wukongs_command_abilitydraft_note: |-
   <b>Mischief</b>も獲得する
+
+DOTA_Tooltip_ability_monkey_king_wukongs_command_Description: |-
+  Monkey Kingは多重に分身して円陣を作り、近づいた敵を囲んで棒で叩く。Monkey Kingが円陣から出るとこのアビリティは中断される。分身は本体と同じ能力で攻撃するが、攻撃間隔は%attack_speed%秒ごとに1回の固定値となり、敵ヒーローしか攻撃しない。このアビリティが発動している間、Monkey Kingはアーマーボーナスを得る。<br><br>また、Monkey Kingは他の分身に変身することが可能で、サブアビリティを使うことで一瞬無敵となったとに、選択した分身と入れ替わることができる。
+
+DOTA_Tooltip_ability_monkey_king_wukongs_command_Facet_monkey_king_wukongs_faithful: |-
+  Monkey Kingの分身はより長い時間持ち、%leadership_time_buffer%秒までエリア外に出続けても消えなくなる。
+
+DOTA_Tooltip_ability_monkey_king_wukongs_command_Facet_monkey_king_transfiguration: |-
+  Wukong's Command中にChanging of the Guardのスペルを獲得する。
+
+DOTA_Tooltip_ability_monkey_king_wukongs_command_scepter_description: |-
+  一定の間隔でMonkey Kingの近くに分身を生み出す。不可視状態のときや木の上にいるとき、分身は生み出されない。この分身が建造物を攻撃するのはMonkey Kingがそばにいるときのみ。また、分身はJingu Masteryのスタックを独立して増やす。
+
+DOTA_Tooltip_ability_monkey_king_wukongs_command_damage_pct: |-
+  %兵士ダメージ:
 
 DOTA_Tooltip_ability_monkey_king_wukongs_command_scepter_spawn_interval: |-
   分身の出現間隔:
@@ -20943,11 +20964,20 @@ DOTA_Tooltip_ability_monkey_king_wukongs_command_scepter_spawn_interval: |-
 DOTA_Tooltip_ability_monkey_king_wukongs_command_scepter_spawn_duration: |-
   分身の持続時間:
 
+DOTA_Tooltip_ability_dark_willow_bramble_maze_Description: |-
+  Dark Willowは指定した範囲に%initial_creation_delay%秒後に成長する茨の迷路を作る。<br>茨の中に入った敵はルートを受け時間とともにダメージを受ける。
+
 DOTA_Tooltip_ability_dark_willow_bramble_maze_Note0: |-
   ルートによってチャネリングを中断させることはない。
 
 DOTA_Tooltip_ability_dark_willow_bramble_maze_damage_per_tick: |-
   チックごとのダメージ:
+
+DOTA_Tooltip_ability_dark_willow_shadow_realm_Description: |-
+  Dark Willowは影の中に消え、対象指定不可状態になる。  彼女の次の攻撃は攻撃範囲が%attack_range_bonus%広がり、ボーナス魔法ダメージを与え、Shadow Realmを終了させる。ダメージの大きさは彼女がShadow Realmの効果を受けている時間に応じて変化し、%max_damage_duration% 秒後には最大値に達する。
+
+DOTA_Tooltip_ability_dark_willow_shadow_realm_Facet_dark_willow_throwing_shade: |-
+  Shadow Realmの効果中、Dark Willowは半径%aura_radius%のオーラを放ち、効果範囲内の敵に対して与えるダメージを%aura_damage_pct%%%増加させる。ダメージはShadow Realmの効果が持続している時間によって変化する。
 
 DOTA_Tooltip_ability_dark_willow_shadow_realm_scepter_description: |-
   攻撃してもShadow Realmから出てこなくなる。各攻撃には、バフの持続時間に応じたボーナスダメージが乗る。
@@ -20955,17 +20985,160 @@ DOTA_Tooltip_ability_dark_willow_shadow_realm_scepter_description: |-
 DOTA_Tooltip_ability_dark_willow_cursed_crown_Description: |-
   指定した対象に太古の妖精の呪いをかける。発動からしばらく後、対象とその周囲の敵はスタンする。
 
+DOTA_Tooltip_ability_dark_willow_cursed_crown_shard_description: |-
+  Cursed Crownはカウント終了後、対象の周囲%shard_spawn_radius%に%shard_bramble_amount%つの茨を生成するようになる。ディスペル時にも発動する。Cursed Crownのクールダウンが1.5秒減る。
+
+DOTA_Tooltip_ability_dark_willow_cursed_crown_stun_radius: |-
+  効果範囲:
+
+DOTA_Tooltip_ability_dark_willow_cursed_crown_Facet_dark_willow_shattering_crown: |-
+  カウンターが進んでいる間、Cursed CrownはDark Willowが与えた全てのダメージの%accumulated_damage_pct%%%と味方ヒーローが与えた攻撃ダメージの%accumulated_damage_pct_ally%%%を蓄積する。カウントを終えた時、蓄積されたダメージは魔法ダメージとしてスタンしたユニット全体に与えられる。これはシャードによるディスペルでも発動する。
+
+DOTA_Tooltip_ability_dark_willow_terrorize_destination_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_dark_willow_bedlam_Description: |-
+  ペットの妖精を自身の周囲に放ち、周囲の敵を素早く攻撃させる。<br>Terrorizeを使った後は放った妖精が戻ってくるまでBedlamを発動できない。
+
+DOTA_Tooltip_ability_dark_willow_bedlam_attack_damage: |-
+  攻撃ダメージ:
+
+DOTA_Tooltip_ability_dark_willow_pixie_dust: |-
+  Pixie Dust
+
+DOTA_Tooltip_ability_dark_willow_pixie_dust_Description: |-
+  Dark Willowは体力とマナの自然回復ボーナスを%hp_regen_amp%%%持っており、このボーナスは対象不可か無敵となっている間は%hp_regen_amp_out_of_world%%%に増える。
+
+DOTA_Tooltip_modifier_dark_willow_shadow_realm_aura_debuff: |-
+  Throwing Shade
+
 DOTA_Tooltip_modifier_dark_willow_bedlam_Description: |-
   自身を旋回する妖精が敵を射撃している。
+
+DOTA_Tooltip_Facet_dark_willow_throwing_shade: |-
+  Throwing Shade
+
+DOTA_Tooltip_Facet_dark_willow_throwing_shade_Description: |-
+  Dark WillowはShadow Realmにいるとき、周囲のヒーローにより多くのダメージを与える。
+
+DOTA_Tooltip_Facet_dark_willow_thorny_thicket: |-
+  Thorny Thicket
+
+DOTA_Tooltip_Facet_dark_willow_shattering_crown: |-
+  Shattering Crown
+
+DOTA_Tooltip_Facet_dark_willow_shattering_crown_Description: |-
+  Cursed CrownはDark Willowが与えた全てのダメージと味方が与えた攻撃ダメージを蓄積する。カウントが終了した時、その蓄積ダメージの割合が魔法ダメージとしてスタンしたユニット全員に再度与えられる。
+
+DOTA_Tooltip_ability_pangolier_swashbuckle_Description: |-
+  Pangolierは選択対象の初期地点まで素早く駆けつけたあと、副次選択の方向を素早く切りつけて一瞬のスローも与える。 この攻撃は弱体化されたアイテム効力を持つ。
+
+  Lucky Shotはこのダメージでも発動しうる。
+
+DOTA_Tooltip_ability_pangolier_swashbuckle_Note0: |-
+  Rolling Thunder中にSwashbuckleを発動するとそれは終了する。
+
+DOTA_Tooltip_ability_pangolier_swashbuckle_damage: |-
+  ヒットごとダメージ:
+
+DOTA_Tooltip_ability_pangolier_swashbuckle_potency: |-
+  %アイテム効力:
+
+DOTA_Tooltip_ability_pangolier_swashbuckle_slow_percent: |-
+  %スロー:
+
+DOTA_Tooltip_ability_pangolier_swashbuckle_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_pangolier_shield_crash_Description: |-
+  Pangolierは前方にジャンプしたあと地面を叩きつけ、周囲の敵にダメージを与える。敵ヒーローにダメージを与えた場合、Pangolierは全ダメージバリアを短い時間獲得する。
+
+  Rolling Thunder発動中に発動すると転がったまま壁や崖を飛び越えて移動できる。
+
+DOTA_Tooltip_ability_pangolier_shield_crash_Facet_pangolier_double_jump: |-
+  PangolierはShield Crashを空中で2連続でキャストできるようになり、より多くのダメージを与え、より多くのバリアを得る。空中にいる時間が長いほどダメージとバリアの量が多くなる。
+
+DOTA_Tooltip_ability_pangolier_shield_crash_min_damage_increase_pct: |-
+  %最小ダメージ増加:
+
+DOTA_Tooltip_ability_pangolier_shield_crash_max_damage_increase_pct: |-
+  %最大ダメージ増加:
+
+DOTA_Tooltip_ability_pangolier_shield_crash_min_barrier_increase_pct_tooltip: |-
+  %最小バリア増加:
+
+DOTA_Tooltip_ability_pangolier_shield_crash_max_barrier_increase_pct_tooltip: |-
+  %最大バリア増加:
+
+DOTA_Tooltip_ability_pangolier_shield_crash_scepter_description: |-
+  自身の周囲90度ごとに2回攻撃のSwashbuckleも発動するようになり、それは%scepter_damage_outgoing_tooltip%%%分のダメージを与える。
 
 DOTA_Tooltip_ability_pangolier_shield_crash_duration: |-
   バリア効果時間:
 
+DOTA_Tooltip_ability_pangolier_shield_crash_hero_shield: |-
+  バリア:
+
 DOTA_Tooltip_ability_pangolier_lucky_shot_Description: |-
   敵の運命を天に任せる。攻撃またはアビリティによってダメージを与えたとき、確率で敵の攻撃速度を著しく減少させし、アーマーを減少させることがある。
 
+DOTA_Tooltip_ability_pangolier_lucky_shot_armor: |-
+  アーマー低下:
+
 DOTA_Tooltip_ability_pangolier_lucky_shot_attack_slow: |-
   攻撃速度減少:
+
+DOTA_Tooltip_ability_pangolier_fortune_favors_the_bold: |-
+  Fortune Favors the Bold
+
+DOTA_Tooltip_ability_pangolier_fortune_favors_the_bold_Description: |-
+  Pangolierの近くの敵からのアイテムやアビリティのランダム効果がPangolierに対して発生する確率を減少させる。
+
+DOTA_Tooltip_ability_pangolier_fortune_favors_the_bold_aura_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_pangolier_fortune_favors_the_bold_chance_reduce: |-
+  %確率減少:
+
+DOTA_Tooltip_Facet_pangolier_thunderbolt: |-
+  Thunderbolt
+
+DOTA_Tooltip_Facet_pangolier_double_jump: |-
+  Double Jump
+
+DOTA_Tooltip_Facet_pangolier_double_jump_Description: |-
+  PangolierはShield Crashで2連続ジャンプができるようになり、さらに多いダメージとバリアが適用されるようになる。
+
+DOTA_Tooltip_Facet_pangolier_pangolier: |-
+  Dangerous Liaisons
+
+DOTA_Tooltip_Facet_pangolier_pangolier_Description: |-
+  このファセットはまだ何もしない。Pangolierは英雄的行為から立ち直れていない...
+
+DOTA_Tooltip_modifier_pangolier_fortune_favors_the_bold_effect: |-
+  Fortune Favors the Bold
+
+DOTA_Tooltip_modifier_pangolier_fortune_favors_the_bold_effect_Description: |-
+  Pangolierが対象とされた場合、効果が発生する確率が%dMODIFIER_PROPERTY_PSEUDORANDOM_BONUS%%%減少する。
+
+DOTA_Tooltip_ability_pangolier_gyroshell_Description: |-
+  丸まってデバフ無効と%magic_resistance%%%魔法耐性を得て突進する。邪魔な木も破壊しながら高速で移動できるようになるが曲がりづらくなる。ぶつかった敵をノックバックさせながら攻撃力に基づくダメージを与え、地面に落ちた後にスタンを与える。
+
+  壁や崖にぶつかると少し止まった後に反対方向へ転がる。
+
+  ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_pangolier_gyroshell_Note2: |-
+  転がるスピードが最速になるまで%move_speed_ramp_up_time%秒かかる。
+
+DOTA_Tooltip_ability_pangolier_gyroshell_damage_pct: |-
+  %ダメージ化攻撃ダメージ:
+
+DOTA_Tooltip_modifier_pangolier_swashbuckle_slow: |-
+  Swashbuckle
+
+DOTA_Tooltip_modifier_pangolier_swashbuckle_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
 DOTA_Tooltip_modifier_pangolier_shield_crash_buff_Description: |-
   %dMODIFIER_PROPERTY_TOOLTIP%ダメージ吸収している。
@@ -20975,6 +21148,9 @@ DOTA_Tooltip_modifier_pangolier_luckyshot_disarm_Description: |-
 
 DOTA_Tooltip_ability_pangolier_rollup: |-
   Roll Up
+
+DOTA_Tooltip_ability_pangolier_rollup_Description: |-
+  その場で丸まって、デバフ無効と%magic_resistance%%%魔法耐性を獲得し、ターンできるようになる。Rolling Thunder中に使用する事で一時的にブレーキをかけることができる。Roll Up中にRolling ThunderやShield Crashを使用することができる。効果時間中に敵がPangolierを攻撃した場合、敵から離れるように転がり、その間にいた敵はRolling Thunderによるダメージとスタンを与える。
 
 DOTA_Tooltip_ability_pangolier_rollup_duration: |-
   効果時間:
@@ -20991,17 +21167,61 @@ DOTA_Tooltip_ability_pangolier_rollup_stop_Description: |-
 DOTA_Tooltip_modifier_pangolier_rollup: |-
   Roll Up
 
+DOTA_Tooltip_modifier_pangolier_rollup_Description: |-
+  デバフ無効。
+
+DOTA_Tooltip_ability_grimstroke_dark_artistry_Description: |-
+  筆をふるって曲げることのできる墨の道を描き、ダメージと移動速度減少を与える。墨が敵に当たるたびに次に当たる敵が受けるダメージが増加する。<br><br>オルトキャストが可能で、その場合まっすぐの線を描く。
+
+DOTA_Tooltip_ability_grimstroke_dark_artistry_Facet_grimstroke_fine_art: |-
+  Stroke of Fateは追加で右手から鏡写しの軌道も描くようになる。敵はどちらか1本の軌道しか当たらないが、ボーナスダメージは蓄積する。
+
+DOTA_Tooltip_ability_grimstroke_dark_artistry_bonus_damage_per_hero: |-
+  ヒーロー毎ボーナスダメージ:
+
+DOTA_Tooltip_ability_grimstroke_dark_artistry_bonus_damage_per_creep: |-
+  イリュージョン/クリープ毎ボーナスダメージ:
+
 DOTA_Tooltip_ability_grimstroke_dark_artistry_slow_duration: |-
   スロー効果時間:
 
+DOTA_Tooltip_Facet_grimstroke_fine_art: |-
+  Fine Art
+
+DOTA_Tooltip_Facet_grimstroke_fine_art_Description: |-
+  Stroke of Fateは追加で右手から鏡写しの軌道も描くようになる。
+
+DOTA_Tooltip_Facet_grimstroke_inkstigate: |-
+  Inkstigate
+
+DOTA_Tooltip_Facet_grimstroke_inkstigate_Description: |-
+  Ink Swellがいつでも爆発できるようになる。
+
+DOTA_Tooltip_ability_grimstroke_ink_creature_Description: |-
+  対象へとPhantomを放ち、憑りつかれたユニットはサイレンス状態になる。効果時間が終了するまでPhantomが生き残っていると憑りつかれたユニットは大ダメージを受け、このアビリティのクールダウンはリフレッシュされる。
+
+  クリープとイリュージョンがPhantomに与えるダメージは25%分。
+
 DOTA_Tooltip_ability_grimstroke_ink_creature_damage_per_second: |-
   亡霊の秒間ダメージ:
+
+DOTA_Tooltip_ability_grimstroke_ink_creature_destroy_attacks: |-
+  目盛り体力:
 
 DOTA_Tooltip_ability_grimstroke_return: |-
   Ink Explosion
 
 DOTA_Tooltip_ability_grimstroke_return_Description: |-
   発動中のInk Swellを破裂させる。
+
+DOTA_Tooltip_ability_grimstroke_spirit_walk_Description: |-
+  味方ユニットを墨の蔓で覆って移動速度を増加させる。対象の周囲にいる敵ユニットは蔓で刺されてダメージを受ける。発動から%buff_duration%秒後に墨は破裂し、敵の近くに居続けた時間に応じて周囲の敵ユニットにダメージとスタンを与える。
+
+DOTA_Tooltip_ability_grimstroke_spirit_walk_Facet_grimstroke_inkstigate: |-
+  Ink Swellは手動でいつでも爆発できる。
+
+DOTA_Tooltip_ability_grimstroke_spirit_walk_shard_description: |-
+  Ink Swellはキャスト時に味方ユニットにディスペルを与える。ダメージを%shard_bonus_damage_pct%%%増加させ、与えたダメージの%shard_heal_pct%%%だけ対象を回復させる。<br><br>ディスペルタイプ: 基本ディスペル
 
 DOTA_Tooltip_ability_grimstroke_spirit_walk_max_threshold_duration: |-
   効果増大の最大時間:
@@ -21018,6 +21238,9 @@ DOTA_Tooltip_ability_grimstroke_soul_chain_Note1: |-
 DOTA_Tooltip_ability_grimstroke_dark_portrait: |-
   Dark Portrait
 
+DOTA_Tooltip_ability_grimstroke_dark_portrait_description: |-
+  指定した敵ヒーローのインクのイリュージョン生成する。イリュージョンはデバフ無効と%immunity_resist%%%魔法耐性、移動速度、攻撃力のボーナスをもつ。
+
 DOTA_Tooltip_ability_grimstroke_dark_portrait_illusion_duration: |-
   イリュージョン効果時間:
 
@@ -21030,11 +21253,62 @@ DOTA_Tooltip_ability_grimstroke_dark_portrait_images_do_damage_percent_tooltip: 
 DOTA_Tooltip_ability_grimstroke_dark_portrait_images_take_damage_percent_tooltip: |-
   %イリュージョンが受けるダメージ:
 
+DOTA_Tooltip_ability_grimstroke_dark_portrait_illusion_effectiveness: |-
+  %イリュージョンアイテム効力:
+
+DOTA_Tooltip_ability_grimstroke_ink_trail: |-
+  Ink Trail
+
+DOTA_Tooltip_ability_grimstroke_ink_trail_Description: |-
+  Grimstrokeが攻撃やスペルの効果を敵に与えるたび、Grimstrokeへのダメージを減らし、視界を得られる墨汁を%debuff_duration%秒間つける。
+
+DOTA_Tooltip_ability_grimstroke_ink_trail_Note1: |-
+  Grimstrokeが作ったイリュージョン(Dark Portraitも含む)もInk Trailを持っている。
+
+DOTA_Tooltip_ability_grimstroke_ink_trail_damage_reduction: |-
+  %ダメージ軽減:
+
+DOTA_Tooltip_modifier_grimstroke_ink_trail_debuff: |-
+  Ink Trail
+
 DOTA_Tooltip_modifier_grimstroke_soul_chain_Description: |-
   近くのヒーローと繋がれている。束縛され、ブリンクができない。
 
+DOTA_Tooltip_ability_mars_immovable: |-
+  Immovable
+
+DOTA_Tooltip_ability_mars_dauntless: |-
+  Dauntless
+
+DOTA_Tooltip_ability_mars_dauntless_Description: |-
+  Marsは周囲%radius%以内にいるヒーローの数が劣勢な場合、その差に応じた体力自然回復を得る。
+
+DOTA_Tooltip_ability_mars_dauntless_health_regen_per_enemy: |-
+  %追加の敵毎体力自然回復:
+
+DOTA_Tooltip_ability_mars_spear: |-
+  Spear of Mars
+
 DOTA_Tooltip_ability_mars_spear_Description: |-
   Marsは圧倒的な精度で伝説の槍を投げ、当たったすべての敵にダメージを与える。最初に当たった敵ヒーローは槍に串刺しになり、槍とともに押し出される。串刺しになったヒーローが木、建造物、崖に当たると突き刺さり、スタンを受ける。
+
+DOTA_Tooltip_ability_mars_spear_shard_description: |-
+  Spear of Marsは最大%max_impale_targets%体のヒーローを貫き、炎の痕跡を残し、持続ダメージと移動速度減少を与える。
+
+DOTA_Tooltip_ability_mars_spear_Note0: |-
+  Spear of Marsは透明のユニットにも命中し、スタン中は看破する。
+
+DOTA_Tooltip_ability_mars_spear_Note1: |-
+  Spear of Marsが崖に突き刺さるのは高台のみで、高いところから刺さった場合は崖下に落とすだけとなる。
+
+DOTA_Tooltip_ability_mars_spear_spear_range: |-
+  キャスト範囲:
+
+DOTA_Tooltip_ability_mars_spear_stun_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_mars_spear_damage: |-
+  ダメージ:
 
 DOTA_Tooltip_ability_mars_spear_shard_trail_duration: |-
   痕跡の効果時間:
@@ -21051,11 +21325,20 @@ DOTA_Tooltip_ability_mars_spear_shard_move_slow_pct: |-
 DOTA_Tooltip_ability_mars_spear_shard_debuff_linger_duration: |-
   デバフ持続時間:
 
+DOTA_Tooltip_modifier_mars_spear_stun: |-
+  Spear of Mars
+
+DOTA_Tooltip_modifier_mars_spear_stun_Description: |-
+  %fMODIFIER_PROPERTY_TOOLTIP%秒間スタンしている。
+
 DOTA_Tooltip_modifier_special_mars_spear_burning_trail_burn: |-
   Spear of Mars
 
 DOTA_Tooltip_modifier_special_mars_spear_burning_trail_burn_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し、毎秒ダメージを受けている。
+
+DOTA_Tooltip_ability_mars_gods_rebuke: |-
+  God's Rebuke
 
 DOTA_Tooltip_ability_mars_gods_rebuke_Description: |-
   Marsは前方にいる全ての敵を盾で殴り、ノックバックと通常攻撃のダメージに基づいたクリティカルダメージを与える。ボーナスダメージはヒーローに命中時に追加される。トゥルーストライクを持つ。
@@ -21063,11 +21346,50 @@ DOTA_Tooltip_ability_mars_gods_rebuke_Description: |-
 DOTA_Tooltip_ability_mars_gods_rebuke_Note0: |-
   God's Rebukeの攻撃は追加効果の確率を持つ。
 
+DOTA_Tooltip_ability_mars_gods_rebuke_radius: |-
+  距離:
+
+DOTA_Tooltip_ability_mars_gods_rebuke_knockback_slow: |-
+  %ノックバックスロー:
+
+DOTA_Tooltip_ability_mars_gods_rebuke_knockback_slow_duration: |-
+  ノックバックスロー時間:
+
+DOTA_Tooltip_ability_mars_gods_rebuke_crit_mult: |-
+  %クリティカルダメージ:
+
+DOTA_Tooltip_ability_mars_gods_rebuke_bonus_damage_vs_heroes: |-
+  対ヒーローボーナスダメージ:
+
+DOTA_Tooltip_modifier_mars_gods_rebuke_slow: |-
+  God's Rebuke
+
+DOTA_Tooltip_modifier_mars_gods_rebuke_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している
+
+DOTA_Tooltip_ability_mars_bulwark: |-
+  Bulwark
+
+DOTA_Tooltip_ability_mars_bulwark_Description: |-
+  Marsは巨大な盾を使って、正面または側面から受けた物理攻撃の一部をブロックする。<br><br>トグルすることが可能で、ユニットをすり抜けるようになり、攻撃することができなくなり、Marsの向いている方向を固定することができる。有効な場合移動速度が減少する代わりに、Marsの味方を狙ったレンジ攻撃の対象を%redirect_chance%%%の確率でMarsに変える。
+
 DOTA_Tooltip_ability_mars_bulwark_scepter_description: |-
   Bulwarkのトグルがオンの間、Marsの前方に一緒に移動する無敵の兵士を左右に%soldier_count%体ずつ召喚する。兵士の攻撃にはボーナスダメージとノックバックが付いており、近づいてきた敵にスローを与える。敵は1度に1人の兵士からしか攻撃を受けない。
 
 DOTA_Tooltip_ability_mars_bulwark_Note0: |-
   対象の変更は、飛翔体の対象がMarsの後方扇状の範囲内にいるか、Marsの周囲100内にいる場合のみ有効。
+
+DOTA_Tooltip_ability_mars_bulwark_Note1: |-
+  ブレイクは正面や側面からのダメージ軽減を無効にする。
+
+DOTA_Tooltip_ability_mars_bulwark_physical_damage_reduction: |-
+  %前方減少量:
+
+DOTA_Tooltip_ability_mars_bulwark_physical_damage_reduction_side: |-
+  %側面減少量:
+
+DOTA_Tooltip_ability_mars_bulwark_redirect_speed_penatly: |-
+  %有効時の速度ペナルティ:
 
 DOTA_Tooltip_ability_mars_bulwark_redirect_range: |-
   身代わり有効範囲:
@@ -21084,6 +21406,18 @@ DOTA_Tooltip_ability_mars_bulwark_scepter_bonus_damage: |-
 DOTA_Tooltip_ability_mars_bulwark_soldier_attack_range: |-
   兵士の攻撃範囲:
 
+DOTA_Tooltip_modifier_mars_bulwark: |-
+  Bulwark
+
+DOTA_Tooltip_modifier_mars_bulwark_Description: |-
+  前方からの物理攻撃を%dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%%、側面の場合はその半分をブロックしている。
+
+DOTA_Tooltip_modifier_mars_bulwark_active: |-
+  Active Bulwark
+
+DOTA_Tooltip_modifier_mars_bulwark_active_Description: |-
+  スローを受け、向きが固定され、すり抜けて移動できる。敵の発射体はMarsが代わりに受ける。
+
 DOTA_Tooltip_modifier_mars_bulwark_soldier_thinker: |-
   Bulwark Soldiers
 
@@ -21095,6 +21429,63 @@ DOTA_Tooltip_modifier_mars_scepter_damage_slow: |-
 
 DOTA_Tooltip_modifier_mars_scepter_damage_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_modifier_mars_dauntless_effect: |-
+  Dauntless
+
+DOTA_Tooltip_modifier_mars_dauntless_effect_Description: |-
+  劣勢！ 体力が自然回復している。
+
+DOTA_Tooltip_modifier_mars_arena_kill_buff: |-
+  Victory Feast
+
+DOTA_Tooltip_modifier_mars_arena_kill_buff_Description: |-
+  攻撃ダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_ability_mars_arena_of_blood: |-
+  Arena Of Blood
+
+DOTA_Tooltip_ability_mars_arena_of_blood_Description: |-
+  短い準備期間のあと、Marsは不死の戦士であるAsh Legionが並ぶアリーナを召喚し、敵の攻撃と移動を阻害させる。アリーナの内側に近づいた敵ヒーローは槍で押し返され、ダメージとノックバックを受ける。
+
+DOTA_Tooltip_ability_mars_arena_of_blood_scepter_description: |-
+  クールダウンを%bonus_AbilityCooldown%秒減らし、効果時間を伸ばす。Arena内で敵ヒーローが死ぬと、Marsと中にいるすべての味方は体力とマナを割合で%arena_kill_buff_heal_pct%%%  即座に回復し、%arena_kill_buff_damage_pct%%%  の攻撃ダメージバフを%arena_kill_buff_duration%秒間獲得する。この効果はスタックする。
+
+DOTA_Tooltip_ability_mars_arena_of_blood_cooldown_scepter: |-
+  クールダウン:
+
+DOTA_Tooltip_ability_mars_arena_of_blood_Facet_mars_arena: |-
+  Arena of Bloodは視界を遮るようになり、その中にいる敵は味方と視界を共有できなくなる。
+
+DOTA_Tooltip_ability_mars_arena_of_blood_Facet_mars_victory_feast: |-
+  Arena of Blood内で敵が死亡した時にMarsがその中にいる場合、Marsは自身の最大体力と最大マナの%arena_kill_buff_heal_pct%%%を回復し、%arena_kill_buff_damage_pct%%%の攻撃ダメージバフを%arena_kill_buff_duration%秒間得る。Arenaの中にいる味方は%allied_reduction_pct%%%のボーナスを得る。
+
+DOTA_Tooltip_ability_mars_arena_of_blood_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_mars_arena_of_blood_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_mars_arena_of_blood_spear_damage: |-
+  槍ダメージ:
+
+DOTA_Tooltip_ability_mars_arena_of_blood_formation_time: |-
+  準備時間:
+
+DOTA_Tooltip_modifier_mars_arena_of_blood_buff: |-
+  Arena Of Blood
+
+DOTA_Tooltip_modifier_mars_arena_of_blood_buff_Description: |-
+  +%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%体力自然回復
+
+DOTA_Tooltip_ability_special_bonus_unique_mars_spear_stun_duration: |-
+  +{s:bonus_stun_duration}秒Spear of Marsスタン
+
+DOTA_Tooltip_ability_special_bonus_unique_mars_spear_bonus_damage: |-
+  +{s:bonus_damage} Spear Of Mars ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_mars_arena_of_blood_hp_regen: |-
+  Arena Of Blood味方に+{s:bonus_health_regen}体力自然回復
 
 DOTA_Tooltip_ability_special_bonus_unique_mars_gods_rebuke_extra_crit: |-
   God's Rebuke +{s:bonus_crit_mult}% クリティカル
@@ -21114,8 +21505,41 @@ DOTA_Tooltip_ability_special_bonus_unique_mars_rebuke_radius: |-
 DOTA_Tooltip_ability_special_bonus_unique_mars_bulwark_speed: |-
   -{s:bonus_redirect_speed_penatly}% Bulwark 移動速度ペナルティ
 
+DOTA_Tooltip_ability_special_bonus_unique_mars_bulwark_damage_reduction: |-
+  +{s:bonus_physical_damage_reduction}%/+{s:bonus_physical_damage_reduction_side}% Bulwark前面/側面ダメージ軽減
+
 DOTA_Tooltip_ability_special_bonus_unique_mars_bulwark_redirect_chance: |-
   +{s:bonus_redirect_chance}% Bulwark 身代わり有効範囲
+
+DOTA_Tooltip_ability_special_bonus_unique_mars_bulwark_cooldown: |-
+  -{s:bonus_AbilityCooldown}秒Bulwarkクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_mars_arena_cooldown: |-
+  -{s:bonus_AbilityCooldown}秒Arena of Bloodクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_mars_arena_of_blood_damage: |-
+  +{s:bonus_spear_damage} Arena Of Blood内Spearダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_mars_dauntless_hpregen: |-
+  +{s:bonus_health_regen_per_enemy}% Dauntless劣勢毎の自然回復
+
+DOTA_Tooltip_Facet_mars_victory_feast: |-
+  Victory Feast
+
+DOTA_Tooltip_Facet_mars_victory_feast_Description: |-
+  Marsとその味方が自身のArena of Blood内で敵が死ぬたびに体力、マナ、攻撃ダメージを得る。
+
+DOTA_Tooltip_Facet_mars_arena: |-
+  Blood Sport
+
+DOTA_Tooltip_Facet_mars_arena_Description: |-
+  Arena of Bloodの中にいる敵は外側の視界が得られなくなる。
+
+DOTA_Tooltip_ability_void_spirit_aether_remnant: |-
+  Aether Remnant
+
+DOTA_Tooltip_ability_void_spirit_aether_remnant_shard_Description: |-
+  Remnantの周りを周回する追加の監視経路を獲得する。  また、Remnantが周囲の敵を看破するようになり、クリープに対して発動しなくなり、両方の経路上のクリープに%creep_damage_pct%%%のダメージを毎秒与えるようになる。 Wardは見えるようにならない。
 
 DOTA_Tooltip_ability_void_spirit_aether_remnant_Lore: |-
   Inaiは、時空の一点をはるかに超えて存在する。
@@ -21126,8 +21550,20 @@ DOTA_Tooltip_ability_void_spirit_aether_remnant_pull_duration: |-
 DOTA_Tooltip_ability_void_spirit_aether_remnant_remnant_watch_distance: |-
   監視距離:
 
+DOTA_Tooltip_ability_void_spirit_dissimilate_Facet_void_spirit_aether_artifice: |-
+  Dissimilateから出現した時、出現したポータルの逆側の%aether_remnant_count%つのポータルからAether Remnantが現れる。中央のポータルから出現した時この効果は発動しない。Aether Remnantは中央のポータルの方向を向き、引っ張る距離とダメージは本来より少ない。
+
 DOTA_Tooltip_ability_void_spirit_dissimilate_Lore: |-
   Inaiは、肉体にとらわれず、我々の平面を自由に観察することを好んでいる。
+
+DOTA_Tooltip_ability_void_spirit_dissimilate_artifice_duration_override_tooltip: |-
+  REMNANT効果時間:
+
+DOTA_Tooltip_ability_void_spirit_dissimilate_artifice_pct_effectiveness_tooltip: |-
+  %REMNANT弱体化量:
+
+DOTA_Tooltip_ability_void_spirit_astral_step_Description: |-
+  アストラル面を切り裂いて対象の場所に現れ、その経路上にいる全ての敵を攻撃する。この攻撃はボーナスアイテム効力を持ち、%pop_damage_delay%秒間スローになるVoid Markも付与して爆発させる。
 
 DOTA_Tooltip_ability_void_spirit_astral_step_Note0: |-
   Astral Stepにはクリーブが適用されない。
@@ -21135,8 +21571,38 @@ DOTA_Tooltip_ability_void_spirit_astral_step_Note0: |-
 DOTA_Tooltip_ability_void_spirit_astral_step_Lore: |-
   Inaiの小さな一歩が、人間界に大きな破壊をもたらす。
 
+DOTA_Tooltip_ability_void_spirit_astral_step_movement_slow_pct: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_void_spirit_astral_step_bonus_potency: |-
+  %ボーナスアイテム効力:
+
+DOTA_Tooltip_ability_void_spirit_intrinsic_edge: |-
+  Intrinsic Edge
+
+DOTA_Tooltip_ability_void_spirit_intrinsic_edge_Description: |-
+  Void Spiritはそれぞれの属性値から%damage_stat_bonus_pct%%%多くの攻撃ダメージを獲得し、Strengthからの自然回復とAgilityからの攻撃速度とIntelligenceからのマナ自然回復を%secondary_stat_bonus_pct%%%多く獲得する。
+
+DOTA_Tooltip_ability_void_spirit_intrinsic_edge_attack_damage: |-
+  攻撃ダメージ:
+
+DOTA_Tooltip_ability_void_spirit_intrinsic_edge_hp_regen: |-
+  体力自然回復:
+
+DOTA_Tooltip_ability_void_spirit_intrinsic_edge_attackspeed: |-
+  攻撃速度:
+
+DOTA_Tooltip_ability_void_spirit_intrinsic_edge_mp_regen: |-
+  マナ自然回復:
+
 DOTA_Tooltip_modifier_void_spirit_astral_step_debuff_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少しており、効果終了時にダメージを受ける。
+
+DOTA_Tooltip_ability_void_spirit_resonant_pulse_Description: |-
+  Void Spiritは物理ダメージを吸収するシールドを展開し、自身の周囲にダメージを1回与えるパルスを放つ。このスキルでダメージを与えた敵ヒーロー毎にシールドは強化される。
+
+DOTA_Tooltip_ability_void_spirit_resonant_pulse_Facet_void_spirit_sanctuary: |-
+  Resonant Pulseは物理バリアの代わりに全ダメージバリアを展開し、吸収するダメージ量も多くなる。
 
 DOTA_Tooltip_ability_void_spirit_resonant_pulse_scepter_description: |-
   %max_charges%チャージになり、Resonant Pulseが周囲の敵にサイレンスを与えるようになる。
@@ -21147,6 +21613,9 @@ DOTA_Tooltip_ability_void_spirit_resonant_pulse_Lore: |-
 DOTA_Tooltip_ability_void_spirit_resonant_pulse_buff_duration: |-
   バリア効果時間:
 
+DOTA_Tooltip_ability_void_spirit_resonant_pulse_base_absorb_amount: |-
+  基本ダメージバリア:
+
 DOTA_Tooltip_ability_void_spirit_resonant_pulse_absorb_per_hero_hit: |-
   ヒーローヒット毎追加バリア:
 
@@ -21155,6 +21624,30 @@ DOTA_Tooltip_ability_void_spirit_resonant_pulse_charge_restore_time: |-
 
 DOTA_Tooltip_ability_void_spirit_resonant_pulse_silence_duration_scepter: |-
   サイレンス効果時間:
+
+DOTA_Tooltip_modifier_void_spirit_resonant_pulse_physical_buff: |-
+  Damage block
+
+DOTA_Tooltip_modifier_void_spirit_resonant_pulse_physical_buff_Description: |-
+  物理ダメージを吸収している。
+
+DOTA_Tooltip_modifier_void_spirit_resonant_pulse_physical_buff_Description_facet_void_spirit_sanctuary: |-
+  全てのダメージを吸収している。
+
+DOTA_Tooltip_ability_void_spirit_symmetry: |-
+  Symmetry
+
+DOTA_Tooltip_ability_void_spirit_symmetry_Description: |-
+  Void Spiritは敵ヒーローに魔法ダメージを与えるたびに物理ダメージバリアを得る。
+
+DOTA_Tooltip_ability_void_spirit_symmetry_absorb_per_damage_pct: |-
+  %バリア化魔法ダメージ:
+
+DOTA_Tooltip_ability_void_spirit_symmetry_buff_duration: |-
+  バリア効果時間:
+
+DOTA_Tooltip_Facet_void_spirit_phys_barrier: |-
+  Symmetry
 
 DOTA_Tooltip_ability_special_bonus_unique_void_spirit_1: |-
   -{s:bonus_AbilityChargeRestoreTime}秒 Astral Step チャージ時間
