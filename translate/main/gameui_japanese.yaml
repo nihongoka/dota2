@@ -1,0 +1,135 @@
+GameUI_ReverseJoystick: |-
+  コントローラーの上下軸を反転する
+
+GameUI_JoystickLookLabel: |-
+  ゲームパットを使って周りを見る
+
+GameUI_Cancel: |-
+  キャンセル
+
+GameUI_Back: |-
+  戻る
+
+GameUI_DemoPlayer: |-
+  デモプレイヤー
+
+GameUI_LoadDemo: |-
+  デモファイルを選ぶ
+
+GameUI_DemoFile: |-
+  デモファイル
+
+GameUI_Map: |-
+  マップ
+
+GameUI_Close: |-
+  閉じる
+
+GameUI_NeverShowButton: |-
+  このダイアログを二度と表示しない
+
+GameUI_OK: |-
+  はい
+
+GameUI_PlayerName: |-
+  プレイヤー名
+
+GameUI_NewGame: |-
+  新しいゲーム
+
+GameUI_MusicVolume: |-
+  音量
+
+GameUI_SoundQuality: |-
+  サウンドクオリティー
+
+GameUI_Ultra: |-
+  超
+
+GameUI_High: |-
+  高
+
+GameUI_Low: |-
+  低
+
+GameUI_Spray_Import_Error_TGA_Format_Not_Supported: |-
+  このファイルのTGAフォーマットはサポートされていません。 サポートされているTGAフォーマットは24ビットRGBと32ビットRGBAです。
+
+GameUI_Console_NoStorageDeviceSelectedTitle: |-
+  ストレージデバイスが選択されていません
+
+GameUI_Language_English: |-
+  英語
+
+GameUI_Language_German: |-
+  ドイツ語
+
+GameUI_Language_French: |-
+  フランス語
+
+GameUI_Language_Italian: |-
+  イタリア語
+
+GameUI_Language_Korean: |-
+  韓国語
+
+GameUI_Language_Spanish: |-
+  スペイン語
+
+GameUI_Language_Simplified_Chinese: |-
+  簡体字
+
+GameUI_Language_Traditional_Chinese: |-
+  繁体字
+
+GameUI_Language_Russian: |-
+  ロシア語
+
+GameUI_Language_Thai: |-
+  タイ語
+
+GameUI_Language_Japanese: |-
+  日本語
+
+GameUI_Language_Portuguese: |-
+  ポルトガル語
+
+GameUI_Language_Polish: |-
+  ポーランド語
+
+GameUI_Language_Danish: |-
+  デンマーク語
+
+GameUI_Language_Dutch: |-
+  オランダ語
+
+GameUI_Language_Finnish: |-
+  フィンランド語
+
+GameUI_Language_Norwegian: |-
+  ノルウェー語
+
+GameUI_Language_Swedish: |-
+  スウェーデン語
+
+GameUI_Language_Hungarian: |-
+  ハンガリー語
+
+GameUI_Language_Czech: |-
+  チェコ語
+
+GameUI_Language_Romanian: |-
+  ルーマニア語
+
+GameUI_Language_Turkish: |-
+  トルコ語
+
+GameUI_Language_Brazilian: |-
+  ブラジルポルトガル語
+
+GameUI_Language_Bulgarian: |-
+  ブルガリア語
+
+GameUI_Language_Greek: |-
+  ギリシャ語
+

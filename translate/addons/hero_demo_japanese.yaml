@@ -1,0 +1,87 @@
+SpawnCreeps_Button: |-
+  クリープ
+
+SpawnSingleCreepWave_Button: |-
+  +
+
+SpawnSingleCreepWave_Tooltip: |-
+  クリープウェーブを1つ生成
+
+Reset_Button: |-
+  リセット
+
+InvulnOn_Button: |-
+  無敵オン
+
+InvulnOff_Button: |-
+  無敵オフ
+
+SelectAllyHero_Button: |-
+  味方ヒーローを選択
+
+LevelUpAlly_Button: |-
+  味方レベルアップ
+
+MaxLevelAlly_Button: |-
+  味方レベル最大
+
+RemoveSpawns_Button: |-
+  削除
+
+SelectCosmetics_Button: |-
+  装備画面へ
+
+ChangeHero_Button: |-
+  ヒーロー変更
+
+NightEnable_Button: |-
+  夜間
+
+Runes_ButtonCategory: |-
+  ルーン
+
+RuneSpawn_DoubleDamage_Button: |-
+  ダブルダメージ
+
+RuneSpawn_Haste_Button: |-
+  ヘイスト
+
+RuneSpawn_Illusion_Button: |-
+  イリュージョン
+
+RuneSpawn_Invisibility_Button: |-
+  インビジビリティ
+
+RuneSpawn_Regeneration_Button: |-
+  リジェネレーション
+
+RuneSpawn_Arcane_Button: |-
+  アルケーン
+
+RuneSpawn_Shield_Button: |-
+  シールド
+
+NewSpawn_ButtonCategory: |-
+  ユニット
+
+SpawnUnits_ButtonCategory: |-
+  スポーン
+
+LevelUpSelectedHeroes_Button: |-
+  レベルアップ
+
+MaxLevelUpSelectedHeroes_Button: |-
+  レベル最大
+
+ScepterSelectedHeroes_Button: |-
+  セプター
+
+ShardSelectedHeroes_Button: |-
+  シャード
+
+GameState_ButtonCategory: |-
+  ゲーム状態
+
+RestoreState_Button: |-
+  ロード
+
