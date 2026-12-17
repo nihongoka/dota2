@@ -1,0 +1,156 @@
+TitleText: |-
+  {s:TitleTextVar}
+
+BodyText: |-
+  {s:BodyTextVar}
+
+InfoScreenClose: |-
+  続行
+
+EndScreenClose: |-
+  閉じる
+
+basics_alert_TowerDamageTitle: |-
+  撃たれています!
+
+basics_alert_TowerDamageBody: |-
+  敵のタワーは大ダメージを与えます。撤退しよう!
+
+basics_alert_UseTangoTitle: |-
+  回復中
+
+basics_alert_UseTangoBody: |-
+  Tangoを使って体力が常に満タンになるように保とう。
+
+basics_alert_UseSalveTitle: |-
+  大ダメージ
+
+basics_alert_UseSalveBody: |-
+  Salveを使って回復しよう。途中でダメージを食らうと回復が止まるので注意。
+
+basics_alert_UseClarityTitle: |-
+  マナ回復
+
+basics_alert_UseClarityBody: |-
+  Clarityを使ってマナを補充しよう。ダメージを食らうと補充が止まるので注意。
+
+basics_alert_FirstDeathTitle: |-
+  死亡: コスト&リスポーン
+
+basics_alert_FirstDeathBody: |-
+  死亡すると所持金の一部を失い、あなたを殺したヒーローはたくさんの経験値を獲得し、強くなります。
+
+  デスタイマーが0になるとあなたの泉で復活します。デスタイマーは画面上のあなたのヒーローのポートレートに表示されています。
+
+basics_alert_SecondDeathTitle: |-
+  死亡: 危険がせまったら撤退しよう
+
+basics_alert_SecondDeathBody: |-
+  自ヒーローの居場所には常に気を配ろう。タワー、敵ヒーローや敵クリープに攻撃されたら一旦下がることを検討しよう。
+
+  レベルが増えるに連れ復活までの時間が長くなるぞ。
+
+basics_alert_RespawnTitle: |-
+  もうすぐリスポーン
+
+basics_alert_RespawnBody: |-
+  たった今、あなたのヒーローはあなたのチームの泉で復活しました。
+
+  急いで戦線復帰しよう!
+
+basics_alert_TangoUsageTitle: |-
+  Tangoを使用中
+
+basics_alert_TangoUsageBody: |-
+  Tangoを木に対して消費することで少量の体力を時間をかけて回復できます。
+
+  Tangoのキーを押して有効にしたあと、木を左クリックしよう。
+
+basics_alert_SalveUsageTitle: |-
+  Healing Salve 使用中
+
+basics_alert_SalveUsageBody: |-
+  Healing Salve はヒーローに使用することで素早く回復します(左クリック)。
+
+  ダメージを食らうと効果はキャンセルされます。
+
+basics_alert_ClarityUsageTitle: |-
+  Clarity 使用中
+
+basics_alert_ClarityUsageBody: |-
+  Clarityポーションはヒーローに使うことでゆっくりとマナを回復します(左クリック)。
+
+  ダメージを食らうと効果はキャンセルされます。
+
+basics_ExcessiveTowerDamageTitle: |-
+  タワーは危険だ。撤退しよう!
+
+basics_ExcessiveTowerDamageBody: |-
+  イタッ! あなたはタワーからたくさんのダメージを食らっています。
+
+  タワーが他を攻撃するまで一旦下がろう。
+
+basics_objective_CloseShopTitle: |-
+  ショップを閉じる(左クリック)
+
+basics_objective_CloseShopBody: |-
+  ショップボタンをもう一度押してショップを閉じる。
+
+basics_objective_BackToCombatTitle: |-
+  ミドルレーンに戻る
+
+basics_objective_BackToCombatBody: |-
+  チュートリアルはそこに!
+
+basics_HeroIntroTitle: |-
+  あなたのヒーロー & あなたのチーム
+
+basics_HeroIntroBody: |-
+  このチュートリアルではあなたは、近距離では敵に刃を投げつけ、空からダメージを与えるビームを発射することができる素早いヒーロー、Lunaを操作します。
+
+  あなたはRadiantチームの一員として、敵のDireチームと戦います。
+
+basics_FountainIntroTitle: |-
+  噴水: 回復の源
+
+basics_FountainIntroBody: |-
+  毎試合、あなたのヒーローはチームの噴水からスタートします。戦いに敗れたらこの場所からリスポーンします。
+
+  味方の噴水に近づくことで、素早く体力とマナを回復することができます。
+
+basics_MovingYourHeroTitle: |-
+  ヒーローの基本 & カメラ操作
+
+basics_MovingYourHeroBody: |-
+  移動したい場所や攻撃したい対象を右クリックすることで指示を出し、移動や攻撃をすることができます。
+
+  カメラはマウスカーソルを画面の端に置くことで移動させることができます。{g:dota_key:keyname}を押すことで、いつでもあなたのヒーローが画面の中心になるようにカメラを移動させることができます。
+
+basics_objective_MoveToAncientTitle: |-
+  Ancientに移動しよう
+
+basics_objective_MoveToAncientBody: |-
+  右クリックしてヒーローを移動させよう。
+
+basics_AncientIntroTitle: |-
+  あなたのAncient: 何としても守り抜こう
+
+basics_AncientIntroBody: |-
+  これはRadiantチーム、つまりあなたのAncientです。
+
+  Dotaで試合に勝つには敵がこちらのAncientを破壊する前に敵のAncientを破壊しなければなりません。
+
+basics_SpendGoldTitle: |-
+  ゲーム開始時のゴールドを使おう
+
+basics_SpendGoldBody: |-
+  試合開始時、全てのプレイヤーには少額の初期ゴールドが与えられます。戦場に向かう前にショップでこれを使ってアイテムを購入するのを忘れないようにしましょう。
+
+  ショップはチームの噴水にあります。そこに戻りましょう。
+
+basics_objective_MoveToShopTitle: |-
+  噴水に戻ろう
+
+basics_objective_MoveToShopBody: |-
+  移動(右クリック)して噴水にあるショップに戻ろう。
+
