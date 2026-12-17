@@ -43,6 +43,9 @@ DarkCarnival_MysteryBoxLandmine: |-
 DarkCarnival_ReceivedSouvenir: |-
   {s:player_name}は<font color='#FF8040'>{s:locstring_value}</font>のおみやげを受け取った!
 
+DarkCarnival_ChoseTarot: |-
+  {s:player_name} は {s:locstring_value} を選択した
+
 DarkCarnival_ReceivedRandomAffix: |-
   {s:player_name}はランダムなaugmentを受け取った!
 
@@ -93,6 +96,12 @@ DarkCarnival_AghanimReviveCrystal: |-
 
 DOTA_Hud_EventOgreMagi_SafeOption: |-
   {s:player_name}は無難に{d:int_value}<panel class='CombatEventGoldIcon'/>受け取った。
+
+DOTA_Hud_EventOgreMagi_GambleGold: |-
+  {s:player_name} はサイコロを振り、 Glarf から {d:int_value} <panel class='CombatEventGoldIcon'/> 勝ち取った!
+
+DOTA_Hud_EventOgreMagi_GambleGold_Jackpot: |-
+  {s:player_name} はサイコロでジャックポットを振り、 Glarf から {d:int_value} <panel class='CombatEventGoldIcon'/> 勝ち取った!
 
 DOTA_Hud_EventTubby_Grow: |-
   {s:player_name}はTubbyで大きくなることを選び、体力が増えたが移動速度は遅くなった!
@@ -184,6 +193,9 @@ DOTA_Hud_EventDitto_Duplicate: |-
 DarkCarnival_TopBar_Escape: |-
   脱出しろ!
 
+DarkCarnival_ShopButton: |-
+  ショップ
+
 DarkCarnival_CarnivalTickets: |-
   Cogs
 
@@ -265,6 +277,12 @@ DarkCarnival_Tutorial_ChooseAugmentSocket: |-
 DarkCarnival_Tutorial_FullInventoryView: |-
   ここをクリックすれば所持しているすべてのアイテムとオーグメントを確認できます。
 
+DarkCarnival_HowToPlay_Title: |-
+  遊び方
+
+DarkCarnival_HowToPlay_Fight: |-
+  戦闘
+
 DarkCarnival_HowToPlay_Fight_Description: |-
   舞台の上で時間切れになるまで敵と戦い、ゴールドと経験値を稼ぎましょう。
 
@@ -273,6 +291,9 @@ DarkCarnival_HowToPlay_Escape: |-
 
 DarkCarnival_HowToPlay_Escape_Description: |-
   Roshanに追い出される前に、舞台裏に逃げ込みましょう。
+
+DarkCarnival_HowToPlay_Shop: |-
+  ショップ
 
 DarkCarnival_HowToPlay_Shop_Description: |-
   苦労して稼いだゴールドで新しい強力なアイテムを購入しよう!
@@ -370,8 +391,14 @@ DarkCarnival_Notification_TeamWipe: |-
 DarkCarnival_Notification_TeamWipe_Description: |-
   舞台裏にリスポーン中...
 
+DarkCarnival_Notification_OptionalObjectiveCompleted: |-
+  達成！
+
 DarkCarnival_Notification_OptionalObjectiveFailed: |-
   失敗
+
+DarkCarnival_OptionalObjectiveName_Defend: |-
+  防衛
 
 DarkCarnival_OptionalObjectiveName_Escort: |-
   護衛しろ
@@ -550,6 +577,9 @@ DarkCarnival_Ping_Button: |-
 DarkCarnival_Ping_Stars: |-
   {s:star_count}スター獲得済み。
 
+DOTA_DarkCarnival_ObjectiveTitle_PointDefense: |-
+  防衛
+
 DOTA_DarkCarnival_ObjectiveTitle_PointDefense_Subtitle: |-
   <b>{s:name}</b>を守れ。
 
@@ -583,14 +613,227 @@ DOTA_DarkCarnival_ObjectiveTitle_Press: |-
 DOTA_DarkCarnival_ObjectiveTitle_Press_Subtitle: |-
   すべてのボタンを同時に押して<b>{s:name}</b>を救い出せ。
 
+DarkCarnival_ItemRarity_Common: |-
+  コモン
+
+DarkCarnival_ItemRarity_Uncommon: |-
+  アンコモン
+
+DarkCarnival_ItemRarity_Rare: |-
+  レア
+
+DarkCarnival_ItemRarity_Legendary: |-
+  レジェンダリー
+
+DarkCarnival_ItemRarity_Ancient: |-
+  エンシェント
+
+DarkCarnival_ItemRarity_Immortal: |-
+  イモータル
+
+DarkCarnival_EventRound_Scoreboard: |-
+  スコアボード
+
+DarkCarnival_EventRound_Header_Gold: |-
+  ゴールド
+
+DarkCarnival_EventRound_TeamTotal: |-
+  チーム合計
+
+DarkCarnival_Scoreboard_Header_Hero: |-
+  ヒーロー
+
+DarkCarnival_Scoreboard_Header_Abilities: |-
+  アビリティ
+
+DarkCarnival_Scoreboard_Header_Items: |-
+  アイテム
+
+combat_15_aghanim: |-
+  最強の魔術師
+
 npc_dota_dark_carnival_broodmother_spiderling: |-
   Silk Spawn
+
+npc_dota_warlock_golem_dc: |-
+  ゴーレム
 
 npc_dota_wraith_king_skeleton_warrior_dc: |-
   Skeleton Warrior
 
 npc_dota_clinkz_skeleton_archer_dc: |-
   Skeleton Archer
+
+npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir_dismiss: |-
+  去る
+
+npc_dota_dark_carnival_funhouse_event_npc_life_broker_trade_gold: |-
+  ゴールド
+
+DOTA_EventGameName_DarkCarnivalGameMode_Desc: |-
+  4人用協力ローグライクモード
+
+DOTA_EventPlayButtonLabel_DarkCarnivalGameMode: |-
+  今すぐプレイ
+
+DOTA_Dark_Carnival_Blessings_Category_1: |-
+  ショップ
+
+DOTA_Dark_Carnival_Blessings_Category_7: |-
+  攻撃
+
+DOTA_Dark_Carnival_Blessings_Category_8: |-
+  スペル
+
+DOTA_DarkCarnivalBlessings_Reset: |-
+  リセット
+
+DOTA_DarkCarnivalBlessings_LastMatch: |-
+  前回の試合
+
+DOTA_DarkCarnivalBlessings_Win: |-
+  勝利
+
+DOTA_DarkCarnivalBlessings_Loss: |-
+  敗北
+
+DOTA_DarkCarnivalBlessings_UnlockedHeroes: |-
+  ヒーロー
+
+DOTA_DarkCarnivalBlessings_Achievements: |-
+  実績
+
+DOTA_DarkCarnivalBlessings_AchievementComplete: |-
+  コンプリート！
+
+DOTA_DarkCarnivalBlessings_AchievementClaim: |-
+  受け取る
+
+DOTA_DarkCarnivalStat_TotalHealing: |-
+  合計回復量
+
+DOTA_DarkCarnivalStat_TotalGoldEarned: |-
+  稼いだゴールドの合計
+
+"DOTA_LabyrinthBlessing_bonus_armor_Name:f": |-
+  アーマー
+
+"DOTA_LabyrinthBlessing_bonus_magic_resistance_Name:f": |-
+  魔法耐性
+
+"DOTA_LabyrinthBlessing_bonus_primary_stat_Name:f": |-
+  属性
+
+"DOTA_LabyrinthBlessing_bonus_attack_speed_Name:f": |-
+  攻撃速度
+
+"DOTA_LabyrinthBlessing_bonus_cast_range_Name:f": |-
+  キャスト範囲
+
+"DOTA_LabyrinthBlessing_bonus_attack_range_Name:f": |-
+  攻撃範囲
+
+"DOTA_LabyrinthBlessing_bonus_lifesteal_Name:f": |-
+  ライフスティール
+
+"DOTA_LabyrinthBlessing_bonus_spell_lifesteal_Name:f": |-
+  スペルライフスティール
+
+"DOTA_LabyrinthBlessing_cooldown_reduction_Name:f": |-
+  クールダウン減少
+
+"DOTA_LabyrinthBlessing_bonus_all_stat_Name:f": |-
+  全属性
+
+"DOTA_LabyrinthBlessing_bonus_evasion_Name:f": |-
+  回避率
+
+DarkCarnival_PostGame_Victory: |-
+  勝利
+
+DarkCarnival_PostGame_Duration: |-
+  試合時間
+
+DarkCarnival_PostGame_EncounterColumn: |-
+  エンカウンター
+
+DarkCarnival_PostGame_GoldColumn: |-
+  ゴールド
+
+DarkCarnival_PostGame_DamageDealt: |-
+  ダメージ
+
+DarkCarnival_PostGame_Kills: |-
+  キル
+
+DarkCarnival_PostGame_HealingDealt: |-
+  回復量
+
+DarkCarnival_PostGame_Deaths: |-
+  デス
+
+DarkCarnival_PostGame_Abilities: |-
+  アビリティ
+
+DarkCarnival_PostGame_Items: |-
+  アイテム
+
+DarkCarnival_PostGame_PermanentBuffs: |-
+  バフ
+
+DarkCarnival_PostGame_DamageAttack: |-
+  攻撃
+
+DarkCarnival_PostGame_HealthRegen: |-
+  HP自然回復
+
+DarkCarnival_HeroSelect_UnlockConfirm: |-
+  アンロック
+
+DarkCarnival_AutoRevive_Dismiss: |-
+  完了
+
+DarkCarnival_OptionalObjective_Success: |-
+  達成！
+
+DarkCarnival_ItemAffixViewer_EmptySocket: |-
+  空
+
+DarkCarnival_Shop_TreeCostTotal: |-
+  合計:
+
+DarkCarnival_Shop_Craft: |-
+  クラフト
+
+DarkCarnival_Shop_Owned: |-
+  所有済み
+
+DarkCarnival_InventoryAugmentViewer_EmptySocket: |-
+  空
+
+DarkCarnival_InventoryAugmentViewer_Title: |-
+  インベントリ
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT: |-
+  攻撃速度
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE: |-
+  攻撃速度
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT: |-
+  移動速度
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE: |-
+  移動速度
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_HEALTH_BONUS: |-
+  最大体力
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE: |-
+  最大体力
+
+DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MANA_BONUS: |-
+  最大マナ
 
 DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE: |-
   最大マナ
