@@ -181,14 +181,26 @@
 "#DOTA_EventGameName_International2020": |-
   アガニムの迷宮
 
+"#DOTA_EventGameName_International2021": |-
+  Aghanim's Labyrinth
+
 "#DOTA_EventGameName_Diretide2020": |-
   Diretide
+
+"#dota_eventgamename_nemestice": |-
+  ネメスティス
 
 "#DOTA_RP_PLAYING_DIRETIDE_MATCH": |-
   Diretide: ラウンド %param0% ( {%param1%} )
 
 "#DOTA_RP_PLAYING_DIRETIDE_MATCH_PREGAME": |-
   Diretide: ヒーロー選択
+
+"#DOTA_RP_PLAYING_AGHANIMS_MATCH_PREGAME": |-
+  Aghanim's Labyrinth: ヒーロー選択
+
+"#DOTA_RP_EVENT_GAME": |-
+  Aghanim's Labyrinth
 
 "#dota_eventgamedifficulty_international2020_0": |-
   見習い
@@ -538,6 +550,9 @@
 "#npc_dota_hero_techies": |-
   Techies
 
+"#npc_dota_hero_target_dummy": |-
+  ダミーターゲット
+
 "#npc_dota_hero_winter_wyvern": |-
   Winter Wyvern
 
@@ -570,6 +585,9 @@
 
 "#npc_dota_hero_dawnbreaker": |-
   Dawnbreaker
+
+"#npc_dota_hero_marci": |-
+  Marci
 
 "#DOTA_lobby_type_name_lobby": |-
   ロビー

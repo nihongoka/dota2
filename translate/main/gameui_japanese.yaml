@@ -4,8 +4,20 @@ GameUI_MouseLook: |-
 GameUI_ReverseJoystick: |-
   コントローラーの上下軸を反転する
 
+GameUI_JoystickLook: |-
+  視点変更にジョイスティックを使う
+
 GameUI_JoystickLookLabel: |-
   ゲームパットを使って周りを見る
+
+GameUI_JoystickLookType: |-
+  視点変更の種類
+
+GameUI_JoystickMoveLookSticks: |-
+  ジョイスティック
+
+GameUI_JoystickSouthpaw: |-
+  左利き用
 
 GameUI_Cancel: |-
   キャンセル
@@ -54,6 +66,9 @@ GameUI_High: |-
 
 GameUI_Low: |-
   低
+
+GameUI_Time: |-
+  時間
 
 GameUI_Spray_Import_Error_TGA_Format_Not_Supported: |-
   このファイルのTGAフォーマットはサポートされていません。 サポートされているTGAフォーマットは24ビットRGBと32ビットRGBAです。
