@@ -22177,8 +22177,56 @@ DOTA_HeroGrid_DeleteCustomLayout_Message: |-
 DOTA_HeroGrid_NewCategoryName: |-
   新規カテゴリ
 
+DOTA_HeroGrid_EditCategory: |-
+  カテゴリを編集
+
+DOTA_HeroGrid_DragCategory: |-
+  ドラッグしてカテゴリを移動
+
+DOTA_HeroGrid_DeleteCategory: |-
+  カテゴリを削除
+
+DOTA_HeroGrid_DeleteCategory_Text: |-
+  カテゴリ「{s:category_name}」を削除してよろしいですか?
+
+DOTA_HeroGrid_FarmPriority: |-
+  タイプ
+
+DOTA_HeroGrid_PresetConfigs: |-
+  プリセット
+
+DOTA_HeroGrid_CustomConfigs: |-
+  カスタム
+
+DOTA_HeroGrid_CreateNewConfig: |-
+  + 新規作成...
+
+DOTA_HeroGrid_Recommended_Description: |-
+  Dota Plusによる味方や敵に対する推奨ヒーローをハイライトする。
+
 DOTA_HeroGrid_JungleExpedition_Description: |-
   バトルパスの{g:dota_cavern_name:cavern_event_id}のプログレスを進めるためのヒーローをハイライトする
+
+DOTA_HeroGrid_Recommended: |-
+  推奨
+
+DOTA_HeroGrid_Avoid: |-
+  非推奨
+
+DOTA_HeroGrid_Guild: |-
+  ギルド
+
+DOTA_HeroGrid_GuildContracts: |-
+  ギルドコントラクト
+
+DOTA_HeroGrid_GuildContract: |-
+  ギルドコントラクト
+
+DOTA_HeroGrid_GuildContracts_Description: |-
+  現在有効なギルドのコントラクトに必要なヒーローをハイライトする。
+
+DOTA_HeroGrid_GuildContracts_Link: |-
+  コントラクト
 
 DOTA_HeroLoadout_PreviousHeroName: |-
   {s:previous_hero_name}
@@ -22858,6 +22906,9 @@ DOTA_Armory_ContextMenu_AddShuffle: |-
 DOTA_Armory_ContextMenu_RemoveShuffle: |-
   シャッフルから除外する
 
+DOTA_Armory_ContextMenu_Socketing: |-
+  ソケットをつける
+
 DOTA_Armory_ContextMenu_GiftWrap: |-
   ギフトとして送る
 
@@ -23275,6 +23326,9 @@ dota_page_match_details_replay_existence_disk_found_highlights: |-
 dota_page_match_details_replay_existence_wrong_engine: |-
   ソース1のリプレイはソース2では利用できません
 
+dota_page_match_details_kill_info_tormentor: |-
+  トーメンター
+
 dota_page_post_game_replay_you_will_be_notified: |-
   リプレイが利用可能になったらウォッチタブの「後で保存」のセクションでお知らせします。
 
@@ -23301,6 +23355,9 @@ dota_page_post_game_graph_team_net_worth: |-
 
 dota_page_post_game_player_net_worth: |-
   各プレイヤーの純資産
+
+dota_page_post_game_player_hero_damage: |-
+  プレイヤーヒーローダメージ
 
 dota_page_post_game_player_level: |-
   プレイヤーレベル
@@ -23485,6 +23542,9 @@ dota_profile_oi_player_name_sub: |-
 dota_profile_oi_team: |-
   チーム
 
+dota_profile_oi_team_sub: |-
+  プロチームとして登録しているチームを選択すると、プロ選手として登録できます。
+
 dota_profile_oi_sponsor: |-
   スポンサー
 
@@ -23608,14 +23668,26 @@ DOTA_tooltip_econ_item_expiry_restriction: |-
 DOTA_tooltip_econ_item_transform_restriction: |-
   一定時間後に変化: {t:T:expires_after_date_time} {t:s:expires_after_date_time}
 
+DOTA_tooltip_econ_item_trade_restriction_permanent: |-
+  トレード/売買不可
+
 DOTA_tooltip_econ_item_battle_pass_accessible: |-
   バトルパスシーズン中利用可能
 
 DOTA_tooltip_econ_item_seasonal_accessible: |-
   シーズン終了まで利用可能
 
+DOTA_tooltip_econ_item_trade_restriction_date: |-
+  {t:s:tradable_after_date_time}以降トレード可能
+
+DOTA_tooltip_econ_item_trade_market_restriction_date: |-
+  {t:s:tradable_after_date_time}以降トレード/売買可能
+
 DOTA_tooltip_econ_item_trade_cooldown_date: |-
   {t:s:trade_cooldown_until_date_time}までトレードクールダウン中
+
+DOTA_tooltip_econ_item_trade_market_cooldown_date: |-
+  {t:s:trade_cooldown_until_date_time}までトレード/売買クールダウン中
 
 DOTA_tooltip_econ_item_market_restriction_permanent: |-
   売買不可
@@ -23668,8 +23740,17 @@ DOTA_tooltip_econ_item_modifier_cursor_pack: |-
 DOTA_tooltip_econ_item_modifier_portrait: |-
   ポートレイト
 
+DOTA_tooltip_econ_item_modifier_ambient_effects: |-
+  環境エフェクト
+
+DOTA_tooltip_econ_item_modifier_strange_control_point: |-
+  環境エフェクト
+
 DOTA_tooltip_econ_item_modifier_kill_effects: |-
   キルエフェクト
+
+DOTA_tooltip_econ_item_modifier_spell_effects: |-
+  追加エフェクト
 
 DOTA_tooltip_econ_item_modifier_model: |-
   モデル
@@ -23706,6 +23787,15 @@ DOTA_tooltip_econ_item_modifier_icon: |-
 
 DOTA_tooltip_econ_item_modifier_map_override: |-
   マップオーバーライド
+
+DOTA_tooltip_econ_item_modifier_facet: |-
+  ファセットスタイル
+
+DOTA_tooltip_econ_item_modifier_mvp_map_override: |-
+  MVP背景
+
+DOTA_tooltip_econ_item_static_attribute_has_arcana_augment: |-
+  アルカナ改変
 
 DOTA_tooltip_econ_item_tournament_drop: |-
   トーナメントドロップ
@@ -24052,14 +24142,86 @@ custom_game_team_select_auto_assign: |-
 custom_game_default_gameinfo_text: |-
   このカスタムゲームの詳細をすぐ戻って確認してください！
 
+DOTA_GlobalItems_CouriersAndWards: |-
+  クーリエとワード
+
+DOTA_GlobalItems_Companions: |-
+  コンパニオン
+
+DOTA_GlobalItems_Couriers: |-
+  クーリエ
+
+DOTA_GlobalItems_Pets: |-
+  ペット
+
+DOTA_GlobalItems_World: |-
+  ワールド
+
+DOTA_GlobalItems_Wards: |-
+  ワード
+
+DOTA_GlobalItems_Effigies: |-
+  彫像
+
+DOTA_GlobalItems_Weather: |-
+  天候エフェクト
+
+DOTA_GlobalItems_Emblem: |-
+  エンブレム
+
+DOTA_GlobalItems_Terrain: |-
+  地形
+
+DOTA_GlobalItems_Radiant_Creeps: |-
+  Radiantクリープ
+
+DOTA_GlobalItems_Dire_Creeps: |-
+  Direクリープ
+
 DOTA_GlobalItems_Radiant_Siege_Creeps: |-
   Radiant シージクリープ
 
 DOTA_GlobalItems_Dire_Siege_Creeps: |-
   Dire シージクリープ
 
+DOTA_GlobalItems_Radiant_Towers: |-
+  Radiantタワー
+
+DOTA_GlobalItems_Dire_Towers: |-
+  Direタワー
+
+DOTA_GlobalItems_Interface: |-
+  インターフェイス
+
+DOTA_GlobalItems_Emoticons: |-
+  絵文字
+
+DOTA_GlobalItems_CursorPacks: |-
+  カーソルパック
+
+DOTA_GlobalItems_LoadingScreens: |-
+  ロード画面
+
+DOTA_GlobalItems_HUDs: |-
+  HUD
+
+DOTA_GlobalItems_VersusScreens: |-
+  バーサススクリーン
+
 DOTA_GlobalItems_Map_Effects: |-
   マップエフェクト
+
+DOTA_GlobalItems_Audio: |-
+  音声
+
+DOTA_GlobalItems_Announcers: |-
+  アナウンサーパック
+
+DOTA_GlobalItems_MegaKill: |-
+  メガキルパック
+
+DOTA_GlobalItems_Music: |-
+  音楽
 
 DOTA_GlobalItem_InBundle: |-
   このアイテムはバンドルに入っています。
@@ -24112,6 +24274,12 @@ DOTA_HUD_Creep_GoldBounty: |-
 DOTA_HUD_NetGraph_Left_1: |-
   FPS / Ping
 
+DOTA_HUD_NetGraph_Left_2: |-
+  Loss / kbps
+
+DOTA_HUD_NetGraph_Loss_2: |-
+  Loss In/Out
+
 DOTA_HUD_Net_Advantage: |-
   純資産アドバンテージ
 
@@ -24147,6 +24315,9 @@ DOTA_ChangeLog_View: |-
 
 DOTA_ChangeLog_BP2022Ended: |-
   バトルパス2022は終了しました。ここから最終的な報酬を受け取りましょう。
+
+DOTA_Credits: |-
+  クレジット
 
 DOTA_Credits_EnglishVoices: |-
   英語版声優
@@ -24346,6 +24517,9 @@ DOTA_Treasure_OpenDupe: |-
 DOTA_Treasure_OpenSuccess: |-
   獲得しました:
 
+DOTA_Treasure_RecyclingTitle: |-
+  リサイクル
+
 DOTA_Treasure_RecyclingSubtitle: |-
   セットをリサイクルすることでボーナストレジャーとシャードを受け取れます。
 
@@ -24426,6 +24600,9 @@ DOTA_Treasure_Unlock: |-
 
 DOTA_Treasure_ShowHeroNames: |-
   ヒーロー名を表示する
+
+DOTA_Treasure_PreviewContents: |-
+  アイテムに移動
 
 DOTA_Treasure_Skip: |-
   スキップ
@@ -24525,6 +24702,12 @@ DOTA_Treasure_BaseSetUnusual_Description: |-
 
 DOTA_Treasure_Set: |-
   セット
+
+DOTA_Treasure_AndArcana: |-
+  +アルカナ
+
+DOTA_Treasure_AndPersona: |-
+  +ペルソナ
 
 DOTA_Treasure_ArcanaPersonaLabel: |-
   {s:arcana_persona_unit_name} {s:arcana_persona_label}
@@ -24682,6 +24865,9 @@ DOTA_Popup_Item_Received_Header_CommunityMarketPurchase: |-
 DOTA_Popup_Item_Received_Header_GemExtract: |-
   アイテムを抽出しました！
 
+DOTA_Popup_Item_Received_Header_CompendiumReward: |-
+  {s:event_name}報酬を受け取りました！
+
 DOTA_Popup_Item_Received_Header_CompendiumDrop: |-
   限定ドロップを受け取りました！
 
@@ -24758,6 +24944,9 @@ DOTA_Popup_CardPack_Model_Winter2022: |-
 
 DOTA_Popup_CardPack_Model_Spring2022: |-
   DPC2022年春季ツアー
+
+DOTA_Popup_CardPack_Model_Summer2022: |-
+  2022年夏季ツアー
 
 DOTA_Popup_CardPack_Model_Spring2023: |-
   DPC 春季ツアー 2023
@@ -24861,11 +25050,17 @@ DOTA_PlayerCardBonusStatName11: |-
 DOTA_PlayerCardBonusStatName12: |-
   スモーク使用回数
 
+DOTA_PlayerCardBonusStatName13: |-
+  Madstone獲得数
+
 DOTA_PlayerCardBonusStatName14: |-
   ウォッチャー起動回数
 
 DOTA_PlayerCardBonusStatName15: |-
   ロータス獲得数
+
+DOTA_PlayerCardBonusStatName16: |-
+  トーメンターキル数
 
 DOTA_PlayerCardBonusStatName17: |-
   クーリエキル
@@ -25185,6 +25380,9 @@ DOTA_FantasyHelpTitle4: |-
 DOTA_FantasyHelpText4: |-
   {g:dota_event_league_name:eventid}終了後、他のコミュニティと比べてどのくらいファンタジーポイントを稼いだかに応じてバトルポイントを獲得します。
 
+DOTA_FantasyHelpText4_compendium: |-
+  {g:dota_event_league_name:eventid}終了後、集めたファンタジーポイントに応じてポイントを獲得することができます。
+
 DOTA_FantasyHelpText4b: |-
   各期間の終わりに、その期間のファンタジーポイントに基づいてレベルを獲得することができます。報酬は、現在の総合的なファンタジーレベルに基づいて確定されます。
 
@@ -25205,6 +25403,9 @@ DOTA_FantasyHelpDetailsRegionSub2: |-
 
 DOTA_FantasyHelpDetailsHeaderWinter2022: |-
   DPC2022年冬季ツアー
+
+DOTA_FantasyHelpDetailsHeader: |-
+  DPCファンタジーの詳細
 
 DOTA_FantasyHelpDetailsSub1: |-
   各統計ごとの得点
@@ -25409,6 +25610,12 @@ DOTA_PreviewMusic: |-
 
 DOTA_EventName_None: |-
   N/A
+
+DOTA_EventName_Spring2021: |-
+  Nemestice
+
+DOTA_EventName_Nemestice: |-
+  Nemestice
 
 DOTA_EventName_Crownfall: |-
   クラウンフォール
@@ -25911,6 +26118,9 @@ FrontPage_DPC_SpringMajor2022_Fantasy_Header: |-
 FrontPage_DPC_SpringMajor2022_Fantasy_Title: |-
   ファンタジーをプレイして、トレジャーを獲得しよう。
 
+FrontPage_DPC_SpringMajor2022_Fantasy_Text: |-
+  ファンタジーレベルを上げて、シャードや宝箱の報酬を受け取りましょう。
+
 FrontPage_DPC_SpringMajor2022_SupClub_Header: |-
   サポータークラブ
 
@@ -25989,6 +26199,9 @@ FrontPage_DotaPlus_Spring2024Treasure_Text: |-
 dpc_event_spring21: |-
   春季ツアー
 
+dpc_event_springmajor22: |-
+  ストックホルムメジャー
+
 dpc_event_summer22: |-
   夏季ツアー
 
@@ -26066,6 +26279,9 @@ DOTA_Store_FailedToLoad: |-
 
 DOTA_Store_TopSellers: |-
   人気の商品
+
+DOTA_Store_NewReleases: |-
+  新商品
 
 DOTA_Store_SpotlightTreasure: |-
   おすすめのトレジャー
@@ -27136,6 +27352,9 @@ DOTA_TI10_BattlePass_RepeatingRewards_Title: |-
 DOTA_Spring2021_BattlePass_RepeatingRewards_Title: |-
   繰り返し報酬
 
+DOTA_Spring2021_BattlePass_RepeatingRewards_Description: |-
+  バトルパスのレベルを上げると、15レベルごとにイモータルトレジャーまたはNemesticeトレジャーが、50レベルごとにTrust of the Benefactorトレジャーがもらえます。
+
 DOTA_CompTI10_BattlePass_RepeatingRewards_Title: |-
   繰り返し報酬
 
@@ -27238,14 +27457,59 @@ DOTA_Hud_BuybackOnCooldown: |-
 DOTA_Hud_NeedMoreGold: |-
   ゴールドが足りない
 
+DOTA_HUD_GlyphCooldown: |-
+  使用可能まで: {s:cooldown_time}
+
 DOTA_HUD_RadarCooldown: |-
   クールダウン: {s:cooldown_time}
 
 DOTA_HUD_RadarCharges: |-
   チャージ数: {d:charges_available}
 
+DOTA_HUD_ReliableGold: |-
+  確実なゴールド
+
+DOTA_HUD_UnreliableGold: |-
+  不確実なゴールド
+
+DOTA_HUD_QuickbuyCost_Needed: |-
+  クイックバイ
+
+DOTA_HUD_QuickbuyCost_Surplus: |-
+  クイックバイ
+
+DOTA_HUD_DeathCost: |-
+  死亡コスト
+
+DOTA_HUD_DeathTime: |-
+  死亡時間
+
+DOTA_HUD_BuybackCost: |-
+  バイバックコスト
+
+DOTA_HUD_BuybackCooldownReady: |-
+  バイバック準備完了
+
+DOTA_HUD_BuybackCooldownNotReady: |-
+  バイバッククールダウン
+
+DOTA_HUD_BuybackCost_Needed: |-
+  バイバックまで必要
+
+DOTA_HUD_BuybackCost_Surplus: |-
+  超過
+
+DOTA_HUD_QuickbuyAndBuybackCost_Needed: |-
+  クイックバイとバイバック
+
+DOTA_HUD_QuickbuyAndBuybackCost_Surplus: |-
+  クイックバイとバイバック
+
 DOTA_HUD_Item_Owned_By: |-
   所有者: {s:owned_by}
+
+DOTA_HUD_Item_Tooltip_Sell_Price: |-
+  売価: <b>{u:sell_price}</b>
 
 DOTA_HUD_Item_Tooltip_Sell_Price_Time: |-
   売価: {u:sell_price} ( {s:sell_time} )
@@ -27297,6 +27561,9 @@ DOTA_HUD_Spec_Items_Items: |-
 
 DOTA_HUD_Spec_Items_SlotItems: |-
   インベントリ
+
+DOTA_HUD_Spec_Items_NeutralItems: |-
+  中立
 
 DOTA_HUD_Spec_Items_MiscItems: |-
   バックパック
@@ -28268,6 +28535,9 @@ DOTA_HUD_SpellAmp: |-
 DOTA_HUD_ManaRegenDetail: |-
   マナ自然回復:
 
+DOTA_HUD_HealthRegenDetail: |-
+  体力自然回復:
+
 DOTA_HUD_Defense: |-
   防御
 
@@ -28282,6 +28552,9 @@ DOTA_HUD_MagicResist: |-
 
 DOTA_HUD_StatusResist: |-
   異常耐性:
+
+DOTA_HUD_SlowResist: |-
+  スロー耐性:
 
 DOTA_HUD_Evasion: |-
   回避:
@@ -28309,6 +28582,15 @@ DOTA_HUD_PrimaryAttributeIntelligence: |-
 
 DOTA_HUD_PrimaryAttributeAll: |-
   = {d:primary_attribute_damage}攻撃力(第一属性ボーナス)
+
+DOTA_HUD_StrengthDetails: |-
+  = {d:strength_hp}体力、{s:strength_hp_regen}体力自然回復
+
+DOTA_HUD_AgilityDetails: |-
+  = {s:agility_armor}アーマー、{d:agility_attack_speed}攻撃速度
+
+DOTA_HUD_IntelligenceDetails: |-
+  = {d:intelligence_mana}マナ、{s:intelligence_mana_regen}マナ自然回復、{s:intelligence_magic_resist}%基本魔法耐性
 
 DOTA_NewMusicPack: |-
   新しいミュージックパック
@@ -28367,6 +28649,9 @@ DOTA_HeroStats_Castegory_HealthMana: |-
 DOTA_HeroStats_Strength_Name: |-
   Strength
 
+DOTA_HeroStats_Strength_Desc: |-
+  1 Strengthポイントにつき20体力と0.1体力自然回復を獲得する。
+
 DOTA_HeroStats_Agility_Name: |-
   Agility
 
@@ -28375,6 +28660,9 @@ DOTA_HeroStats_Agility_Desc: |-
 
 DOTA_HeroStats_Intelligence_Name: |-
   Intelligence
+
+DOTA_HeroStats_Intelligence_Desc: |-
+  1 Intelligenceポイントにつき12マナ、0.05マナ自然回復、0.125%魔法耐性を獲得する。
 
 DOTA_HeroStats_Damage_Name: |-
   攻撃力
@@ -28396,6 +28684,9 @@ DOTA_HeroStats_AttackRange_Desc: |-
 
 DOTA_HeroStats_ProjectileSpeed_Name: |-
   弾速
+
+DOTA_HeroStats_ProjectileSpeed_Desc: |-
+  レンジヒーローが放った通常攻撃のスピード
 
 DOTA_HeroStats_Armor_Name: |-
   アーマー
@@ -28478,6 +28769,64 @@ DOTA_Tooltip_RoshanTimer_BaseTime: |-
 DOTA_Tooltip_RoshanTimer_VisibleTime: |-
   Roshan復活まで:
 
+DOTA_Tooltip_RoshanTimerMessage_RoshanIsAlive: |-
+  Roshanは{s:roshan_cave_location}のピットで生きている。
+
+DOTA_Tooltip_RoshanTimerMessage_BaseTime: |-
+  Roshanは死んでいる。
+  最短{s:roshan_respawn_time}で復活するかもしれない。
+
+DOTA_Tooltip_RoshanTimerMessage_VisibleTime: |-
+  Roshanは後{s:roshan_respawn_time}で{s:roshan_cave_location}のピットにリスポーンする。
+
+DOTA_Tooltip_RoshanTimerMessage_VariableTime: |-
+  Roshanは{s:roshan_cave_location}のピットで生きているかもしれない。{s:roshan_respawn_time}経てば必ずリスポーンしている。
+
+DOTA_Tooltip_TormentorTimerMessage_Alive: |-
+  トーメンターが{s:tormentor_location}側にある。
+
+DOTA_Tooltip_TormentorTimerMessage_Respawning: |-
+  トーメンターが{s:tormentor_spawn_time}でスポーンする。
+
+DOTA_Chat_RoshanTimerMessage_RoshanIsAlive: |-
+  Roshan %s1 %s2のピットで生きている。
+
+DOTA_Chat_RoshanTimerMessage_BaseTime: |-
+  Roshan %s1 %s3でリスポーン開始。
+
+DOTA_Chat_RoshanTimerMessage_VisibleTime: |-
+  Roshan %s1 %s3で%s2のピットにリスポーンする。
+
+DOTA_Chat_RoshanTimerMessage_VariableTime: |-
+  Roshan %s1 %s2のピットにいるか、%s3で必ずリスポーンする。
+
+DOTA_Chat_RoshanTimerMessage_AttackRoshan: |-
+  Roshan %s1 %s2のピットで攻撃しよう!
+
+DOTA_Chat_RoshanTimerMessage_WaitForRoshanToRespawn: |-
+  Roshan %s1 %s3の間リスポーンするのを待とう。
+
+DOTA_Chat_TormentorTimerMessage_Alive: |-
+  トーメンターが%s2側にある。
+
+DOTA_Chat_TormentorTimerMessage_FirstSpawn: |-
+  トーメンター %s1 %s3に%s2側でスポーンする。
+
+DOTA_Chat_TormentorTimerMessage_Respawning: |-
+  トーメンター %s1 %s3に%s2側でリスポーンする。
+
+DOTA_Roshan_Top: |-
+  トップ
+
+DOTA_Roshan_Bottom: |-
+  ボトム
+
+DOTA_Tormentor_Top: |-
+  トップ
+
+DOTA_Tormentor_Bottom: |-
+  ボトム
+
 DOTA_HUD_Double_Down: |-
   ダブルダウンランク
 
@@ -28547,11 +28896,37 @@ DOTA_GameMode_AbilityDraft_ChangeLog_Title: |-
 DOTA_GameMode_AbilityDraft_ChangeLog_Tooltip: |-
   アビリティドラフトの最近のアップデートを表示します
 
+DOTA_GameMode_AbilityDraft_ChangeLog_Latest: |-
+
+  		<b><font color='#ffffff'>最近のアップデート</font></b>
+  		<br>• Poofが範囲2000以内の任意の味方ユニットにキャスト可能。
+  		<br>• Vengeance Auraによって生成された強力なイリュージョンによるJuxtaposeはヒーローからの分身確率が適用される。
+  		<br>• Sinister Gaze with Scepter will stop channeling if another channeled ability is used.
+  		<br>• Fixed another bug with Tree Dance being in the wrong slot if stunned while Primal Spring in use.
+  		<br>• Fixed Meepo animation digging into the ground when casting certain spells.
+  		<br>• Fixed missing draft screen shard indicator for Overload.
+  		<br><br><b><font color='#ffffff'>September 1, 2021</font></b>
+  		<br>• Sinister's Gaze with Scepter now allows non-Lich spells to be cast without breaking channeling.
+  		<br>• Fixed Shadowraze not working as a charge ability.
+  		<br>• Fixed Acorn Shot not working with some melee heroes.
+  		<br>• Fixed Doppelganger killing the strong illusion created by Vengeance Aura Scepter.
+  		<br>• Fixed Keen Conveyance being draftable. When Rearm is drafted, Keen Conveyance is also granted.
+  		<br>• Scepter on Dark Rift now grants Fiend's Gate.
+  		<br>• Shard on Focus Fire now grants Gale Force.
+  		<br>• Scepter on Spawn Spiderlings now grants Spinner's Snare.
+  		<br>• Shard on Walrus Punch no longer grants Frozen Sigil.
+  		<br>• Arcane Orb no longer triggers Mystic Flare Shard effects.
+  		<br>• Fixed talent tree errors for Lina, Earth Spirit & Grimstroke.
+  		<br>
+
 DOTA_FrontPage_New_Music_Pack_Header: |-
   新しいミュージックパック
 
 DOTA_VoidPack_Music_Pack_Text: |-
   Humanity's Last Breathによる新しいヘビーメタルミュージックパックが登場しました。
+
+DOTA_SeasonRank_Tooltip_Title: |-
+  ランクメダル
 
 DOTA_SeasonRank_Tooltip_YourMedalsSubtitle: |-
   現在のメダル
@@ -29538,6 +29913,9 @@ DOTA_PlusPostGame_Total: |-
 DOTA_PlusPostGame_XPValue: |-
   +{d:xp_value}xp
 
+DOTA_PlusPostGame_LevelUp: |-
+  Level Up
+
 DOTA_PlusPostGame_RelicsProgress: |-
   レリックプログレス
 
@@ -29570,6 +29948,9 @@ DOTA_BattlePassPostGame_TotalEarned: |-
 
 DOTA_BattlePassPostGame_BPValue: |-
   {d:bp_value}
+
+DOTA_BattlePassPostGame_LevelUp: |-
+  Level Up
 
 DOTA_BattlePassPostGame_CavernCrawlProgress: |-
   {g:dota_cavern_name:cavern_event_id}
@@ -29781,6 +30162,9 @@ DOTA_PlusWelcome_PurchaseRelic_Description: |-
 
 DOTA_PlusWelcome_UseSpectatorWinProbatility_Name: |-
   観戦者用の勝機グラフを使用する
+
+DOTA_PlusWelcome_UseSpectatorWinProbatility_Description: |-
+  試合を観戦しているときに、画面左上のボタンから勝機のグラフを見ることができます。
 
 DOTA_PlusWelcome_UseDeathSummary_Name: |-
   デスサマリーを見る
@@ -30079,6 +30463,9 @@ DOTA_TI2020_High_Five_Effect_Lvl_3: |-
 DOTA_SeasonalItemReceived_PingWheel: |-
   新しい期間限定のピンを獲得しました
 
+DOTA_SeasonalItemReceived_PingWheelSubtitle: |-
+  ピンホイールはゲーム内でAltキーと左クリックを長押しすると表示されます
+
 DOTA_SeasonalItemReceived_GoToUnderDraft: |-
   サイドショップへ行く
 
@@ -30204,6 +30591,9 @@ dota_pingwheel_teehee: |-
 
 dota_pingwheel_poop: |-
   うんち 期間限定ピンエフェクト
+
+dota_pingwheel_defend: |-
+  防衛
 
 DOTA_PlayerTitle1: |-
   無私無欲
@@ -30481,6 +30871,12 @@ DOTA_LaneSelectionSupport: |-
 DOTA_LaneSelectionHardSupport: |-
   ハードサポート
 
+DOTA_settings_ranked_role_queue_automatically_select_all: |-
+  ロールキュートークンがないときに自動で全ロールを選択する
+
+DOTA_LaneSelectionSelectRole: |-
+  ロール選択:
+
 DOTA_LaneSelection_PartyRoles: |-
   パーティーロール
 
@@ -30502,6 +30898,12 @@ DOTA_TopBar_LaneSelectionHardSupport: |-
 DOTA_RR_RoleQueue: |-
   ロールキュー
 
+DOTA_RR_NoRoleQueue: |-
+  ロールキュートークンなし
+
+DOTA_RR_RoleQueueTokens: |-
+  ロールキュートークン数:
+
 DOTA_RR_RolePerformanceTitle: |-
   ロールキューマッチメイキング
 
@@ -30514,11 +30916,56 @@ DOTA_RR_RoleHandicapExplain: |-
 DOTA_Play_RR_Roles: |-
   {d:party_role_total}/5ロール選択中
 
+DOTA_Play_RR_PartyEligible: |-
+  ロールキュートークン
+
+DOTA_Play_RR_PartyQPEmpty: |-
+  パーティーのだれかのロールキュートークンがありません。ロールキューの対象となるすべてのロールを選択してください。
+
+DOTA_Play_RR_PartyGainingQP: |-
+  あなたのパーティーは5つすべてのロールを選択しています。各プレイヤ―はロールキュートークンを稼ぐことが出来ます。
+
 DOTA_Play_RR_FiveStack: |-
   フルパーティーは常にランクロールの対象となります。
 
+DOTA_Play_RR_HighDemand: |-
+  需要の高いロールがすべて選択されています。すべてのロールを選択するとロールキュートークンを稼ぐことができます。
+
+DOTA_Play_RR_HighDemandAtLeastOne: |-
+  消費数: <font color='#8c9aa6'>0</font>
+
+DOTA_Play_RR_SelectAllRolesNote: |-
+  すべてのロールを選択すればトークンを稼げる
+
+DOTA_Play_RR_SoloSpendingQP: |-
+  消費数: <font color='#ff6046'>1</font>
+
+DOTA_Play_RR_PartySpendingQP: |-
+  消費数: <font color='#ff6046'>1</font>
+
+DOTA_Play_RR_SoloMissingQP: |-
+  少なくとも1つの高需要ロールを選択してください。
+
+DOTA_Play_RR_SoloMissingQP_Tooltip: |-
+  高需要ロールを1つ選択すると、この試合でロールランクをプレイすることができます。  また、すべてのロールを選択した場合、任意のロールを選択することができるロールキュートークンを獲得することができます。
+
+DOTA_Play_RR_PartyMissingQP: |-
+  あなたのパーティーは両方の高需要ロールを選択しなければなりません。
+
+DOTA_Play_RR_PartyMissingQP_Tooltip: |-
+  パーティーが両方の高需要ロールを選択すると、ロールランクをプレイすることができます。また、すべてのロールを選択することで、どのロールでも使用できるようになるロールキュートークンを稼ぐことが出来ます。
+
+DOTA_RR_NonEligibleWarningTitle: |-
+  ロールキュートークンがありません
+
+DOTA_RR_NonEligibleWarning: |-
+  すべてのロールを選択しますか?<br>自動的にロールが割り当てられ、{d:earn_amount}個のロールキュートークン獲得することができます(敗けた場合は半分)。
+
 DOTA_RR_QueueAllRoles: |-
   すべてのロールを選択する
+
+DOTA_RR_QueueAllRoles_Supplement1: |-
+  (以降の試合で使えるロールキュートークンを稼ぐ)
 
 DOTA_RR_QueueNormalPriority: |-
   ランククラシック
@@ -30532,8 +30979,35 @@ DOTA_RRParty_NonEligibleWarningTitle: |-
 DOTA_RRParty_EditPartyRoles: |-
   パーティーロールを編集
 
+DOTA_RR_SoloEarningQP: |-
+  すべてのロールを選択することで、{d:earn_amount}個のロールキュートークン稼ぐことができます。(敗けた場合は半分)
+
+DOTA_RR_FiveStack: |-
+  フルパーティーは常にロールランクに参加できますが、ロールキュートークンは獲得できません。
+
+DOTA_RR_SoloHighDemand: |-
+  需要の高いロールを選択しています。追加のロールキュートークンを稼ぎたい場合は、残りのロールも選択してください。
+
+DOTA_RR_PartyHighDemand: |-
+  需要の高いロールをすべて選択しています。追加のロールキュートークンを稼ぎたい場合は、残りのロールも選択してください。
+
 DOTA_RR_HighDemandRole_Title: |-
   需要の高いロール
+
+DOTA_RR_HighDemandRole_Description: |-
+  このロールは需要が高いです。パーティーで需要の高いロールをすべて選択すれば、ロールキュートークンを消費しません。
+
+DOTA_RR_SoloSpendingQP: |-
+  ロールキュートークンを消費して、選んだロールでプレイします。
+
+DOTA_RR_PartySpendingQP: |-
+  各パーティーメンバーはロールキュートークンを消費して、選んだロールでプレイします。
+
+DOTA_RR_GamesRemaining_None_Party: |-
+  パーティーのだれかがロールキュートークンを持っていません
+
+DOTA_RR_GamesRemaining_None: |-
+  ロールキュートークンがありません
 
 DOTA_RR_Reason: |-
   すべてのロールを選択した状態でマッチを検索すると、より良い試合を迅速にマッチングすることができます。MMRが高いイモータルの試合では、ロールキューは無効となります。
@@ -30634,6 +31108,9 @@ DOTACavernCrawl_RewardName_NetherswapWand: |-
 DOTACavernCrawl_ChallengeName_LockedDoor: |-
   裂け目
 
+DOTACavernCrawl_ChallengeName_CaveIn: |-
+  Nemesticeの隕石
+
 DOTACavernCrawl_InventoryInstructions: |-
   クリックでアイテムを選択し、地点や通路を指定すると、そのアイテムを使用することが出来ます。
 
@@ -30672,6 +31149,9 @@ DOTACavernCrawl_LegendTreasureMap_Title_TI2020: |-
 
 DOTACavernCrawl_LegendCullingBlade_Title: |-
   カリングブレード
+
+DOTACavernCrawl_LegendKey_Title_TI2019: |-
+  Tango
 
 DOTACavernCrawl_LegendStyle_Title_TI2019: |-
   スタイル解放の欠片
@@ -30805,6 +31285,9 @@ DOTACavernCrawl_CustomChallenge_support_fuzzy: |-
 DOTACavernCrawl_CustomChallenge_support_bearded: |-
   立派な髭を持つサポートヒーローで勝利する
 
+DOTACavernCrawl_CustomChallenge_support_female: |-
+  女のサポートヒーローで勝利する
+
 DOTACavernCrawl_CustomChallenge_support_bad_teeth: |-
   歯の悪いサポートヒーローで勝利する
 
@@ -30898,6 +31381,9 @@ DOTACavernCrawl_Progress_TreasureMapDesc: |-
 DOTACavernCrawl_Tooltip_Item_key: |-
   グラップリングフックを使うと裂け目を横断できます。
 
+DOTACavernCrawl_Tooltip_Item_shovel: |-
+  ウォーデンの羅針盤を使うとNemesticeの隕石で壊れた道を進むことができます。
+
 DOTACavernCrawl_Tooltip_Item_flare: |-
   ロケットフレアを使うと探索していない地点の情報を見ることが出来ます。
 
@@ -30963,6 +31449,12 @@ DOTACavernCrawl_LegendKey_Desc_Spring2021: |-
 
 DOTACavernCrawl_RewardName_Key_Spring2021: |-
   グラップリングフック
+
+DOTACavernCrawl_Tooltip_CaveIn_Spring2021: |-
+  Nemesticeの隕石 - ウォーデンの羅針盤で横断可能
+
+DOTACavernCrawl_LegendCaveIn_Title_Spring2021: |-
+  Nemesticeの隕石
 
 DOTACavernCrawl_LegendCaveIn_Desc_Spring2021: |-
   月の残骸で塞がれたこの道は、ウォーデンの羅針盤がなければ安全に通れません。
@@ -31443,6 +31935,18 @@ DOTA_Spring2021_WeeklyQuest_Progress: |-
 
 DOTA_Spring2021_WeeklyQuest_PointsAvailable: |-
   {d:points_available} 入手可能
+
+DOTA_Spring2021_Quest_Nemestice_Plays_Name: |-
+  Nemesticeの国
+
+DOTA_Spring2021_Quest_Nemestice_Plays_Name_Week7: |-
+  もっともっとNemestice！
+
+DOTA_Spring2021_Quest_Nemestice_Plays_Description: |-
+  {s:current_tier_score}回Nemesticeをプレイする
+
+DOTA_Spring2021_Quest_Nemestice_Wins_Name: |-
+  Nemestice生まれ
 
 DOTA_Spring2021_Quest_Nemestice_Channels_Name: |-
   炎えていく
