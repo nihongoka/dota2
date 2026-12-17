@@ -3996,6 +3996,9 @@ DOTA_Tooltip_ability_witch_doctor_maledict_Lore: |-
 DOTA_Tooltip_ability_witch_doctor_maledict_Note0: |-
   影響を受けたヒーローの体力がMaledictがキャストされた時以上の値に回復している場合、バーストダメージは0になる。
 
+DOTA_Tooltip_ability_witch_doctor_maledict_abilityduration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_witch_doctor_maledict_radius: |-
   範囲:
 
@@ -4088,6 +4091,9 @@ DOTA_Tooltip_modifier_item_grisgris_counter: |-
 
 DOTA_Tooltip_modifier_item_grisgris_counter_Description: |-
   所有者はGris-Gris消費時に保存された%dMODIFIER_PROPERTY_TOOLTIP%ゴールドを受け取る。
+
+DOTA_Tooltip_modifier_voodoo_restoration_heal: |-
+  Voodoo Restoration
 
 DOTA_Tooltip_modifier_voodoo_restoration_heal_Description: |-
   Witch Doctorは味方を回復している!
@@ -4229,6 +4235,9 @@ DOTA_Tooltip_modifier_leshrac_lightning_storm_slow: |-
 
 DOTA_Tooltip_modifier_leshrac_lightning_storm_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_modifier_leshrac_pulse_nova: |-
+  Pulse Nova
 
 DOTA_Tooltip_modifier_leshrac_pulse_nova_Description: |-
   近くの敵ユニットにダメージを与える
@@ -4451,8 +4460,14 @@ DOTA_Tooltip_ability_pudge_meat_hook_Lore: |-
 DOTA_Tooltip_ability_pudge_meat_hook_Note0: |-
   最初に当たったユニットが敵だった場合、チャネリングを中断させる。
 
+DOTA_Tooltip_ability_pudge_meat_hook_Note1: |-
+  Meat Hookは透明な敵にも当たる。
+
 DOTA_Tooltip_ability_pudge_meat_hook_Note2: |-
   Meat Hookは木、高低差、建造物、Ancientクリープ、Roshanを無視する。
+
+DOTA_Tooltip_ability_pudge_meat_hook_Note3: |-
+  Meat Hookは味方ユニットも引っ張ることができるが、ダメージは与えない。
 
 DOTA_Tooltip_ability_pudge_meat_hook_Note4: |-
   Meat Hookはルーンも引っ張ることができ、その場合のマナコストは返還される。
@@ -5879,6 +5894,9 @@ DOTA_Tooltip_ability_skeleton_king_mortal_strike_Description: |-
 
 DOTA_Tooltip_ability_skeleton_king_mortal_strike_Shard_Description: |-
   Mortal Strike付きの攻撃は対象を呪い、攻撃の%curse_delay%秒後に攻撃ダメージの%curse_damage_pct%%%分のダメージを<font color="#d8ae53">ピュア</font>ダメージで受けるようになる。この追加ダメージでVampiric Spiritによるライフスティールも発生する。
+
+DOTA_Tooltip_ability_skeleton_king_mortal_strike_crit_mult: |-
+  %クリティカルダメージ:
 
 DOTA_Tooltip_ability_skeleton_king_reincarnation: |-
   Reincarnation
@@ -8081,8 +8099,14 @@ DOTA_Tooltip_modifier_warlock_golem_permanent_immolation_debuff_Description: |-
 DOTA_Tooltip_modifier_warlock_golem_permanent_immolation: |-
   Champion of Gorroth
 
+DOTA_Tooltip_ability_zuus_arc_lightning: |-
+  Arc Lightning
+
 DOTA_Tooltip_ability_zuus_arc_lightning_Description: |-
   近くの敵ユニットの間を飛び跳ねる稲妻を放ち、ダメージを与える。
+
+DOTA_Tooltip_ability_zuus_arc_lightning_jump_count: |-
+  ジャンプ数:
 
 DOTA_Tooltip_ability_zuus_arc_lightning_radius: |-
   跳ねる範囲:
@@ -8093,8 +8117,17 @@ DOTA_Tooltip_ability_zuus_arc_lightning_arc_damage: |-
 DOTA_Tooltip_ability_zuus_arc_lightning_abilitydraft_note: |-
   <span class="ADBlue">シャード:</span> オートキャストにすることで、<span class="ADWhite"><b>Arc Lightning</b></span>を<span class="ADWhite"><b>Lightning Hands</b></span> に切り替える。
 
+DOTA_Tooltip_ability_zuus_lightning_bolt: |-
+  Lightning Bolt
+
 DOTA_Tooltip_ability_zuus_lightning_bolt_Description: |-
   敵ユニットに稲妻を打ち込み、ダメージとミニスタンを与える。打ち込んだ地点から%sight_radius_night%の範囲内に、遮るもののない視界とTrue Sightを一時的に得ることができる。地面に打つことができ、%spread_aoe%の範囲内にいる最も近い敵ヒーローにダメージを与える。
+
+DOTA_Tooltip_ability_zuus_lightning_bolt_sight_radius_day: |-
+  視界範囲:
+
+DOTA_Tooltip_ability_zuus_lightning_bolt_sight_duration: |-
+  視界の持続時間:
 
 DOTA_Tooltip_ability_zuus_lightning_bolt_ministun_duration: |-
   ミニスタン効果時間:
