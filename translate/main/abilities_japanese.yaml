@@ -14336,14 +14336,92 @@ DOTA_Tooltip_ability_lycan_pack_hunter_mark_duration: |-
 DOTA_Tooltip_ability_lycan_pack_hunter_mark_range: |-
   マーキング範囲:
 
+DOTA_Tooltip_ability_lycan_pack_hunter_bonus_damage: |-
+  %スタックごとボーナスダメージ:
+
+DOTA_Tooltip_ability_lycan_pack_hunter_lifesteal: |-
+  %スタック毎ライフスティール:
+
+DOTA_Tooltip_modifier_lycan_pack_hunter_marked: |-
+  マーキングされた
+
+DOTA_Tooltip_modifier_lycan_pack_hunter_marked_Description: |-
+  看破され、Lycanやその支配下のユニットから攻撃されるとき追加のダメージを受ける。
+
+DOTA_Tooltip_ability_lycan_shapeshift_Description: |-
+  獣性を開放しオオカミになり、クリティカルと夜間の視界増加を得る。また、Shapeshift中はLycanの移動速度が増し、スローを受けなくなる。  移動速度とクリティカルボーナスはLycanの支配下のユニットにも付与される。
+
+DOTA_Tooltip_ability_lycan_shapeshift_facet_lycan_pack_leader: |-
+  移動速度とクリティカルのボーナスはLycanの支配下にあるすべてのユニットにも適用される。敵のヒーローがLycanやその支配下のユニットによってキルされた場合、Shapeshiftの効果時間が%kill_duration_extension%秒伸びる。
+
+DOTA_Tooltip_ability_lycan_shapeshift_Note0: |-
+  Lycanの移動速度はヘックスの変身でも減少しなくなる。
+
+DOTA_Tooltip_ability_lycan_shapeshift_bonus_night_vision: |-
+  ボーナス夜間視界:
+
+DOTA_Tooltip_ability_lycan_shapeshift_abilitydraft_note: |-
+  レンジヒーローはShapeshift中に攻撃範囲が失うが、ボーナス攻撃範囲のアビリティの影響は受ける(例えばArctic Burn)
+
 DOTA_Tooltip_ability_lycan_summon_wolves_critical_strike_maim_movement_speed: |-
   %移動速度減少:
+
+DOTA_Tooltip_ability_lycan_summon_wolves_hightail: |-
+  Hightail
+
+DOTA_Tooltip_ability_lycan_summon_wolves_hightail_Description: |-
+  Wolfに短時間の間エネルギーを与え、ユニットをすり抜けるようになり、回避、移動速度、攻撃速度を増加させる。
+
+DOTA_Tooltip_ability_lycan_summon_wolves_hightail_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_lycan_summon_wolves_hightail_evasion: |-
+  %回避:
+
+DOTA_Tooltip_ability_lycan_summon_wolves_hightail_bonus_attack_speed: |-
+  ボーナス攻撃速度:
+
+DOTA_Tooltip_ability_lycan_summon_wolves_hamstring: |-
+  Hamstring
+
+DOTA_Tooltip_ability_lycan_summon_wolves_hamstring_Description: |-
+  Wolfは敵のHamstringに噛みつき、短時間ルートを与える。嚙みついた後、%damage_boost_stacks%秒間Lycanの支配下のユニットから受けるダメージが増える。
+
+DOTA_Tooltip_ability_lycan_summon_wolves_hamstring_root_duration: |-
+  ルート効果時間:
+
+DOTA_Tooltip_ability_lycan_summon_wolves_hamstring_damage_boost: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_modifier_lycan_summonwolves_hamstring_damageamp: |-
+  Hamstring
+
+DOTA_Tooltip_modifier_lycan_summonwolves_hamstring_damageamp_Description: |-
+  Lycanのユニットから受ける攻撃ダメージが増えている
+
+DOTA_Tooltip_modifier_lycan_summon_wolves_hightail: |-
+  Hightail
+
+DOTA_Tooltip_modifier_lycan_summon_wolves_hightail_Description: |-
+  移動速度が増加し、ユニットをすり抜け、%dMODIFIER_PROPERTY_EVASION_CONSTANT%%%の回避を得ており、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加している。
+
+DOTA_Tooltip_ability_lycan_wolf_bite_Description: |-
+  味方のヒーローまたはクリープヒーローを噛んでShapeshift状態にする。Shapeshift状態の味方はLycanのPack Hunterのマーキングの効果を含める。
 
 DOTA_Tooltip_ability_lycan_wolf_bite_Note0: |-
   Wolf Biteのクールダウンは現在のレベルのShapeshiftのクールダウンに等しい。
 
+DOTA_Tooltip_modifier_lycan_feral_impulse_Description: |-
+  体力自然回復が%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%、ダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%増加するボーナスを得ている。
+
 DOTA_Tooltip_modifier_lycan_shapeshift_Description: |-
   素早くなり、確率でクリティカルが発動する。
+
+DOTA_Tooltip_modifier_lycan_shapeshift_speed: |-
+  Shapeshift
+
+DOTA_Tooltip_modifier_lycan_shapeshift_speed_Description: |-
+  ヘイストとクリティカルを得ている。
 
 DOTA_Tooltip_modifier_lycan_wolf_bite_attack_range: |-
   Bite
@@ -14351,8 +14429,195 @@ DOTA_Tooltip_modifier_lycan_wolf_bite_attack_range: |-
 DOTA_Tooltip_modifier_lycan_wolf_bite_attack_range_Description: |-
   最大攻撃範囲が%dMODIFIER_PROPERTY_MAX_ATTACK_RANGE%に制限されている。
 
+DOTA_Tooltip_ability_lycan_apex_predator: |-
+  Apex Predator
+
+DOTA_Tooltip_ability_lycan_apex_predator_Description: |-
+  Lycanとその支配下のユニットは中立クリープに与えるダメージが増える。
+
+DOTA_Tooltip_ability_lycan_apex_predator_damage_amp: |-
+  %追加ダメージ:
+
+DOTA_Tooltip_facet_lycan_pack_leader: |-
+  Pack Leader
+
+DOTA_Tooltip_facet_lycan_pack_leader_Description: |-
+  Lycanまたはその支配下のユニットが敵ヒーローをキルするとShapeshiftの効果時間が延長される。
+
+DOTA_Tooltip_facet_lycan_spirit_wolves: |-
+  Spirit Wolves
+
+DOTA_Tooltip_facet_lycan_spirit_wolves_Description: |-
+  Summon Wolvesは無敵で攻撃しないWolfを召喚し、Lycanの体力やダメージをバフする。
+
+DOTA_Tooltip_facet_lycan_alpha_wolves: |-
+  Alpha Wolves
+
+DOTA_Tooltip_facet_lycan_alpha_wolves_Description: |-
+  Summon Wolvesの最大レベルが増加し、HowlとFeral Impulseの最大レベルが減少する。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear: |-
+  Summon Spirit Bear
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_Description: |-
+  アイテムを装備することができる強力な相棒のSpirit Bearを召喚する。<br><br>Spirit BearはLone Druidから離れすぎると攻撃できなくなる。<br>Spirit Bearが死ぬとLone Druidは最大体力の%backlash_damage%%%のバックラッシュダメージを受ける。
+  Spirit BearはDemolish、Return、Demolish、Entangling Claws、Savage Roar、そしてSpirit Linkのアビリティを持っている。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_Note0: |-
+  Spirit Bearに対するほとんどのスペルはヒーロー扱いと同じ扱いとなる。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_Note1: |-
+  Spirit Bearは0の基本属性、0の基本アーマーと、%base_magic_resistance%%%の基本魔法耐性を持つ。バフやアイテムの属性によるボーナスは完全に加算され、Universalヒーローと同様に計算される。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_Note2: |-
+  Spirit Bearは経験値を得ることができない。ただし、Lone Druidのレベルが上がると共に、Spirit Bearのレベルも上がる。
+
 DOTA_Tooltip_ability_lone_druid_spirit_bear_Note3: |-
   Spirit Bearは固有のAghanim's ScepterとShardのアップグレードを持っている。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_Note4: |-
+  Spirit BearはLone Druidと同じ中立アイテムのコピーを持ち、それらのクールダウンは互いに独立する。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_Note5: |-
+  Aghanim's ScepterがLone DruidとSpirit Bearの間で受け渡された時、ショップの近くにいなければ%scepter_gained_cooldown%秒のクールダウンが入る。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_Facet_lone_druid_unbearable: |-
+  Lone Druidから離れてもSpirit Bearが攻撃できる距離が増加する。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_bear_hp: |-
+  BEAR基本体力:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_bear_regen_tooltip: |-
+  BEAR基本体力自然回復:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_bear_armor: |-
+  BEAR基本アーマー:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_bear_bat: |-
+  BEAR基本攻撃間隔:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_bear_movespeed: |-
+  BEAR移動速度:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_bear_attack_leash_range_tooltip: |-
+  攻撃可能範囲:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_strength_gain_tooltip: |-
+  BEAR STR増加:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_agility_gain_tooltip: |-
+  BEAR AGI増加:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_intelligence_gain_tooltip: |-
+  BEAR INT増加:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_return: |-
+  Return
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_return_Description: |-
+  %channel_tooltip%秒のチャネリングの後Lone Druidのもとにテレポートする。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_summon_druid: |-
+  Summon Lone Druid
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_summon_druid_Description: |-
+  Spirit Bearが生存しているときに、その周囲%attack_leash_range_tooltip%以内でLone Druidが倒されても死亡しなくなる。代わりに魂がSpirit Bearに封じ込められ、このスキルを発動することでLone Druidを召喚することができる。Spirit BearがLone Druidの魂を保持している状態で死亡した場合、Lone Druidも同時に死亡する。<br><br>Spirit Bearの攻撃可能範囲を%bonus_attack_leash_range%広くする。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_summon_druid_Note0: |-
+  Lone Druidが倒されてから%summon_lockout%秒間の間は再召喚できない。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_summon_druid_Note1: |-
+  Lone Druidが倒されるとDivine RapierとGem of True Sightは落とされる。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_summon_druid_Note2: |-
+  Spirit BearのAghanim's Scepterがクールダウンの時、Lone Druidの魂を確保できない。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_summon_druid_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_summon_druid_summon_health_pct: |-
+  %体力回復:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_summon_druid_summon_mana_pct: |-
+  %マナ回復:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_summon_druid_summon_lockout: |-
+  再召喚遅延:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_summon_druid_bonus_attack_leash_range: |-
+  追加攻撃可能範囲:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_entangle: |-
+  Entangling Claws
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_entangle_Note0: |-
+  ルートを受けたユニットはブリンクアビリティを使えず、透明が看破される。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_entangle_Note1: |-
+  敵のスタックカウントデバフはディスペルできない。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_entangle_Note2: |-
+  スタックは敵ヒーロー、クリープヒーロー、そしてRoshanにのみ与えられる。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_entangle_damage: |-
+  ルート秒間ダメージ
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_entangle_entangle_duration: |-
+  ルート効果時間:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_entangle_counter_duration: |-
+  スタック持続時間:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_demolish: |-
+  Demolish
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_demolish_Description: |-
+  Spirit Bearの建造物に対する攻撃ダメージが増加する。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_demolish_bonus_building_damage: |-
+  %ボーナス建造物ダメージ:
+
+DOTA_Tooltip_ability_lone_druid_entangle: |-
+  Entangle
+
+DOTA_Tooltip_ability_lone_druid_entangle_Description: |-
+  Lone Druidが%hits_required%スタックを与えた敵をEntangleできるようになる。Entangleは敵にルートと毎秒ダメージを与える。<br><br>キャストすることで、範囲内のそれぞれの敵ヒーローに%hits_incremented_on_active%スタック与え、クリープには%hits_required%スタック与える。更にLone Druidの攻撃を%lone_druid_buff_duration%秒間強化し、その攻撃は敵ヒーローに%lone_druid_counters_applied_tooltip%スタックを与えるようになる。Entangleを受けている敵ヒーローにスタックは加えられない。<br><br>このアビリティのレベルを上げることで、Spirit BearのEntangling Clawsのアビリティのレベルも上がる。
+
+DOTA_Tooltip_ability_lone_druid_entangle_scepter_Description: |-
+  Entangleが%hits_required%スタックを敵ヒーローに与えるようになり、効果範囲も広くなる。更に、Entangleしている敵のスタックが増加しない制限がなくなる。
+
+DOTA_Tooltip_ability_lone_druid_entangle_Note0: |-
+  ルートを受けたユニットはブリンクアビリティを使えず、透明が看破される。
+
+DOTA_Tooltip_ability_lone_druid_entangle_Note1: |-
+  Lone Druidの攻撃強化バフと敵のスタックカウントデバフはディスペルできない。
+
+DOTA_Tooltip_ability_lone_druid_entangle_Note2: |-
+  Entangleのデバフはディスペル可能。
+
+DOTA_Tooltip_ability_lone_druid_entangle_Note3: |-
+  クリープにはLone DruidやSpirit Bearの攻撃でスタックを与えることはできないが、キャストすることでEntangleすることができる。
+
+DOTA_Tooltip_ability_lone_druid_entangle_Note4: |-
+  Roshanはヒーロー扱いで効果を受ける。
+
+DOTA_Tooltip_ability_lone_druid_entangle_active_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_lone_druid_entangle_entangle_duration: |-
+  ルート効果時間:
+
+DOTA_Tooltip_ability_lone_druid_entangle_damage: |-
+  ルート秒間ダメージ
+
+DOTA_Tooltip_ability_lone_druid_entangle_counter_duration: |-
+  スタック持続時間:
+
+DOTA_Tooltip_ability_lone_druid_spirit_link: |-
+  Spirit Link
+
+DOTA_Tooltip_ability_lone_druid_spirit_link_Description: |-
+  Lone DruidとSpirit Bearをリンクし、移動速度を増加させ、ライフスティールの一部を共有する。
 
 DOTA_Tooltip_ability_lone_druid_spirit_link_Facet_lone_druid_bear_with_me: |-
   共有するアーマーが増加する。Spirit BearとLone Druidが与えたダメージは互いを回復する。
@@ -14363,8 +14628,59 @@ DOTA_Tooltip_ability_lone_druid_spirit_link_Facet_lone_druid_unbearable: |-
 DOTA_Tooltip_ability_lone_druid_spirit_link_scepter_Description: |-
   Spirit Bearとのリンクを切断し、指定した味方ヒーローに接続し、%duration%秒間、Spirit Linkのボーナスを共有する。アーマー共有と攻撃速度は%active_bonus%%%増加する。共有中の味方が与えたダメージはLone Druidを回復させる。<br><br> また、共有時にSpirit BearがAghanim's Scepterを所持していない場合、Spirit Bearは恐怖を受ける。
 
+DOTA_Tooltip_ability_lone_druid_spirit_link_Note0: |-
+  ブレイクは共有ライフスティールを無効化する
+
+DOTA_Tooltip_ability_lone_druid_spirit_link_bonus_movement_speed_druid: |-
+  移動速度(LONE DRUID):
+
+DOTA_Tooltip_ability_lone_druid_spirit_link_bonus_movement_speed_bear: |-
+  移動速度(SPIRIT BEAR):
+
 DOTA_Tooltip_ability_lone_druid_spirit_link_lifesteal_percent: |-
   %共有ライフスティール:
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_spirit_link: |-
+  Spirit Link
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_spirit_link_Description: |-
+  Lone DruidとSpirit Bearをリンクし、移動速度を増加させ、ライフスティールの一部を共有する。
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_spirit_link_Note0: |-
+  ブレイクは共有ライフスティールを無効化する
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_spirit_link_bonus_movement_speed_druid: |-
+  移動速度(LONE DRUID):
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_spirit_link_bonus_movement_speed_bear: |-
+  移動速度(SPIRIT BEAR):
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_spirit_link_lifesteal_percent: |-
+  %共有ライフスティール:
+
+DOTA_Tooltip_ability_lone_druid_gift_bearer: |-
+  Gift Bearer
+
+DOTA_Tooltip_ability_lone_druid_gift_bearer_Description: |-
+  Lone DruidのSpirit Bearは独立したクールダウンを持つ同じ中立アイテムを受け取る。
+
+DOTA_Tooltip_ability_lone_druid_bear_necessities: |-
+  Bear Necessities
+
+DOTA_Tooltip_ability_lone_druid_bear_necessities_Description: |-
+  Lone Druidはインベントリの%item_slots%個のアイテムしか使うことができなくなる。ただし、これらのアイテムのパッシブ効果は強力になる。他のアイテムスロットにはこのボーナスはない。中立スロットは効果の影響を受けない。
+
+DOTA_Tooltip_ability_lone_druid_bear_necessities_Note0: |-
+  これらの効果が強化される:<br>* Int、Str、Agi<br>* 体力、マナ、回避<br>* 攻撃速度、ボーナスダメージ<br>* 体力自然回復、マナ自然回復
+
+DOTA_Tooltip_ability_lone_druid_bear_necessities_bonus_stat_percent: |-
+  %属性ボーナス:
+
+DOTA_Tooltip_ability_lone_druid_savage_roar: |-
+  Savage Roar
+
+DOTA_Tooltip_ability_lone_druid_savage_roar_bear: |-
+  Savage Roar
 
 DOTA_Tooltip_ability_lone_druid_savage_roar_Description: |-
   Lone DruidとSpirit Bearは周囲の敵に唸り声を上げて自陣に向かって逃げ惑わさせる。逃げている敵の移動速度は%bonus_speed%%%増加する。
@@ -14387,17 +14703,110 @@ DOTA_Tooltip_ability_lone_druid_savage_roar_shard_movement_speed_pct: |-
 DOTA_Tooltip_ability_lone_druid_savage_roar_shard_attack_speed: |-
   ボーナス移動速度:
 
+DOTA_Tooltip_ability_lone_druid_savage_roar_Note0: |-
+  Entangling Clawsの効果を受けたヒーローは移動できない。
+
+DOTA_Tooltip_ability_lone_druid_savage_roar_bear_Note0: |-
+  Entangling Clawsの効果を受けたヒーローは移動できない。
+
+DOTA_Tooltip_ability_lone_druid_savage_roar_Note1: |-
+  Spirit Bearとクールダウンは共有される。
+
+DOTA_Tooltip_ability_lone_druid_savage_roar_bear_Note1: |-
+  Lone Druidとクールダウンは共有される。
+
+DOTA_Tooltip_ability_lone_druid_savage_roar_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_lone_druid_savage_roar_bear_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_lone_druid_savage_roar_bonus_speed: |-
+  %敵の移動速度ボーナス:
+
+DOTA_Tooltip_ability_lone_druid_savage_roar_bear_bonus_speed: |-
+  %敵の移動速度ボーナス:
+
+DOTA_Tooltip_ability_lone_druid_savage_roar_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_lone_druid_savage_roar_bear_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_lone_druid_true_form: |-
+  True Form
+
+DOTA_Tooltip_ability_lone_druid_true_form_Description: |-
+  Lone Druidは荒れ狂う熊に変身し、レンジ攻撃ではなくなるが、アーマー、体力、攻撃力のボーナスを獲得する。
+
 DOTA_Tooltip_ability_lone_druid_true_form_facet_lone_druid_unbearable: |-
   Lone DruidはSpirit Bearを怒り状態にし、ボーナスアーマー、攻撃速度、Demolishボーナスダメージ、Entangling Claws%entangling_claws_cooldown_reduction_pct%%%クールダウン減少を得る。
+
+DOTA_Tooltip_ability_lone_druid_true_form_bonus_armor: |-
+  ボーナスアーマー:
+
+DOTA_Tooltip_ability_lone_druid_true_form_bonus_hp: |-
+  ボーナス体力:
+
+DOTA_Tooltip_ability_lone_druid_true_form_bonus_attack_damage: |-
+  ボーナス攻撃ダメージ:
+
+DOTA_Tooltip_ability_lone_druid_true_form_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_lone_druid_true_form_transformation_time: |-
+  変身にかかる時間:
 
 DOTA_Tooltip_ability_lone_druid_spirit_bear_fetch: |-
   Fetch
 
+DOTA_Tooltip_ability_lone_druid_spirit_bear_fetch_Description: |-
+  指定した味方、敵、ルーンをつかみ、 一定時間強制的にLone Druidの方向へひきずる。敵は%tick_rate%秒ごとにダメージを受ける。ユニットを指定した場合、そのユニットはルートを受ける。 
+
+DOTA_Tooltip_ability_lone_druid_spirit_bear_fetch_damage: |-
+  合計ダメージ:
+
 DOTA_Tooltip_ability_lone_druid_spirit_bear_fetch_duration: |-
   効果時間:
 
+DOTA_Tooltip_modifier_lone_druid_spirit_bear_entangle: |-
+  Entangling Claws
+
+DOTA_Tooltip_modifier_lone_druid_spirit_bear_entangle_Description: |-
+  Lone Druidの攻撃がEntangle Clawsのカウントを増やせるようになっている。
+
+DOTA_Tooltip_modifier_lone_druid_spirit_bear_entangle_effect: |-
+  Entange
+
+DOTA_Tooltip_modifier_lone_druid_spirit_bear_entangle_effect_Description: |-
+  固定化されダメージを受け続けている。
+
+DOTA_Tooltip_modifier_lone_druid_entangle_counter: |-
+  Entangleカウント
+
+DOTA_Tooltip_modifier_lone_druid_entangle_counter_Description: |-
+  Entangleまでのカウント数。
+
+DOTA_Tooltip_modifier_lone_druid_savage_roar: |-
+  Savage Roar
+
 DOTA_Tooltip_modifier_lone_druid_savage_roar_Description: |-
   逃走中で移動速度が増加している。
+
+DOTA_Tooltip_modifier_lone_druid_spirit_bear_attack_check: |-
+  Spirit Bear Proximity
+
+DOTA_Tooltip_modifier_lone_druid_spirit_bear_attack_check_Description: |-
+  Spirit BearがLone Druidから離れすぎると、攻撃できなくなる。
+
+DOTA_Tooltip_modifier_lone_druid_spirit_link: |-
+  Spirit Link
+
+DOTA_Tooltip_modifier_lone_druid_true_form: |-
+  True Form
+
+DOTA_Tooltip_modifier_lone_druid_true_form_Description: |-
+  猛熊に変身し、レンジ攻撃ができなくなっている代わりに、体力が%dMODIFIER_PROPERTY_EXTRA_HEALTH_BONUS%、アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%、ボーナス攻撃ダメージが%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%、そしてスロー耐性が%dMODIFIER_PROPERTY_SLOW_RESISTANCE_STACKING%%%増加している。
 
 DOTA_Tooltip_Facet_lone_druid_bear_with_me: |-
   Bear with Me
@@ -14408,11 +14817,86 @@ DOTA_Tooltip_Facet_lone_druid_bear_with_me_Description: |-
 DOTA_Tooltip_Facet_lone_druid_unbearable: |-
   Unbearable
 
+DOTA_Tooltip_Facet_lone_druid_unbearable_Description: |-
+  True FormによってLone Druidの代わりにSpirit Bearが変身する。Spirit Bearが攻撃可能となるLone Druidとの距離が長くなる。
+
+DOTA_Tooltip_Facet_lone_druid_bear_necessities: |-
+  Bear Necessities
+
+DOTA_Tooltip_Facet_lone_druid_bear_necessities_Description: |-
+  Lone Druidのアイテムは強力になるが、インベントリサイズは小さくなる。
+
+DOTA_Tooltip_Facet_lone_druid_lone_druid: |-
+  Forbearance
+
+DOTA_Tooltip_Facet_lone_druid_lone_druid_description: |-
+  このファセットはまだ何もしない。Lone Druidはまだ自然と同調している...
+
+DOTA_Tooltip_ability_brewmaster_thunder_clap: |-
+  Thunder Clap
+
 DOTA_Tooltip_ability_brewmaster_thunder_clap_Description: |-
   地面を叩き、周囲の敵にダメージを与え、移動速度と攻撃速度を減少させる。
 
+DOTA_Tooltip_ability_brewmaster_thunder_clap_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_brewmaster_thunder_clap_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_brewmaster_thunder_clap_movement_slow: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_brewmaster_thunder_clap_attack_speed_slow: |-
+  攻撃速度減少:
+
 DOTA_Tooltip_ability_brewmaster_thunder_clap_duration: |-
   効果時間:
+
+DOTA_Tooltip_ability_special_bonus_unique_brewmaster_thunder_clap_damage: |-
+  +{s:bonus_damage} Thunder Clapダメージ
+
+DOTA_Tooltip_ability_brewmaster_cinder_brew: |-
+  Cinder Brew
+
+DOTA_Tooltip_ability_brewmaster_cinder_brew_Description: |-
+  酒の入った樽を敵に向かって転がし、ぶつかった全ての敵にダメージを与え、通り道と対象地点の周囲にその酒を撒き散らす。<br><br>通り道や対象地点の周囲にいた敵は酒まみれになり、スローを受ける。  この敵が魔法かピュアダメージを受けると、酒に火がつき、効果時間が%extra_duration%秒まで伸びて毎秒ダメージも受ける。
+
+DOTA_Tooltip_ability_brewmaster_cinder_brew_Facet_brewmaster_roll_out_the_barrel: |-
+  Cinder Brewはエール入りの樽を転がすスキルとなり、道中の敵もびしょぬれにし、最終的に爆発する。
+
+DOTA_Tooltip_ability_brewmaster_cinder_brew_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_brewmaster_cinder_brew_total_ignite_damage: |-
+  燃焼合計ダメージ:
+
+DOTA_Tooltip_ability_brewmaster_cinder_brew_movement_slow: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_brewmaster_cinder_brew_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_brewmaster_cinder_brew_barrel_impact_damage: |-
+  樽爆発ダメージ:
+
+DOTA_Tooltip_ability_brewmaster_cinder_brew_projectile_speed: |-
+  樽速度:
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler: |-
+  Drunken Brawler
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_Description: |-
+  Brewmasterは自身が操る属性の種類を切り替えられるようになる。<br><br>何かアビリティをキャストするたびにBrewed Up状態となり、選択している属性の強化が%brewed_up_duration%秒の間、更に%brewed_up_bonus%%%強化される。  Brewed Up状態中に更に別のアビリティをキャストするとその持続時間は%brewed_up_duration_extend%秒間延長される。Brewed Up状態が切れてしまうと、二日酔いが起こり、%hangover_time%秒の間Brewed Up状態になれなくなる。<br><br><font color="#9acd32">Earth Brawler</font>は魔法耐性とアーマーのボーナスを獲得する。<br><br><font color="#87ceeb">Storm Brawler</font>は回避と移動速度のボーナスを獲得する。<br><br><font color="#FF0000">Fire Brawler</font>攻撃速度のボーナスを獲得し、確率でクリティカルが発生するようになる。
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_magic_resist: |-
+  %<font color="#9acd32">魔法耐性</font>:
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_bonus_armor: |-
+  <font color="#9acd32">アーマー</font>:
+
+DOTA_Tooltip_ability_brewmaster_drunken_brawler_dodge_chance: |-
+  %<font color="#87ceeb">回避</font>:
 
 DOTA_Tooltip_ability_brewmaster_primal_split_tooltip_earth_brewling_hp: |-
   <font color="#9acd32">Earth Brewling 体力</font>:
