@@ -37,6 +37,9 @@ dota_ability_variable_lifesteal: |-
 dota_ability_variable_mana_regen: |-
   マナ自然回復
 
+dota_ability_variable_mana_regen_aura: |-
+  マナ自然回復オーラ
+
 dota_ability_variable_spell_amp: |-
   スペルダメージ
 
