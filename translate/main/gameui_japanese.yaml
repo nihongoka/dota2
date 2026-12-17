@@ -422,6 +422,9 @@ GameUI_Language_Bulgarian: |-
 GameUI_Language_Greek: |-
   ギリシャ語
 
+GameUI_Language_Ukrainian: |-
+  ウクライナ語
+
 GameUI_CustomTab_Explanation3: |-
   次のリンクをクリックすると、カスタムサーバーの詳細が表示されます（リンク先はデフォルトのWebブラウザが開きます）
 
