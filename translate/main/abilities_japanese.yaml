@@ -12429,6 +12429,9 @@ DOTA_Tooltip_modifier_viper_nethertoxin: |-
 DOTA_Tooltip_modifier_viper_nethertoxin_Description: |-
   時間とともにダメージが増加する。攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
 
+DOTA_Tooltip_ability_luna_lucent_beam: |-
+  Lucent Beam
+
 DOTA_Tooltip_ability_luna_lucent_beam_shard_description: |-
   敵ヒーローがLucent Beamに当たるたびにLunaにボーナス攻撃ダメージバフを付与するようになる。EclipseによるLucent Beamのダメージが%damage_buff_from_eclipse_pct%%%増加する。
 
@@ -12438,11 +12441,20 @@ DOTA_Tooltip_ability_luna_lucent_beam_Description: |-
 DOTA_Tooltip_ability_luna_lucent_beam_Lore: |-
   Selemeneは、Nightsilver Woodsを侵す者を打ちのめす。
 
+DOTA_Tooltip_ability_luna_lucent_beam_stun_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_luna_lucent_beam_beam_damage: |-
+  ビームダメージ:
+
 DOTA_Tooltip_ability_luna_lucent_beam_damage_buff_duration: |-
   ダメージバフ効果時間:
 
 DOTA_Tooltip_ability_luna_lucent_beam_damage_buff_per_beam: |-
   BEAMのダメージバフ:
+
+DOTA_Tooltip_ability_luna_moon_glaive: |-
+  Moon Glaives
 
 DOTA_Tooltip_ability_luna_moon_glaive_Description: |-
   LunaのGlaiveに力を与え、攻撃が敵ユニット間で跳ねる。 跳ねるごとにダメージとアイテム効力が少なくなる。
@@ -12522,6 +12534,9 @@ DOTA_Tooltip_ability_luna_lunar_orbit_rotating_glaives_collision_damage: |-
 DOTA_Tooltip_ability_luna_lunar_orbit_rotating_glaives_damage_reduction: |-
   %ダメージ減少:
 
+DOTA_Tooltip_ability_luna_eclipse: |-
+  Eclipse
+
 DOTA_Tooltip_ability_luna_eclipse_Lore: |-
   大きな必要性に迫られた時、Selemene自身が世界に降り立ち、敵の光と希望を遮断してしまう。
 
@@ -12537,11 +12552,20 @@ DOTA_Tooltip_ability_luna_eclipse_Note0: |-
 DOTA_Tooltip_ability_luna_eclipse_Note1: |-
   Lunaが死ぬと効果は止まる。
 
+DOTA_Tooltip_ability_luna_eclipse_Note2: |-
+  透明のユニットには当たらない。
+
 DOTA_Tooltip_ability_luna_eclipse_Note3: |-
   ビームは%beam_interval%秒間隔で射出され、セプターを持つと%beam_interval_scepter%秒になる。
 
+DOTA_Tooltip_ability_luna_eclipse_beams: |-
+  総ビーム数:
+
 DOTA_Tooltip_ability_luna_eclipse_hit_count: |-
   ユニットあたりの最大ビーム数:
+
+DOTA_Tooltip_ability_luna_eclipse_radius: |-
+  効果範囲:
 
 DOTA_Tooltip_ability_luna_eclipse_abilityduration: |-
   ECLIPSE効果時間:
