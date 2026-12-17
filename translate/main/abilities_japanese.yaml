@@ -3609,6 +3609,9 @@ DOTA_Tooltip_ability_lion_voodoo_Note1: |-
 DOTA_Tooltip_ability_lion_voodoo_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_lion_mana_drain: |-
+  Mana Drain
+
 DOTA_Tooltip_ability_lion_mana_drain_Description: |-
   チャネリング - 敵ユニットのマナを奪い、動きを遅くする。敵ユニットのマナが無くなると、スローは%movespeed_bonus_when_empty_pct%%%増加する。<br><br>味方を対象とすると、%ally_pct%%%の速度でマナと移動速度を与える。
 
@@ -7141,17 +7144,44 @@ DOTA_Tooltip_ability_razor_eye_of_the_storm_Note1: |-
 DOTA_Tooltip_ability_razor_eye_of_the_storm_Note2: |-
   Eye of the Stormを二重に使用した場合、効果が重複する。
 
+DOTA_Tooltip_ability_razor_eye_of_the_storm_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_razor_eye_of_the_storm_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_razor_eye_of_the_storm_strike_interval: |-
+  雷撃の間隔:
+
+DOTA_Tooltip_ability_razor_eye_of_the_storm_armor_reduction: |-
+  アーマー減少:
+
+DOTA_Tooltip_ability_razor_eye_of_the_storm_damage: |-
+  ダメージ:
+
 DOTA_Tooltip_modifier_razor_static_link_buff: |-
   Static Link
+
+DOTA_Tooltip_modifier_razor_static_link_buff_Description: |-
+  %dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%の攻撃力を吸収している。
 
 DOTA_Tooltip_modifier_razor_static_link_debuff: |-
   Static Link
 
+DOTA_Tooltip_modifier_razor_static_link_debuff_Description: |-
+  %dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%の攻撃力を失っている。
+
 DOTA_Tooltip_modifier_razor_eye_of_the_storm: |-
   Eye of the Storm
 
+DOTA_Tooltip_modifier_razor_eye_of_the_storm_Description: |-
+  雷撃するたびに対象にダメージを与え、アーマーを減少させる。
+
 DOTA_Tooltip_modifier_razor_eye_of_the_storm_armor: |-
   Eye of the Storm Armor
+
+DOTA_Tooltip_modifier_razor_eye_of_the_storm_armor_Description: |-
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
 
 DOTA_Tooltip_modifier_razor_storm_surge_slow: |-
   Storm Surge
@@ -7285,6 +7315,9 @@ DOTA_Tooltip_ability_storm_spirit_overload_Note0: |-
 DOTA_Tooltip_ability_storm_spirit_overload_Note1: |-
   Overloadはスタックしない。
 
+DOTA_Tooltip_ability_storm_spirit_overload_overload_move_slow: |-
+  %移動速度減少:
+
 DOTA_Tooltip_ability_storm_spirit_overload_overload_attack_slow: |-
   攻撃速度減少:
 
@@ -7299,6 +7332,9 @@ DOTA_Tooltip_ability_storm_spirit_overload_overload_damage: |-
 
 DOTA_Tooltip_ability_storm_spirit_ball_lightning: |-
   Ball Lightning
+
+DOTA_Tooltip_ability_storm_spirit_ball_lightning_Description: |-
+  Storm Spiritは揮発性の電気となり、マナの続く限り指定した地点まで飛んでいく。起動時のマナコストは%ball_lightning_initial_mana_base%+総マナプールの%ball_lightning_initial_mana_percentage%%% であり、100ユニット移動時のコストは%ball_lightning_travel_cost_base%+総マナプールの%ball_lightning_travel_cost_percent%%%である。ダメージは移動した100ユニットあたりのダメージで表される。
 
 DOTA_Tooltip_ability_storm_spirit_ball_lightning_Lore: |-
   嵐がやってくる。
@@ -10608,6 +10644,9 @@ DOTA_Tooltip_ability_necrolyte_reapers_scythe: |-
 DOTA_Tooltip_ability_necrolyte_reapers_scythe_Description: |-
   指定した敵ヒーローをスタンさせ、失われているHPに応じたダメージを与える。Necrophosがこのスキルで敵をキルした場合、永続的に体力とマナの自然回復が増加する。効果中のすべてのキルはNecrophosのものとして扱われる。
 
+DOTA_Tooltip_ability_necrolyte_reapers_scythe_Note0: |-
+  ダメージはスタン終了時に与えられる。
+
 DOTA_Tooltip_ability_necrolyte_reapers_scythe_damage_per_health: |-
   失われたHP毎のダメージ:
 
@@ -13099,6 +13138,9 @@ DOTA_Tooltip_modifier_clinkz_strafe_debuff: |-
 
 DOTA_Tooltip_modifier_clinkz_strafe_debuff_Description: |-
   攻撃が%dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%の確率でミスしている。
+
+DOTA_Tooltip_ability_clinkz_burning_army: |-
+  Burning Army
 
 DOTA_Tooltip_ability_clinkz_burning_army_Description: |-
   スケルトンアーチャーの隊列を指定方向に召喚する。
