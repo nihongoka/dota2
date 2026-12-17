@@ -21649,20 +21649,47 @@ DOTA_Tooltip_ability_void_spirit_symmetry_buff_duration: |-
 DOTA_Tooltip_Facet_void_spirit_phys_barrier: |-
   Symmetry
 
+DOTA_Tooltip_Facet_void_spirit_sanctuary: |-
+  Sanctuary
+
+DOTA_Tooltip_Facet_void_spirit_sanctuary_Description: |-
+  Resonant Pulseは物理バリアの代わりに全ダメージバリアを展開し、吸収するダメージ量も多くなる。
+
+DOTA_Tooltip_Facet_void_spirit_aether_artifice: |-
+  Call of the Void
+
+DOTA_Tooltip_Facet_void_spirit_aether_artifice_Description: |-
+  Dissimilateから出現した時、出現した場所の逆側の{s:bonus_aether_remnant_count}つのポータルからAether Remnantが出現する。
+
 DOTA_Tooltip_ability_special_bonus_unique_void_spirit_1: |-
   -{s:bonus_AbilityChargeRestoreTime}秒 Astral Step チャージ時間
 
 DOTA_Tooltip_ability_special_bonus_unique_void_spirit_2: |-
   +{s:bonus_impact_damage} Aether Remnantダメージ
 
+DOTA_Tooltip_ability_special_bonus_unique_void_spirit_3: |-
+  Dissimilate {s:bonus_root_duration}秒ルート
+
+DOTA_Tooltip_ability_special_bonus_unique_void_spirit_4: |-
+  +{s:bonus_damage} Resonant Pulseダメージ
+
 DOTA_Tooltip_ability_special_bonus_unique_void_spirit_6: |-
   Dissimilateは{s:value}秒間透明化を与える
+
+DOTA_Tooltip_ability_special_bonus_unique_void_spirit_8: |-
+  {s:bonus_crit_damage}% Astral Stepクリティカル
 
 DOTA_Tooltip_ability_special_bonus_unique_void_spirit_dissimilate_outerring: |-
   Dissimilate リングを追加
 
 DOTA_Tooltip_ability_special_bonus_unique_void_spirit_dissimilate_outerring_Description: |-
   Dissimilateの外側に追加のポータルを追加する。
+
+DOTA_Tooltip_ability_special_bonus_unique_void_spirit_resonant_pulse_barrier: |-
+  +{s:bonus_base_absorb_amount}% Resonant Pulseバリア
+
+DOTA_Tooltip_ability_snapfire_scatterblast_Facet_snapfire_full_bore: |-
+  Scatterblastの拡散角度が狭くなるが射程は伸びるようになる。ダメージとスローのボーナスは、逆に敵から離れているときに発生するようになる。
 
 DOTA_Tooltip_ability_snapfire_scatterblast_debuff_duration: |-
   スロー効果時間:
@@ -21673,20 +21700,122 @@ DOTA_Tooltip_modifier_snapfire_scatterblast_slow: |-
 DOTA_Tooltip_modifier_snapfire_scatterblast_slow_Description: |-
   移動速度と攻撃速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_ability_snapfire_firesnap_cookie_Description: |-
+  自身や味方に強力なクッキーを食べさせ、短距離を跳躍させる。跳躍したユニットは着地地点の周囲にいる敵にスタンとダメージを与える。
+
+DOTA_Tooltip_ability_snapfire_firesnap_cookie_shard_description: |-
+  Firesnap Cookieがより強力になり、対象を回復するようになり、同じ方向に%shard_damage_multiplier_tooltip%%%のダメージを与えるMortimer Kissを1つ発射するようになる。
+
+DOTA_Tooltip_ability_snapfire_firesnap_cookie_target_heal: |-
+  回復量:
+
+DOTA_Tooltip_ability_snapfire_buckshot: |-
+  Buckshot
+
+DOTA_Tooltip_ability_snapfire_buckshot_Description: |-
+  ヒーローを攻撃したとき、Snapfireは%damage_amp%%%多いダメージを与えるようになるが、%miss_chance%%%の確率で弾丸がかすめるようになり、%glancing_shot_damage_pct%%%分のダメージしか与えなくなる。
+
+DOTA_Tooltip_ability_snapfire_boomstick: |-
+  Boomstick
+
+DOTA_Tooltip_ability_snapfire_boomstick_Description: |-
+  Snapfireは近くにいる敵により多くダメージを与える。
+
+DOTA_Tooltip_ability_snapfire_boomstick_distance_threshold_min: |-
+  最大ダメージ距離:
+
+DOTA_Tooltip_ability_snapfire_boomstick_distance_threshold_max: |-
+  最小ダメージ距離:
+
+DOTA_Tooltip_ability_snapfire_boomstick_damage_amp_min: |-
+  %最小ダメージ増幅:
+
+DOTA_Tooltip_ability_snapfire_boomstick_damage_amp_max: |-
+  %最大ダメージ増幅:
+
+DOTA_Tooltip_ability_snapfire_buckshot_Facet_snapfire_ricochet_ii: |-
+  Snapfireの攻撃がかすめたりミスした時、攻撃対象から別の周囲の2体の敵に跳弾するようになる。
+
+DOTA_Tooltip_ability_snapfire_buckshot_Note0: |-
+  Ricochet IIによる攻撃はミスしない。
+
+DOTA_Tooltip_Facet_snapfire_ricochet_ii: |-
+  Ricochet II
+
+DOTA_Tooltip_Facet_snapfire_full_bore: |-
+  Full Bore
+
+DOTA_Tooltip_Facet_snapfire_full_bore_Description: |-
+  Scatterblastの拡散角度が狭くなるが射程は伸びるようになる。ダメージとスローのボーナスは、逆に敵から離れているときに発生するようになる。
+
+DOTA_Tooltip_Facet_snapfire_ricochet_ii_Description: |-
+  Snapfireの攻撃がかすめたりミスした時、攻撃対象から別の2体の周囲の敵に跳弾する。
+
 dota_hud_error_cookie_target_is_channeling: |-
   対象はチャネリング中
+
+DOTA_Tooltip_ability_snapfire_lil_shredder_Description: |-
+  搭載した砲台から、%buffed_attacks%回、(固定ダメージ+元々の攻撃ダメージの割合)分のダメージの攻撃を素早く発射する。各攻撃は敵のアーマーを減少させる。また、攻撃範囲ボーナスを得る。
 
 DOTA_Tooltip_ability_snapfire_lil_shredder_Note0: |-
   効果時間中は基本攻撃時間が%base_attack_time%秒に固定される。
 
+DOTA_Tooltip_ability_snapfire_lil_shredder_damage: |-
+  1発毎基本ダメージ:
+
+DOTA_Tooltip_ability_snapfire_lil_shredder_damage_pct: |-
+  %攻撃ダメージ:
+
 DOTA_Tooltip_modifier_snapfire_lil_shredder_buff_Description: |-
   攻撃範囲が%dMODIFIER_PROPERTY_ATTACK_RANGE_BONUS%増加しており、攻撃時にアーマー減少を与える。
+
+DOTA_Tooltip_ability_snapfire_mortimer_kisses_Description: |-
+  Mortimerは、%duration_tooltip%秒の間、火の玉を吐き続ける。火の玉は範囲ダメージを与え、火の海を作成し、持続ダメージと移動速度減少を与える。Snapfireは、効果時間中振り向き速度が減少し、最小発射範囲が%min_range%になる。各火の玉は右クリックで発射地点を指定できる。
+
+DOTA_Tooltip_ability_snapfire_mortimer_kisses_Note0: |-
+  ストップキーかホールドポジションキーを押すか他のアビリティを使用する事で中断できる。
+
+DOTA_Tooltip_ability_snapfire_mortimer_kisses_burn_damage: |-
+  秒間燃焼ダメージ:
+
+DOTA_Tooltip_ability_snapfire_spit_creep_Description: |-
+  Mortimerは口に含んだユニットを吐き出し、範囲ダメージとスタンを与える。火の玉は火の海を作り、現在のレベルのMortimer Kissesの持続ダメージと移動速度減少を与える。Spit Outには最小発射距離が無い。
+
+DOTA_Tooltip_ability_special_bonus_unique_snapfire_1: |-
+  +{s:bonus_projectile_count} Mortimer Kisses発射回数
 
 DOTA_Tooltip_ability_special_bonus_unique_snapfire_2: |-
   +{s:bonus_buffed_attacks} Lil' Shredder攻撃回数
 
+DOTA_Tooltip_ability_special_bonus_unique_snapfire_3: |-
+  -{s:bonus_AbilityCooldown}秒Firesnap Cookieクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_snapfire_5: |-
+  +{s:bonus_burn_damage} Mortimer Kisses毎秒燃焼ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_snapfire_6: |-
+  +{s:bonus_damage_pct}% Lil' Shredder攻撃ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_snapfire_7: |-
+  +{s:bonus_damage} Scatterblastダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_snapfire_8: |-
+  +{s:bonus_extra_targets} Lil' Shredder攻撃対象
+
 DOTA_Tooltip_ability_special_bonus_unique_snapfire_mortimer_kisses_impact_damage: |-
   +{s:bonus_damage_per_impact} Mortimer Kisses 1つ当たりのダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_snapfire_firesnap_cookie_additional_charge: |-
+  {s:bonus_AbilityCharges} Firesnap Cookieチャージ数
+
+DOTA_Tooltip_ability_special_bonus_unique_snapfire_scatterblast_knockback: |-
+  +{s:bonus_debuff_duration}秒Scatterblast基本スロー/ノックバック
+
+DOTA_Tooltip_ability_special_bonus_unique_snapfire_scatterblast_knockback_Description: |-
+  至近距離にいた敵はその距離の範囲外までノックバックする。
+
+DOTA_Tooltip_ability_hoodwink_acorn_shot_Facet_hoodwink_treebounce_trickshot: |-
+  Acorn Shotのバウンド先が見つからない場合、1回だけ近くの木にバウンドし、残りのバウンド回数が%bounces_after_tree_bounce%になるようになる。
 
 DOTA_Tooltip_ability_hoodwink_acorn_shot_debuff_duration: |-
   スロー効果時間:
@@ -21712,9 +21841,48 @@ DOTA_Tooltip_ability_hoodwink_bushwhack_total_damage: |-
 DOTA_Tooltip_ability_hoodwink_bushwhack_Note1: |-
   透明ユニットには効果が無い。
 
+DOTA_Tooltip_ability_hoodwink_scurry_Description: |-
+  Hoodwinkは短時間、移動速度が上昇し、ユニットと木をすり抜けられるようになる。
+
+DOTA_Tooltip_ability_hoodwink_scurry_Facet_hoodwink_hunter: |-
+  Scurryは攻撃範囲とキャストレンジのボーナスも与える。
+
+DOTA_Tooltip_ability_hoodwink_tomokan_tracker: |-
+  Tomo'kan Tracker
+
+DOTA_Tooltip_Ability_hoodwink_mistwoods_wayfarer: |-
+  Mistwoods Wayfarer
+
+DOTA_Tooltip_Ability_hoodwink_mistwoods_wayfarer_Description: |-
+  Hoodwinkは一定確率で敵の攻撃を周囲の木に押し付ける。
+
+DOTA_Tooltip_Ability_hoodwink_mistwoods_wayfarer_Note0: |-
+  押し付けられた木は破壊される。
+
+DOTA_Tooltip_modifier_hoodwink_mistwoods_wayfarer_passive: |-
+  Mistwoods Wayfarer
+
+DOTA_Tooltip_modifier_hoodwink_mistwoods_wayfarer_passive_Description: |-
+  %dMODIFIER_PROPERTY_TOOLTIP%%%の確率で敵の攻撃を近くの木に押し付けている。
+
+DOTA_Tooltip_ability_hoodwink_mistwoods_wayfarer_redirect_chance: |-
+  %押しつけ確率:
+
+DOTA_Tooltip_ability_hoodwink_mistwoods_wayfarer_radius: |-
+  木探索範囲:
+
 DOTA_Tooltip_ability_hoodwink_sharpshooter_Description: |-
   引き絞ったクロスボウから致命的な一撃を繰り出し、当たった敵ヒーローにダメージ、ブレイク、移動速度減少を与える。<br>発動から%max_charge_time%秒でダメージが最大になり、%misfire_time%秒経つとボルトは自動で発射される。
   ボルトが発射されると反動で%recoil_distance%後ろに吹き飛ぶ。クリープに対しては半分のダメージを与える。
+
+DOTA_Tooltip_ability_hoodwink_sharpshooter_Scepter_Description: |-
+  矢の速度と与える移動速度スローが上昇する。
+
+DOTA_Tooltip_ability_hoodwink_sharpshooter_Facet_hoodwink_hipshot: |-
+  Sharpshooterのクールダウンが%quick_draw_tooltip_pct_cooldown_reduction%%%減少する。しかし、ダメージ、デバフ時間、巻き上げ時間が%quick_draw_tooltip_efficacy_pct%%%減少する。振り向き速度が%turn_rate_tooltip%%%上昇する。
+
+DOTA_Tooltip_ability_hoodwink_sharpshooter_AbilityCooldown: |-
+  クールダウン:
 
 DOTA_Tooltip_ability_hoodwink_sharpshooter_arrow_speed: |-
   弾速:
@@ -21755,6 +21923,9 @@ DOTA_Tooltip_modifier_hoodwink_decoy_invisibility_Description: |-
 DOTA_Tooltip_ability_hoodwink_hunters_boomerang: |-
   Hunter's Boomerang
 
+DOTA_Tooltip_ability_hoodwink_hunters_boomerang_Description: |-
+  ブーメランを弧を描くように投げつける。ヒットすると、Hoodwinkの元に戻ってくる。ブーメランが当たった敵はダメージを受け、移動速度が減少し、受けるスペルダメージが増幅されるデバフも受ける。
+
 DOTA_Tooltip_ability_hoodwink_hunters_boomerang_damage: |-
   ダメージ:
 
@@ -21763,6 +21934,9 @@ DOTA_Tooltip_ability_hoodwink_hunters_boomerang_radius: |-
 
 DOTA_Tooltip_ability_hoodwink_hunters_boomerang_mark_duration: |-
   デバフ効果時間:
+
+DOTA_Tooltip_ability_hoodwink_hunters_boomerang_spell_amp: |-
+  %受けるスペルダメージ増幅:
 
 DOTA_Tooltip_ability_hoodwink_hunters_boomerang_slow_pct: |-
   %移動速度減少:
@@ -21773,20 +21947,65 @@ DOTA_Tooltip_modifier_hoodwink_hunters_mark: |-
 DOTA_Tooltip_modifier_hoodwink_hunters_mark_Description: |-
   受けるスペルダメージを増加し、移動速度が減少している。
 
+DOTA_Tooltip_ability_special_bonus_unique_hoodwink_acorn_shot_charges: |-
+  {s:bonus_AbilityCharges} Acorn Shotチャージ
+
 DOTA_Tooltip_ability_special_bonus_unique_hoodwink_sharpshooter_speed: |-
   Sharpshooterの弾速、必要チャージ時間{s:pct_change}%加速
+
+DOTA_Tooltip_ability_special_bonus_unique_hoodwink_sharpshooter_pure_damage: |-
+  Sharpshooterデバフ耐性貫通
 
 DOTA_Tooltip_ability_special_bonus_unique_hoodwink_bushwhack_radius: |-
   +{s:bonus_trap_radius} Bushwhack範囲
 
+DOTA_Tooltip_ability_special_bonus_unique_hoodwink_bushwhack_cooldown: |-
+  -{s:bonus_AbilityCooldown}秒Bushwhackクールダウン
+
 DOTA_Tooltip_ability_special_bonus_unique_hoodwink_camouflage_Description: |-
   木の隣に{s:fade_time}秒いると移動、攻撃、アビリティとアイテムの使用をしていない間透明化できるようになる。
+
+DOTA_Tooltip_ability_special_bonus_unique_hoodwink_bushwhack_damage: |-
+  +{s:bonus_total_damage} Bushwhackダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_hoodwink_scurry_duration: |-
+  +{s:bonus_duration}秒 Scurry効果時間
+
+DOTA_Tooltip_ability_special_bonus_unique_hoodwink_acorn_shot_bounces: |-
+  +{s:bonus_bounce_count} Acorn Shot跳ね返り回数
 
 DOTA_Tooltip_ability_special_bonus_unique_hoodwink_scurry_evasion: |-
   +{s:bonus_bonus_active_evasion}% Scurry 有効時回避率
 
 DOTA_Tooltip_ability_special_bonus_unique_hoodwink_sharpshooter_damage: |-
   +{s:bonus_max_damage} Sharpshooter 最大ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_hoodwink_scurry_charges: |-
+  +{s:bonus_AbilityCharges} Scurryチャージ数
+
+DOTA_Tooltip_ability_special_bonus_unique_hoodwink_sharpshooter_vision: |-
+  Sharpshooterチャージ中視界確保
+
+DOTA_Tooltip_ability_special_bonus_unique_hoodwink_sharpshooter_vision_Description: |-
+  トゥルーサイトも得る。ワードは看破しない。
+
+DOTA_Tooltip_Facet_hoodwink_hunter: |-
+  Go Nuts
+
+DOTA_Tooltip_Facet_hoodwink_hunter_Description: |-
+  Scurryは攻撃範囲とキャストレンジのボーナスも与える。
+
+DOTA_Tooltip_Facet_hoodwink_treebounce_trickshot: |-
+  Treebounce Trickshot
+
+DOTA_Tooltip_Facet_hoodwink_treebounce_trickshot_Description: |-
+  Acorn Shotは1回だけ木に跳ね返るようになる。
+
+DOTA_Tooltip_Facet_hoodwink_hipshot: |-
+  Hipshot
+
+DOTA_Tooltip_Facet_hoodwink_hipshot_Description: |-
+  Sharpshooterのクールダウンが大幅に低下する。しかし、ダメージ、デバフ時間、巻き上げ時間、チャージ時間が減少する。
 
 dota_hud_error_no_allies_nearby: |-
   範囲内に味方がいない
@@ -21803,11 +22022,41 @@ DOTA_Tooltip_ability_dawnbreaker_solar_guardian: |-
 DOTA_Tooltip_ability_dawnbreaker_solar_guardian_Lore: |-
   仲間を守るためなら、Veloraは宇宙を翔るための古代の力を呼び出すことに躊躇しないだろう。
 
+DOTA_Tooltip_ability_dawnbreaker_solar_guardian_Description: |-
+  チャネリング - Dawnbreakerはいかなる場所にいる味方ヒーロー1体の場所に範囲%max_offset_distance%の連続パルスを発生させ、%daytime_duration%秒間昼にする。それぞれのパルスは敵ならダメージを与えて味方なら回復させる。<br><br>その後、Dawnbreakerは対象の味方の場所まで飛んでいき、着地時に敵へのダメージとスタンを与える。<br><br>一度チャネリングを開始するとDawnbreakerは自分自身でキャンセルすることはできない。
+
 DOTA_Tooltip_ability_dawnbreaker_solar_guardian_Note0: |-
   パルス間隔は%pulse_interval%秒。
 
+DOTA_Tooltip_ability_dawnbreaker_solar_guardian_Note1: |-
+  到着するまでにかかる時間の合計は(詠唱%abilitychanneltime%秒 + 飛翔%airtime_duration%秒)である。
+
+DOTA_Tooltip_ability_dawnbreaker_solar_guardian_Note2: |-
+  再度発動することで即座にハンマーを呼び戻す。
+
+DOTA_Tooltip_ability_dawnbreaker_solar_guardian_scepter_description: |-
+  着地後もSolar Guardianのオーラが%scepter_aura_duration%秒間Dawnbreakerをついて回るようになる。
+
 DOTA_Tooltip_ability_dawnbreaker_break_of_dawn: |-
   Break of Dawn
+
+DOTA_Tooltip_ability_dawnbreaker_break_of_dawn_Description: |-
+  太陽が顔を出している間、Dawnbreakerはボーナス基本ダメージと追加の視界を得るが、夜が近づくにつれその効果は弱くなる。Dawnbreakerが効果によって昼にしている間は常に最大効果を得られる。
+
+DOTA_Tooltip_ability_dawnbreaker_break_of_dawn_scepter_description: |-
+  Break of Dawnが現在のダメージ増加量と等しい回復増幅も与えるようになる。
+
+DOTA_Tooltip_ability_dawnbreaker_break_of_dawn_max_dmg_pct: |-
+  %最大ダメージ増加:
+
+DOTA_Tooltip_ability_dawnbreaker_break_of_dawn_max_vision_pct: |-
+  %最大視界増加:
+
+DOTA_Tooltip_ability_dawnbreaker_break_of_dawn_current_dmg_tooltip: |-
+  %現在ダメージ増加:
+
+DOTA_Tooltip_ability_dawnbreaker_break_of_dawn_current_vision_tooltip: |-
+  %現在視界増加:
 
 DOTA_Tooltip_ability_dawnbreaker_solar_guardian_radius: |-
   着地範囲:
@@ -21817,6 +22066,9 @@ DOTA_Tooltip_ability_dawnbreaker_solar_guardian_base_damage: |-
 
 DOTA_Tooltip_ability_dawnbreaker_solar_guardian_base_heal: |-
   パルス毎回復量:
+
+DOTA_Tooltip_ability_dawnbreaker_solar_guardian_airtime_duration: |-
+  飛行時間:
 
 DOTA_Tooltip_ability_dawnbreaker_solar_guardian_land_damage: |-
   着地ダメージ:
@@ -21848,6 +22100,12 @@ DOTA_Tooltip_ability_dawnbreaker_fire_wreath_Note1: |-
 DOTA_Tooltip_ability_dawnbreaker_fire_wreath_Note2: |-
   このアビリティにクリーブは機能しない。
 
+DOTA_Tooltip_ability_dawnbreaker_fire_wreath_Note3: |-
+  セルフキャストで前方に発動できる。
+
+DOTA_Tooltip_ability_dawnbreaker_fire_wreath_Note4: |-
+  最初の2回の攻撃は敵に%swipe_slow%%%の移動速度スローを%sweep_stun_duration%秒間与える。
+
 DOTA_Tooltip_ability_dawnbreaker_fire_wreath_duration: |-
   コンボ効果時間:
 
@@ -21859,6 +22117,18 @@ DOTA_Tooltip_ability_dawnbreaker_fire_wreath_swipe_damage: |-
 
 DOTA_Tooltip_ability_dawnbreaker_fire_wreath_smash_stun_duration: |-
   スマッシュスタン効果時間:
+
+DOTA_Tooltip_ability_dawnbreaker_fire_wreath_shard_description: |-
+  Starbreaker中にデバフ無効と%immunity_resist%%%魔法耐性を得て、自由に動き回れるようになる。自身は最低%movement_speed%まで、移動速度が%shard_movement_penalty%%%減少する。
+
+DOTA_Tooltip_Ability_dawnbreaker_fire_wreath_Facet_dawnbreaker_blaze: |-
+  Dawnbreakerと周囲%movespeed_bonus_radius%にいる味方はStarbreaker終了時にそれが敵ヒーローに命中した回数に応じた攻撃速度上昇を%movespeed_bonus_duration%秒間得る。
+
+DOTA_Tooltip_Ability_dawnbreaker_fire_wreath_movespeed_bonus_self_max: |-
+  命中毎ボーナス攻撃速度:
+
+DOTA_Tooltip_Ability_dawnbreaker_fire_wreath_movespeed_bonus_ally_max: |-
+  命中毎ボーナス攻撃速度(味方):
 
 DOTA_Tooltip_ability_dawnbreaker_converge: |-
   Converge
@@ -21872,6 +22142,9 @@ DOTA_Tooltip_ability_dawnbreaker_celestial_hammer: |-
 DOTA_Tooltip_ability_dawnbreaker_celestial_hammer_Lore: |-
   BrightmaulはValoraの最も古い仲間であり、彼女の創造主たる輝きにつながる唯一の存在である。
 
+DOTA_Tooltip_ability_dawnbreaker_celestial_hammer_facet_dawnbreaker_gleaming_hammer: |-
+  Celestial Hammerが地面にある時、効果範囲%hammer_solar_guardian_radius%に%hammer_solar_guardian_effectiveness_pct%%%の回復/ダメージ効果をもつSolar Guardianを放つ。ハンマーを地面に置いておける時間が%pause_duration%秒に増える。
+
 DOTA_Tooltip_ability_dawnbreaker_celestial_hammer_Description: |-
   ハンマーを指定した地点に向かって投げつけ、その通り道にいる敵にダメージを与える。ハンマーは到達地点で%pause_duration%秒間停止した後、敵の動きを鈍らせる炎の軌道を描きながらDawnbreakerの元へ飛んでいく。Dawnbreakerはハンマーをいつでも呼び戻すことができ、その場合中間地点までハンマーと引き寄せ合う。
 
@@ -21880,6 +22153,9 @@ DOTA_Tooltip_ability_dawnbreaker_celestial_hammer_Note0: |-
 
 DOTA_Tooltip_ability_dawnbreaker_celestial_hammer_Note1: |-
   Convergeの移動距離はキャスト範囲が上限である。
+
+DOTA_Tooltip_ability_dawnbreaker_celestial_hammer_Note2: |-
+  Starbreakerはハンマーが無いときはキャストできない。
 
 DOTA_Tooltip_ability_dawnbreaker_celestial_hammer_hammer_damage: |-
   ハンマーダメージ:
@@ -21899,6 +22175,15 @@ DOTA_Tooltip_ability_dawnbreaker_celestial_hammer_flare_debuff_duration: |-
 DOTA_Tooltip_ability_dawnbreaker_celestial_hammer_range: |-
   キャスト範囲:
 
+DOTA_Tooltip_ability_dawnbreaker_celestial_hammer_facet_dawnbreaker_hearthfire: |-
+  Celestial Hammerの火道の上を通った味方はボーナス移動速度を得る。
+
+DOTA_Tooltip_ability_dawnbreaker_celestial_hammer_fire_trail_health_regen: |-
+  %火道移動速度ボーナス:
+
+DOTA_Tooltip_ability_dawnbreaker_celestial_hammer_facet_dawnbreaker_brightmaul_wake: |-
+  Celestial Hammerが命中した敵はLuminosityの攻撃としてもカウントされるようになる。LuminosityのクリティカルがCelestial Hammerにも適用されるようになる。
+
 DOTA_Tooltip_Ability_dawnbreaker_luminosity: |-
   Luminosity
 
@@ -21910,6 +22195,12 @@ DOTA_Tooltip_Ability_dawnbreaker_luminosity_Description: |-
 
 DOTA_Tooltip_Ability_dawnbreaker_luminosity_Facet_dawnbreaker_solar_charged: |-
   Luminosityの強化効果で対象を攻撃するたびに、全てのアビリティのクールダウンを減少させる。
+
+DOTA_Tooltip_ability_dawnbreaker_luminosity_Note0: |-
+  Luminosityによる回復は回復増幅によって増幅される。
+
+DOTA_Tooltip_ability_dawnbreaker_luminosity_Note1: |-
+  ブレイクは新しいスタックの獲得を無効にする。
 
 DOTA_Tooltip_Ability_dawnbreaker_luminosity_bonus_damage: |-
   %クリティカルダメージ:
@@ -21944,8 +22235,17 @@ DOTA_Tooltip_modifier_dawnbreaker_fire_wreath_smash_stun: |-
 DOTA_Tooltip_modifier_dawnbreaker_fire_wreath_smash_stun_Description: |-
   スタンを受けている。
 
+DOTA_Tooltip_modifier_dawnbreaker_fire_wreath_slow: |-
+  Starbreaker
+
+DOTA_Tooltip_modifier_dawnbreaker_fire_wreath_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
 DOTA_Tooltip_modifier_dawnbreaker_luminosity: |-
   Luminosity
+
+DOTA_Tooltip_modifier_dawnbreaker_luminosity_Description: |-
+  Luminosityによってパワーアップしている。
 
 DOTA_Tooltip_modifier_dawnbreaker_luminosity_attack_buff: |-
   Luminosity Attack Buff
@@ -21958,6 +22258,12 @@ DOTA_Tooltip_modifier_dawnbreaker_solar_guardian_air_time: |-
 
 DOTA_Tooltip_modifier_dawnbreaker_solar_guardian_air_time_Description: |-
   目的地まで飛翔している
+
+DOTA_Tooltip_modifier_dawnbreaker_solar_guardian_landing_stun: |-
+  Solar Guardian
+
+DOTA_Tooltip_modifier_dawnbreaker_solar_guardian_landing_stun_Description: |-
+  スタンを受けている。
 
 DOTA_Tooltip_modifier_dawnbreaker_converge: |-
   Converge
@@ -21977,11 +22283,50 @@ DOTA_Tooltip_Facet_dawnbreaker_solar_charged: |-
 DOTA_Tooltip_Facet_dawnbreaker_solar_charged_Description: |-
   Luminosityの強化効果で対象を攻撃するたびに、全てのアビリティのクールダウンを減少させる。
 
+DOTA_Tooltip_Facet_dawnbreaker_blaze: |-
+  Starsurge
+
+DOTA_Tooltip_Facet_dawnbreaker_blaze_Description: |-
+  Dawnbreakerとその近くの味方はStarbreakerが敵ヒーローに命中した回数に応じた攻撃速度ボーナスを得る。
+
+DOTA_Tooltip_modifier_dawnbreaker_luminosity_blaze_buff: |-
+  Starsurge
+
+DOTA_Tooltip_modifier_dawnbreaker_luminosity_blaze_buff_Description: |-
+  攻撃速度が%dMODIFIER_PROPERTY_TOOLTIP%上昇している。
+
+DOTA_Tooltip_Facet_dawnbreaker_hearthfire: |-
+  Trailblazer
+
+DOTA_Tooltip_Facet_dawnbreaker_hearthfire_Description: |-
+  Celestial Hammerの火道を歩くと移動速度ボーナスを得るようになる。
+
+DOTA_Tooltip_modifier_dawnbreaker_hearthfire: |-
+  Trailblazer
+
+DOTA_Tooltip_modifier_dawnbreaker_hearthfire_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%ボーナス移動速度を得ている。
+
+DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_fire_wreath_magic_immunity: |-
+  Starbreaker中に魔法耐性を得る
+
+DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_solar_guardian_radius: |-
+  +{s:bonus_radius} Solar Guardian範囲
+
 DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_celestial_hammer_cast_range: |-
   +{s:bonus_range}% Celestial Hammer キャスト範囲/速度
 
 DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_fire_wreath_charges: |-
   {s:value} Starbreaker チャージ
+
+DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_solar_guardian_cooldown: |-
+  -{s:bonus_AbilityCooldown}秒Solar Guardianクールダウン
+
+DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_luminosity_attack_count: |-
+  -{s:bonus_attack_count} Luminosity 必要攻撃回数
+
+DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_luminosity_crit: |-
+  +{s:bonus_bonus_damage}% Luminosity クリティカルダメージ
 
 DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_fire_wreath_swipe: |-
   +{s:bonus_swipe_damage} Star Breaker スワイプ/スマッシュダメージ
@@ -21992,8 +22337,26 @@ DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_celestial_hammer_slow: |-
 DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_fire_wreath_aoe: |-
   +{s:value} Starbreaker範囲ダメージ
 
+DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_fire_wreath_stun_duration: |-
+  +{s:bonus_smash_stun_duration}秒Starbreakerスタン効果時間
+
 DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_fire_wreath_cooldown: |-
   -{s:bonus_AbilityCooldown}秒 Starbreaker クールダウン
+
+DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_gleaming_hammer: |-
+  Celestial HammerがSolar Guardianのオーラを放つ
+
+DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_gleaming_hammer_Description: |-
+  範囲{s:bonus_hammer_solar_guardian_radius}。Hammerが落ちている時間が{s:bonus_pause_duration}秒伸びる。ダメージと回復はSolar Guardianの{s:bonus_hammer_solar_guardian_effectiveness_pct}%。
+
+DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_celestial_hammer_targets_allies: |-
+  Celestial Hammerの軌道が味方の移動速度を増加させる
+
+DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_celestial_hammer_targets_allies_Description: |-
+  移動速度スローと同じ値のボーナス移動速度を与える。
+
+DOTA_Tooltip_Ability_special_bonus_unique_dawnbreaker_celestial_hammer_damage: |-
+  +{s:bonus_hammer_damage}% Celestial Hammer軌道/打撃ダメージ
 
 DOTA_Tooltip_ability_marci_grapple: |-
   Dispose
@@ -22090,8 +22453,37 @@ DOTA_Tooltip_modifier_marci_unleash_pulse_silence_Description: |-
 DOTA_Tooltip_ability_marci_companion_run: |-
   Rebound
 
+DOTA_Tooltip_ability_marci_companion_run_Description: |-
+  指定した味方ユニットに飛び移り足場にして、そこから指定した方向に飛び移る。着地時、周囲にいる敵ユニットにダメージとスタンを与える。
+
+  Reboundはオルトキャストが可能で、その場合足場にした味方ユニットも一緒に飛び移る。
+
+  飛び移られた味方ユニットは%ally_buff_duration%秒間、移動速度が%ally_movespeed_pct%%%増加する。
+
+DOTA_Tooltip_ability_marci_companion_run_shard_Description: |-
+  Reboundのダメージを増加させ、敵にキャストできるようになり、キャスト時にスピードブーストを得る。
+
+DOTA_Tooltip_ability_marci_companion_run_Facet_marci_pickmeup: |-
+  Reboundがオルトキャストに設定されている間、Marciは対象の味方を目的地まで投げ飛ばす。その味方は目的地周辺の敵にReboundダメージの%ally_impact_damage_pct%%%分を与える。
+
+  ルートされている味方は投げ飛ばせない。
+
+DOTA_Tooltip_ability_marci_companion_run_Facet_marci_fleeting_fury: |-
+  MarciがUnleashのレベルを獲得している場合、Reboundで着地した時に%postjump_flurry_charges%回のUnleashのコンボを獲得する。Unleashの発動中だった場合、代わりにその効果時間が%postjump_unleash_duration%秒延長される。
+
+  セプターを所持していてもこの効果で発動したコンボにサイレンスは付与されない。
+
 DOTA_Tooltip_ability_marci_companion_run_Lore: |-
   友好的に、あるいは大胆にブーストすることでMarciはいかなる戦いの中にも入り込むことができる。
+
+DOTA_Tooltip_ability_marci_companion_run_Note0: |-
+  Marciが助走をつけている間対象はディスジョイントすることができる。
+
+DOTA_Tooltip_ability_marci_companion_run_Note1: |-
+  スペル反射を誘発しない。
+
+DOTA_Tooltip_ability_marci_companion_run_Note2: |-
+  ルートや拘束を受けている味方はオルトキャストで一緒に飛び移れない。
 
 DOTA_Tooltip_ability_marci_companion_run_impact_damage: |-
   衝撃ダメージ:
@@ -22105,6 +22497,24 @@ DOTA_Tooltip_ability_marci_companion_run_max_jump_distance: |-
 DOTA_Tooltip_ability_marci_special_delivery: |-
   Special Delivery
 
+DOTA_Tooltip_ability_marci_special_delivery_Description: |-
+  Marciは口笛を吹き、自身のクーリエを即座にすぐそばに召喚する。クーリエが泉にいた場合、Marciのスタッシュのアイテムをすべて運んで来る。その後、Marciにすべてのアイテムを渡したあと、自動で泉に帰る。<br><br>パッシブで味方全員のクーリエにボーナス%bonus_levels%レベルとボーナス%bonus_hp_tooltip%目盛り体力を追加する。
+
+DOTA_Tooltip_ability_marci_special_delivery_AbilityCooldown: |-
+  クールダウン:
+
+DOTA_Tooltip_ability_marci_special_delivery_Note0: |-
+  Special Deliveryの口笛のキャストポイントは%abilitycastpoint%秒。
+
+DOTA_Tooltip_ability_marci_special_delivery_Note1: |-
+  クーリエがアイテムを運んだり渡したりしなかった場合、自動で帰らない。
+
+DOTA_Tooltip_modifier_marci_special_delivery_teleport_effect: |-
+  テレポート中
+
+DOTA_Tooltip_modifier_marci_special_delivery_teleport_effect_Description: |-
+  MarciへのSpecial Delivery!
+
 DOTA_Tooltip_modifier_marci_companion_run_ally_movespeed: |-
   Rebound
 
@@ -22117,11 +22527,22 @@ DOTA_Tooltip_Facet_marci_sidekick: |-
 DOTA_Tooltip_Facet_marci_sidekick_Description: |-
   対象の味方を保護し、共有ライフスティールとダメージを与える。効果はMarciと対象が近いほど強くなる。
 
+DOTA_Tooltip_Facet_marci_bodyguard: |-
+  Bodyguardファセット
+
 DOTA_Tooltip_Facet_marci_bodyguard_Description: |-
   対象の味方を保護し、敵が攻撃範囲内にいる場合、味方に向けられた攻撃に対して反撃する。
 
 DOTA_Tooltip_ability_marci_bodyguard: |-
   Bodyguard
+
+DOTA_Tooltip_ability_marci_bodyguard_Description: |-
+  パッシブでMarciはライフスティールとボーナス攻撃ダメージを得る。
+
+  味方ヒーローにキャストも可能で、%max_partner_penalty%%%分の効果のパッシブのライフスティールとボーナス攻撃ダメージを与える。更に、Marciと対象の味方に残量が共有される全ダメージバリアも付与する。このバリアはMarciが敵ヒーローに攻撃するたびに、そのダメージの%shared_barrier_replenish_amount%%%分補充される。
+
+DOTA_Tooltip_ability_marci_bodyguard_Facet_marci_buddy_system: |-
+  Bodyguardの発動中、Marciとその護衛対象は体力の回復をアビリティのレベル毎に%shared_healing_percent%%%共有する。
 
 DOTA_Tooltip_ability_marci_bodyguard_Note0: |-
   Bodyguardは自分自身にキャストすることはできない。
@@ -22129,11 +22550,20 @@ DOTA_Tooltip_ability_marci_bodyguard_Note0: |-
 DOTA_Tooltip_ability_marci_bodyguard_Note1: |-
   ライフスティール効果はクリープに対して%creep_lifesteal_reduction_pct%%%減少する。
 
+DOTA_Tooltip_ability_marci_bodyguard_Note2: |-
+  共有バリアはMarciかパートナーの受けた方のダメージ軽減が適用される。
+
 DOTA_Tooltip_ability_marci_bodyguard_lifesteal_pct: |-
   %ライフスティール:
 
 DOTA_Tooltip_ability_marci_bodyguard_bonus_damage: |-
   %ボーナス基本攻撃力:
+
+DOTA_Tooltip_ability_marci_bodyguard_bodyguard_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_marci_bodyguard_shared_barrier: |-
+  共有バリア量:
 
 DOTA_Tooltip_modifier_marci_bodyguard_self: |-
   Bodyguard
@@ -22143,6 +22573,27 @@ DOTA_Tooltip_modifier_marci_bodyguard_self_Description: |-
 
 DOTA_Tooltip_modifier_marci_bodyguarded: |-
   Bodyguarded
+
+DOTA_Tooltip_modifier_marci_bodyguarded_Description: |-
+  Marciに守られている。このユニットは共有バリアとボーナスライフスティールとボーナスダメージを得ている。
+
+DOTA_Tooltip_Facet_marci_buddy_system: |-
+  Buddy System
+
+DOTA_Tooltip_Facet_marci_buddy_system_Description: |-
+  Bodyguardの発動中、Marciとその護衛対象は体力の回復をアビリティのレベル毎に共有する。
+
+DOTA_Tooltip_Facet_marci_fleeting_fury: |-
+  Fleeting Fury
+
+DOTA_Tooltip_Facet_marci_fleeting_fury_Description: |-
+  Reboundで着地した時、MarciはUnleashのコンボを獲得する。 
+
+DOTA_Tooltip_Facet_marci_pickmeup: |-
+  Pick-me-up
+
+DOTA_Tooltip_Facet_marci_pickmeup_Description: |-
+  Reboundがオルトキャスト可能になり、Marciだけでなく対象の味方も目的地へジャンプするようになる。
 
 DOTA_Tooltip_modifier_marci_dispose_debuff: |-
   Disposed
@@ -22155,6 +22606,9 @@ DOTA_Tooltip_ability_special_bonus_unique_marci_lunge_ally_absorb: |-
 
 DOTA_Tooltip_ability_special_bonus_unique_marci_lunge_damage: |-
   +{s:value} Reboundダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_marci_lunge_range: |-
+  +{s:bonus_max_jump_distance} Reboundキャスト/ジャンプ距離
 
 DOTA_Tooltip_ability_special_bonus_unique_marci_lunge_movespeed: |-
   +{s:bonus_ally_movespeed_pct}% Rebound移動速度ボーナス
@@ -22177,6 +22631,9 @@ DOTA_Tooltip_ability_special_bonus_unique_marci_unleash_pulse_lunge_refresh: |-
 DOTA_Tooltip_ability_special_bonus_unique_marci_unleash_silence: |-
   {s:value}秒 Unleashパルスサイレンス
 
+DOTA_Tooltip_ability_special_bonus_unique_marci_guardian_lifesteal: |-
+  +{s:bonus_lifesteal_pct}% Bodyguardライフスティール
+
 DOTA_Tooltip_ability_special_bonus_unique_marci_guardian_lifesteal_variant_marci_bodyguard: |-
   +{s:bonus_lifesteal_pct}% Bodyguard ライフスティール
 
@@ -22192,8 +22649,20 @@ DOTA_Tooltip_ability_special_bonus_unique_marci_unleash_speed: |-
 DOTA_Tooltip_ability_special_bonus_unique_marci_unleash_extend_duration: |-
   キル時Unleash効果時間{s:bonus_extend_duration}秒延長
 
+DOTA_Tooltip_ability_special_bonus_unique_marci_guardian_damage: |-
+  +{s:bonus_bonus_damage}% Bodyguardダメージ
+
 DOTA_Tooltip_ability_special_bonus_unique_marci_guardian_damage_facet_marci_bodyguard: |-
   +{s:bonus_bonus_damage}% Bodyguard ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_marci_dispose_slow: |-
+  +{s:bonus_debuff_duration}秒Disposeスロー効果時間
+
+DOTA_Tooltip_ability_special_bonus_unique_marci_rebound_radius: |-
+  +{s:bonus_landing_radius} Rebound着地距離
+
+DOTA_Tooltip_ability_special_bonus_unique_marci_guardian_strong_dispel: |-
+  Bodyguard強化ディスペル
 
 dota_hud_error_no_uproar_stacks: |-
   Uproarのスタックがない！
@@ -22203,6 +22672,9 @@ DOTA_Tooltip_ability_primal_beast_trample: |-
 
 DOTA_Tooltip_ability_primal_beast_trample_Description: |-
   Primal Beastはすべてを踏み潰す。%step_distance%ユニット移動する度に、周囲のすべての敵にダメージを与える。与えるダメージはPrimal Beastの攻撃力に依存する。効果時間中、Primal Beastはディスアームとなる。
+
+DOTA_Tooltip_ability_primal_beast_trample_Facet_primal_beast_romp_n_stomp: |-
+  Trampleの発動中にPrimal Beastとその味方にボーナス移動速度を与える。
 
 DOTA_Tooltip_ability_primal_beast_trample_Lore: |-
   この世界に来た彼を通してその種の大きさついて推測することは可能である。もちろん、この種が目に入るものすべてを食べ、目に入らないもののほとんどを破壊してしまわなければ、観察は容易である。
@@ -22225,6 +22697,9 @@ DOTA_Tooltip_modifier_primal_beast_trample: |-
 DOTA_Tooltip_modifier_primal_beast_trample_Description: |-
   歩く度に周囲にダメージを与える。
 
+DOTA_Tooltip_modifier_primal_beast_trample_Note0: |-
+  ブレイクするとRomp n' Stompの移動速度オーラが無効になる。
+
 DOTA_Tooltip_modifier_primal_beast_trample_haste: |-
   Romp n' Stomp
 
@@ -22233,6 +22708,9 @@ DOTA_Tooltip_modifier_primal_beast_trample_haste_Description: |-
 
 DOTA_Tooltip_ability_primal_beast_pulverize: |-
   Pulverize
+
+DOTA_Tooltip_ability_primal_beast_pulverize_Description: |-
+  Primal Beastは怒り、対象の敵を掴んで地面に何度も打ち付け、効果範囲にダメージとミニスタンを与える。連続で攻撃するたびにボーナスダメージを与える。%channel_time%秒持続する。
 
 DOTA_Tooltip_ability_primal_beast_pulverize_Lore: |-
   彼の言葉に真意があるかどうかは定かではないが、強力な握力と敵を粉々に打ち砕くという性質から、彼の意図は十分に伝わってくるというのが大方の見方だ。
@@ -22287,6 +22765,9 @@ DOTA_Tooltip_ability_primal_beast_onslaught_release_Description: |-
 DOTA_Tooltip_ability_primal_beast_rock_throw: |-
   Rock Throw
 
+DOTA_Tooltip_ability_primal_beast_rock_throw_Description: |-
+  指定方向に岩を投げつけ、敵にスタンと(%base_damage% + %damage_str_pct%%% × STR)ダメージを与える。最短距離の内側には岩を投げられない。着弾すると、岩は3つに砕け散り、最初の目標地点後方に着弾する。<br><br>岩がヒーローに当たるたびにUproarスタックが増加する。
+
 DOTA_Tooltip_ability_primal_beast_rock_throw_Lore: |-
   またもや石ころ！
 
@@ -22314,6 +22795,9 @@ DOTA_Tooltip_ability_primal_beast_rock_throw_fragment_impact_radius: |-
 DOTA_Tooltip_ability_special_bonus_unique_primal_beast_trample_attack_damage: |-
   +{s:bonus_attack_damage}% Trample攻撃力の倍率
 
+DOTA_Tooltip_Ability_special_bonus_unique_primal_beast_roar_dispells: |-
+  Uproar自身に基本ディスペル
+
 DOTA_Tooltip_ability_special_bonus_unique_primal_beast_uproar_armor: |-
   +{s:bonus_roared_bonus_armor} Uproarスタック毎アーマー
 
@@ -22338,8 +22822,19 @@ DOTA_Tooltip_Ability_special_bonus_unique_primal_beast_pulverize_pierces_magic_i
 DOTA_Tooltip_Ability_special_bonus_unique_primal_beast_pulverize_pierces_magic_immunity_Description: |-
   ダメージタイプはピュアになる
 
+DOTA_Tooltip_Ability_special_bonus_unique_primal_beast_colossal_trample: |-
+  Trample中Colossalボーナス{s:bonus_trample_bonus}倍
+
 DOTA_Tooltip_ability_primal_beast_uproar: |-
   Uproar
+
+DOTA_Tooltip_ability_primal_beast_uproar_Description: |-
+  Primal Beastの荒い気性により、敵ヒーローから%damage_limit%以上のダメージを受けるたびに、Uproarのスタックを獲得する。
+
+  発動時、周囲の敵にスローを与え、%roar_duration%秒間スタック数に応じた攻撃力、アーマーを付与する咆哮を放つ。
+
+DOTA_Tooltip_ability_primal_beast_uproar_Note0: |-
+  自身へのダメージでUproarのスタックを獲得することはできない。
 
 DOTA_Tooltip_ability_primal_beast_uproar_Lore: |-
   霧の森に現れたときから、すでに壊れた結界と鎖に覆われていたが、これ以上服従させることは許されない。
