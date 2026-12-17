@@ -8297,6 +8297,9 @@ DOTA_Tooltip_ability_puck_illusory_orb_Description: |-
 DOTA_Tooltip_ability_puck_illusory_orb_abilitydraft_note: |-
   アビリティドラフトでのみ、Illusory Orbのオーブが飛んでいる間はEthernal Jauntと入れ替わる。
 
+DOTA_Tooltip_ability_puck_illusory_orb_Note0: |-
+  Illusory Orbは射出中に上空視界を得る。
+
 DOTA_Tooltip_ability_puck_illusory_orb_Note1: |-
   Ethereal JauntでOrbに移動することで飛翔物体をdisjointできる。
 
@@ -8314,6 +8317,9 @@ DOTA_Tooltip_ability_puck_illusory_orb_radius: |-
 
 DOTA_Tooltip_ability_puck_illusory_orb_max_orb_duration_tooltip: |-
   最大オーブ持続時間:
+
+DOTA_Tooltip_ability_puck_waning_rift: |-
+  Waning Rift
 
 DOTA_Tooltip_ability_puck_waning_rift_Description: |-
   Puckは対象範囲にテレポートして妖精の粉を放出し、付近の敵にダメージとサイレンスを与える。
@@ -8351,6 +8357,9 @@ DOTA_Tooltip_Facet_puck_curveball: |-
 DOTA_Tooltip_Facet_puck_curveball_Description: |-
   PuckはIllusory Orbの軌道を任意の方向に曲げることができるようになり、速く移動し、多くのダメージを与え、長く持つようになる。
 
+DOTA_Tooltip_ability_puck_phase_shift: |-
+  Phase Shift
+
 DOTA_Tooltip_ability_puck_phase_shift_Description: |-
   チャネリング - Puckは一時的に別次元に移動し、害から逃れることができる。
 
@@ -8371,6 +8380,9 @@ DOTA_Tooltip_ability_puck_phase_shift_Note2: |-
 
 DOTA_Tooltip_ability_puck_phase_shift_duration: |-
   効果時間:
+
+DOTA_Tooltip_ability_puck_dream_coil: |-
+  Dream Coil
 
 DOTA_Tooltip_ability_puck_dream_coil_Description: |-
   不安定な魔法のコイルを作成し、敵ヒーローを捕まえてダメージを与える。敵ヒーローが移動してコイルを伸ばすと、コイルは弾けてスタンと追加ダメージを与える。
@@ -8393,11 +8405,17 @@ DOTA_Tooltip_ability_puck_dream_coil_coil_stun_duration: |-
 DOTA_Tooltip_ability_puck_dream_coil_coil_break_damage: |-
   炸裂ダメージ:
 
+DOTA_Tooltip_ability_puck_ethereal_jaunt: |-
+  Ethereal Jaunt
+
 DOTA_Tooltip_ability_puck_ethereal_jaunt_Description: |-
   PuckをIllusory Orbにテレポートさせる。
 
 DOTA_Tooltip_ability_puck_ethereal_jaunt_Lore: |-
   オーブは可能性の卵であり、独自の時間軸に沿って移動する。
+
+DOTA_Tooltip_modifier_puck_phase_shift: |-
+  Phase Shift
 
 DOTA_Tooltip_modifier_puck_phase_shift_Description: |-
   存在の外側に一時的にシフトしている
@@ -8419,6 +8437,9 @@ DOTA_Tooltip_ability_puck_puckish: |-
 
 DOTA_Tooltip_ability_puck_puckish_Description: |-
   Puckが攻撃をディスジョイントするたびに、最大の%mana_and_health_restore_pct%%%分、体力とマナを回復する。また対象スペルをディスジョイントした場合はx%dodged_spell_multiplier%倍回復する。タワーの攻撃に対しては何も起こらない。
+
+DOTA_Tooltip_ability_dazzle_poison_touch: |-
+  Poison Touch
 
 DOTA_Tooltip_ability_dazzle_poison_touch_Description: |-
   複数の敵ユニットへ円錐状に毒を放つ。時間とともに対象にダメージと移動速度減少を与える。対象がDazzleに攻撃されるたびに、効果時間が更新され、移動速度がより減少する。
@@ -8444,6 +8465,9 @@ DOTA_Tooltip_ability_dazzle_poison_touch_duration: |-
 DOTA_Tooltip_ability_dazzle_poison_touch_split_damage: |-
   ばらまきダメージ:
 
+DOTA_Tooltip_ability_dazzle_shallow_grave: |-
+  Shallow Grave
+
 DOTA_Tooltip_ability_dazzle_shallow_grave_Description: |-
   Shallow Graveの祝福を受けた味方は、死に近づいても、その保護の間は死なない。対象の回復量がヒーローのHPに応じて増幅される。
 
@@ -8458,6 +8482,9 @@ DOTA_Tooltip_ability_dazzle_shallow_grave_heal_amplify: |-
 
 DOTA_Tooltip_ability_dazzle_shallow_grave_attack_speed_per_missing_health: |-
   10％減少ごとの攻撃速度:
+
+DOTA_Tooltip_ability_dazzle_shadow_wave: |-
+  Shadow Wave
 
 DOTA_Tooltip_ability_dazzle_shadow_wave_Description: |-
   味方の間に弧を描くような稲妻を送り、近くにいる敵ユニットにダメージを与えながら味方を回復する。 Dazzleは常にShadow Waveによって回復する。
@@ -8964,6 +8991,9 @@ DOTA_Tooltip_ability_lich_frost_shield_Note0: |-
 
 DOTA_Tooltip_ability_lich_frost_shield_Note1: |-
   Frost Shieldは建造物にも使用可能。
+
+DOTA_Tooltip_ability_lich_chain_frost: |-
+  Chain Frost
 
 DOTA_Tooltip_ability_lich_chain_frost_Description: |-
   近くの敵ユニット間を最大%jumps%回バウンドするフロストオーブを放出し、命中するたびにスローとダメージを与える。バウンドする度にダメージが増加する。Chain Frostがバウンドに失敗してもしばらく最後の対象のとどまって、新しいバウンド対象を見つけた時に再度バウンドするようになる。
@@ -10404,6 +10434,9 @@ DOTA_Tooltip_modifier_necrolyte_heartstopper_aura_effect: |-
 DOTA_Tooltip_modifier_necrolyte_heartstopper_aura_effect_Description: |-
   Necrophosの近くにいる間、毎秒一定割合のHPを失う。
 
+DOTA_Tooltip_modifier_necrolyte_reapers_scythe: |-
+  Reaper's Scythe
+
 DOTA_Tooltip_modifier_necrolyte_reapers_scythe_Description: |-
   死神の前で凍りついた。
 
@@ -10446,6 +10479,9 @@ DOTA_Tooltip_ability_slardar_seaborn_sentinel_river_damage_pct: |-
 DOTA_Tooltip_ability_slardar_seaborn_sentinel_scepter_description: |-
   水たまり、川や水流にいる間、追加の体力自然回復、アーマー、異常耐性を得る。水たまりや水流の半径を%scepter_puddle_radius_tooltip%%%広くし、効果時間を%scepter_puddle_duration_increase_tooltip%秒長くする。
 
+DOTA_Tooltip_ability_slardar_sprint: |-
+  Guardian Sprint
+
 DOTA_Tooltip_ability_slardar_sprint_Description: |-
   Slardarは滑って移動するようになり、移動速度が増加してユニットをすり抜けて移動できるようになる。また発動時、Slardarは%speed_burst_max_duration%秒間、%slow_resistance_tooltip%%%のスロー耐性も獲得する。このスロー耐性はその後、移動速度上昇の残り時間とともに徐々に減っていく。
 
@@ -10460,6 +10496,9 @@ DOTA_Tooltip_ability_slardar_sprint_bonus_speed: |-
 
 DOTA_Tooltip_ability_slardar_sprint_duration: |-
   効果時間:
+
+DOTA_Tooltip_ability_slardar_slithereen_crush: |-
+  Slithereen Crush
 
 DOTA_Tooltip_ability_slardar_slithereen_crush_Description: |-
   地面を叩きつけ、周囲に水たまりをつくり、近くの敵ユニットにダメージとスタンを与える。スタンの後、スローを与える。
@@ -10497,6 +10536,9 @@ DOTA_Tooltip_ability_slardar_slithereen_crush_puddle_radius: |-
 DOTA_Tooltip_ability_slardar_slithereen_crush_shard_amp_duration: |-
   HAZE効果時間:
 
+DOTA_Tooltip_ability_slardar_bash: |-
+  Bash of the Deep
+
 DOTA_Tooltip_ability_slardar_bash_Description: |-
   %attack_count%回の攻撃後、次の攻撃はバッシュが発生する。
 
@@ -10511,6 +10553,9 @@ DOTA_Tooltip_ability_slardar_bash_bonus_damage: |-
 
 DOTA_Tooltip_ability_slardar_bash_duration: |-
   バッシュ効果時間:
+
+DOTA_Tooltip_ability_slardar_amplify_damage: |-
+  Corrosive Haze
 
 DOTA_Tooltip_ability_slardar_amplify_damage_Description: |-
   敵のアーマーを減少させ物理ダメージを増幅し、対象のTrue Sightを得て不可視を看破する。敵ユニットは背後に水の軌道を残す。
@@ -10536,11 +10581,21 @@ DOTA_Tooltip_modifier_slardar_seaborn_sentinel_river: |-
 DOTA_Tooltip_modifier_slardar_seaborn_sentinel_river_Description: |-
   追加の移動速度、体力自然回復、攻撃ダメージ、アーマーを得ている。更にAghanim's Scepterを持っているなら追加の異常耐性を得る。
 
+DOTA_Tooltip_modifier_slardar_sprint: |-
+  Guardian Sprint
+
 DOTA_Tooltip_modifier_slardar_sprint_Description: |-
   %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度増加。
 
 DOTA_Tooltip_modifier_slardar_amplify_damage: |-
   Corrosive Haze
+
+DOTA_Tooltip_modifier_slardar_amplify_damage_Description: |-
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少する。
+  SlardarにTrue Sightを与える。
+
+DOTA_Tooltip_modifier_slithereen_crush: |-
+  Slithereen Crush
 
 DOTA_Tooltip_modifier_slardar_bash_active: |-
   Bash of the Deep
@@ -21646,6 +21701,9 @@ DOTA_Tooltip_ability_medusa_mana_shield_Facet_medusa_mana_pact: |-
 
 DOTA_Tooltip_ability_medusa_stone_gaze: |-
   Stone Gaze
+
+DOTA_Tooltip_ability_medusa_stone_gaze_Description: |-
+  Medusaの方を向いている敵ユニットは移動速度と攻撃速度が遅くなり、合計 %face_duration%秒間Medusaの方を向くとそのユニットは石化する。石化したユニットはスタンし、受ける物理ダメージが増加する。
 
 DOTA_Tooltip_ability_medusa_stone_gaze_Note0: |-
   Stone Gazeを発動中でも他のユニットのStone Gazeの影響を受ける。
@@ -38878,6 +38936,15 @@ DOTA_Tooltip_ability_satyr_trickster_purge_Description: |-
 
   ディスペルタイプ: 基本ディスペル
 
+DOTA_Tooltip_ability_satyr_trickster_purge_duration: |-
+  効果時間:
+
+DOTA_Tooltip_modifier_satyr_trickster_purge: |-
+  Purge
+
+DOTA_Tooltip_modifier_satyr_trickster_purge_Description: |-
+  移動速度が %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% 減少する。
+
 DOTA_Tooltip_ability_satyr_soulstealer_mana_burn: |-
   Mana Burn
 
@@ -38886,6 +38953,12 @@ DOTA_Tooltip_ability_satyr_soulstealer_mana_burn_Description: |-
 
 DOTA_Tooltip_ability_satyr_hellcaller_shockwave: |-
   Shockwave
+
+DOTA_Tooltip_ability_satyr_hellcaller_shockwave_Description: |-
+  Satyr Tormenter の涙は地下世界へつながる不安定な裂け目を開き、地平を一直線に移動する衝撃波を作り出し、当たった敵にダメージを与える。
+
+DOTA_Tooltip_ability_satyr_hellcaller_shockwave_distance: |-
+  衝撃波の距離:
 
 DOTA_Tooltip_ability_satyr_hellcaller_unholy_aura: |-
   Unholy Aura
@@ -38947,6 +39020,9 @@ DOTA_Tooltip_ability_mud_golem_hurl_boulder_damage: |-
 DOTA_Tooltip_ability_mud_golem_hurl_boulder_damage_creeps: |-
   クリープへのダメージ:
 
+DOTA_Tooltip_ability_mud_golem_hurl_boulder_duration: |-
+  スタン時間:
+
 DOTA_Tooltip_ability_mud_golem_rock_destroy: |-
   Shard Split
 
@@ -38971,8 +39047,20 @@ DOTA_Tooltip_modifier_mud_golem_rock_destroy_Description: |-
 DOTA_Tooltip_ability_harpy_storm_chain_lightning: |-
   Chain Lightning
 
+DOTA_Tooltip_ability_harpy_storm_chain_lightning_Description: |-
+  Harpy Stormcrafter は高圧の電気ボルトを対象の敵に向けて放ち、ダメージを与える。電気ボルトは対象の近くにいる他の敵にも跳弾するが、跳弾毎に与えるダメージは減る。
+
+DOTA_Tooltip_ability_harpy_storm_chain_lightning_initial_damage: |-
+  初期ダメージ:
+
+DOTA_Tooltip_ability_harpy_storm_chain_lightning_jump_range: |-
+  跳弾範囲:
+
 DOTA_Tooltip_ability_harpy_storm_chain_lightning_damage_percent_loss: |-
   %跳弾ごとのダメージ減少率:
+
+DOTA_Tooltip_ability_harpy_storm_chain_lightning_max_targets: |-
+  最大対象数:
 
 DOTA_Tooltip_ability_harpy_scout_take_off: |-
   Take Off
@@ -38998,6 +39086,9 @@ DOTA_Tooltip_ability_black_dragon_splash_attack: |-
 DOTA_Tooltip_ability_black_dragon_splash_attack_Description: |-
   Black Dragonの爆発的な攻撃は周囲の全ての敵に伝わる。
 
+DOTA_Tooltip_ability_black_dragon_splash_attack_range: |-
+  範囲:
+
 DOTA_Tooltip_ability_black_dragon_splash_attack_damage_percent: |-
   %ダメージ:
 
@@ -39016,6 +39107,9 @@ DOTA_Tooltip_ability_black_dragon_dragonhide_aura_radius: |-
 DOTA_Tooltip_modifier_black_dragon_dragonhide_aura_bonus: |-
   Dragonhide Aura
 
+DOTA_Tooltip_modifier_black_dragon_dragonhide_aura_bonus_Description: |-
+  アーマーが %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS% 増加する.
+
 DOTA_Tooltip_ability_black_dragon_fireball: |-
   Searing Swoop
 
@@ -39024,6 +39118,15 @@ DOTA_Tooltip_ability_black_dragon_fireball_Description: |-
 
 DOTA_Tooltip_ability_black_dragon_fireball_radius: |-
   範囲:
+
+DOTA_Tooltip_ability_black_dragon_fireball_damage: |-
+  秒間ダメージ:
+
+DOTA_Tooltip_ability_black_dragon_fireball_burn_interval: |-
+  燃焼間隔:
+
+DOTA_Tooltip_ability_black_dragon_fireball_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_black_dragon_fireball_dive_length: |-
   ダイブの長さ:
@@ -39051,6 +39154,15 @@ DOTA_Tooltip_ability_blue_dragonspawn_overseer_evasion_evasion_chance_pct: |-
 
 DOTA_Tooltip_ability_blue_dragonspawn_overseer_devotion_aura_bonus_armor: |-
   ボーナスアーマー:
+
+DOTA_Tooltip_ability_blue_dragonspawn_overseer_devotion_aura_radius: |-
+  範囲:
+
+DOTA_Tooltip_modifier_blue_dragonspawn_overseer_devotion_aura_bonus: |-
+  Guardian Aura
+
+DOTA_Tooltip_modifier_blue_dragonspawn_overseer_devotion_aura_bonus_Description: |-
+  アーマーが %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS% 増加する。
 
 DOTA_Tooltip_ability_big_thunder_lizard_slam: |-
   Slam
