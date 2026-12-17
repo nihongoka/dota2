@@ -316,6 +316,489 @@ dota_ability_variable_damage_universal_hero: |-
 "npc_dota_hero_morphling:n": |-
   Morphling
 
+"npc_dota_hero_morphling__en:n": |-
+  Morphling
+
+"npc_dota_hero_morphling_carnival:n": |-
+  Morphlingオートマトン
+
+"npc_dota_hero_morphling_carnival_en:n": |-
+  Morphlingオートマトン
+
+"npc_dota_hero_zuus:n": |-
+  Zeus
+
+"npc_dota_hero_zuus__en:n": |-
+  Zeus
+
+"npc_dota_hero_tiny:n": |-
+  Tiny
+
+"npc_dota_hero_tiny__en:n": |-
+  Tiny
+
+"npc_dota_hero_puck:n": |-
+  Puck
+
+"npc_dota_hero_puck__en:n": |-
+  Puck
+
+"npc_dota_hero_windrunner:n": |-
+  Windranger
+
+"npc_dota_hero_windrunner__en:n": |-
+  Windranger
+
+"npc_dota_hero_lich:n": |-
+  Lich
+
+"npc_dota_hero_lich__en:n": |-
+  Lich
+
+"npc_dota_hero_lich_carnival:n": |-
+  Lichオートマトン
+
+"npc_dota_hero_lich_carnival_en:n": |-
+  Lichオートマトン
+
+"npc_dota_hero_shadow_shaman:n": |-
+  Shadow Shaman
+
+"npc_dota_hero_shadow_shaman__en:n": |-
+  Shadow Shaman
+
+"npc_dota_hero_riki:n": |-
+  Riki
+
+"npc_dota_hero_riki__en:n": |-
+  Riki
+
+"npc_dota_hero_enigma:n": |-
+  Enigma
+
+"npc_dota_hero_enigma__en:n": |-
+  Enigma
+
+"npc_dota_hero_tinker:n": |-
+  Tinker
+
+"npc_dota_hero_tinker__en:n": |-
+  Tinker
+
+"npc_dota_hero_sniper:n": |-
+  Sniper
+
+"npc_dota_hero_sniper__en:n": |-
+  Sniper
+
+"npc_dota_hero_necrolyte:n": |-
+  Necrophos
+
+"npc_dota_hero_necrolyte__en:n": |-
+  Necrophos
+
+"npc_dota_hero_warlock:n": |-
+  Warlock
+
+"npc_dota_hero_warlock__en:n": |-
+  Warlock
+
+"npc_dota_hero_beastmaster:n": |-
+  Beastmaster
+
+"npc_dota_hero_beastmaster__en:n": |-
+  Beastmaster
+
+"npc_dota_hero_venomancer:n": |-
+  Venomancer
+
+"npc_dota_hero_venomancer__en:n": |-
+  Venomancer
+
+"npc_dota_hero_faceless_void:n": |-
+  Faceless Void
+
+"npc_dota_hero_faceless_void__en:n": |-
+  Faceless Void
+
+"npc_dota_hero_death_prophet:n": |-
+  Death Prophet
+
+"npc_dota_hero_death_prophet__en:n": |-
+  Death Prophet
+
+"npc_dota_hero_pugna:n": |-
+  Pugna
+
+"npc_dota_hero_pugna__en:n": |-
+  Pugna
+
+"npc_dota_hero_pugna_carnival:n": |-
+  Pugnaオートマトン
+
+"npc_dota_hero_pugna_carnival_en:n": |-
+  Pugnaオートマトン
+
+"npc_dota_hero_templar_assassin:n": |-
+  Templar Assassin
+
+"npc_dota_hero_templar_assassin__en:n": |-
+  Templar Assassin
+
+"npc_dota_hero_viper:n": |-
+  Viper
+
+"npc_dota_hero_viper__en:n": |-
+  Viper
+
+"npc_dota_hero_luna:n": |-
+  Luna
+
+"npc_dota_hero_luna__en:n": |-
+  Luna
+
+"npc_dota_hero_dragon_knight:n": |-
+  Dragon Knight
+
+"npc_dota_hero_dragon_knight__en:n": |-
+  Dragon Knight
+
+"npc_dota_hero_dragon_knight_persona1:n": |-
+  Dragon Knight (Dragon's Blood)
+
+"npc_dota_hero_dragon_knight_persona1__en:n": |-
+  Dragon Knight (Dragon's Blood)
+
+"npc_dota_hero_dazzle:n": |-
+  Dazzle
+
+"npc_dota_hero_dazzle__en:n": |-
+  Dazzle
+
+"npc_dota_hero_rattletrap:n": |-
+  Clockwerk
+
+"npc_dota_hero_rattletrap__en:n": |-
+  Clockwerk
+
+"npc_dota_hero_leshrac:n": |-
+  Leshrac
+
+"npc_dota_hero_leshrac__en:n": |-
+  Leshrac
+
+"npc_dota_hero_furion:n": |-
+  Nature's Prophet
+
+"npc_dota_hero_furion__en:n": |-
+  Nature's Prophet
+
+"npc_dota_hero_life_stealer:n": |-
+  Lifestealer
+
+"npc_dota_hero_life_stealer__en:n": |-
+  Lifestealer
+
+"npc_dota_hero_life_stealer_carnival:n": |-
+  Lifestealerオートマトン
+
+"npc_dota_hero_life_stealer_carnival_en:n": |-
+  Lifestealerオートマトン
+
+"npc_dota_hero_dark_seer:n": |-
+  Dark Seer
+
+"npc_dota_hero_dark_seer__en:n": |-
+  Dark Seer
+
+"npc_dota_hero_clinkz:n": |-
+  Clinkz
+
+"npc_dota_hero_clinkz__en:n": |-
+  Clinkz
+
+"npc_dota_hero_omniknight:n": |-
+  Omniknight
+
+"npc_dota_hero_omniknight__en:n": |-
+  Omniknight
+
+"npc_dota_hero_enchantress:n": |-
+  Enchantress
+
+"npc_dota_hero_enchantress__en:n": |-
+  Enchantress
+
+"npc_dota_hero_huskar:n": |-
+  Huskar
+
+"npc_dota_hero_huskar__en:n": |-
+  Huskar
+
+"npc_dota_hero_night_stalker:n": |-
+  Night Stalker
+
+"npc_dota_hero_night_stalker__en:n": |-
+  Night Stalker
+
+"npc_dota_hero_broodmother:n": |-
+  Broodmother
+
+"npc_dota_hero_broodmother__en:n": |-
+  Broodmother
+
+"npc_dota_hero_bounty_hunter:n": |-
+  Bounty Hunter
+
+"npc_dota_hero_bounty_hunter__en:n": |-
+  Bounty Hunter
+
+"npc_dota_hero_weaver:n": |-
+  Weaver
+
+"npc_dota_hero_weaver__en:n": |-
+  Weaver
+
+"npc_dota_hero_jakiro:n": |-
+  Jakiro
+
+"npc_dota_hero_jakiro__en:n": |-
+  Jakiro
+
+"npc_dota_hero_batrider:n": |-
+  Batrider
+
+"npc_dota_hero_batrider__en:n": |-
+  Batrider
+
+"npc_dota_hero_chen:n": |-
+  Chen
+
+"npc_dota_hero_chen__en:n": |-
+  Chen
+
+"npc_dota_hero_spectre:n": |-
+  Spectre
+
+"npc_dota_hero_spectre__en:n": |-
+  Spectre
+
+"npc_dota_hero_doom_bringer:n": |-
+  Doom
+
+"npc_dota_hero_doom_bringer__en:n": |-
+  Doom
+
+"npc_dota_hero_ancient_apparition:n": |-
+  Ancient Apparition
+
+"npc_dota_hero_ancient_apparition__en:n": |-
+  Ancient Apparition
+
+"npc_dota_hero_ursa:n": |-
+  Ursa
+
+"npc_dota_hero_ursa__en:n": |-
+  Ursa
+
+"npc_dota_hero_spirit_breaker:n": |-
+  Spirit Breaker
+
+"npc_dota_hero_spirit_breaker__en:n": |-
+  Spirit Breaker
+
+"npc_dota_hero_gyrocopter:n": |-
+  Gyrocopter
+
+"npc_dota_hero_gyrocopter__en:n": |-
+  Gyrocopter
+
+"npc_dota_hero_alchemist:n": |-
+  Alchemist
+
+"npc_dota_hero_alchemist__en:n": |-
+  Alchemist
+
+"npc_dota_hero_invoker:n": |-
+  Invoker
+
+"npc_dota_hero_invoker__en:n": |-
+  Invoker
+
+"npc_dota_hero_invoker_persona1:n": |-
+  Invoker (Kid)
+
+"npc_dota_hero_invoker_persona1__en:n": |-
+  Invoker (Kid)
+
+"npc_dota_hero_silencer:n": |-
+  Silencer
+
+"npc_dota_hero_silencer__en:n": |-
+  Silencer
+
+"npc_dota_hero_obsidian_destroyer:n": |-
+  Outworld Destroyer
+
+"npc_dota_hero_obsidian_destroyer__en:n": |-
+  Outworld Destroyer
+
+"npc_dota_hero_lycan:n": |-
+  Lycan
+
+"npc_dota_hero_lycan__en:n": |-
+  Lycan
+
+"npc_dota_hero_brewmaster:n": |-
+  Brewmaster
+
+"npc_dota_hero_brewmaster__en:n": |-
+  Brewmaster
+
+"npc_dota_hero_shadow_demon:n": |-
+  Shadow Demon
+
+"npc_dota_hero_shadow_demon__en:n": |-
+  Shadow Demon
+
+"npc_dota_hero_lone_druid:n": |-
+  Lone Druid
+
+"npc_dota_hero_lone_druid__en:n": |-
+  Lone Druid
+
+"npc_dota_hero_chaos_knight:n": |-
+  Chaos Knight
+
+"npc_dota_hero_chaos_knight__en:n": |-
+  Chaos Knight
+
+"npc_dota_hero_treant:n": |-
+  Treant Protector
+
+"npc_dota_hero_treant__en:n": |-
+  Treant Protector
+
+"npc_dota_hero_meepo:n": |-
+  Meepo
+
+"npc_dota_hero_meepo__en:n": |-
+  Meepo
+
+"npc_dota_hero_ogre_magi:n": |-
+  Ogre Magi
+
+"npc_dota_hero_ogre_magi__en:n": |-
+  Ogre Magi
+
+"npc_dota_hero_undying:n": |-
+  Undying
+
+"npc_dota_hero_undying__en:n": |-
+  Undying
+
+"npc_dota_hero_rubick:n": |-
+  Rubick
+
+"npc_dota_hero_rubick__en:n": |-
+  Rubick
+
+"npc_dota_hero_disruptor:n": |-
+  Disruptor
+
+"npc_dota_hero_disruptor__en:n": |-
+  Disruptor
+
+"npc_dota_hero_nyx_assassin:n": |-
+  Nyx Assassin
+
+"npc_dota_hero_nyx_assassin__en:n": |-
+  Nyx Assassin
+
+"npc_dota_hero_naga_siren:n": |-
+  Naga Siren
+
+"npc_dota_hero_naga_siren__en:n": |-
+  Naga Siren
+
+"npc_dota_hero_keeper_of_the_light:n": |-
+  Keeper of the Light
+
+"npc_dota_hero_keeper_of_the_light__en:n": |-
+  Keeper of the Light
+
+"npc_dota_hero_visage:n": |-
+  Visage
+
+"npc_dota_hero_visage__en:n": |-
+  Visage
+
+"npc_dota_hero_wisp:n": |-
+  Io
+
+"npc_dota_hero_wisp__en:n": |-
+  Io
+
+"npc_dota_hero_slark:n": |-
+  Slark
+
+"npc_dota_hero_slark__en:n": |-
+  Slark
+
+"npc_dota_hero_medusa:n": |-
+  Medusa
+
+"npc_dota_hero_medusa__en:n": |-
+  Medusa
+
+"npc_dota_hero_troll_warlord:n": |-
+  Troll Warlord
+
+"npc_dota_hero_troll_warlord__en:n": |-
+  Troll Warlord
+
+"npc_dota_hero_centaur:n": |-
+  Centaur Warrunner
+
+"npc_dota_hero_centaur__en:n": |-
+  Centaur Warrunner
+
+"npc_dota_hero_magnataur:n": |-
+  Magnus
+
+"npc_dota_hero_magnataur__en:n": |-
+  Magnus
+
+"npc_dota_hero_shredder:n": |-
+  Timbersaw
+
+"npc_dota_hero_shredder__en:n": |-
+  Timbersaw
+
+"npc_dota_hero_bristleback:n": |-
+  Bristleback
+
+"npc_dota_hero_bristleback__en:n": |-
+  Bristleback
+
+"npc_dota_hero_bristleback_carnival:n": |-
+  Bristlebackオートマトン
+
+"npc_dota_hero_bristleback_carnival_en:n": |-
+  Bristlebackオートマトン
+
+"npc_dota_hero_tusk:n": |-
+  Tusk
+
+"npc_dota_hero_tusk__en:n": |-
+  Tusk
+
+"npc_dota_hero_skywrath_mage:n": |-
+  Skywrath Mage
+
+"npc_dota_hero_skywrath_mage__en:n": |-
+  Skywrath Mage
+
 "npc_dota_hero_kez:n": |-
   Kez
 
