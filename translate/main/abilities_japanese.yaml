@@ -10040,14 +10040,137 @@ DOTA_Tooltip_ability_dragon_knight_breathe_fire_Facet_dragon_knight_corrosive_dr
 DOTA_Tooltip_ability_dragon_knight_dragon_tail: |-
   Dragon Tail
 
+DOTA_Tooltip_ability_dragon_knight_dragon_tail_Description: |-
+  Dragon Knightは敵ユニットをシールドで殴りつけ、その敵と周囲のユニットにダメージとスタンを与える。
+
 DOTA_Tooltip_ability_dragon_knight_dragon_tail_damage: |-
   ダメージ:
+
+DOTA_Tooltip_ability_dragon_knight_dragon_tail_aoe: |-
+  範囲:
+
+DOTA_Tooltip_ability_dragon_knight_dragon_tail_Facet_dragon_knight_corrosive_dragon: |-
+  ダメージタイプを物理に変更する。
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood: |-
+  Dragon Blood
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_Description: |-
+  ドラゴンの生き血がDragon Knightの体力自然回復とアーマーを強化する。  <br><br>Elder Dragon From時はこの効果は%regen_and_armor_multiplier_during_dragon_form%%%強化される。
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_armor: |-
+  ボーナスアーマー:
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_health_regen: |-
+  ボーナス体力自然回復:
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_Facet_dragon_knight_corrosive_dragon: |-
+  攻撃が致命的な毒で満たされ、敵のユニットや建造物に影響を与えるようになり、アーマーを減少させて継続物理ダメージを与えるようになる。
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_Facet_dragon_knight_fire_dragon: |-
+  攻撃は追加の魔法ダメージを敵に与える。スペルとアイテムの効果範囲が増加する。
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_Facet_dragon_knight_frost_dragon: |-
+  攻撃が霜で満たされ、敵のユニットに移動速度と攻撃速度のスローと、体力回復効果の阻害を与えるようになる。
+
+DOTA_Tooltip_ability_dragon_knight_wyrms_wrath: |-
+  Wyrm's Wrath
+
+DOTA_Tooltip_ability_dragon_knight_wyrms_wrath_Description: |-
+  ドラゴンの生き血がDragon Knightのアビリティとアイテムの効果範囲を広げ、攻撃が敵ユニットに追加の魔法ダメージを与える。
+
+DOTA_Tooltip_ability_dragon_knight_wyrms_wrath_magic_damage: |-
+  魔法ダメージ:
+
+DOTA_Tooltip_ability_dragon_knight_wyrms_wrath_bonus_aoe: |-
+  効果範囲ボーナス:
+
+DOTA_Tooltip_Facet_dragon_knight_corrosive_dragon: |-
+  Corrosive Dragon
+
+DOTA_Tooltip_Facet_dragon_knight_corrosive_dragon_Description: |-
+  Dragon Knightは攻撃に腐食を与えるようになり、Elder Dragon Fromでより強力になる。
+
+DOTA_Tooltip_Facet_dragon_knight_fire_dragon: |-
+  Fire Dragon
+
+DOTA_Tooltip_Facet_dragon_knight_fire_dragon_Description: |-
+  Dragon Knightの攻撃は追加の魔法ダメージを与えるようになる。Dragon KnightのアビリティはElder Dragon Form中、範囲が広くなり強化される。
+
+DOTA_Tooltip_Facet_dragon_knight_frost_dragon: |-
+  Frost Dragon
+
+DOTA_Tooltip_Facet_dragon_knight_frost_dragon_Description: |-
+  Dragon Knightの攻撃はスローと回復阻害を与えるようになり、Elder Dragon Fromでより強力になる。
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_corrosive_breath_damage: |-
+  CORROSIVE秒間ダメージ
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_corrosive_breath_duration: |-
+  CORROSIVE効果時間:
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_corrosive_breath_armor_reduction: |-
+  CORROSIVEアーマー減少:
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_magic_damage: |-
+  魔法ダメージ:
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_bonus_aoe: |-
+  効果範囲ボーナス:
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_frost_bonus_movement_speed: |-
+  %FROST移動速度スロー:
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_frost_bonus_attack_speed: |-
+  FROST攻撃速度スロー:
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_frost_duration: |-
+  FROST効果時間:
+
+DOTA_Tooltip_ability_dragon_knight_dragon_blood_frost_healing_reduction: |-
+  %FROST体力回復阻害:
 
 DOTA_Tooltip_ability_dragon_knight_elder_dragon_form: |-
   Elder Dragon Form
 
+DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_Description: |-
+  Dragon Knightは偉大なるドラゴンに変身して、アビリティの射程を伸ばし、ボーナス移動速度を得て、追加効果付きのレンジ攻撃になる。  ドラゴンの種類はレベルごとに進化する。追加効果は蓄積されていく。<br><br>レベル1 <font color="#9acd32">Green</font>: 攻撃が敵や敵の建造物を腐食するようになり、持続ダメージを与える。<br><br>レベル2 <font color="#FF0000">Red</font>: 攻撃がスプラッシュするようになり、範囲攻撃になる。<br><br>レベル3 <font color="#87ceeb">Blue</font>: 攻撃に凍結を付与し、デバフ耐性を貫通する移動速度と攻撃速度のスローを与えるようになる。
+
+DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_scepter_description: |-
+  Dragon Formのレベルを1増やし、地形無視とボーナス魔法耐性と他のボーナスを強化するレベル4のBlack Dragonを追加する。
+
+DOTA_Tooltip_ability_dragon_knight_elder_Dragon_form_bonus_ability_cast_range: |-
+  ボーナスアビリティ射程:
+
+DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_corrosive_duration: |-
+  <font color="#9acd32">腐食持続時間:</font>
+
+DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_corrosive_damage_per_second: |-
+  <font color="#9acd32">腐食ダメージ:</font>
+
+DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_ranged_splash_damage_pct: |-
+  %<font color="#FF0000">スプラッシュダメージ:</font>
+
+DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_ranged_splash_radius: |-
+  <font color="#FF0000">スプラッシュ範囲:</font>
+
+DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_frost_duration: |-
+  <font color="#87ceeb">凍結効果時間:</font>
+
+DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_frost_bonus_movement_speed: |-
+  %<font color="#87ceeb">凍結移動速度スロー:</font>
+
+DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_frost_bonus_attack_speed: |-
+  <font color="#87ceeb">凍結攻撃速度スロー:</font>
+
 DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_abilitydraft_note: |-
   シャード: Grants Fireball
+
+DOTA_Tooltip_ability_dragon_knight_fireball_Description: |-
+  炎の海を生み出し、敵に持続ダメージを与える。メレー状態の時はキャスト範囲が減少する。
+
+DOTA_Tooltip_ability_dragon_knight_fireball_Facet_dragon_knight_corrosive_dragon: |-
+  ダメージタイプを物理に変更する。
 
 DOTA_Tooltip_ability_dragon_knight_fireball_radius: |-
   範囲:
@@ -10064,17 +10187,44 @@ DOTA_Tooltip_ability_dragon_knight_fireball_linger_duration: |-
 DOTA_Tooltip_ability_dragon_knight_fireball_dragon_form_cast_range: |-
   ドラゴン時キャスト範囲:
 
+DOTA_Tooltip_ability_dragon_knight_fireball_melee_cast_range: |-
+  メレー時キャスト範囲:
+
+DOTA_Tooltip_modifier_dragon_knight_dragon_form: |-
+  Dragon
+
+DOTA_Tooltip_modifier_dragon_knight_dragon_form_Description: |-
+  Dragonに変身中。
+
+DOTA_Tooltip_modifier_dragon_knight_corrosive_breath_dot: |-
+  Corrosive Breath
+
+DOTA_Tooltip_modifier_dragon_knight_corrosive_breath_dot_Description: |-
+  毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージを受けている。
+
+DOTA_Tooltip_modifier_dragon_knight_frost_breath_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%と攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
+
 DOTA_Tooltip_modifier_dragon_knight_black_dragon_tooltip: |-
   Black Dragon
 
 DOTA_Tooltip_modifier_dragon_knight_black_dragon_tooltip_Description: |-
   Wyrm's Wrathの効果が増加し、地形を無視して移動できる。
 
+DOTA_Tooltip_modifier_dragonknight_breathefire_reduction: |-
+  Breathe Fire
+
 DOTA_Tooltip_modifier_dragon_knight_fireball_burn: |-
   Fireball
 
 DOTA_Tooltip_modifier_dragon_knight_fireball_burn_Description: |-
   毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージ受けている。
+
+DOTA_Tooltip_ability_dark_seer_vacuum: |-
+  Vacuum
+
+DOTA_Tooltip_ability_dark_seer_ion_shell: |-
+  Ion Shell
 
 DOTA_Tooltip_ability_dark_seer_ion_shell_Description: |-
   対象ユニットを、周囲の敵ユニットにダメージを与えるトゲトゲのシールドで囲む。
@@ -10085,6 +10235,24 @@ DOTA_Tooltip_ability_dark_seer_ion_shell_Note0: |-
 DOTA_Tooltip_ability_dark_seer_ion_shell_Note1: |-
   キャストされた対象にはダメージを与えない。
 
+DOTA_Tooltip_ability_dark_seer_ion_shell_damage_per_second: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_dark_seer_surge: |-
+  Surge
+
+DOTA_Tooltip_ability_dark_seer_wall_of_replica: |-
+  Wall of Replica
+
+DOTA_Tooltip_ability_dark_seer_wall_of_replica_Description: |-
+  指定した方向にねじれた光の壁を作り上げ、それを横切る敵ヒーローにスローとダメージを与え、レプリカを作成する。レプリカはDark Seerが操作できる。レプリカは破壊されるか、壁の効果が終わるまで持続する。
+
+DOTA_Tooltip_ability_dark_seer_wall_of_replica_replica_effectiveness: |-
+  %レプリカアイテム効力:
+
+DOTA_Tooltip_ability_dark_seer_wall_of_replica_wall_damage: |-
+  ダメージ:
+
 DOTA_Tooltip_ability_dark_seer_normal_punch_Description: |-
   次の攻撃がトゥルーストライクとなり、殴った敵の背後に対象のイリュージョンを生成し、直前%recent_duration%秒間の自分の移動距離に応じたダメージとスタンを与える。距離%max_distance%で最大パワーとなる。
 
@@ -10094,8 +10262,23 @@ DOTA_Tooltip_ability_dark_seer_normal_punch_max_stun: |-
 DOTA_Tooltip_ability_dark_seer_normal_punch_knockback_distance: |-
   最大ノックバック距離:
 
+DOTA_Tooltip_ability_dark_seer_normal_punch_illusion_duration: |-
+  レプリカ効果時間:
+
 DOTA_Tooltip_ability_dark_seer_normal_punch_max_damage: |-
   最大ダメージ:
+
+DOTA_Tooltip_ability_dark_seer_normal_punch_replica_effectiveness: |-
+  %レプリカアイテム効力:
+
+DOTA_Tooltip_modifier_dark_seer_vacuum: |-
+  Vacuum
+
+DOTA_Tooltip_modifier_dark_seer_ion_shell: |-
+  Ion Shell
+
+DOTA_Tooltip_modifier_dark_seer_surge: |-
+  Surge
 
 DOTA_Tooltip_modifier_dark_seer_surge_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_ABSOLUTE_MIN%に増加している。
@@ -10109,17 +10292,61 @@ DOTA_Tooltip_modifier_dark_seer_surge_trail: |-
 DOTA_Tooltip_modifier_dark_seer_surge_trail_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少しており、周期的にダメージを受ける。
 
+DOTA_Tooltip_ability_dark_seer_mental_fortitude: |-
+  Mental Fortitude
+
+DOTA_Tooltip_ability_dark_seer_mental_fortitude_Description: |-
+  Dark SeerのIntelligenceはStrengthとAgilityの平均より低くならない。
+
+DOTA_Tooltip_Ability_dark_seer_mental_fortitude_str_agi_average_tooltip: |-
+  最小INT:
+
+DOTA_Tooltip_ability_dark_seer_mental_fortitude_Note0: |-
+  StrengthとAgilityの平均がIntelligenceより高い場合、同じになるようにボーナスを得る。
+
+DOTA_Tooltip_ability_dark_seer_aggrandize: |-
+  Quick Wit
+
+DOTA_Tooltip_ability_dark_seer_aggrandize_Description: |-
+  Dark SeerはIntelligenceごとに%int_to_atkspd%攻撃速度が増加する。
+
+  Dark Seerはレベルアップするたびに体力とマナを割合で回復する。
+
+DOTA_Tooltip_ability_dark_seer_aggrandize_heal_pct: |-
+  %最大体力/マナ回復:
+
+DOTA_Tooltip_ability_dark_seer_aggrandize_attack_speed_tooltip: |-
+  ボーナス攻撃速度:
+
+DOTA_Tooltip_ability_dark_seer_quick_wit: |-
+  Quick Wit
+
 DOTA_Tooltip_ability_dark_seer_quick_wit_Description: |-
   Dark SeerはIntelligenceからも攻撃速度が増加する。
 
+DOTA_Tooltip_ability_dark_seer_quick_wit_attack_speed_tooltip: |-
+  ボーナス攻撃速度:
+
+DOTA_Tooltip_ability_dark_seer_heart_of_battle: |-
+  Heart of Battle
+
+DOTA_Tooltip_ability_dark_seer_heart_of_battle_Description: |-
+  Dark Seerは近くにほかのヒーローがいる場合移動速度が上がる。
+
 DOTA_Tooltip_ability_dark_seer_heart_of_battle_Note0: |-
   Dark Seerの移動速度は周囲%radius%に別のヒーローがいる場合、%movement_speed_pct%%%増加する。基礎移動速度は減少する。
+
+DOTA_Tooltip_modifier_dark_seer_heart_of_battle: |-
+  Heart of Battle
 
 DOTA_Tooltip_modifier_dark_seer_heart_of_battle_Description: |-
   %dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT%移動速度が増加している。
 
 DOTA_Tooltip_ability_clinkz_burning_barrage: |-
   Burning Barrage
+
+DOTA_Tooltip_ability_clinkz_burning_barrage_Description: |-
+  チャネリング - Clinkzは詠唱し、複数の貫通する矢を指定した方向に放ち、Clinkzの攻撃力の割合分のダメージとアタックモディファイアを与える。
 
 DOTA_Tooltip_ability_clinkz_burning_barrage_Lore: |-
   Bone Fletcherの靄は、彼の燃えるようなハートからなのか、箙の速さからなのか。
@@ -10142,6 +10369,9 @@ DOTA_Tooltip_ability_clinkz_burning_barrage_damage_pct: |-
 DOTA_Tooltip_ability_clinkz_searing_arrows: |-
   Searing Arrows
 
+DOTA_Tooltip_ability_clinkz_searing_arrows_Description: |-
+  炎を矢に吹き込み、追加ダメージを付加する。<br><br>Skeleton ArcherもSearing Arrows付きでClinkzが攻撃した対象に%skeleton_damage_pct%%%分のダメージで攻撃する。
+
 DOTA_Tooltip_ability_clinkz_searing_arrows_Note0: |-
   Searing Arrowsは建築物にも追加ダメージを与える。
 
@@ -10153,6 +10383,9 @@ DOTA_Tooltip_ability_clinkz_searing_arrows_damage_bonus: |-
 
 DOTA_Tooltip_ability_clinkz_tar_bomb: |-
   Tar Bomb
+
+DOTA_Tooltip_ability_clinkz_tar_bomb_Description: |-
+  タールの入った弾を撃ち、魔法ダメージを与える。着弾後、タールは地面に%ground_duration%秒間留まる。また、タールの上にいる敵はスローを受け、自身またはSkeleton Archerから受ける物理ダメージが増加する。<br><br> Tar Bombヒット時、攻撃範囲内にいるSkeleton Archerは対象を攻撃する。オートキャストが有効な場合、Clinkzが攻撃した時発動可能なら対象に対して自動で発動する。
 
 DOTA_Tooltip_ability_clinkz_tar_bomb_radius: |-
   射程:
@@ -10175,6 +10408,12 @@ DOTA_Tooltip_ability_clinkz_tar_bomb_impact_damage: |-
 DOTA_Tooltip_ability_clinkz_strafe: |-
   Strafe
 
+DOTA_Tooltip_ability_clinkz_strafe_Description: |-
+  Clinkzの攻撃速度と攻撃範囲を増加させる。また、Clinkzの現在の周囲%strafe_skeleton_radius%にいるSkeleton Archerも%archer_attack_speed_pct%%%の攻撃速度と攻撃範囲ボーナスを得る。<br><br>キャスト時にSkeleton Walkの透明化が解除されることはない。
+
+DOTA_Tooltip_ability_clinkz_strafe_Facet_clinkz_suppressive_fire: |-
+  ClinkzとそのSkeleton Archerは1体毎に%debuff_duration%秒間1スタックするデバフを与えるようになり、1スタック毎に%bonus_blind_pct%%%の確率で攻撃を外すようになる。建造物にも有効。
+
 DOTA_Tooltip_ability_clinkz_strafe_attack_range_bonus: |-
   ボーナス攻撃範囲:
 
@@ -10187,6 +10426,9 @@ DOTA_Tooltip_ability_clinkz_strafe_duration: |-
 DOTA_Tooltip_ability_clinkz_wind_walk: |-
   Skeleton Walk
 
+DOTA_Tooltip_ability_clinkz_wind_walk_Description: |-
+  透明になり、ユニットをすり抜けるようになる。通常攻撃を行うか、アイテムを使用すると解除される。効果終了時、Skeleton Archerを召喚する。<br><br>Skeleton Archerは移動できず、%skeleton_health_tooltip%の目盛り体力を持ち。クリープとイリュージョンからは25%分のダメージを受ける。Skeleton ArcherはClinkzの攻撃ダメージの一定割合のダメージを持ち、建造物に対してのダメージは%skeleton_building_damage_reduction%%%少なくなる。攻撃範囲はClinkzの攻撃範囲と同じになる。
+
 DOTA_Tooltip_ability_clinkz_wind_walk_Note0: |-
   %fade_time%秒のフェードタイムがある。
 
@@ -10196,11 +10438,35 @@ DOTA_Tooltip_ability_clinkz_wind_walk_duration: |-
 DOTA_Tooltip_ability_clinkz_wind_walk_move_speed_bonus_pct: |-
   %ボーナス移動速度:
 
+DOTA_Tooltip_ability_clinkz_wind_walk_skeleton_count: |-
+  SKELETON ARCHER召喚数:
+
+DOTA_Tooltip_ability_clinkz_wind_walk_skeleton_duration: |-
+  SKELETON ARCHER効果時間:
+
+DOTA_Tooltip_ability_clinkz_wind_walk_skeleton_health_tooltip: |-
+  SKELETON ARCHER目盛り体力:
+
+DOTA_Tooltip_ability_clinkz_wind_walk_attack_rate: |-
+  SKELETON ARCHER攻撃間隔:
+
+DOTA_Tooltip_ability_clinkz_wind_walk_damage_percent: |-
+  %SKELETON ARCHERダメージ:
+
 DOTA_Tooltip_ability_clinkz_death_pact: |-
   Death Pact
 
+DOTA_Tooltip_ability_clinkz_death_pact_Description: |-
+  敵クリープまたは味方のSkeleton Archerを喰らい、体力自然回復と最大体力を増加させる。ClinkzのSkeleton Walkは解除されない。
+
+DOTA_Tooltip_ability_clinkz_death_pact_abilitydraft_note: |-
+  Burning Armyのアーチャーに追加ダメージを与えるにはSearing Arrowsもドラフトする必要がある。
+
 DOTA_Tooltip_ability_clinkz_death_pact_Note0: |-
   もし対象が敵ユニットであれば、経験値とゴールドを得る。
+
+DOTA_Tooltip_ability_clinkz_death_pact_Note1: |-
+  現在の体力と最大体力を増加させる。スタックしない。
 
 DOTA_Tooltip_ability_clinkz_death_pact_Note2: |-
   効果終了時、最大体力は元に戻るが、その時体力は保つ。
@@ -10213,6 +10479,36 @@ DOTA_Tooltip_ability_clinkz_death_pact_health_gain: |-
 
 DOTA_Tooltip_ability_clinkz_death_pact_creep_level: |-
   クリープ最大レベル:
+
+DOTA_Tooltip_ability_clinkz_death_pact_AbilityChargeRestoreTime: |-
+  基本チャージ回復秒数:
+
+DOTA_Tooltip_ability_clinkz_bone_and_arrow: |-
+  Bone and Arrow
+
+DOTA_Tooltip_ability_clinkz_bone_and_arrow_Description: |-
+  Clinkzは死ぬと、Skeleton Archerを召喚する。 
+
+DOTA_Tooltip_Facet_clinkz_suppressive_fire: |-
+  Suppressive Fire
+
+DOTA_Tooltip_Facet_clinkz_suppressive_fire_Description: |-
+  Strafeによる攻撃は敵がミスする確率を増やす。
+
+DOTA_Tooltip_Facet_clinkz_engulfing_step: |-
+  Engulfing Step
+
+DOTA_Tooltip_Facet_clinkz_clinkz: |-
+  Trial By Pyre
+
+DOTA_Tooltip_Facet_clinkz_clinkz_Description: |-
+  このファセットはまだ何もしない。Clinkzの復讐心はまだ燃えている...
+
+DOTA_Tooltip_modifier_clinkz_strafe_debuff: |-
+  Suppressed by Clinkz
+
+DOTA_Tooltip_modifier_clinkz_strafe_debuff_Description: |-
+  攻撃が%dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%の確率でミスしている。
 
 DOTA_Tooltip_ability_clinkz_burning_army_Description: |-
   スケルトンアーチャーの隊列を指定方向に召喚する。
@@ -10244,6 +10540,33 @@ DOTA_Tooltip_modifier_clinkz_death_pact: |-
 DOTA_Tooltip_modifier_clinkz_death_pact_Description: |-
   最大体力が%dMODIFIER_PROPERTY_EXTRA_HEALTH_BONUS%、ダメージが%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%増加している。
 
+DOTA_Tooltip_modifier_clinkz_burning_barrage: |-
+  Burning Barrage
+
+DOTA_Tooltip_modifier_clinkz_tar_bomb_slow: |-
+  Tar Bomb
+
+DOTA_Tooltip_modifier_clinkz_tar_bomb_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_ability_clinkz_infernal_shred: |-
+  Infernal Shred
+
+DOTA_Tooltip_ability_clinkz_infernal_shred_Description: |-
+  ClinkzとそのSkeleton Archerは攻撃するたびに、対象のアーマーを最大%max_armor_piercing_pct%%%まで貫通するスタックするデバフを与える(アーマー減少はしない)。1回の攻撃あたりClinkzは%hero_stacks%%%、Skeleton Archerは%skeleton_stacks%%%減少させる。<br><br>%duration%秒持続する。
+
+DOTA_Tooltip_ability_clinkz_infernal_shred_Note0: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_clinkz_infernal_shred_Note1: |-
+  ブレイクしても既存のスタックからのボーナスは無効にならない。
+
+DOTA_Tooltip_modifier_clinkz_infernal_shred_armor_piercing: |-
+  Infernal Shred
+
+DOTA_Tooltip_modifier_clinkz_infernal_shred_armor_piercing_Description: |-
+  ClinkzとそのSkeleton Archerの攻撃が%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_PIERCING_PERCENTAGE_TARGET%%%アーマーを貫通している。
+
 DOTA_Tooltip_ability_enchantress_untouchable: |-
   Untouchable
 
@@ -10255,6 +10578,13 @@ DOTA_Tooltip_ability_enchantress_untouchable_Note0: |-
 
 DOTA_Tooltip_ability_enchantress_untouchable_Note1: |-
   ダメージを受けた時点ではなく、ユニットが通常攻撃を始めた時点で減速が適用される。
+
+DOTA_Tooltip_ability_enchantress_enchant_Description: |-
+  Enchantressは敵を魅了する。敵ヒーローに使用した場合、ディスペルとスローを%slow_duration%秒間与える。
+
+  敵クリープに使用した場合、自分の支配下に置き、その経験値の%xp_gain_pct%%%を入手する。  Enchantressはクリープを%dominate_duration%秒間支配下に置くことができる。
+
+  ディスペルタイプ: 基本ディスペル
 
 DOTA_Tooltip_ability_enchantress_enchant_scepter_description: |-
   一度に複数のクリープを支配下に置くことが出来る。
@@ -10274,17 +10604,44 @@ DOTA_Tooltip_ability_enchantress_enchant_enchant_damage: |-
 DOTA_Tooltip_ability_enchantress_enchant_level_req: |-
   クリープの最大レベル:
 
+DOTA_Tooltip_ability_enchantress_enchant_max_creeps: |-
+  最大クリープ数:
+
+DOTA_Tooltip_ability_enchantress_enchant_attack_range_bonus: |-
+  攻撃範囲ボーナス:
+
 DOTA_Tooltip_ability_enchantress_natures_attendants: |-
   Nature's Attendants
+
+DOTA_Tooltip_ability_enchantress_natures_attendants_Description: |-
+  ウィスプの群れが自分と周囲の味方ユニットを回復させる。
+
+DOTA_Tooltip_ability_enchantress_natures_attendants_facet_enchantress_overprotective_wisps: |-
+  Enchantressが敵ヒーローから%overprotective_damage_threshold%のダメージを受けるたびに、%overprotective_wisp_count%体のウィスプが%overprotective_wisp_duration%秒間現れ、自身を回復する。Overproteciveによって同時に出現できる最大数は%overprotective_max_wisps%体。
+
+DOTA_Tooltip_ability_enchantress_natures_attendants_Note0: |-
+  体力が満タンなユニットは回復の対象にならない。
 
 DOTA_Tooltip_ability_enchantress_natures_attendants_wisp_count: |-
   ウィスプの数:
 
+DOTA_Tooltip_ability_enchantress_natures_attendants_heal: |-
+  秒間回復量:
+
 DOTA_Tooltip_ability_enchantress_natures_attendants_radius: |-
   範囲:
 
+DOTA_Tooltip_ability_enchantress_natures_attendants_heal_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_enchantress_natures_attendants_total_max_heal: |-
+  合計最大回復量:
+
 DOTA_Tooltip_ability_enchantress_impetus: |-
   Impetus
+
+DOTA_Tooltip_ability_enchantress_impetus_Description: |-
+  起動中、各攻撃に魔法をかけ、対象からの距離に応じて追加ダメージを与える。<br>対象が遠くなればなるほど、追加ダメージは増加する。イリュージョンに対しては2倍のダメージを与える。
 
 DOTA_Tooltip_ability_enchantress_impetus_Note0: |-
   距離 %distance_cap%で追加ダメージは最大となる。
@@ -10337,17 +10694,86 @@ DOTA_Tooltip_ability_enchantress_bunny_hop_Description: |-
 DOTA_Tooltip_ability_enchantress_bunny_hop_hop_distance: |-
   距離:
 
+DOTA_Tooltip_ability_enchantress_bunny_hop_attack_targets: |-
+  対象数:
+
+DOTA_Tooltip_ability_enchantress_bunny_hop_bonus_attack_range: |-
+  ボーナス範囲:
+
+DOTA_Tooltip_Facet_enchantress_spellbound: |-
+  Spellbound
+
+DOTA_Tooltip_Facet_enchantress_spellbound_Description: |-
+  EnchantとEnchantの効果を受けた敵への射程は長くなる。
+
+DOTA_Tooltip_Facet_enchantress_overprotective_wisps: |-
+  Overprotective Wisps
+
+DOTA_Tooltip_Facet_enchantress_overprotective_wisps_Description: |-
+  ダメージを受けるたびに回復するウィスプを召喚する。
+
 DOTA_Tooltip_modifier_enchantress_untouchable_slow: |-
   Untouchable
 
 DOTA_Tooltip_modifier_enchantress_enchant: |-
   Enchant
 
+DOTA_Tooltip_modifier_enchantress_enchant_Description: |-
+  Enchantressに支配されている
+
 DOTA_Tooltip_modifier_enchantress_enchant_slow: |-
   Enchant
 
+DOTA_Tooltip_modifier_enchantress_enchant_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
 DOTA_Tooltip_modifier_enchantress_natures_attendants: |-
   Nature's Attendants
+
+DOTA_Tooltip_modifier_enchantress_natures_attendants_Description: |-
+  周囲のユニットを回復する
+
+DOTA_Tooltip_ability_enchantress_rabblerouser: |-
+  Rabble-Rouser
+
+DOTA_Tooltip_ability_enchantress_rabblerouser_Description: |-
+  Enchantressはすべての中立クリープかその支配下にいるユニットが敵ヒーローに与えるダメージを増やす。
+
+DOTA_Tooltip_ability_enchantress_rabblerouser_damage_amp: |-
+  %ダメージ増幅:
+
+DOTA_Tooltip_ability_enchantress_rabblerouser_Note0: |-
+  中立でなくなったクリープや、トーメンター、Roshanには効果がない。
+
+DOTA_Tooltip_modifier_enchantress_rabblerouser: |-
+  Rabble-Rouser
+
+DOTA_Tooltip_modifier_enchantress_rabblerouser_Description: |-
+  Enchantressの敵に与えるダメージが%dMODIFIER_PROPERTY_TOTALDAMAGEOUTGOING_PERCENTAGE%%%増えている。
+
+DOTA_Tooltip_ability_omniknight_purification_shard_Description: |-
+  %recast_delay%秒の遅延の後、対象はもう一度75%の効果を持つPurificationを受ける。
+
+DOTA_Tooltip_ability_omniknight_healing_hammer: |-
+  Healing Hammer
+
+DOTA_Tooltip_ability_omniknight_healing_hammer_Description: |-
+  アビリティで敵にダメージを与えると、Omniknightは徐々に回復する。
+
+DOTA_Tooltip_ability_omniknight_healing_hammer_healing_pct_of_damage: |-
+  %ダメージの回復量:
+
+DOTA_Tooltip_ability_omniknight_healing_hammer_duration: |-
+  効果時間:
+
+DOTA_Tooltip_Facet_omniknight_omnipresent: |-
+  Omnipresent
+
+DOTA_Tooltip_Facet_omniknight_omnipresent_Description: |-
+  OmniknightはDegen Auraの中にいるヒーローにより多くダメージを与える。
+
+DOTA_Tooltip_ability_omniknight_degen_aura_Description: |-
+  自身の周囲にいる敵ユニットの最高移動速度を制限し、移動速度も減少させる。
 
 DOTA_Tooltip_ability_omniknight_degen_aura_Facet_omniknight_omnipresent: |-
   Omniknightのダメージは敵がこのオーラの中に%stack_interval%秒いる毎に%bonus_damage_per_stack%%%増加する。
@@ -10355,11 +10781,41 @@ DOTA_Tooltip_ability_omniknight_degen_aura_Facet_omniknight_omnipresent: |-
 DOTA_Tooltip_ability_omniknight_degen_aura_Note0: |-
   デバフ無効を持つユニットには効果がない。
 
+DOTA_Tooltip_ability_omniknight_degen_aura_max_stacks: |-
+  %最大ボーナスダメージ:
+
 DOTA_Tooltip_ability_omniknight_martyr: |-
   Repel
 
+DOTA_Tooltip_ability_omniknight_martyr_Description: |-
+  デバフ耐性と%magic_resist%%%の魔法耐性を与え、体力自然回復のボーナスも付与する。
+
+DOTA_Tooltip_ability_omniknight_martyr_base_hpregen: |-
+  ボーナス体力自然回復:
+
+DOTA_Tooltip_ability_omniknight_martyr_magic_resist: |-
+  %魔法耐性:
+
 DOTA_Tooltip_ability_omniknight_martyr_duration: |-
   効果時間:
+
+DOTA_Tooltip_ability_omniknight_guardian_angel_Description: |-
+  OmniknightはGuardian Angelを呼び出し、Omniknightの周囲の味方に物理ダメージを無効化を付与する。
+
+DOTA_Tooltip_ability_omniknight_guardian_angel_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_omniknight_guardian_angel_heal_and_regen_amp: |-
+  %ボーナス体力回復増幅:
+
+DOTA_Tooltip_ability_omniknight_guardian_angel_scepter_description: |-
+  Guardian Angelの効果範囲がグローバルになり、建造物にも効果を及ぼすようになり、効果中の体力回復も増幅するようになる。
+
+DOTA_Tooltip_ability_omniknight_hammer_of_purity_Description: |-
+  Omniknightは自身のハンマーに聖なる力を宿し、射程が伸び、基本ダメージの割合のピュアダメージを与え、短時間スローも与える。<br><br>Omniknightは与えたダメージの%heal_pct%%%を%heal_duration%秒かけて回復する。
+
+DOTA_Tooltip_ability_omniknight_hammer_of_purity_Note0: |-
+  非ヒーローユニットを攻撃した場合、通常クリープのライフスティールに応じて回復量は減少する。
 
 DOTA_Tooltip_ability_omniknight_hammer_of_purity_bonus_damage: |-
   ダメージ:
@@ -10367,8 +10823,35 @@ DOTA_Tooltip_ability_omniknight_hammer_of_purity_bonus_damage: |-
 DOTA_Tooltip_ability_omniknight_hammer_of_purity_base_damage: |-
   %基本攻撃力のボーナスダメージ:
 
+DOTA_Tooltip_ability_omniknight_hammer_of_purity_movement_slow: |-
+  %スロー:
+
+DOTA_Tooltip_ability_omniknight_hammer_of_purity_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_omniknight_hammer_of_purity_attack_range_bonus: |-
+  射程ボーナス:
+
+DOTA_Tooltip_modifier_omniknight_degen_aura_effect_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_modifier_omninight_guardian_angel: |-
+  Guardian Angel
+
+DOTA_Tooltip_modifier_omninight_guardian_angel_self_buff: |-
+  Guardian Angelオーラ
+
+DOTA_Tooltip_modifier_omninight_guardian_angel_self_buff_Description: |-
+  周囲の味方にGuardian Angelを付与する。
+
 DOTA_Tooltip_modifier_omniknight_martyr: |-
   Repel
+
+DOTA_Tooltip_modifier_omniknight_martyr_Description: |-
+  デバフ無効。体力自然回復が%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%増加している。
+
+DOTA_Tooltip_modifier_omniknight_purification_recast: |-
+  Purification
 
 DOTA_Tooltip_modifier_omniknight_purification_recast_Description: |-
   Purificationが再び来る！
@@ -10381,6 +10864,12 @@ DOTA_Tooltip_modifier_omniknight_hammer_of_purity_bomb_Description: |-
 
 DOTA_Tooltip_ability_huskar_inner_fire: |-
   Inner Fire
+
+DOTA_Tooltip_ability_huskar_inner_fire_Description: |-
+  激しい怒りで、近くにいるすべての敵を一定の距離までノックバックし、ダメージを与えサイレンス状態にする。
+
+DOTA_Tooltip_ability_huskar_inner_fire_health_cost: |-
+  体力コスト:
 
 DOTA_Tooltip_ability_huskar_inner_fire_movement_slow_pct: |-
   %移動速度減少:
