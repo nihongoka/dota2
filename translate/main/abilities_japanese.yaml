@@ -7349,14 +7349,52 @@ DOTA_Tooltip_modifier_rattletrap_rocket_flare_slow: |-
 DOTA_Tooltip_modifier_rattletrap_rocket_flare_slow_Description: |-
   移動速度が減少している。
 
+DOTA_Tooltip_modifier_rattletrap_overheated: |-
+  Overheated
+
 DOTA_Tooltip_modifier_rattletrap_overheated_Description: |-
   Overclockによる冷却中。移動速度と攻撃速度が減少している。
+
+DOTA_Tooltip_modifier_rattletrap_jetpack_tracker: |-
+  Jetpack
+
+DOTA_Tooltip_modifier_rattletrap_jetpack_tracker_Description: |-
+  Jetpackが使える
+
+DOTA_Tooltip_ability_rattletrap_armor_power: |-
+  Armor Power
+
+DOTA_Tooltip_ability_rattletrap_armor_power_Description: |-
+  Clockwerkが与えるダメージはアーマーが1上がるたびに%damage_per_armor%%%増加する。
+
+  またClockwerkはアイテムのChainmailが消費可能で、消費するたびに+%armor_per_chainmail%アーマーを獲得する。スタック可能。セルフキャストで消費。
+
+DOTA_Tooltip_ability_rattletrap_armor_power_Note0: |-
+  Armor Powerによるボーナスの正確な値は<span class="GameplayVariable">0.55845%</span>。
+
+DOTA_Tooltip_Ability_rattletrap_armor_power_damage_tooltip: |-
+  %与えるダメージボーナス:
+
+DOTA_Tooltip_modifier_rattletrap_junk_mail: |-
+  Chainmeal
+
+DOTA_Tooltip_modifier_rattletrap_junk_mail_Description: |-
+  ClockwerkがMailを獲得! アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%増加している。
+
+DOTA_Tooltip_modifier_rattletrap_junk_mail_Description_Dashboard: |-
+  ボーナスアーマーのために消費したChainmailの数。
 
 DOTA_Tooltip_ability_lich_frost_nova_Description: |-
   指定した敵ユニットにダメージを与える霜を吹き付け、範囲ダメージを与える。移動速度と攻撃速度を%abilityduration%秒の間減少させる。 指定した対象は基本ダメージと範囲ダメージの両方を受ける。
 
+DOTA_Tooltip_ability_lich_frost_nova_damage: |-
+  基本ダメージ:
+
 DOTA_Tooltip_ability_lich_frost_nova_slow_attack_speed_primary: |-
   攻撃速度減少:
+
+DOTA_Tooltip_ability_lich_sinister_gaze_Description: |-
+  チャネリング - 敵ユニットに催眠術をかけて互いの中間点に移動させ、現在のマナを割合で吸収する。
 
 DOTA_Tooltip_ability_lich_sinister_gaze_AbilityChannelTime: |-
   効果時間:
@@ -7364,8 +7402,98 @@ DOTA_Tooltip_ability_lich_sinister_gaze_AbilityChannelTime: |-
 DOTA_Tooltip_ability_lich_sinister_gaze_mana_drain: |-
   %毎秒マナ吸収:
 
+DOTA_Tooltip_ability_lich_sinister_gaze_scepter_description: |-
+  Sinister Gazeは範囲内%aoe_scepter%の全てに発動する地点指定スペルになる。Sinister Gazeのチャネリング中に中断せずに他のアビリティを発動することができるようになる。
+
+DOTA_Tooltip_ability_lich_sinister_gaze_frost_blast_damage_percent: |-
+  %FROST BLASTダメージ:
+
+DOTA_Tooltip_ability_lich_sinister_gaze_post_gaze_debuff_duration: |-
+  EVIL EYE効果時間:
+
+DOTA_Tooltip_ability_lich_sinister_gaze_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_lich_sinister_gaze_slow_resistance: |-
+  %スロー耐性減少:
+
+DOTA_Tooltip_ability_lich_frost_shield_bonus_duration_per_hero_killed: |-
+  ヒーローキル時ボーナス効果時間:
+
+DOTA_Tooltip_ability_lich_frost_shield_bonus_duration_per_creep_killed: |-
+  クリープキル時ボーナス効果時間:
+
 DOTA_Tooltip_ability_lich_frost_shield_Description: |-
   対象に魔法のFrost Shieldを与え、敵からのダメージを減少する。シールドが有効な間、近くの敵ユニットに%interval%秒ごとにダメージを与え、スローをかける。
+
+DOTA_Tooltip_ability_lich_frost_shield_Facet_lich_growing_cold: |-
+  Frost Shieldはその影響化の敵が死ぬたびに、効果を延長させる。
+
+DOTA_Tooltip_ability_lich_chain_frost_Description: |-
+  近くの敵ユニット間を最大%jumps%回バウンドするフロストオーブを放出し、命中するたびにスローとダメージを与える。バウンドする度にダメージが増加する。Chain Frostがバウンドに失敗してもしばらく最後の対象のとどまって、新しいバウンド対象を見つけた時に再度バウンドするようになる。
+
+DOTA_Tooltip_ability_lich_chain_frost_Facet_lich_frostbound: |-
+  Chain Frostが跳ねる対象を見つけられなかった場合、最後の対象に一時的にとどまり、新しい対象が見つかったときに再度跳ねるようになる。
+
+DOTA_Tooltip_ability_lich_chain_frost_Facet_lich_growing_cold: |-
+  Chain Frostが敵を殺すたびにその跳弾数が追加される。
+
+DOTA_Tooltip_ability_lich_chain_frost_Note2: |-
+  Chain FrostはZombieには跳ねない。
+
+DOTA_Tooltip_ability_lich_chain_frost_damage: |-
+  跳弾毎ダメージ:
+
+DOTA_Tooltip_ability_lich_chain_frost_bonus_jump_damage: |-
+  ダメージ増加量:
+
+DOTA_Tooltip_ability_lich_chain_frost_bonus_jumps_per_hero_killed: |-
+  ヒーローキル時ボーナス跳ね数:
+
+DOTA_Tooltip_ability_lich_chain_frost_bonus_jumps_per_creep_killed: |-
+  クリープキル時ボーナス跳ね数:
+
+DOTA_Tooltip_ability_lich_chain_frost_frostbound_duration: |-
+  留まり効果時間:
+
+DOTA_Tooltip_Facet_lich_growing_cold: |-
+  Growing Cold
+
+DOTA_Tooltip_Facet_lich_growing_cold_Description: |-
+  Chain Frostが敵を倒すか、Frost Shieldがその影響下にある敵が死んだとき、それらの効果が延長されるようになる。
+
+DOTA_Tooltip_Facet_lich_frostbound: |-
+  Frostbound
+
+DOTA_Tooltip_Facet_lich_frostbound_Description: |-
+  Chain Frostが跳ねる対象を見つけられなかった場合、最後の対象に一時的にとどまり、新しい対象が見つかったときに再度跳ねるようになる。
+
+DOTA_Tooltip_Facet_lich_ritualist: |-
+  Ritualist
+
+DOTA_Tooltip_Facet_lich_cryophobia: |-
+  Evil Eye
+
+DOTA_Tooltip_Facet_lich_cryophobia_Description: |-
+  Sinister Gazeが対象に徐々に弱くなる効果を与え、Lichからの魔法ダメージと移動速度スローを増幅するようになる。
+
+DOTA_Tooltip_modifier_lich_chainfrost_frostbound: |-
+  Chain Frost
+
+DOTA_Tooltip_modifier_lich_chainfrost_frostbound_Description: |-
+  Frostbound。Chain Frostは、ほかの対象が圏内に入れば跳ね続ける。
+
+DOTA_Tooltip_modifier_lich_sinister_gaze_cryophobia_debuff: |-
+  Evil Eye
+
+DOTA_Tooltip_modifier_lich_sinister_gaze_cryophobia_debuff_Description: |-
+  Evil Eyeを見てしまったのでLichから追加の魔法ダメージを受け、追加の移動速度スローを受けている。
+
+DOTA_Tooltip_ability_lich_ice_spire_Description: |-
+  指定した地点に、周囲の敵にスローを与える氷の柱を生成する。破壊された場合、周囲にFrost Blastを放出する。<br><br>Chain Frostは氷柱にキャストすることができ、範囲内に他の敵がいない場合、氷柱に跳ねることができ、その時氷柱は1目盛りのダメージを受ける。<br><br>Frost Shieldの対象にすることもできる。柱にFrost Shieldを使用すると、1ウェーブごとに1目盛り回復する。
+
+DOTA_Tooltip_ability_lich_ice_spire_max_hero_attacks: |-
+  離散体力:
 
 DOTA_Tooltip_ability_lich_ice_spire_duration: |-
   効果時間:
@@ -7375,6 +7503,24 @@ DOTA_Tooltip_ability_lich_ice_spire_aura_radius: |-
 
 DOTA_Tooltip_ability_lich_ice_spire_bonus_movespeed: |-
   %移動速度減少:
+
+DOTA_Tooltip_ability_lich_death_charge: |-
+  Sacrifice
+
+DOTA_Tooltip_ability_lich_death_charge_Description: |-
+  味方のクリープを生贄に捧げることでそのクリープの体力をマナに変換し、Lichはその経験値も獲得する。<br><br>ゲーム開始時はクールダウン状態でチャージもない。
+
+DOTA_Tooltip_ability_lich_death_charge_active_mana_restore_pct_of_health: |-
+  %体力変換効率:
+
+DOTA_Tooltip_ability_lich_death_charge_xp_pct: |-
+  %経験値:
+
+DOTA_Tooltip_ability_lich_death_charge_Note0: |-
+  エンシェントクリープやクリープヒーローは生贄に捧げられない。
+
+DOTA_Tooltip_ability_lich_death_charge_Note1: |-
+  生贄に捧げたクリープはディナイとして数えられ、敵ヒーローも経験値を獲得できる。この経験値はLichが獲得する経験値とは別で独立している。
 
 DOTA_Tooltip_modifier_lich_frost_shield_Description: |-
   あなたに対するダメージを軽減する。
@@ -7406,8 +7552,57 @@ DOTA_Tooltip_ability_tidehunter_gush_aoe_scepter: |-
 DOTA_Tooltip_ability_tidehunter_gush_cooldown_scepter: |-
   クールダウン:
 
+DOTA_Tooltip_ability_tidehunter_kraken_shell_Description: |-
+  Tidehunterの皮を厚くし、パッシブで物理攻撃ダメージの一部をブロックする。クリープに対してはブロック量が減少する。またこの皮が受けたダメージが閾値に達するたびにネガティブなステータス効果を浄化する。
+
+  発動することで一時的に倍のダメージをブロックするようになるが、移動速度が%active_move_speed_penalty_pct%%%減少する。%active_duration%秒間持続する。ディスペルタイプ: 強化ディスペル
+
+DOTA_Tooltip_ability_tidehunter_kraken_shell_Facet_tidehunter_kraken_swell: |-
+  Anchor Smashの効果を受けた敵ヒーローが死亡した場合、Kraken Shellのダメージブロックが永続的に強化される。
+
+DOTA_Tooltip_ability_tidehunter_kraken_shell_Note2: |-
+  ダメージブロックを与えるアイテムと重ならない。
+
+DOTA_Tooltip_ability_tidehunter_kraken_shell_damage_cleanse: |-
+  浄化ダメージ閾値:
+
+DOTA_Tooltip_ability_tidehunter_kraken_shell_damage_reset_interval: |-
+  ダメージリセット間隔:
+
+DOTA_Tooltip_ability_tidehunter_kraken_shell_bonus_reduction_per_kill: |-
+  キル毎のダメージブロック:
+
+DOTA_Tooltip_ability_tidehunter_kraken_shell_creep_reduction_penalty_pct: |-
+  %クリープペナルティ:
+
+DOTA_Tooltip_ability_tidehunter_anchor_smash_Description: |-
+  Tidehunterは強力な錨を振り回し、近くの敵に通常攻撃とボーナスダメージを与え、攻撃力を減少させる。Anchor Smashの範囲は(Tidehunterの攻撃範囲 + %additional_range%)の距離になる。
+
+DOTA_Tooltip_ability_tidehunter_anchor_smash_Note1: |-
+  Kraken Shellの浄化から発動されたAnchor Smashのダメージは反射ダメージ扱いとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
+
+DOTA_Tooltip_ability_tidehunter_blubber: |-
+  Blubber
+
+DOTA_Tooltip_ability_tidehunter_blubber_Description: |-
+  Tiderhunterは%damage_cleanse%ダメージ受けるたびにネガティブなステータス効果を取り除く。パージ不可能でない限りほとんどのデバフを取り除く。
+
+  ディスペルタイプ: 強化ディスペル
+
+DOTA_Tooltip_ability_tidehunter_blubber_Note0: |-
+  プレイヤーからのダメージソースのみがデバフ削除のダメージとしてカウントされる。
+
+DOTA_Tooltip_ability_tidehunter_blubber_Note1: |-
+  この効果はプレイヤーから%damage_reset_interval%秒間ダメージを受けなかった場合リセットされる。
+
 DOTA_Tooltip_ability_tidehunter_dead_in_the_water: |-
   Dead in the Water
+
+DOTA_Tooltip_ability_tidehunter_dead_in_the_water_Description: |-
+  敵ヒーローに重い錨をひっかける。錨を繋がれたヒーローは、錨から距離%chain_length%以上離れようと移動すると、移動速度が強制的に%max_movement_speed%になり、錨を引きずって歩くことになる。錨は%attacks_to_destroy%目盛り体力。
+
+DOTA_Tooltip_ability_tidehunter_dead_in_the_water_attacks_to_destroy: |-
+  目盛り体力:
 
 DOTA_Tooltip_ability_tidehunter_dead_in_the_water_max_movement_speed: |-
   錨をひきずる移動速度:
@@ -7418,11 +7613,161 @@ DOTA_Tooltip_ability_tidehunter_dead_in_the_water_chain_length: |-
 DOTA_Tooltip_ability_tidehunter_dead_in_the_water_duration: |-
   錨の効果時間:
 
+DOTA_Tooltip_Facet_tidehunter_kraken_swell: |-
+  Kraken Swell
+
+DOTA_Tooltip_Facet_tidehunter_kraken_swell_Description: |-
+  Anchor Smashの効果を受けた敵ヒーローが死亡した場合、Kraken Shellのダメージブロックが永続的に強化される。
+
+DOTA_Tooltip_Facet_tidehunter_sizescale: |-
+  Krill Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale01: |-
+  Nanoplankton Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale02: |-
+  Diatom Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale03: |-
+  Krill Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale04: |-
+  Anchovy Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale05: |-
+  Sea Cucumber Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale06: |-
+  Seagrape Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale07: |-
+  Seahorse Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale08: |-
+  Nautilus Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale09: |-
+  Eel Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale10: |-
+  Jellyfish Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale11: |-
+  Mullet Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale12: |-
+  Mackerel Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale13: |-
+  Giant Isopod Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale14: |-
+  Tubeworm Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale15: |-
+  Porpoise Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale16: |-
+  Manatee Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale17: |-
+  Oarfish Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale18: |-
+  Walrus Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale19: |-
+  Manta Ray Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale20: |-
+  Shark Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale21: |-
+  Whale Shark Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale22: |-
+  Blue Whale Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale23: |-
+  Colossal Squid Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale24: |-
+  Plesiosaur Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale25: |-
+  Leedsichthys Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale26: |-
+  Megalodon Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale27: |-
+  Livyatan Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale28: |-
+  Lion's Mane Jellyfish Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale29: |-
+  Titanic Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale30: |-
+  Stuffed Eater
+
+DOTA_Tooltip_Facet_tidehunter_sizescale_Description: |-
+  Tiderhunterはレベル毎に大きく成長し、さらに多くのボーナスを得る。
+
+DOTA_Tooltip_Ability_tidehunter_leviathans_catch: |-
+  Leviathan's Catch
+
+DOTA_Tooltip_Ability_tidehunter_leviathans_catch_Description: |-
+  Tidehunterが敵ヒーローを倒すか、そのデバフを受けているときに死ぬたびに死体のそばに魚が出現する。Tidehunterはその魚を食べることができ、食べるたびに永続的に%fish_health_bonus%体力、%fish_attack_range%攻撃射程、%fish_damage_block%ボーナスダメージブロックを獲得する。<br><br>Tidehunterはレベルが上がって偶数レベルになるたびにタダで魚を食べる。
+
+DOTA_Tooltip_Ability_tidehunter_leviathans_catch_Note0: |-
+  敵は魚を壊すことができる。
+
+DOTA_Tooltip_Ability_tidehunter_leviathans_catch_Note1: |-
+  ボーナスダメージブロックは他のダメージブロックが物理攻撃に対して影響を与えたときだけ適用される。
+
+DOTA_Tooltip_Ability_tidehunter_leviathans_catch_permanent_health_gain: |-
+  体力増加:
+
+DOTA_Tooltip_Ability_tidehunter_leviathans_catch_permanent_attack_range_gain: |-
+  攻撃射程増加:
+
+DOTA_Tooltip_Ability_tidehunter_leviathans_catch_permanent_damage_block_gain: |-
+  ボーナスダメージブロック増加:
+
+DOTA_Tooltip_modifier_tidehunter_leviathans_catch_counter: |-
+  Leviathan's Catch
+
+DOTA_Tooltip_modifier_tidehunter_leviathans_catch_counter_Description: |-
+  おいしい魚を%dMODIFIER_PROPERTY_TOOLTIP%匹食べた。
+
+DOTA_Tooltip_modifier_tidehunter_leviathans_catch_counter_PostGame: |-
+  Tidehunterが食べた魚の数
+
+DOTA_Tooltip_Ability_tidehunter_leviathans_catch_attack_range_tooltip: |-
+  攻撃範囲:
+
+DOTA_Tooltip_Ability_tidehunter_leviathans_catch_anchor_smash_range_tooltip: |-
+  ANCHOR SMASH範囲:
+
 DOTA_Tooltip_modifier_tidehunter_kraken_shell: |-
   Kraken Shell
 
 DOTA_Tooltip_modifier_tidehunter_kraken_shell_Description: |-
   物理ダメージブロックが%dMODIFIER_PROPERTY_TOOLTIP%増加している。
+
+DOTA_Tooltip_modifier_tidehunter_dead_in_the_water: |-
+  Dead in the Water
+
+DOTA_Tooltip_modifier_tidehunter_dead_in_the_water_Description: |-
+  束縛されている。錨から離れようとすると強烈なスローを受ける。
+
+DOTA_Tooltip_modifier_tidehunter_kraken_shell_boost: |-
+  Kraken Shell
+
+DOTA_Tooltip_modifier_tidehunter_kraken_shell_boost_Description: |-
+  より多くのダメージをブロックしている。移動速度を%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%失っている。
 
 DOTA_Tooltip_modifier_tidehunter_gush_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、アーマーが %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
@@ -7433,20 +7778,166 @@ DOTA_Tooltip_modifier_tidehunter_anchor_smash_Description: |-
 DOTA_Tooltip_ability_shadow_shaman_ether_shock_targets: |-
   対象数:
 
+DOTA_Tooltip_ability_shadow_shaman_voodoo_Description: |-
+  敵ユニットを無害な生物に変身させ、攻撃やアビリティの使用を不可能にする。
+
 DOTA_Tooltip_ability_shadow_shaman_voodoo_Note1: |-
   対象の基本移動速度は%movespeed%となるが、移動速度を最大にするバフは解除されない。
 
 DOTA_Tooltip_ability_shadow_shaman_shackles_Description: |-
   チャネリング - 魔法によって敵を拘束し、動くことも攻撃することもできなくさせる。拘束中は継続的にダメージを与え、体力を吸収する。
 
+DOTA_Tooltip_ability_shadow_shaman_shackles_Scepter_Description: |-
+  キャスト範囲を伸ばす。%scepter_shock_interval%秒毎にShacklesされているユニットとその周囲%scepter_shock_radius%のユニットに%scepter_shock_pct%%%のダメージを与えるEther Shockを発動し続ける。また、ShacklesがShadow Shamanの周囲%ally_break_range%にいる味方やMass Serpent Wardに対しても発動可能になる。味方に使った場合Shacklesのディスエイブルは発動しない。
+
 DOTA_Tooltip_ability_shadow_shaman_shackles_total_damage: |-
   総ダメージ/回復量:
+
+DOTA_Tooltip_ability_shadow_shaman_shackles_AbilityCastRange: |-
+  キャスト範囲:
+
+DOTA_Tooltip_ability_shadow_shaman_mass_serpent_ward_Description: |-
+  %ward_count%体のSerpent Wardを召喚し、敵ユニットや敵建造物を攻撃させる。Serpent Wardに魔法は効かない。クリープとイリュージョンがSerpent Wardに与えるダメージは目盛り25%分。
+
+DOTA_Tooltip_ability_shadow_shaman_mass_serpent_ward_shard_Description: |-
+  Urnacondaアビリティを使って1匹の強大なMega Serpent Wardが召喚できるようになる。
+
+DOTA_Tooltip_ability_shadow_shaman_mass_serpent_ward_Facet_shadow_shaman_massive_serpent_ward: |-
+  %mega_ward_multiplier_damage%倍のダメージを与え、%mega_ward_multiplier_health%倍の体力を持ち、賞金が多い強大な1体のSerpent Wardを召喚するようになる。
+
+DOTA_Tooltip_ability_shadow_shaman_mass_serpent_ward_mega_ward_damage_tooltip: |-
+  MEGA WARDダメージ:
+
+DOTA_Tooltip_ability_shadow_shaman_mass_serpent_ward_mega_ward_health_tooltip: |-
+  MEGA WARD目盛り体力:
+
+DOTA_Tooltip_ability_shadow_shaman_mass_serpent_ward_hits_to_destroy_tooltip: |-
+  目盛り体力:
+
+DOTA_Tooltip_ability_shadow_shaman_mass_serpent_ward_ward_damage_tooltip: |-
+  WARDダメージ:
+
+DOTA_Tooltip_ability_shadow_shaman_urnaconda: |-
+  Urnaconda
+
+DOTA_Tooltip_ability_shadow_shaman_urnaconda_Description: |-
+  蛇が入った壺を対象地点に投げつけ、範囲内のすべての敵にダメージを与え、通常のものよりダメージと目盛り体力がx%megaward_multiplier_tooltip%倍の強大な1体のMassive Serpent Wardを召喚する。%ward_duration%秒持続する。
+
+DOTA_Tooltip_ability_shadow_shaman_urnaconda_impact_damage: |-
+  衝撃ダメージ:
+
+DOTA_Tooltip_ability_shadow_shaman_urnaconda_impact_radius: |-
+  衝撃範囲:
 
 DOTA_Tooltip_modifier_shadow_shaman_voodoo: |-
   Hexを受けた
 
+DOTA_Tooltip_modifier_shadow_shaman_voodoo_Description: |-
+  鶏にされており、攻撃やスペルが使えない。
+
+DOTA_Tooltip_Facet_shadow_shaman_massive_serpent_ward: |-
+  Massive Serpent Ward
+
+DOTA_Tooltip_Facet_shadow_shaman_massive_serpent_ward_Description: |-
+  {s:bonus_mega_ward_multiplier_damage}倍のダメージと{s:bonus_mega_ward_multiplier_health}倍の体力を持ち、賞金が多い強大な1体のSerpent Wardを召喚するようになる。
+
+DOTA_Tooltip_Facet_shadow_shaman_cluster_cluck: |-
+  Cluster Cluck
+
+DOTA_Tooltip_Facet_shadow_shaman_cluster_cluck_Description: |-
+  Hexは味方をニワトリに変身させ、ほかのネガティブな効果を取り除く。
+
+DOTA_Tooltip_Facet_shadow_shaman_voodoo_hands: |-
+  Chicken Fingers
+
+DOTA_Tooltip_Facet_shadow_shaman_voodoo_hands_Description: |-
+  Shadow Shamanの攻撃は敵をニワトリに変身させる。
+
+DOTA_Tooltip_ability_shadow_shaman_voodoo_hands: |-
+  Chicken Fingers
+
+DOTA_Tooltip_ability_shadow_shaman_voodoo_hands_Description: |-
+  次の攻撃は敵ヒーローを%voodoo_duration%秒間ニワトリに変身させる。
+
+DOTA_Tooltip_ability_shadow_shaman_voodoo_hands_Note0: |-
+  タレントのHexへの追加効果はChicken Fingersによって変身しても発動する。
+
+DOTA_Tooltip_ability_shadow_shaman_fowl_play: |-
+  Fowl Play
+
+DOTA_Tooltip_ability_shadow_shaman_fowl_play_Description: |-
+  致命的なダメージを受けた時、Shadow Shamanは強化ディスペルを得て体力が1残り、移動速度が上昇したニワトリになって生き残る。また、短時間受けるダメージが0になり、追加の偽物のニワトリもばら撒いて敵を混乱させる。Shadow Shamanがリスポーンしたとき、クールダウンはリセットされる。
+
+  ディスペルタイプ: 強化ディスペル
+
+DOTA_Tooltip_Ability_shadow_shaman_fowl_play_damage_reduction_duration: |-
+  無敵時間:
+
+DOTA_Tooltip_ability_shadow_shaman_fowl_play_total_chickens: |-
+  ニワトリ総数:
+
+DOTA_Tooltip_ability_shadow_shaman_fowl_play_movespeed_bonus_pct: |-
+  %移動速度ボーナス:
+
+DOTA_Tooltip_ability_shadow_shaman_fowl_play_Note0: |-
+  AxeのCulling BladeやNecrophosのReaper's Scytheによる死亡ではこのスキルは発動しない。
+
+DOTA_Tooltip_ability_shadow_shaman_fowl_play_Note1: |-
+  ダメージ無効バフが入ることで、特定のHP RemovalによるキルからShadow Shamanを守ることができる。
+
+DOTA_Tooltip_ability_shadow_shaman_fowl_play_hex_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_shadow_shaman_fowl_play_chicken_illusions: |-
+  追加ニワトリ数:
+
+DOTA_Tooltip_modifier_shadow_shaman_fowl_play_damage_reduction: |-
+  Fowl Play
+
+DOTA_Tooltip_modifier_shadow_shaman_fowl_play_damage_reduction_Description: |-
+  受けるダメージが0になっている。
+
+DOTA_Tooltip_modifier_shadow_shaman_chicken_speed: |-
+  Fowl Play
+
+DOTA_Tooltip_modifier_shadow_shaman_chicken_speed_Description: |-
+  ニワトリっている - 移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%上昇している。
+
+DOTA_Tooltip_modifier_shadow_shaman_serpent_ward_invuln_aura: |-
+  Mass Serpent Ward
+
+DOTA_Tooltip_modifier_shadow_shaman_serpent_ward_invuln_aura_Description: |-
+  Serpent Wardの近くにいるのでダメージを%dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%%減少させている。
+
+DOTA_Tooltip_ability_riki_smoke_screen_Description: |-
+  煙球を投げ、敵をサイレンス状態にし、攻撃を外させる。
+
+DOTA_Tooltip_ability_riki_smoke_screen_Note0: |-
+  Tricks of the Trade中も発動できる。
+
+DOTA_Tooltip_ability_riki_smoke_screen_Note1: |-
+  アイテムの発動は妨げない。
+
+DOTA_Tooltip_ability_riki_smoke_screen_miss_rate: |-
+  %ミス確率:
+
 DOTA_Tooltip_ability_riki_smoke_screen_AbilityDuration: |-
   効果時間:
+
+DOTA_Tooltip_ability_riki_smoke_screen_shard_description: |-
+  Smoke Screenの中にいる敵はアーマーが%armor_reduction%減少し、その味方から対象指定されることができなくなる。
+
+DOTA_Tooltip_ability_riki_backstab_Description: |-
+  Rikiは影に紛れ、攻撃をしない限り不可視状態になる。ヒーローをキルやアシストするたびに追加の経験値を得る。
+
+DOTA_Tooltip_ability_riki_backstab_bonus_xp_kill: |-
+  ヒーローキルボーナス経験値:
+
+DOTA_Tooltip_ability_riki_backstab_bonus_xp_assist: |-
+  アシストボーナス経験値:
+
+DOTA_Tooltip_ability_riki_innate_backstab: |-
+  Backstab
 
 DOTA_Tooltip_ability_riki_blink_strike_slow: |-
   スロー効果時間:
