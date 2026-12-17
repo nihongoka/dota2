@@ -6755,8 +6755,26 @@ DOTA_Tooltip_ability_tiny_craggy_exterior_Note0: |-
 DOTA_Tooltip_ability_tiny_craggy_exterior_Note1: |-
   ブレイクしても既存のスタックからの効果を無効にしない。
 
+DOTA_Tooltip_ability_tiny_craggy_exterior_debuff_duration: |-
+  デバフ効果時間:
+
+DOTA_Tooltip_ability_tiny_craggy_exterior_max_stacks: |-
+  最大スタック数:
+
+DOTA_Tooltip_ability_tiny_craggy_exterior_damage_reduction_per_stack: |-
+  %スタック毎ダメージ減少:
+
 DOTA_Tooltip_ability_tiny_toss_Description: |-
   Tinyの半径%grab_radius%内の最も近いユニットをつかみ、対象ユニットまたはルーンに向けて発射し、着地点にダメージを与える。
+
+DOTA_Tooltip_ability_tiny_toss_toss_land_damage_pct: |-
+  %ボーナス着地ダメージ:
+
+DOTA_Tooltip_ability_tiny_grow_Description: |-
+  Tinyはごつごつとした塊を得て、攻撃速度が減少するが移動速度、攻撃ダメージ、アーマー、Tossの威力が増加する。
+
+DOTA_Tooltip_ability_tiny_grow_bonus_damage: |-
+  ボーナスダメージ:
 
 DOTA_Tooltip_ability_tiny_grow_toss_bonus_damage: |-
   TOSSボーナスダメージ:
@@ -6764,17 +6782,104 @@ DOTA_Tooltip_ability_tiny_grow_toss_bonus_damage: |-
 DOTA_Tooltip_ability_tiny_grow_attack_speed_reduction: |-
   %攻撃速度減少:
 
+DOTA_Tooltip_ability_tiny_grow_move_speed: |-
+  移動速度ボーナス:
+
+DOTA_Tooltip_ability_tiny_grow_shard_Description: |-
+  Tossによって投げられたユニットやTree ThrowやTree Volleyによって投げられた木は追加のダメージとスローを落下地点のより広い範囲に与えるようになる。
+
+DOTA_Tooltip_ability_tiny_grow_land_attack_slow: |-
+  攻撃速度減少:
+
+DOTA_Tooltip_ability_tiny_grow_land_movement_slow: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_tiny_grow_land_debuff_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_tiny_grow_land_radius_tooltip: |-
+  落下範囲ボーナス:
+
+DOTA_Tooltip_ability_tiny_grow_land_toss_damage_tooltip: |-
+  %TOSS落下ダメージボーナス:
+
+DOTA_Tooltip_ability_tiny_grow_land_tree_damage_tooltip: |-
+  TREE THROWボーナスダメージ:
+
 DOTA_Tooltip_ability_tiny_toss_Note2: |-
   デバフ無効を持つユニットは、対象に指定することはできるが、投げることやダメージを与えることはできない。
 
+DOTA_Tooltip_ability_tiny_toss_Note3: |-
+  %duration%秒間放り投げられる。
+
+DOTA_Tooltip_ability_tiny_toss_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_tiny_toss_toss_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_tiny_tree_grab_Description: |-
+  Tinyは木を掴んで攻撃時にボーナス射程とダメージを得て、攻撃が範囲攻撃になるが、一定回数攻撃すると木は壊れる。  これで掴んでいる木は投げつけることができ、離れた敵に攻撃ダメージを与えることができる。
+
 DOTA_Tooltip_ability_tiny_tree_grab_bonus_damage: |-
   ボーナス基本攻撃力:
+
+DOTA_Tooltip_ability_tiny_tree_grab_splash_pct: |-
+  %拡散ダメージ:
+
+DOTA_Tooltip_ability_tiny_tree_grab_attack_range: |-
+  攻撃範囲:
+
+DOTA_Tooltip_ability_tiny_tree_grab_attack_count: |-
+  攻撃回数:
+
+DOTA_Tooltip_ability_tiny_toss_tree_range: |-
+  キャスト範囲:
+
+DOTA_Tooltip_ability_tiny_toss_tree_splash_radius: |-
+  拡散半径:
 
 DOTA_Tooltip_ability_tiny_toss_tree_movement_slow: |-
   %移動速度減少:
 
 DOTA_Tooltip_ability_tiny_toss_tree_slow_duration: |-
   スロー効果時間:
+
+DOTA_Tooltip_ability_tiny_toss_tree_bonus_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_tiny_tree_channel_Description: |-
+  チャネリング - Tinyが周囲のランダムな木を次々と指定地点に投げ続ける。投げた木はそれぞれボーナス付きでTinyの攻撃ダメージを与える。
+
+DOTA_Tooltip_modifier_tiny_craggy_exterior_debuff: |-
+  Craggy Exterior
+
+DOTA_Tooltip_modifier_tiny_craggy_exterior_debuff_Description: |-
+  Tinyを攻撃したことにより武器が刃こぼれしている。攻撃ダメージが%dMODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_ability_tiny_insurmountable: |-
+  Insurmountable
+
+DOTA_Tooltip_ability_tiny_insurmountable_Description: |-
+  Tinyは異常耐性とスロー耐性をStrengthから得る。このスロー耐性は攻撃速度減少の影響も軽減する。
+
+DOTA_Tooltip_ability_tiny_insurmountable_Note0: |-
+  InsurmountableはGrowによる攻撃速度減少を緩和しない。
+
+DOTA_Tooltip_ability_tiny_insurmountable_str_to_status_resist_pct: |-
+  %異常耐性STR:
+
+DOTA_Tooltip_ability_tiny_insurmountable_str_to_slow_resist_pct: |-
+  %スロー耐性STR:
+
+DOTA_Tooltip_Facet_tiny_crash_landing: |-
+  Crash Landing
+
+DOTA_Tooltip_Facet_tiny_crash_landing_Description: |-
+  Tossされたユニットはスローし、対象ユニットにボーナスダメージを与える。
+
+DOTA_Tooltip_modifier_tiny_avalanche_stun_Description: |-
+  落岩でスタンさせられる。
 
 DOTA_Tooltip_modifier_tiny_tree_grab_Description: |-
   攻撃範囲が%dMODIFIER_PROPERTY_ATTACK_RANGE_BONUS%増加し、追加ダメージと拡散ダメージを与えるようになる。
@@ -6785,14 +6890,83 @@ DOTA_Tooltip_modifier_tiny_tosstree_slow: |-
 DOTA_Tooltip_modifier_tiny_tosstree_slow_Description: |-
   木のトラウマによって移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_modifier_tiny_toss_land_debuff: |-
+  Crash Landing
+
+DOTA_Tooltip_modifier_tiny_toss_land_debuff_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%の移動速度スローを受けている。攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
+
 DOTA_Tooltip_ability_puck_illusory_orb: |-
   Illusory Orb
+
+DOTA_Tooltip_ability_puck_illusory_orb_Description: |-
+  ベクトル指定。Puckは選択した軌道に沿って進む魔法のオーブを射出し、当たった敵に破裂ダメージを与える。オーブは当たったときだけでなく、重なっている敵に対して%damage_interval%秒ごとに破裂ダメージの%damage_over_time_pct%%%分のダメージも与え、最大キャスト範囲の外側に出ると壊れてなくなる。
+
+DOTA_Tooltip_ability_puck_illusory_orb_abilitydraft_note: |-
+  アビリティドラフトでのみ、Illusory Orbのオーブが飛んでいる間はEthernal Jauntと入れ替わる。
+
+DOTA_Tooltip_ability_puck_illusory_orb_max_distance: |-
+  最大距離:
+
+DOTA_Tooltip_ability_puck_illusory_orb_damage: |-
+  破裂ダメージ:
+
+DOTA_Tooltip_ability_puck_illusory_orb_orb_speed: |-
+  速度:
+
+DOTA_Tooltip_ability_puck_illusory_orb_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_puck_illusory_orb_max_orb_duration_tooltip: |-
+  最大オーブ持続時間:
 
 DOTA_Tooltip_ability_puck_waning_rift_Description: |-
   Puckは対象範囲にテレポートして妖精の粉を放出し、付近の敵にダメージとサイレンスを与える。
 
+DOTA_Tooltip_ability_puck_waning_rift_Facet_puck_jostling_rift: |-
+  Waning Riftは敵を押しのけるようになる。オルトキャストする事で、代わりに敵を引き寄せるようになる。
+
+DOTA_Tooltip_ability_puck_waning_rift_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_puck_waning_rift_max_distance: |-
+  最大距離:
+
+DOTA_Tooltip_ability_puck_waning_rift_silence_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_puck_waning_rift_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_puck_waning_rift_knock_distance: |-
+  押しのけ/引き寄せ距離:
+
+DOTA_Tooltip_ability_puck_waning_rift_knock_duration: |-
+  押しのけ/引き寄せ効果時間:
+
+DOTA_Tooltip_Facet_puck_jostling_rift: |-
+  Jostling Rift
+
+DOTA_Tooltip_Facet_puck_jostling_rift_Description: |-
+  Waning Riftは敵を押しのけたり引き寄せたりする。
+
+DOTA_Tooltip_Facet_puck_curveball: |-
+  Curveball
+
+DOTA_Tooltip_Facet_puck_curveball_Description: |-
+  PuckはIllusory Orbの軌道を任意の方向に曲げることができるようになり、速く移動し、多くのダメージを与え、長く持つようになる。
+
+DOTA_Tooltip_ability_puck_phase_shift_shard_description: |-
+  攻撃によって追加の魔法ダメージを与えるようになる。Phase Shiftを使用するたび、攻撃射程内にいる全ての敵に攻撃する。
+
 DOTA_Tooltip_ability_puck_phase_shift_shard_bonus_damage: |-
   ボーナスダメージ:
+
+DOTA_Tooltip_ability_puck_phase_shift_Note0: |-
+  Phase Shift中でも、Puckの衝突判定の大きさは維持される。
+
+DOTA_Tooltip_ability_puck_phase_shift_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_puck_dream_coil_Description: |-
   不安定な魔法のコイルを作成し、敵ヒーローを捕まえてダメージを与える。敵ヒーローが移動してコイルを伸ばすと、コイルは弾けてスタンと追加ダメージを与える。
@@ -6800,35 +6974,287 @@ DOTA_Tooltip_ability_puck_dream_coil_Description: |-
 DOTA_Tooltip_ability_puck_dream_coil_scepter_Description: |-
   Dream Coilを受けているすべての敵に、自身の%attack_rate_pct%%%の攻撃速度で攻撃する。Dream Coilを破りスタンを受けている敵にも攻撃を与える。
 
+DOTA_Tooltip_ability_puck_dream_coil_coil_duration: |-
+  コイルの効果時間:
+
+DOTA_Tooltip_ability_puck_dream_coil_coil_initial_damage: |-
+  初期ダメージ:
+
+DOTA_Tooltip_ability_puck_dream_coil_coil_break_radius: |-
+  炸裂半径:
+
+DOTA_Tooltip_ability_puck_dream_coil_coil_stun_duration: |-
+  炸裂スタン時間:
+
+DOTA_Tooltip_ability_puck_dream_coil_coil_break_damage: |-
+  炸裂ダメージ:
+
+DOTA_Tooltip_modifier_puck_coil_break_stun: |-
+  Dream Coiled
+
+DOTA_Tooltip_modifier_puck_coil_break_stun_Description: |-
+  Dream Coilが切れた! スタンしている。
+
+DOTA_Tooltip_ability_puck_puckish: |-
+  Puckish
+
+DOTA_Tooltip_ability_puck_puckish_Description: |-
+  Puckが攻撃をディスジョイントするたびに、最大の%mana_and_health_restore_pct%%%分、体力とマナを回復する。また対象スペルをディスジョイントした場合はx%dodged_spell_multiplier%倍回復する。タワーの攻撃に対しては何も起こらない。
+
 DOTA_Tooltip_ability_dazzle_poison_touch_Description: |-
   複数の敵ユニットへ円錐状に毒を放つ。時間とともに対象にダメージと移動速度減少を与える。対象がDazzleに攻撃されるたびに、効果時間が更新され、移動速度がより減少する。
 
 DOTA_Tooltip_ability_dazzle_poison_touch_targets: |-
   対象数:
 
+DOTA_Tooltip_ability_dazzle_poison_touch_damage: |-
+  秒間ダメージ:
+
+DOTA_Tooltip_ability_dazzle_poison_touch_slow: |-
+  %スロー:
+
 DOTA_Tooltip_ability_dazzle_poison_touch_bonus_slow: |-
   %攻撃ごとのスロー増加:
+
+DOTA_Tooltip_ability_dazzle_poison_touch_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_dazzle_poison_touch_split_damage: |-
+  ばらまきダメージ:
 
 DOTA_Tooltip_ability_dazzle_shallow_grave_Description: |-
   Shallow Graveの祝福を受けた味方は、死に近づいても、その保護の間は死なない。対象の回復量がヒーローのHPに応じて増幅される。
 
+DOTA_Tooltip_ability_dazzle_shallow_grave_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_dazzle_shallow_grave_heal_amplify: |-
   %10%欠落毎の回復量増幅:
+
+DOTA_Tooltip_ability_dazzle_shallow_grave_attack_speed_per_missing_health: |-
+  10％減少ごとの攻撃速度:
+
+DOTA_Tooltip_ability_dazzle_shadow_wave_bounce_radius: |-
+  稲妻の半径:
 
 DOTA_Tooltip_ability_dazzle_shadow_wave_tooltip_max_targets_inc_dazzle: |-
   回復する最大対象数:
 
+DOTA_Tooltip_ability_dazzle_shadow_wave_damage_radius: |-
+  ダメージ半径:
+
+DOTA_Tooltip_ability_dazzle_shadow_wave_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_dazzle_shadow_wave_scepter_Description: |-
+  Shadow Waveが、敵を対象にできるようになる。その場合、Shadow Waveは敵の間で跳ねてダメージを与え、与えたダメージと通常回復量の%scepter_heal_pct%%%分周囲の味方を回復する。また、Shadow Waveが当たった敵すべてに攻撃を行う。
+
+DOTA_Tooltip_ability_dazzle_innate_weave: |-
+  Weave
+
 DOTA_Tooltip_ability_dazzle_innate_weave_Description: |-
   DazzleのアビリティはWeaveを味方にも敵にも適用し、アーマーを味方なら増加、敵なら減少させる。この効果はスタックする。
+
+DOTA_Tooltip_ability_dazzle_innate_weave_Note0: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_dazzle_innate_weave_Note1: |-
+  ブレイクしても既存のスタックからのボーナスは無効にならない。
+
+DOTA_Tooltip_ability_dazzle_innate_weave_Shard_Description: |-
+  Weaveのスタックを味方に付与するたびに(%ally_heal% x Weaveのスタック数)分回復する。
+
+DOTA_Tooltip_ability_dazzle_innate_weave_Facet_dazzle_facet_nothl_boon: |-
+  Weaveは%ally_multiplier%スタックを味方に与える。WeaveのスタックはDazzleから受ける回復を1つあたり%heal_amplification_pct%%%増加させる。
+
+DOTA_Tooltip_ability_dazzle_innate_weave_Facet_dazzle_poison_bloom: |-
+  Weaveは敵に%enemy_multiplier%スタック与える。
+
+DOTA_Tooltip_ability_dazzle_innate_weave_armor_change: |-
+  スタック毎のアーマー変動:
+
+DOTA_Tooltip_ability_dazzle_innate_weave_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_dazzle_nothl_projection: |-
+  Nothl Projection
+
+DOTA_Tooltip_ability_dazzle_nothl_projection_Description: |-
+  Dazzleは幽体離脱し、一時的に攻撃、スペルの発動、アイテムの使用ができる無敵の魂としてNothl Realmを旅する。効果時間中、スペルは強化される。Poison Touchは敵にHexを与え、Shallow Graveは効果終了時に回復し、Shadow Waveのクールダウンは短くなる。この効果はいつでも終了することができ、<br><br>終了時、魂はDazzleの肉体へと自動的に戻る。
+
+DOTA_Tooltip_Ability_dazzle_nothl_projection_Note0: |-
+  Dazzleの魂が肉体から%leash_start%以上離れると引き戻される。この強さは遠ければ遠いほど強くなる。
+
+DOTA_Tooltip_ability_dazzle_nothl_projection_Note1: |-
+  Dazzleの魂は建造物を攻撃できない。
+
+DOTA_Tooltip_ability_dazzle_nothl_projection_Shard_Description: |-
+  Nothl Projectionのキャスト範囲を%shard_cast_range_bonus%増加させ、離れられる範囲を%shard_leash_range_bonus%に広くする。
+
+DOTA_Tooltip_ability_dazzle_nothl_projection_min_duration: |-
+  最小効果時間:
+
+DOTA_Tooltip_ability_dazzle_nothl_projection_max_duration: |-
+  最大効果時間:
+
+DOTA_Tooltip_ability_dazzle_nothl_projection_leash_start: |-
+  離れられる範囲:
+
+DOTA_Tooltip_ability_dazzle_nothl_projection_poison_touch_hex: |-
+  HEX効果時間:
+
+DOTA_Tooltip_ability_dazzle_nothl_projection_shallow_grave_heal: |-
+  SHALLOW GRAVE回復:
+
+DOTA_Tooltip_ability_dazzle_nothl_projection_shadow_wave_cdr: |-
+  %SHADOW WAVEクールダウン減少:
+
+DOTA_Tooltip_ability_dazzle_nothl_projection_healing_amp: |-
+  %回復増幅:
+
+DOTA_Tooltip_ability_dazzle_nothl_projection_end: |-
+  End Projection
+
+DOTA_Tooltip_ability_dazzle_nothl_projection_end_Description: |-
+  DazzleのNothl Realmでの旅を終了し、魂を肉体へ戻す。
+
+DOTA_Tooltip_ability_dazzle_through_the_realm: |-
+  Through the Realm
+
+DOTA_Tooltip_ability_dazzle_through_the_realm_Description: |-
+  Nothl Projectionの発動中にのみ発動可能。自身の肉体をNothl Realmの霊体の場所にまで引き寄せる。到達したときNothl Projectionの効果は終了する。<br><br>Dazzleの肉体がルートや固定されている場合キャストできない。
+
+DOTA_Tooltip_Ability_dazzle_nothl_boon: |-
+  Nothl Boon
+
+DOTA_Tooltip_Ability_dazzle_nothl_boon_Description: |-
+  Dazzleが最大体力を超えて回復した場合対象にバリアを与え、Dazzleからの回復を増幅させる。
+
+DOTA_Tooltip_Ability_dazzle_nothl_boon_Note0: |-
+  Dazzleが自身または味方を最大体力を超えて回復するたびに、そのヒーローに超過分の物理ダメージバリアを%duration%秒間与える。この影響を受けるヒーローがすでにそれ以上のバリアを持っている場合は、代わりにその効果時間がリフレッシュされる。
+
+DOTA_Tooltip_Facet_dazzle_poison_bloom: |-
+  Poison Bloom
+
+DOTA_Tooltip_Facet_dazzle_poison_bloom_Description: |-
+  DazzleはPoison Touchの影響下にある敵を攻撃することで、その効果を拡散することができる。
+
+DOTA_Tooltip_Facet_dazzle_poison_bloom_Note0: |-
+  Poison Touchの影響を受けた対象をDazzleが{s:bonus_attacks_to_split}回攻撃するたびに、その対象は追加のバーストダメージを受け、周囲の敵に別のPoison Touchをばらまく。ばらまく数はPoison Touchの対象数に依存する。
+
+DOTA_Tooltip_modifier_dazzle_nothl_boon_shield: |-
+  Nothl Boon
+
+DOTA_Tooltip_modifier_dazzle_nothl_boon_shield_Description: |-
+  %dMODIFIER_PROPERTY_INCOMING_PHYSICAL_DAMAGE_CONSTANT%の物理ダメージを吸収している。
+
+DOTA_Tooltip_modifier_dazzle_innate_weave_armor_counter: |-
+  Weave
+
+DOTA_Tooltip_modifier_dazzle_innate_weave_armor_counter_Description: |-
+  アーマーが%fMODIFIER_PROPERTY_TOOLTIP%変動している。
+
+DOTA_Tooltip_modifier_dazzle_innate_weave_armor_counter_Description_facet_dazzle_facet_nothl_boon: |-
+  アーマーが%fMODIFIER_PROPERTY_TOOLTIP%変動している。Dazzleからの回復が増幅している。
+
+DOTA_Tooltip_modifier_dazzle_nothl_projection_physical_body_debuff: |-
+  Nothl Projection
+
+DOTA_Tooltip_modifier_dazzle_nothl_projection_physical_body_debuff_Description: |-
+  Dazzleの魂がNothl Realmを旅している間、この肉体はただの抜け殻となっている。
+
+DOTA_Tooltip_modifier_dazzle_nothl_projection_knockback: |-
+  Nothl Projection
+
+DOTA_Tooltip_modifier_dazzle_nothl_projection_knockback_Description: |-
+  魂が肉体から切り離されている。
+
+DOTA_Tooltip_modifier_dazzle_nothl_projection_soul_debuff: |-
+  Nothl Projection
+
+DOTA_Tooltip_modifier_dazzle_nothl_projection_soul_debuff_Description: |-
+  無敵で、肉体から離れすぎると引き戻される。
+
+DOTA_Tooltip_ability_rattletrap_battery_assault_Description: |-
+  強力な破片をランダムに近くの敵ユニットに放出し、マジックダメージとミニスタンを与える。
 
 DOTA_Tooltip_ability_rattletrap_battery_assault_Note0: |-
   ディセーブルを受けても、効果は中断されない。
 
+DOTA_Tooltip_ability_rattletrap_battery_assault_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_rattletrap_battery_assault_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_rattletrap_battery_assault_interval: |-
+  間隔:
+
+DOTA_Tooltip_ability_rattletrap_battery_assault_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_rattletrap_power_cogs_Description: |-
+  Clockwerkの周りにエネルギーを与えられた歯車を配置し、近くにいる全てのユニットを閉じ込める。歯車の外側に触れた敵はノックバックされ、体力とマナを失う。歯車は一度このノックバックを発動すると効力を失う。燃焼したマナの%mana_burn_as_damage_pct%%%だけダメージが増加する。<br><br> 歯車は敵の攻撃によって破壊されるが、Clockwerkは攻撃することで歯車を%projectile_distance%の距離吹き飛ばすことができる。Clockwerk自身はPower Cogsの上を自由に移動ができ、乗っている間それは無力化する。
+
+DOTA_Tooltip_ability_rattletrap_power_cogs_Note0: |-
+  歯車は透明ユニットにも衝撃を与える。
+
+DOTA_Tooltip_ability_rattletrap_power_cogs_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_rattletrap_power_cogs_attacks_to_destroy: |-
+  耐久体力:
+
+DOTA_Tooltip_ability_rattletrap_power_cogs_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_rattletrap_power_cogs_mana_burn: |-
+  マナ燃焼:
+
+DOTA_Tooltip_ability_rattletrap_power_cogs_cogs_radius: |-
+  配置半径:
+
 DOTA_Tooltip_ability_rattletrap_rocket_flare_Description: |-
   グローバルの範囲を持つ、指定のエリアで爆発するフレアを発射する。爆発時、範囲内の敵にダメージと短時間のスローを与え、爆発範囲に%duration%秒間の視界を与える。
 
+DOTA_Tooltip_ability_rattletrap_rocket_flare_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_rattletrap_rocket_flare_damage: |-
+  ダメージ:
+
 DOTA_Tooltip_ability_rattletrap_rocket_flare_slow_pct: |-
   %移動速度減少:
+
+DOTA_Tooltip_ability_rattletrap_rocket_flare_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_rattletrap_hookshot_Description: |-
+  指定した場所にグラップリングデバイスをすばやく発射する。  ユニットに当たった場合、Clockwerkは対象に向かって発射され、対象の範囲%stun_radius%内にスタンとダメージを与える。途中でClockwerkと衝突した敵はダメージとスタンを受ける。
+
+DOTA_Tooltip_ability_rattletrap_hookshot_Facet_rattletrap_hookup: |-
+  Hookshotの命中した対象の周囲%radius_ally%に別の味方がいる場合、Clockwerkとそのすべての味方はボーナスアーマーを獲得し、Hookshotのクールダウンとマナコストが一部還元されるようになる。
+
+DOTA_Tooltip_ability_rattletrap_hookshot_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_rattletrap_hookshot_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_rattletrap_hookshot_cooldown_refund_ally: |-
+  %クールダウン/マナコスト還元:
+
+DOTA_Tooltip_ability_rattletrap_hookshot_ally_shield_duration: |-
+  味方アーマー効果時間:
+
+DOTA_Tooltip_ability_rattletrap_hookshot_allied_armor_bonus: |-
+  味方アーマーボーナス:
+
+DOTA_Tooltip_ability_rattletrap_overclocking_Description: |-
+  Clockwerkのアビリティのリミッターを解除する:<br><br><b>Battery Assault</b>: 効果範囲を広げ、範囲内のすべての敵に命中するようになる。<br><b>Power Cogs</b>: 範囲が広くなり、Power Cogsの近くにいるClockwerkのアーマーは上昇する。<br><b>Rocket Flare</b>: ダメージが増加し、視界とスローの効果時間も長くなり、両隣に追加で発射するようになる。<br><b>Hookshot</b>: スタンの範囲と効果時間が増加する。<br><b>Jetpack:</b>速度が速くなる。<br><br>効果時間が終了したとき、Clockwerkの移動速度と攻撃速度は極端に遅くなる。
+
+DOTA_Tooltip_ability_rattletrap_overclocking_buff_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_rattletrap_overclocking_bonus_attack_speed: |-
   コグ内ボーナス攻撃速度:
@@ -6845,17 +7271,74 @@ DOTA_Tooltip_ability_rattletrap_overclocking_rocket_flare_rockets: |-
 DOTA_Tooltip_ability_rattletrap_overclocking_rocket_flare_cooldown: |-
   ROCKET FLAREクールダウン:
 
+DOTA_Tooltip_ability_rattletrap_overclocking_rocket_flare_duration_pct: |-
+  %ROCKET FLARE効果時間ボーナス:
+
+DOTA_Tooltip_ability_rattletrap_overclocking_rocket_flare_damage_pct: |-
+  %ROCKET FLAREダメージボーナス:
+
 DOTA_Tooltip_ability_rattletrap_overclocking_jetpack_bonus_speed: |-
   %Jetpack 移動速度:
 
+DOTA_Tooltip_ability_rattletrap_overclocking_bonus_armor_pct: |-
+  %COGS周囲ボーナスアーマー:
+
+DOTA_Tooltip_ability_rattletrap_overclocking_battery_assault_radius: |-
+  BATTERY ASSAULT範囲:
+
+DOTA_Tooltip_ability_rattletrap_overclocking_cogs_radius: |-
+  COGS範囲:
+
+DOTA_Tooltip_ability_rattletrap_jetpack_toggle: |-
+  Jetpack Toggle
+
+DOTA_Tooltip_ability_rattletrap_jetpack_toggle_Description: |-
+  Jetpackをオンオフを切り替える。
+
+DOTA_Tooltip_ability_rattletrap_overclocking_debuff_duration: |-
+  自身のスロー効果時間:
+
+DOTA_Tooltip_ability_rattletrap_jetpack_Description: |-
+  Jetpackを起動して飛行ユニットになり、上空視界とボーナス移動速度を得る。発動中は振り向き速度が大幅に減少してディスアーム状態になる。Jetpackのバフを得ている間、オンオフを切り替えられる。
+
 DOTA_Tooltip_ability_rattletrap_jetpack_bonus_speed: |-
   %ボーナス移動速度:
+
+DOTA_Tooltip_Facet_rattletrap_hookup: |-
+  Hookup
+
+DOTA_Tooltip_Facet_rattletrap_expanded_armature: |-
+  Expanded Armature
+
+DOTA_Tooltip_Facet_rattletrap_expanded_armature_Description: |-
+  Power Cogsの配置が広くなる。
+
+DOTA_Tooltip_Facet_rattletrap_hookup_Description: |-
+  Hookshotの命中した対象の周囲{s:bonus_radius_ally}に別の味方がいる場合、Clockwerkとそのすべての味方はボーナスアーマーを獲得し、Hookshotのクールダウンとマナコストが一部還元されるようになる。
+
+DOTA_Tooltip_Facet_rattletrap_junk_mail: |-
+  Chainmeal
+
+DOTA_Tooltip_Facet_rattletrap_junk_mail_Description: |-
+  ClockwerkがChainmailを消費可能になり、消費するたびに永続的にアーマーが+{s:bonus_armor_per_chainmail}増加するようになる。
+
+DOTA_Tooltip_modifier_rattletrap_hookshot_barrier: |-
+  Hookup
+
+DOTA_Tooltip_modifier_rattletrap_hookshot_barrier_Description: |-
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%増加している。
+
+DOTA_Tooltip_modifier_rattletrap_overclocking_Description: |-
+  アビリティがスーパーチャージ！<br><br>効果終了時にスローを受ける。
 
 DOTA_Tooltip_modifier_rattletrap_cog_immune: |-
   Power Cogs
 
 DOTA_Tooltip_modifier_rattletrap_cog_immune_description: |-
   歯車の内側ではデバフ無効を持つ。
+
+DOTA_Tooltip_modifier_rattletrap_jetpack: |-
+  Jetpackオン
 
 DOTA_Tooltip_modifier_rattletrap_jetpack_description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加し、飛んでいる。
