@@ -36798,6 +36798,264 @@ DOTA_HeroAdjective_Flying: |-
 DOTA_HeroAdjective_Fuzzy: |-
   もふもふな
 
+DOTA_HeroAdjective_Green: |-
+  緑の
+
+DOTA_HeroAdjective_Horns: |-
+  角がある
+
+DOTA_HeroAdjective_Icy: |-
+  氷のような
+
+DOTA_HeroAdjective_Legs: |-
+  脚のある
+
+DOTA_HeroAdjective_Mask: |-
+  仮面を被った
+
+DOTA_HeroAdjective_NicePecs: |-
+  マッチョな
+
+DOTA_HeroAdjective_Nimble: |-
+  器用な
+
+DOTA_HeroAdjective_Parent: |-
+  子持ちの
+
+DOTA_HeroAdjective_Potbelly: |-
+  ぽっこりお腹の
+
+DOTA_HeroAdjective_Purple: |-
+  紫の
+
+DOTA_HeroAdjective_Red: |-
+  赤い
+
+DOTA_HeroAdjective_Spirit: |-
+  霊的な
+
+DOTA_HeroAdjective_Steed: |-
+  乗っている
+
+DOTA_HeroAdjective_Undead: |-
+  アンデッドの
+
+DOTA_HeroAdjective_Wealthy: |-
+  裕福な
+
+DOTA_HeroAdjective_Wings: |-
+  翼のある
+
+DOTA_HeroAdjective_Wise: |-
+  精通している
+
+DOTA_HeroAdjective_Yellow: |-
+  黄色い
+
+DOTA_Tooltip_modifier_searing_signet_burn: |-
+  Searing Signet
+
+DOTA_Tooltip_modifier_searing_signet_burn_Description: |-
+  時間経過でダメージを受けている。
+
+DOTA_Tooltip_modifier_item_polliwog_charm_buff: |-
+  Ribbit
+
+DOTA_Tooltip_modifier_item_polliwog_charm_buff_Description: |-
+  体力自然回復が増加している。水の上で移動速度が上がっている。
+
+DOTA_Tooltip_ability_item_madstone_bundle: |-
+  Madstone Bundle
+
+DOTA_Tooltip_ability_item_madstone_bundle_Description: |-
+  集めて中立アイテムをクラフトできる。
+
+DOTA_Tooltip_Ability_item_kobold_cup_Description: |-
+  <h1>アクティブ: One for the Road</h1>%buff_duration%秒間、発動者の周囲%buff_radius%内にいる全ての味方ユニットの移動速度を%movespeed_pct%%%上昇させる。
+
+DOTA_Tooltip_modifier_item_kobold_cup: |-
+  Kobold Cup
+
+DOTA_Tooltip_modifier_item_kobold_cup_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%上昇している。
+
+DOTA_Tooltip_Ability_item_dormant_curio_Description: |-
+  <h1>パッシブ: Hidden Potential</h1>Dormant Curioを持っているときにクラフトした中立アイテムのアーティファクトの効果が%item_potency%%%強化される。
+
+DOTA_Tooltip_Ability_item_dormant_curio_Note0: |-
+  次の中立アイテムのアーティファクトの特定のステータスが強化される。クールダウン、マナコスト、キャストレンジは変わらない。
+
+DOTA_Tooltip_Ability_item_jidi_pollen_bag_Description: |-
+  <h1>アクティブ: Pollinate</h1>周囲%debuff_radius%内の敵ユニットに花粉をまき散らし、%debuff_duration%秒間、体力回復を%health_regen_loss%%%阻害し、毎秒最大体力の%hp_damage%%%分の割合持続ダメージも与え続ける。
+
+DOTA_Tooltip_Ability_item_jidi_pollen_bag_Note0: |-
+  このダメージでキルすることはできない。
+
+DOTA_Tooltip_modifier_item_jidi_pollen_bag: |-
+  Jidi Pollen Bag
+
+DOTA_Tooltip_modifier_item_jidi_pollen_bag_Description: |-
+  有毒な花粉をかけられた! 体力回復を阻害されて時間経過で魔法ダメージを受けている。
+
+DOTA_Tooltip_Ability_item_outworld_staff_Description: |-
+  <h1>アクティブ: Self-Exile</h1>発動者を%invuln_duration%秒間完全に無敵にするが、ディセーブルも受ける。この世界に戻ってきたとき、発動者は最大体力の%self_dmg_pct%%%のダメージを受ける。
+
+DOTA_Tooltip_Ability_item_outworld_staff_Note0: |-
+  このダメージで死ぬことはないが、Blink Daggerやその他のダメージを受けると使えなくなるアイテムは使えなくなる。
+
+DOTA_Tooltip_Modifier_item_outworld_staff: |-
+  Self-Exile
+
+DOTA_Tooltip_Modifier_item_outworld_staff_Description: |-
+  無敵でこの世にいないが何もできない。
+
+DOTA_Tooltip_Ability_item_dezun_bloodrite_Description: |-
+  <h1>パッシブ: Blood Invocation</h1>スペルの範囲が%aoe_pct%%%広くなるが、全てのスキルを使うのにマナコストの%health_pct%%%分の体力コストが必要になる。
+
+DOTA_Tooltip_Ability_item_chasm_stone_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_chasm_stone_aoe_bonus: |-
+  +$aoe_bonus
+
+DOTA_Tooltip_ability_item_chasm_stone_Note0: |-
+  複数のChasm Stoneやその派生アイテムによる効果範囲ボーナスはスタックしない。
+
+DOTA_Tooltip_Ability_item_giant_maul_Description: |-
+  <h1>パッシブ: Crushing Blow</h1> 次の攻撃に力がこもり、必ず%crit_multiplier%%%分のクリティカルになる。敵に当たったとき、その攻撃は%debuff_duration%秒間敵の移動速度を%movespeed_slow%%%、攻撃速度を%attack_slow%%%、キャスト速度を%cast_slow%%%減少させる。
+
+DOTA_Tooltip_modifier_item_giant_maul_debuff: |-
+  脳震盪
+
+DOTA_Tooltip_modifier_item_giant_maul_debuff_Description: |-
+  移動速度、攻撃速度、キャスト速度が減少している。
+
+DOTA_Tooltip_Ability_item_divine_regalia_Description: |-
+  <h1>パッシブ: Exalted</h1>与える全てのダメージが%outgoing_damage%%%上昇する。ただし、このアイテムを持ったまま死亡すると、このアイテムの効果と付随するエンチャントは永久に無くなる。
+
+DOTA_Tooltip_Ability_item_divine_regalia_broken_Description: |-
+  <h1>パッシブ: Fallen</h1>死んでしまったのでこのアイテムは何もしない。
+
+DOTA_Tooltip_Ability_item_sisters_shroud_Description: |-
+  <h1>パッシブ: Veiled</h1>ダメージを受け、体力が%hp_threshold%%%未満になったとき、%evasion_max%%%の回避を%max_duration%秒間獲得する。発動中、攻撃を回避するたびにこの回避が%evasion_loss%%%減少する。
+  <h1>パッシブ: Last Caress</h1>Veiledのクールダウンは所有者が死ぬか、敵ヒーローをキルしたときにのみリセットされる。
+
+DOTA_Tooltip_Ability_item_sisters_shroud_Note0: |-
+  プレイヤーの支配下でないクリープからのダメージでは発動しない。
+
+DOTA_Tooltip_modifier_item_sisters_shroud_buff: |-
+  Veiled
+
+DOTA_Tooltip_modifier_item_sisters_shroud_buff_Description: |-
+  回避が%dMODIFIER_PROPERTY_EVASION_CONSTANT%%%上昇している。
+
+DOTA_Tooltip_Ability_item_spellslinger_Description: |-
+  <h1>パッシブ: Salvo</h1>アビリティの発動に使用したマナの%mana_pct%%%を%duration%秒かけて還元する。
+
+DOTA_Tooltip_modifier_spellslinger_restore: |-
+  Spellslinger
+
+DOTA_Tooltip_modifier_spellslinger_restore_Description: |-
+  発動したスペルからマナを回復している。
+
+DOTA_Tooltip_Ability_item_weighted_dice_Description: |-
+  <h1>パッシブ: Loaded</h1>基本ダメージの最大値を%bonus_max_damage%増やす。基本ダメージやクリープのラストヒットゴールドのランダム計算時に算出を%roll_count%回行い、1番高い値が使用されるようになる。
+
+DOTA_Tooltip_Ability_item_ash_legion_shield_Description: |-
+  <h1>アクティブ: Shield Wall</h1>自身の移動速度を%slow%減少させる代わりに周囲%block_radius%以内にいる全ての味方でプレイヤーの操作下の対象に%block_amount%の物理バリアを%duration%秒間与える。
+
+DOTA_Tooltip_modifier_item_ash_legion_shield: |-
+  Shield Wall
+
+DOTA_Tooltip_modifier_item_ash_legion_shield_Description: |-
+  物理ダメージバリアで守られている。
+
+DOTA_Tooltip_Ability_item_prophets_pendulum_Description: |-
+  <h1>パッシブ: Linger</h1>受けたダメージの%delay_pct%%%分のダメージは%delay_time%秒かけて遅れて受けるようになる。
+
+DOTA_Tooltip_modifier_item_prophets_pendulum: |-
+  Prophet's Pendulum
+
+DOTA_Tooltip_modifier_item_prophets_pendulum_Description: |-
+  遅延ダメージを受けている。
+
+DOTA_Tooltip_Ability_item_riftshadow_prism_Description: |-
+  <h1>アクティブ: Refract</h1>命の%health_cost%%%を対価にして、 20秒間持続する最大体力の強力なイリュージョンを作り出す。このイリュージョンは%outgoing_damage%%%分のダメージを与え、%incoming_damage%%%分のダメージを受け、%illusion_effectiveness%%%のアイテム効力を持つ。
+
+DOTA_Tooltip_Ability_item_stonefeather_satchel_Description: |-
+  <h1>トグル: Transmogrify</h1>Stonefeather Stachelの中身を満杯の羽か石で切り替える。<br><br><b>羽:</b> 移動速度が%feather_movespeed%上昇し、装備者が受ける強制移動の距離を%knockback_resistance%%%長くする。<br><br><b>石:</b> アーマーが%rocks_armor%上昇し、装備者が受ける強制移動の距離を%knockback_resistance%%%短くする。
+
+DOTA_Tooltip_Ability_item_metamorphic_mandible_Description: |-
+  <h1>アクティブ: Pupate</h1>%duration%秒の間昆虫形態となり、魔法耐性が%bonus_magic_resistance%%%と移動速度が%bonus_movespeed%%%上昇する。ただし昆虫形態の間は体の大きさが小さくなり、アーマーも%armor_decrease%%%下がってしまう。
+
+DOTA_Tooltip_modifier_metamorphic_mandible_active: |-
+  Metamorphic Mandible
+
+DOTA_Tooltip_modifier_metamorphic_mandible_active_Description: |-
+  悪夢から目を覚ましたと思ったら体が昆虫になっていた。魔法耐性と移動速度が上昇しているが、体の大きさとアーマーが減少している。
+
+DOTA_Tooltip_Ability_item_enchanters_bauble_Description: |-
+  <h1>パッシブ: Enchant</h1>このアイテムに付随している中立エンチャントの効果を%enchantment_bonus_base%%%強化する。このアイテムが再クラフトされるたびに、この強化効果は更に%enchantment_bonus_growth%%%加算される。
+
+DOTA_Tooltip_Ability_item_enchanters_bauble_current_bonus: |-
+  %ボーナス現在値:
+
+DOTA_Tooltip_Ability_item_idol_of_screeauk_Description: |-
+  <h1>アクティブ: False Flight</h1>%slow_resist%%%のスロー耐性と、すり抜け移動と、%evasion%%%の回避を%duration%秒間獲得する。
+
+DOTA_Tooltip_modifier_idol_of_screeauk: |-
+  Idol of Scree'auk
+
+DOTA_Tooltip_modifier_idol_of_screeauk_Description: |-
+  スロー耐性と回避が増加している。すり抜けて移動ができる。
+
+DOTA_Tooltip_Ability_item_flayers_bota_Description: |-
+  <h1>アクティブ: Bloodthirst</h1>基本ダメージを%base_damage%%%と攻撃速度を%attack_speed%上昇させる効果を%duration%秒間獲得する。
+
+  <h1>パッシブ: Bloodrush</h1>周囲%death_radius%以内にいる敵ヒーローが死ぬたびにBloodthirstのクールダウンはリセットされる。
+
+DOTA_Tooltip_modifier_flayers_bota_active: |-
+  Flayer's Bota
+
+DOTA_Tooltip_modifier_flayers_bota_active_Description: |-
+  基本ダメージと攻撃速度が増加している。
+
+DOTA_Tooltip_Ability_item_harmonizer_Description: |-
+  <h1>パッシブ: Balance</h1>クールダウンでないアビリティ1つにつきアビリティのマナコストが%manacost_reduction%%%減少し、クールダウン中のアビリティ1つにつきスペルライフスティールを%spell_lifesteal%%%獲得する。
+
+DOTA_Tooltip_Ability_item_harmonizer_Note0: |-
+  スロット内に存在し、クールダウン状態になりえるアビリティだけがカウントされる。
+
+DOTA_Tooltip_modifier_item_harmonizer: |-
+  Harmonizer
+
+DOTA_Tooltip_modifier_item_harmonizer_Description: |-
+  マナコストが%dMODIFIER_PROPERTY_MANACOST_PERCENTAGE_STACKING%%%減少している。スペルライフステイーるを%dMODIFIER_PROPERTY_MAGICAL_LIFESTEAL%%%獲得している。
+
+DOTA_Tooltip_Ability_item_helm_of_the_hivemind_Description: |-
+  <h1>パッシブ: Brood Awakening</h1>未知の君主と意識を融合させ、キャスト範囲を%cast_range%広くする。チームを問わず、これと同じアイテムを持っているヒーロー1体につき、さらにキャスト範囲が%bonus_cast_range%広くなるが、同様に最大体力が%hp_loss_pct%%%少なくなる。
+
+DOTA_Tooltip_modifier_item_helm_of_the_hivemind: |-
+  Assimilated
+
+DOTA_Tooltip_modifier_item_helm_of_the_hivemind_Description: |-
+  キャスト範囲が%dMODIFIER_PROPERTY_CAST_RANGE_BONUS%広くなっている。最大体力が%dMODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_modifier_item_rabbits_foot: |-
+  Rabbit's Foot
+
+DOTA_Tooltip_Ability_item_conjurers_catalyst_Description: |-
+  <h1>パッシブ: Spellover</h1>スペルで敵に%damage_threshold%ダメージ与えるたびにオーバーヒートし、その敵と周囲%damage_aoe%内にいるその敵の味方はダメージを受ける。その敵がヒーローだった場合%damage%ダメージを与え、それ以外は%damage_creep%ダメージを与える。
+
+DOTA_Tooltip_Ability_item_conjurers_catalyst_Note0: |-
+  Spelloverのオーバーヒートは%cooldown%秒のクールダウンがある。
+
+DOTA_Tooltip_Ability_item_conjurers_catalyst_Note1: |-
+  %duration%秒間対象にダメージを与えなかった場合、蓄積量はリセットされる。
+
+DOTA_Tooltip_Ability_item_eldwurms_edda_Description: |-
+  <h1>パッシブ: Forbidden Knowledge</h1>消費することで、Winter Wyvernの基本Intelligenceを消費したときの%intellect_pct%%%分増加させ、通常スキルの内どれか1つの現在のレベルと最大レベルを増加させる。この効果で追加した追加のスキルレベルによるマナコスト以外のスキルの変動値は、通常の1レベル分の変動の50%となる。
+
 DOTA_Tooltip_Ability_item_halloween_candy_corn: |-
   Greevil Taffy
 
@@ -36822,8 +37080,14 @@ DOTA_Tooltip_modifier_item_candy_drop_Description: |-
 DOTA_Tooltip_modifier_fountain_aura_buff: |-
   Fountain Rejuvenation
 
+DOTA_Tooltip_modifier_fountain_aura_buff_Description: |-
+  毎秒%dMODIFIER_PROPERTY_HEALTH_REGEN_PERCENTAGE%%%体力、%dMODIFIER_PROPERTY_MANA_REGEN_TOTAL_PERCENTAGE%%%マナ回復している。クーリエの速度が速くなっている!
+
 DOTA_Tooltip_modifier_fountain_glyph: |-
   Glyph of Fortification
+
+DOTA_Tooltip_modifier_fountain_glyph_Description: |-
+  ダメージを受けない。
 
 DOTA_Tooltip_modifier_fountain_invulnerability: |-
   泉による無敵
@@ -36858,6 +37122,12 @@ DOTA_Tooltip_modifier_courier_autodeliver: |-
 DOTA_Tooltip_modifier_courier_burst: |-
   スピードバースト
 
+DOTA_Tooltip_modifier_courier_shield: |-
+  シールド
+
+DOTA_Tooltip_modifier_courier_shield_Description: |-
+  シールド展開中
+
 DOTA_Tooltip_modifier_teleporting: |-
   テレポート中
 
@@ -36881,6 +37151,15 @@ DOTA_Tooltip_modifier_phased: |-
 
 DOTA_Tooltip_modifier_truesight: |-
   トゥルーサイト
+
+DOTA_Tooltip_modifier_fragile_pips: |-
+  脆弱
+
+DOTA_Tooltip_modifier_fragile_pips_Description: |-
+  メレーヒーローかRoshanから倍のダメージを受ける。
+
+DOTA_Tooltip_modifier_stunned: |-
+  スタンを受けている。
 
 DOTA_Tooltip_modifier_invisible: |-
   透明
@@ -36921,8 +37200,29 @@ DOTA_Tooltip_modifier_buyback_gold_penalty: |-
 DOTA_Tooltip_modifier_buyback_gold_penalty_Description: |-
   すべての収入が60%減少している。
 
+DOTA_Tooltip_modifier_watch_tower_invulnerable: |-
+  確保不能
+
+DOTA_Tooltip_modifier_watch_tower_invulnerable_Description: |-
+  ティア2のタワーを破壊しないと確保できない。
+
+DOTA_Tooltip_modifier_watch_tower_capturing: |-
+  確保中
+
+DOTA_Tooltip_modifier_watch_tower_capturing_Description: |-
+  敵チームに確保されている。
+
 DOTA_Tooltip_modifier_path_movespeed: |-
   彷徨う渦巻き
+
+DOTA_Tooltip_modifier_path_movespeed_Description: |-
+  渦巻く水は下流に向かって足早に進むが、不思議なことに逆走しても何の抵抗もない......。
+
+DOTA_Tooltip_rune_doubledamage: |-
+  アンプダメージ
+
+DOTA_Tooltip_rune_doubledamage_description: |-
+  基本ダメージが80%増加し、スペル増幅を15%得ている。
 
 DOTA_Tooltip_rune_water: |-
   ウォーター
@@ -36933,14 +37233,32 @@ DOTA_Tooltip_rune_water_description: |-
 DOTA_Tooltip_rune_arcane: |-
   アルケーン
 
+DOTA_Tooltip_rune_arcane_description: |-
+  クールダウンを25%とマナコストを30%減少させる。
+
 DOTA_Tooltip_rune_haste: |-
   ヘイスト
+
+DOTA_Tooltip_rune_haste_description: |-
+  移動速度が最大になる。
 
 DOTA_Tooltip_rune_illusion: |-
   イリュージョン
 
+DOTA_Tooltip_rune_illusion_description: |-
+  35%のダメージを与え、40%のアイテム効力を持つ自身のヒーローのイリュージョンを2体生成する。  メレーのイリュージョンは200%のダメージを受ける。  レンジのイリュージョンは300%のダメージを受ける。  イリュージョンは75秒間持続する。
+
 DOTA_Tooltip_rune_invisibility: |-
   インビジビリティ
+
+DOTA_Tooltip_rune_invisibility_description: |-
+  2秒かけて透明になる。透明になった時、Smoke of Deceitの効果も獲得する。透明は45秒間続く。この透明は通常攻撃するかスキルまたはアイテムを使用することによって解除される。
+
+DOTA_Tooltip_rune_regeneration_description: |-
+  効果時間中、体力とマナを最大値まで回復する。 回復中に敵ヒーローから攻撃を受けると、毎秒1%の回復になってしまう。
+
+DOTA_Tooltip_rune_bounty_description: |-
+  ボーナスゴールドを獲得する。
 
 DOTA_Tooltip_rune_shield: |-
   シールド
@@ -36954,8 +37272,20 @@ DOTA_Tooltip_rune_xp: |-
 DOTA_Tooltip_rune_xp_description: |-
   獲得したヒーローとチーム内で最もレベルの低いヒーローにボーナス経験値を与える。
 
+DOTA_Tooltip_modifier_rune_doubledamage: |-
+  アンプダメージ
+
+DOTA_Tooltip_modifier_rune_doubledamage_Description: |-
+  基本ダメージを%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%増加している。スペル増幅を%dMODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE%%%得ている。
+
+DOTA_Tooltip_modifier_rune_regen: |-
+  ルーンで回復中
+
 DOTA_Tooltip_modifier_rune_regen_Description: |-
   毎秒%dMODIFIER_PROPERTY_HEALTH_REGEN_PERCENTAGE%%%体力、%dMODIFIER_PROPERTY_MANA_REGEN_TOTAL_PERCENTAGE%%%マナを回復している。
+
+DOTA_Tooltip_modifier_rune_arcane_Description: |-
+  クールダウンとマナコストが25%%減少する。
 
 DOTA_Tooltip_modifier_rune_haste: |-
   ヘイストルーン
@@ -36996,6 +37326,9 @@ DOTA_Tooltip_modifier_tower_truesight_aura_Description: |-
 DOTA_Tooltip_modifier_tower_aura_bonus: |-
   Tower Protection
 
+DOTA_Tooltip_modifier_tower_aura_bonus_Description: |-
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%、体力自然回復が%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%増加している。
+
 DOTA_Tooltip_modifier_tower_aura: |-
   Tower Protection
 
@@ -37008,6 +37341,12 @@ DOTA_Tooltip_modifier_tower_armor_bonus: |-
 DOTA_Tooltip_modifier_tower_armor_bonus_Description: |-
   タワーアーマーは近くに敵がいるほど増加する。
 
+DOTA_Tooltip_modifier_tower_chaselimit_remover: |-
+  Aggressive
+
+DOTA_Tooltip_modifier_tower_chaselimit_remover_Description: |-
+  クリープが10秒経過しても追跡をやめなくなる
+
 DOTA_Tooltip_modifier_aegis_regen: |-
   Aegis Regeneration
 
@@ -37019,6 +37358,18 @@ DOTA_Tooltip_modifier_backdoor_protection_active: |-
 
 DOTA_Tooltip_modifier_backdoor_protection_active_Description: |-
   建造物は受けるダメージを軽減し、敵クリープがいない場合は受けたダメージを即座に修復する。
+
+DOTA_Tooltip_dota_foreboding_modifier: |-
+  Sense of Foreboding
+
+DOTA_Tooltip_dota_foreboding_modifier_Description: |-
+  Axeの"不吉な予感"が1増加している。
+
+DOTA_Tooltip_dota_foreboding_modifier2: |-
+  うーむ.....
+
+DOTA_Tooltip_dota_foreboding_modifier2_Description: |-
+  問題はなさそうだが。
 
 DOTA_Tooltip_modifier_hero_mute: |-
   ミュートを受けた。
@@ -37077,6 +37428,42 @@ DOTA_Tooltip_ability_seasonal_festive_firework_Description: |-
 DOTA_Tooltip_ability_seasonal_festive_firework_Lore: |-
   爆発ほどおめでたいものはない！
 
+DOTA_Tooltip_ability_seasonal_party_hat: |-
+  Spirit of Frostivus
+
+DOTA_Tooltip_ability_seasonal_party_hat_Description: |-
+  チャネリング - Frostivus Hatを敵ヒーローから盗むか、味方ヒーローに与える。
+
+DOTA_Tooltip_ability_seasonal_party_hat_scepter_description: |-
+  Spirit of Frostivusが効果範囲アビリティとなり、範囲%aoe_scepter%内の全てのユニットに発動される。最初に全ての敵からHatを奪ったあと、その後全ての味方に均等に分け与える。
+
+DOTA_Tooltip_ability_seasonal_dark_carnival_balloon: |-
+  Carnival Balloon
+
+DOTA_Tooltip_ability_seasonal_dark_carnival_balloon_Description: |-
+  風船をふくらませる
+
+DOTA_Tooltip_ability_seasonal_dark_carnival_balloon_Lore: |-
+  景品!
+
+DOTA_Tooltip_ability_seasonal_dark_carnival_firework: |-
+  Carnival Firework
+
+DOTA_Tooltip_ability_seasonal_dark_carnival_firework_Description: |-
+  空に花火を打ち上げる。
+
+DOTA_Tooltip_ability_seasonal_dark_carnival_firework_Lore: |-
+  ドーン!
+
+DOTA_Tooltip_ability_seasonal_dark_carnival_pie: |-
+  Carnival Pie
+
+DOTA_Tooltip_ability_seasonal_dark_carnival_pie_Description: |-
+  パイを投げる
+
+DOTA_Tooltip_ability_seasonal_dark_carnival_pie_Lore: |-
+  べちゃっ!
+
 DOTA_Tooltip_ability_plus_high_five: |-
   ハイタッチ
 
@@ -37089,6 +37476,9 @@ DOTA_Tooltip_ability_plus_guild_banner: |-
 DOTA_Tooltip_ability_plus_guild_banner_Description: |-
   皆でギルドの旗を立てて、戦場を盛り上げよう！
 
+DOTA_Tooltip_Ability_item_muertas_gun: |-
+  Mercy & Grace
+
 DOTA_Tooltip_Ability_item_muertas_gun_Description: |-
   <h1>アクティブ: Dead Shot</h1> 敵ユニットや木に向かって霊体のような弾丸を発射する。命中時%damage%ダメージ、%impact_slow_duration%秒間の%impact_slow_percent%%%スローを与え、その後指定方向に跳ね返る。跳弾は通過したすべてのユニットにダメージを与え、ヒーローに当たると停止する。跳弾に当たったヒーローは、撃たれた方向に%ricochet_fear_duration%秒間の恐怖を受ける。
 
@@ -37098,8 +37488,14 @@ DOTA_Tooltip_ability_item_muertas_gun_Note0: |-
 DOTA_Tooltip_ability_item_muertas_gun_Note1: |-
   跳弾の距離はDead Shotの射程距離 × %ricochet_distance_multiplier%。
 
+DOTA_Tooltip_ability_item_muertas_gun_bonus_spell_amp: |-
+  %スペル増幅
+
 DOTA_Tooltip_ability_item_muertas_gun_health_pct_penalty: |-
   %<font color='#e03e2e'>HP減少</font>
+
+DOTA_Tooltip_ability_item_muertas_gun_bonus_cast_pct: |-
+  %ボーナスキャストレンジ
 
 DOTA_Tooltip_Ability_item_ofrenda_pledge_Lore: |-
   This item seems unstable. Like it might just disappear.
@@ -37113,6 +37509,26 @@ DOTA_Tooltip_modifier_lamp_off: |-
 DOTA_Tooltip_modifier_item_royale_with_cheese: |-
   Savory Shield
 
+DOTA_Tooltip_modifier_item_royale_with_cheese_Description: |-
+  Scrumptious AND Savory!
+
+DOTA_Tooltip_Ability_item_royale_with_cheese_Description: |-
+  <h1>使用: Scrumptious</h1>試してみて!
+
 DOTA_Tooltip_Ability_item_royale_with_cheese: |-
   Block of Cheese
 
+DOTA_Tooltip_ability_item_royale_with_cheese_Lore: |-
+  First there was the Belt of Strength. Then there were the Boots of Travel. Now, at long last, the Block of Cheese.
+
+DOTA_Tooltip_Ability_per_hero_level_up_single: |-
+  <span class="GameplayVariable">%s1</span> (%s2 %s3 %s4レベルごと)
+
+DOTA_Tooltip_Ability_per_hero_level_up_multiple: |-
+  <span class="GameplayVariable">%s1</span> (%s2 %s3 %s4 %s5レベルごと)
+
+DOTA_Tooltip_Ability_per_hero_level_up_single_no_base: |-
+  <span class="GameplayVariable">%s1</span> (%s2 レベルごと)
+
+DOTA_Tooltip_Ability_per_hero_level_up_multiple_no_base: |-
+  <span class="GameplayVariable">%s1</span> (%s2 %s3レベルごと)

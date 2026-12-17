@@ -1,0 +1,36 @@
+DOTA_GameMode_15: |-
+  Midway of Madness
+
+DarkCarnival_KilledByCreature: |-
+  {s:player_name}は{s:locstring_value}に倒された!
+
+DarkCarnival_KilledByElite: |-
+  {s:player_name}は{s:locstring_value} {s:locstring_value2}に倒された!
+
+DarkCarnival_KilledByEliteNoSurname: |-
+  {s:player_name}は{s:locstring_value}に倒された!
+
+DarkCarnival_KilledByCreatureNoLives: |-
+  {s:player_name}は{s:locstring_value}に倒され、もうライフがない!
+
+DarkCarnival_KilledByEliteNoLives: |-
+  {s:player_name}は{s:locstring_value} {s:locstring_value2}に倒され、もうライフがない!
+
+DarkCarnival_KilledByEliteNoSurnameNoLives: |-
+  {s:player_name}は{s:locstring_value}に倒され、もうライフがない!
+
+DarkCarnival_FinalBlowElite: |-
+  {s:player_name}が{s:locstring_value} {s:locstring_value2}にとどめを刺した!
+
+DarkCarnival_FinalBlowEliteNoSurname: |-
+  {s:player_name}が{s:locstring_value}にとどめを刺した!
+
+DarkCarnival_FinalBlowBoss: |-
+  {s:player_name}が{s:locstring_value}にとどめを刺した!
+
+DarkCarnival_TightRopeFall: |-
+  ロープからの落下
+
+DarkCarnival_RollingGlobeFall: |-
+  崖からの転落
+
