@@ -31070,6 +31070,15 @@ DOTA_Tooltip_ability_mud_golem_hurl_big_boulder: |-
 DOTA_Tooltip_ability_mud_golem_hurl_big_boulder_Description: |-
   大きな石を対象地点に投げつけ、当たったユニットに小さいダメージとスタンを与える。
 
+DOTA_Tooltip_ability_mud_golem_hurl_big_boulder_base_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_mud_golem_hurl_big_boulder_impact_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_mud_golem_hurl_big_boulder_stun_duration: |-
+  スタン効果時間:
+
 DOTA_Tooltip_modifier_break: |-
   ブレイク
 
@@ -31084,6 +31093,9 @@ DOTA_Tooltip_ability_hill_troll_rally_Description: |-
 
 DOTA_Tooltip_ability_hill_troll_rally_radius: |-
   範囲:
+
+DOTA_Tooltip_ability_hill_troll_rally_damage_bonus: |-
+  ボーナスダメージ:
 
 DOTA_Tooltip_modifier_hill_troll_rally: |-
   Rallied
@@ -31181,14 +31193,26 @@ DOTA_Tooltip_modifier_forest_troll_high_priest_mana_aura_bonus_Description: |-
 DOTA_Tooltip_ability_forest_troll_high_priest_heal_amp_aura: |-
   Heal Amplification Aura
 
+DOTA_Tooltip_ability_forest_troll_high_priest_heal_amp_aura_Description: |-
+  近くの味方に体力自然回復のボーナスを与える。
+
+DOTA_Tooltip_ability_forest_troll_high_priest_heal_amp_aura_heal_amp: |-
+  %回復増幅:
+
 DOTA_Tooltip_ability_forest_troll_high_priest_heal_amp_aura_radius: |-
   範囲:
 
 DOTA_Tooltip_modifier_forest_troll_high_priest_heal_amp_aura_bonus: |-
   Heal Amplification Aura
 
+DOTA_Tooltip_modifier_forest_troll_high_priest_heal_amp_aura_bonus_Description: |-
+  回復量が%dMODIFIER_PROPERTY_HEAL_AMPLIFY_PERCENTAGE_SOURCE%%%増幅している。
+
 DOTA_Tooltip_modifier_forest_troll_high_priest_heal_amp_bonus: |-
   Heal Amplification
+
+DOTA_Tooltip_modifier_forest_troll_high_priest_heal_amp_bonus_Description: |-
+  回復量が%dMODIFIER_PROPERTY_HEAL_AMPLIFY_PERCENTAGE_SOURCE%%%増幅している。
 
 DOTA_Tooltip_ability_centaur_khan_endurance_aura: |-
   Swiftness Aura
@@ -31217,6 +31241,12 @@ DOTA_Tooltip_ability_furbolg_enrage_attack_speed_radius: |-
 DOTA_Tooltip_ability_furbolg_enrage_attack_speed_duration: |-
   効果時間:
 
+DOTA_Tooltip_modifier_furbolg_enrage_attack_speed_on_death: |-
+  Death Throe: Rush
+
+DOTA_Tooltip_modifier_furbolg_enrage_attack_speed_on_death_Description: |-
+  死亡すると、周囲にいるすべての味方は狂乱し、攻撃速度が短い間増加する。
+
 DOTA_Tooltip_modifier_furbolg_enrage_attack_speed: |-
   Potato Revenge
 
@@ -31234,6 +31264,9 @@ DOTA_Tooltip_ability_furbolg_enrage_damage_bonus_dmg_pct: |-
 
 DOTA_Tooltip_ability_furbolg_enrage_damage_radius: |-
   範囲:
+
+DOTA_Tooltip_ability_furbolg_enrage_damage_duration: |-
+  効果時間:
 
 DOTA_Tooltip_modifier_furbolg_enrage_damage: |-
   Tomato Revenge
@@ -31346,8 +31379,14 @@ DOTA_Tooltip_modifier_mudgolem_cloak_aura_bonus_Description: |-
 DOTA_Tooltip_ability_ogre_magi_frost_armor_attackspeed_slow: |-
   攻撃速度減少:
 
+DOTA_Tooltip_modifier_ogre_magi_frost_armor_Description: |-
+  アーマーが %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS% 増加し、攻撃してくるメレーの敵ユニットは移動速度と攻撃速度が減少する。
+
 DOTA_Tooltip_ability_dark_troll_warlord_ensnare: |-
   Ensnare
+
+DOTA_Tooltip_ability_dark_troll_warlord_ensnare_Description: |-
+  Dark Troll Trapperは敵の足元に網を投げつけ、一時的に動けなくするが、攻撃やスキルの使用は可能。
 
 DOTA_Tooltip_ability_dark_troll_warlord_ensnare_duration: |-
   効果時間:
@@ -31445,6 +31484,39 @@ DOTA_Tooltip_modifier_ice_shaman_incendiary_bomb: |-
 DOTA_Tooltip_modifier_ice_shaman_incendiary_bomb_Description: |-
   秒間%dMODIFIER_PROPERTY_TOOLTIP%ダメージ受けている。
 
+DOTA_Tooltip_ability_radigull_eggstremism: |-
+  Eggstremism
+
+DOTA_Tooltip_ability_radigull_eggstremism_Description: |-
+  Radigullが前方の円錐状に%egg_count%個の卵を産み落とす。卵は%fuse_duration%秒後に爆発し、近くの敵にダメージとサイレンスを与える。
+
+DOTA_Tooltip_ability_radigull_eggstremism_egg_count: |-
+  卵の数:
+
+DOTA_Tooltip_ability_radigull_eggstremism_egg_distance: |-
+  卵距離:
+
+DOTA_Tooltip_ability_radigull_eggstremism_fuse_duration: |-
+  爆発秒数:
+
+DOTA_Tooltip_ability_radigull_eggstremism_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_radigull_eggstremism_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_radigull_eggstremism_tooltip_egg_health: |-
+  卵の目盛り体力:
+
+DOTA_Tooltip_ability_radigull_eggstremism_slow_duration: |-
+  サイレンス効果時間:
+
+DOTA_Tooltip_modifier_radigull_eggstremism_slow: |-
+  たまご
+
+DOTA_Tooltip_modifier_radigull_eggstremism_slow_Description: |-
+  サイレンスを受けている。
+
 DOTA_Tooltip_ability_frostbitten_golem_time_warp_aura: |-
   Time Warp Aura
 
@@ -31497,6 +31569,57 @@ DOTA_Tooltip_modifier_ancient_rock_golem_weakening: |-
   Weakening Aura
 
 DOTA_Tooltip_modifier_ancient_rock_golem_weakening_Description: |-
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
+
+DOTA_Tooltip_ability_eimermole_miners_aura: |-
+  Miner's Aura
+
+DOTA_Tooltip_ability_eimermole_miners_aura_Description: |-
+  Eimermoleの威圧的なオーラは周囲の敵の回復を阻害する。
+
+DOTA_Tooltip_ability_eimermole_miners_aura_restoration_reduction: |-
+  %回復阻害:
+
+DOTA_Tooltip_ability_eimermole_miners_aura_radius: |-
+  範囲:
+
+DOTA_Tooltip_modifier_eimermole_miners: |-
+  Miner's Aura
+
+DOTA_Tooltip_modifier_eimermole_miners_Description: |-
+  回復が%dMODIFIER_PROPERTY_RESTORATION_AMPLIFICATION%%%阻害されている。
+
+DOTA_Tooltip_ability_eimermole_miners_slam: |-
+  Miner's Slam
+
+DOTA_Tooltip_ability_eimermole_miners_slam_Description: |-
+  Eimermole Foremanは手に持った鈍器を振りかぶったあと、目の前の地面に%pulse_count%回叩きつける。1発ごとに%damage%ダメージと%slow_duration%秒の%slow_pct%%%移動速度減少を与える。
+
+DOTA_Tooltip_ability_eimermole_miners_slam_radius: |-
+  範囲:
+
+DOTA_Tooltip_modifier_eimermole_miners_slam_slow: |-
+  Miner's Slam
+
+DOTA_Tooltip_modifier_eimermole_miners_slam_slow_Description: |-
+  移動速度が %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% 減少している。
+
+DOTA_Tooltip_ability_odobenus_blight: |-
+  Odobenus Blight
+
+DOTA_Tooltip_ability_odobenus_blight_Description: |-
+  Odobenus Footmanの攻撃は対象のアーマーを%armor_reduction_duration%秒間減少させる。
+
+DOTA_Tooltip_ability_odobenus_blight_armor_reduction: |-
+  アーマー低下:
+
+DOTA_Tooltip_ability_odobenus_blight_armor_reduction_duration: |-
+  効果時間:
+
+DOTA_Tooltip_modifier_odobenus_blight_debuff: |-
+  Odobenus Blight
+
+DOTA_Tooltip_modifier_odobenus_blight_debuff_Description: |-
   アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
 
 DOTA_Tooltip_ability_black_drake_magic_amplification_aura: |-
@@ -31580,8 +31703,20 @@ DOTA_Tooltip_modifier_enraged_wildkin_hurricane_Description: |-
 DOTA_Tooltip_ability_flagbearer_creep_aura_effect: |-
   Inspiration オーラ
 
+DOTA_Tooltip_ability_flagbearer_creep_aura_effect_Description: |-
+  旗手は全ての味方クリープを鼓舞し、ボーナス体力自然回復と魔法耐性を付与する。
+
+DOTA_Tooltip_ability_flagbearer_creep_aura_effect_Note0: |-
+  7.5分毎に魔法耐性ボーナスは%bonus_magic_resistance_per_interval%%%強化され、最大で%maximum_intervals%回強化される。
+
+DOTA_Tooltip_ability_flagbearer_creep_aura_effect_bonus_health_regen: |-
+  ボーナス体力自然回復:
+
 DOTA_Tooltip_ability_flagbearer_creep_aura_effect_radius: |-
   範囲:
+
+DOTA_Tooltip_ability_flagbearer_creep_aura_effect_total_magic_resistance: |-
+  %ボーナス魔法耐性:
 
 DOTA_Tooltip_modifier_creep_bonus_xp: |-
   ボーナスバウンティ
@@ -31591,6 +31726,9 @@ DOTA_Tooltip_modifier_creep_bonus_xp_Description: |-
 
 DOTA_Tooltip_modifier_flagbearer_creep_aura_effect: |-
   Inspiration オーラ
+
+DOTA_Tooltip_modifier_flagbearer_creep_aura_effect_Description: |-
+  体力自然回復が%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%増加している。魔法耐性が%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%増加している。
 
 DOTA_Tooltip_ability_enraged_wildkin_toughness_aura: |-
   Toughness Aura
@@ -31631,11 +31769,20 @@ DOTA_Tooltip_modifier_granite_golem_hp_aura_bonus_Description: |-
 DOTA_Tooltip_ability_spawnlord_aura: |-
   Prowler Aura
 
+DOTA_Tooltip_ability_spawnlord_aura_Description: |-
+  近くの味方に体力自然回復とライフスティールを与える。
+
 DOTA_Tooltip_ability_spawnlord_aura_lifesteal: |-
   %ライフスティール:
 
+DOTA_Tooltip_ability_spawnlord_aura_hp_regen: |-
+  体力自然回復:
+
 DOTA_Tooltip_modifier_spawnlord_aura_bonus: |-
   Prowler Aura
+
+DOTA_Tooltip_modifier_spawnlord_aura_bonus_Description: |-
+  %dMODIFIER_PROPERTY_TOOLTIP%%%のライフスティールを得ている。%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%の体力自然回復を得ている。
 
 DOTA_Tooltip_ability_spawnlord_master_freeze: |-
   Petrify
@@ -31687,6 +31834,9 @@ DOTA_Tooltip_ability_satyr_trickster_purge_Description: |-
 
   ディスペルタイプ: 基本ディスペル
 
+DOTA_Tooltip_ability_satyr_soulstealer_mana_burn: |-
+  Mana Burn
+
 DOTA_Tooltip_ability_satyr_soulstealer_mana_burn_Description: |-
   Satyr Mindstealer は敵の魂のかけらを取り除くことで、敵のマナを%burn_amount% + %int_multiplier% × 対象のIntelligenceだけ燃焼させ、燃焼したマナと同等のダメージを与える。
 
@@ -31696,11 +31846,20 @@ DOTA_Tooltip_ability_satyr_hellcaller_shockwave: |-
 DOTA_Tooltip_ability_satyr_hellcaller_unholy_aura: |-
   Unholy Aura
 
+DOTA_Tooltip_ability_satyr_hellcaller_unholy_aura_Description: |-
+  Satyr Tormenter の悪魔同盟は、Satyr Tormenterに回生力をもたらし、自身と近くにいるすべての味方の体力自然回復量を増加させる。
+
+DOTA_Tooltip_ability_satyr_hellcaller_unholy_aura_health_regen: |-
+  体力自然回復量:
+
 DOTA_Tooltip_ability_satyr_hellcaller_unholy_aura_radius: |-
   範囲:
 
 DOTA_Tooltip_modifier_satyr_hellcaller_unholy_aura_bonus: |-
   Unholy Aura
+
+DOTA_Tooltip_modifier_satyr_hellcaller_unholy_aura_bonus_Description: |-
+  体力自然回復が毎秒 %dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT% 回復する。
 
 DOTA_Tooltip_ability_forest_troll_high_priest_heal: |-
   Heal
@@ -31711,11 +31870,23 @@ DOTA_Tooltip_ability_forest_troll_high_priest_heal_Description: |-
 DOTA_Tooltip_ability_forest_troll_high_priest_heal_health: |-
   体力回復:
 
+DOTA_Tooltip_ability_warpine_raider_seed_shot: |-
+  Snowball Shot
+
+DOTA_Tooltip_ability_warpine_raider_seed_shot_Description: |-
+  対象に雪玉をぶつける。雪玉は敵や味方の間を複数回跳ね回り、敵ならダメージとスローを与え、味方なら回復する。
+
+DOTA_Tooltip_ability_warpine_raider_seed_shot_damage: |-
+  ダメージ/回復:
+
 DOTA_Tooltip_ability_warpine_raider_seed_shot_bounces: |-
   跳ねる回数:
 
 DOTA_Tooltip_ability_warpine_raider_seed_shot_bounce_range: |-
   範囲:
+
+DOTA_Tooltip_ability_warpine_raider_seed_shot_slow: |-
+  %スロー:
 
 DOTA_Tooltip_ability_warpine_raider_seed_shot_duration: |-
   効果時間:
@@ -31780,6 +31951,9 @@ DOTA_Tooltip_ability_black_dragon_splash_attack: |-
 DOTA_Tooltip_ability_black_dragon_splash_attack_Description: |-
   Black Dragonの爆発的な攻撃は周囲の全ての敵に伝わる。
 
+DOTA_Tooltip_ability_black_dragon_splash_attack_damage_percent: |-
+  %ダメージ:
+
 DOTA_Tooltip_ability_black_dragon_dragonhide_aura: |-
   Dragonhide Aura
 
@@ -31795,17 +31969,47 @@ DOTA_Tooltip_ability_black_dragon_dragonhide_aura_radius: |-
 DOTA_Tooltip_modifier_black_dragon_dragonhide_aura_bonus: |-
   Dragonhide Aura
 
+DOTA_Tooltip_ability_black_dragon_fireball: |-
+  Searing Swoop
+
+DOTA_Tooltip_ability_black_dragon_fireball_Description: |-
+  対象の方向に弧を描くように飛び立ち、途中に炎の軌跡を残しながら最初の場所へ戻ってくる。炎は%duration%秒間燃え続け、立ち入った敵に毎秒%damage%ダメージを与える。
+
 DOTA_Tooltip_ability_black_dragon_fireball_radius: |-
   範囲:
 
+DOTA_Tooltip_ability_black_dragon_fireball_dive_length: |-
+  ダイブの長さ:
+
+DOTA_Tooltip_ability_black_dragon_fireball_dive_width: |-
+  ダイブの幅:
+
+DOTA_Tooltip_ability_black_dragon_fireball_Note0: |-
+  %dive_duration%秒かけて飛行し、キャンセルすることはできない。
+
+DOTA_Tooltip_ability_black_dragon_fireball_Note1: |-
+  炎の発生範囲が重なっても効果はスタックしない。
+
+DOTA_Tooltip_modifier_black_dragon_fireball_burn: |-
+  Searing Swoop
+
+DOTA_Tooltip_modifier_black_dragon_fireball_burn_Description: |-
+  燃えている! 毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージを受けている。
+
 DOTA_Tooltip_ability_big_thunder_lizard_slam: |-
   Slam
+
+DOTA_Tooltip_ability_big_thunder_lizard_slam_Description: |-
+  巨大な脚で地面を叩きつけ、徐々に小さくなる%pulse_count%回の衝撃を起こす。衝撃は敵にダメージを与え、よろけさせて移動速度と攻撃速度を低下させる。ヒーローはより早くよろけから復帰することができる。
 
 DOTA_Tooltip_ability_big_thunder_lizard_slam_movespeed_slow: |-
   %移動速度減少:
 
 DOTA_Tooltip_ability_big_thunder_lizard_slam_attack_slow_tooltip: |-
   攻撃速度減少:
+
+DOTA_Tooltip_ability_big_thunder_lizard_slam_duration: |-
+  効果時間:
 
 DOTA_Tooltip_modifier_big_thunder_lizard_slam: |-
   Slam
@@ -31831,6 +32035,54 @@ DOTA_Tooltip_modifier_big_thunder_lizard_frenzy: |-
 DOTA_Tooltip_modifier_big_thunder_lizard_frenzy_Description: |-
   攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加している。
 
+DOTA_Tooltip_ability_ogre_seal_flop: |-
+  Seal Flop
+
+DOTA_Tooltip_ability_ogre_seal_flop_Description: |-
+  Ancient Ogreは%max_bounces%回前方に飛びかかり、着地ごとに範囲内の敵にダメージとスローを与える。
+
+DOTA_Tooltip_ability_ogre_seal_flop_leap_distance: |-
+  跳躍距離:
+
+DOTA_Tooltip_ability_ogre_seal_flop_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_ogre_seal_flop_flop_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_ogre_seal_flop_slow: |-
+  %移動速度スロー:
+
+DOTA_Tooltip_ability_ogre_seal_flop_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_ogre_seal_flop_max_bounces: |-
+  跳躍回数:
+
+DOTA_Tooltip_modifier_ogre_seal_flop_slow: |-
+  Flopped On
+
+DOTA_Tooltip_modifier_ogre_seal_flop_slow_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%のスローを受けている。
+
+DOTA_Tooltip_ability_ogre_seal_pup_disapproval_aura: |-
+  Seal of Disapproval Aura
+
+DOTA_Tooltip_ability_ogre_seal_pup_disapproval_aura_Description: |-
+  Ancient Ogre Seal Pupの鋭い視線は周囲の敵の動きを鈍らせる。
+
+DOTA_Tooltip_ability_ogre_seal_pup_disapproval_aura_movespeed_slow: |-
+  %移動速度スロー:
+
+DOTA_Tooltip_ability_ogre_seal_pup_disapproval_aura_radius: |-
+  範囲:
+
+DOTA_Tooltip_modifier_ogre_seal_pup_disapproval: |-
+  Seal of Disapproval
+
+DOTA_Tooltip_modifier_ogre_seal_pup_disapproval_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%低下している。
+
 DOTA_Tooltip_ability_big_thunder_lizard_wardrums_aura: |-
   War Drums Aura
 
@@ -31849,11 +32101,172 @@ DOTA_Tooltip_ability_big_thunder_lizard_wardrums_aura_radius: |-
 DOTA_Tooltip_modifier_big_thunder_lizard_wardrums_aura: |-
   War Drums Aura
 
+DOTA_Tooltip_modifier_big_thunder_lizard_wardrums_aura_Description: |-
+  攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%、と命中率が上昇している。
+
+DOTA_Tooltip_ability_frogmen_riverborn_aura: |-
+  Riverborn Aura
+
+DOTA_Tooltip_ability_frogmen_riverborn_aura_Description: |-
+  Frogが水中にいる時は常時味方全員の移動速度と与えるダメージを増加させる。
+
+DOTA_Tooltip_ability_frogmen_riverborn_aura_bonus_movement_speed: |-
+  %移動速度ボーナス:
+
+DOTA_Tooltip_ability_frogmen_riverborn_aura_bonus_outgoing_damage: |-
+  %与えるダメージ:
+
+DOTA_Tooltip_ability_frogmen_riverborn_aura_radius: |-
+  範囲:
+
+DOTA_Tooltip_modifier_frogmen_riverborn_aura_bonus: |-
+  Riverborn Aura
+
+DOTA_Tooltip_modifier_frogmen_riverborn_aura_bonus_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、与えるダメージが%dMODIFIER_PROPERTY_TOTALDAMAGEOUTGOING_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_ability_frogmen_arm_of_the_deep: |-
+  Arm of the Deep
+
+DOTA_Tooltip_ability_frogmen_arm_of_the_deep_Description: |-
+  対象の方向に大量の触手を生やし、敵をスタンさせてダメージを与える。
+
+DOTA_Tooltip_ability_frogmen_arm_of_the_deep_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_frogmen_arm_of_the_deep_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_frogmen_arm_of_the_deep_range: |-
+  射程:
+
+DOTA_Tooltip_ability_frogmen_tendrils_of_the_deep: |-
+  Tendrils of the Deep
+
+DOTA_Tooltip_ability_frogmen_tendrils_of_the_deep_Description: |-
+  対象の方向に円錐状に触手を生やし、敵をスタンさせてダメージを与える。
+
+DOTA_Tooltip_ability_frogmen_tendrils_of_the_deep_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_frogmen_tendrils_of_the_deep_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_frogmen_tendrils_of_the_deep_range: |-
+  射程:
+
+DOTA_Tooltip_ability_frogmen_congregation_of_the_deep: |-
+  Congregations of the Deep
+
+DOTA_Tooltip_ability_frogmen_congregation_of_the_deep_Description: |-
+  全方向に大量の触手を生やし、敵をスタンさせてダメージを与える。
+
+DOTA_Tooltip_ability_frogmen_congregation_of_the_deep_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_frogmen_congregation_of_the_deep_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_frogmen_congregation_of_the_deep_range: |-
+  範囲:
+
+DOTA_Tooltip_modifier_frogmen_arm_of_the_deep_stun: |-
+  スタンを受けている。
+
+DOTA_Tooltip_modifier_frogmen_arm_of_the_deep_stun_Description: |-
+  触手によってスタンを受けている。
+
+DOTA_Tooltip_ability_frogmen_water_bubble_small: |-
+  Water Bubble (Small)
+
+DOTA_Tooltip_ability_frogmen_water_bubble_small_Description: |-
+  %duration%秒間対象を魔法ダメージから守る泡のバリアを生成する。 
+
+DOTA_Tooltip_ability_frogmen_water_bubble_small_damage_absorb: |-
+  ダメージ吸収:
+
+DOTA_Tooltip_ability_frogmen_water_bubble_medium: |-
+  Water Bubble (Medium)
+
+DOTA_Tooltip_ability_frogmen_water_bubble_medium_Description: |-
+  %duration%秒間対象を魔法ダメージから守る泡のバリアを生成する。バリアがなくなったとき、対象は吸収したダメージの%heal_pct%%%を回復する。
+
+DOTA_Tooltip_ability_frogmen_water_bubble_medium_damage_absorb: |-
+  ダメージ吸収:
+
+DOTA_Tooltip_ability_frogmen_water_bubble_large: |-
+  Water Bubble (Large)
+
+DOTA_Tooltip_ability_frogmen_water_bubble_large_Description: |-
+  %duration%秒間対象を魔法ダメージから守る泡のバリアを生成する。バリアがなくなったとき、対象とその周囲の味方は吸収したダメージの%heal_pct%%%を回復する。
+
+DOTA_Tooltip_ability_frogmen_water_bubble_large_damage_absorb: |-
+  ダメージ吸収:
+
+DOTA_Tooltip_ability_frogmen_water_bubble_large_radius: |-
+  範囲:
+
+DOTA_Tooltip_modifier_frogmen_water_bubble: |-
+  Water Bubble
+
+DOTA_Tooltip_modifier_frogmen_water_bubble_Description: |-
+  魔法ダメージを吸収している。泡がはじけた時、%dMODIFIER_PROPERTY_TOOLTIP%回復する。
+
+DOTA_Tooltip_ability_item_aegis_Description: |-
+  <h1>パッシブ: Reincarnation</h1>所持者が死亡したとき、その場で%reincarnate_time%秒後に体力とマナが最大の状態で生き返る。<br><br>Reincarnationの有効時間は%disappear_time_minutes_tooltip%分間で、時間が過ぎると消える。消えた場合、5秒間かけて体力とマナを全回復させる(ダメージを受けるとこの効果はなくなる)。
+
 DOTA_Tooltip_ability_item_aegis_Note0: |-
   ayy jisと発音します。
 
+DOTA_Tooltip_ability_item_abyssal_blade_Description: |-
+  <h1>アクティブ: Overwhelm</h1>対象の敵を%stun_duration%秒間スタンさせる。<br><br>デバフ耐性を貫通する。
+
+  <h1>パッシブ: Bash</h1>メレーヒーローの攻撃で%bash_chance_melee%%%の確率で対象を%bash_duration%秒間スタンさせると同時に%bonus_chance_damage%ボーナス物理ダメージを与える。レンジヒーローの場合は%bash_chance_ranged%%%の確率でスタンさせる。
+
+DOTA_Tooltip_ability_item_abyssal_blade_Note0: |-
+  スタンの射程はメレー範囲に等しい。
+
+DOTA_Tooltip_ability_item_abyssal_blade_Note1: |-
+  他のバッシュと重複せず、クローン、イリュージョン、Tempest Doubleにはバッシュを付与しない。
+
+DOTA_Tooltip_ability_item_abyssal_blade_Note2: |-
+  これらのヒーローはこのアイテムからのバッシュを発動しない: Spirit Breaker, Faceless Void, Slardar, SaiモードのKez。
+
+DOTA_Tooltip_ability_item_abyssal_blade_Note3: |-
+  攻撃射程ボーナスはDragon Lanceやその派生アイテムとスタックしない。
+
+DOTA_Tooltip_ability_item_abyssal_blade_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_abyssal_blade_base_attack_range_melee: |-
+  +$attack_range_melee
+
+DOTA_Tooltip_ability_item_arcane_ring_Description: |-
+  <h1>アクティブ: Replenish Mana</h1> 近くの味方のマナを(%mana_restore% + %mana_restore_pct%%% x 最大マナ)分回復する。 <br><br> 範囲: %radius%
+
 DOTA_Tooltip_ability_item_arcane_ring_Lore: |-
   かつては小公家の貴重な家宝であった。
+
+DOTA_Tooltip_ability_item_armlet_Description: |-
+  <h1>トグル: Unholy Strength</h1>Unholy Strength起動中、%unholy_bonus_damage%ボーナスダメージ、%unholy_bonus_strength% Strength、%unholy_bonus_armor%アーマーを得るが、毎秒%unholy_health_drain_per_second%の体力を失う。<br><br>Unholy Strengthの起動で失う体力や起動をやめた際に失うStrengthによって死ぬことはない。
+
+DOTA_Tooltip_ability_item_armlet_Note0: |-
+  Strengthの変換は最大体力と現在の体力に影響があるが、この変換によって死ぬことはない。
+
+DOTA_Tooltip_ability_item_armlet_Note1: |-
+  Strength の変換は0.6秒にわたって行われる。
+
+DOTA_Tooltip_ability_item_armlet_Note2: |-
+  Unholy Strengthの起動や起動の停止でチャネリングは中断されない。
+
+DOTA_Tooltip_ability_item_armlet_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_modifier_item_armlet_unholy_strength_Description: |-
+  ダメージが%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%増加している。
+  Strengthが%dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%増加している。
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%増加している。
+  毎秒体力を%dMODIFIER_PROPERTY_TOOLTIP%失っている。
 
 DOTA_Tooltip_ability_item_assault_Description: |-
   <h1>パッシブ: Assault Aura</h1>周囲の味方のユニットと建造物は攻撃速度%aura_attack_speed%とアーマー%aura_positive_armor%増加し、周囲の敵のユニットと建造物のアーマーを%aura_negative_armor%減少させる。<br><br>範囲:%aura_radius%
@@ -31864,8 +32277,20 @@ DOTA_Tooltip_modifier_item_giants_ring_visual: |-
 DOTA_Tooltip_modifier_item_giants_ring_visual_Description: |-
   Giant's Ringを所有している敵からダメージを受けている。
 
+DOTA_Tooltip_ability_item_basher_Description: |-
+  <h1>パッシブ: Bash</h1>メレーヒーローの攻撃で%bash_chance_melee%%%の確率で対象を%bash_duration% 秒間スタンさせると同時に%bonus_chance_damage%ボーナス物理ダメージを与える。  レンジヒーローの場合は%bash_chance_ranged%%%の確率でスタンさせる。
+
 DOTA_Tooltip_ability_item_basher_Note0: |-
   ほかのバッシュとは重複しない。
+
+DOTA_Tooltip_ability_item_basher_Note1: |-
+  以下のヒーローはこのアイテムのバッシュは発動しない: Spirit Breaker, Faceless Void, Slardar, SaiモードのKez。
+
+DOTA_Tooltip_ability_item_basher_Note2: |-
+  クローン、イリュージョン、Tempest Doubleはバッシュを発動しない。
+
+DOTA_Tooltip_ability_item_basher_abilitydraft_note: |-
+  Spirit Breaker, Faceless Void, Slardarはバッシュを発動<b>可能</b>。ただし、Time Lockをドラフトした場合バッシュは発動しなくなる。
 
 DOTA_Tooltip_modifier_bashed: |-
   バッシュ
@@ -31873,37 +32298,109 @@ DOTA_Tooltip_modifier_bashed: |-
 DOTA_Tooltip_modifier_bashed_Description: |-
   バッシュによるスタン。
 
+DOTA_Tooltip_ability_item_bfury_Description: |-
+  <h1>アクティブ: Chop Tree</h1>対象の木を破壊する。
+
+  <h1>パッシブ: Quell</h1>ヒーローではないユニットを攻撃するとき、メレーヒーローの場合%quelling_bonus%ダメージ増加し、レンジヒーローの場合%quelling_bonus_ranged%ダメージ増加する。
+
+  <h1>パッシブ: Cleave</h1>攻撃ダメージの%cleave_damage_percent%%%を物理ダメージで対象の周囲%cleave_distance%に円錐状に与える。クリープに対しては%cleave_damage_percent_creep%%% を与える。(メレーのみ)
+
 DOTA_Tooltip_ability_item_bfury_Note0: |-
   クリーブダメージはスペル耐性を貫通する。
 
 DOTA_Tooltip_ability_item_bfury_Note1: |-
   複数のクリーブアイテムを持つと、各クリーブダメージは個別に適用される。
 
+DOTA_Tooltip_ability_item_black_king_bar_Description: |-
+  <h1>アクティブ: Avatar</h1>基本ディスペルを得る。%spell_reduce%%%魔法耐性を得て、反射ダメージとピュアダメージを無効化する。また、効果時間中、敵によるデバフを受けなくなる。<br><br>効果時間: %duration%<br>ディスペルタイプ: <span class="GameplayValues GameplayVariable">基本ディスペル</span>
+
+DOTA_Tooltip_ability_item_black_king_bar_Note0: |-
+  新しくBlack King Barを購入しても、スペル耐性効果時間はリセットされない。
+
+DOTA_Tooltip_ability_item_black_king_bar_Note1: |-
+  Avatarの効果時間は延長するバフの効果を受けない。
+
 DOTA_Tooltip_modifier_black_king_bar_immune: |-
   Black King Bar
+
+DOTA_Tooltip_modifier_black_king_bar_immune_Description: |-
+  デバフ耐性を得ている。受ける魔法ダメージが減っている。反射ダメージを無効化している。
 
 DOTA_Tooltip_ability_item_blade_mail_Description: |-
   <h1>アクティブ: Damage Return</h1>%duration% 秒間の間、全ての反射ダメージは%active_reflection_pct%%%増加する。↵
 
   <h1>パッシブ: Damage Return</h1>所持者が攻撃を受ける度に、%passive_reflection_constant%ダメージに加えて受けたダメージの%passive_reflection_pct%%%を相手にも与える。
 
+DOTA_Tooltip_ability_item_blade_mail_Note1: |-
+  反射ダメージのタイプは元のダメージタイプと同じ。
+
+DOTA_Tooltip_ability_item_blade_mail_Note2: |-
+  このアイテムによるダメージは反射ダメージとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
+
+DOTA_Tooltip_ability_item_blink_Description: |-
+  <h1>アクティブ: Blink</h1>最大距離%blink_range%以内の選択した地点にテレポートする。<br><br>Blink Daggerは敵ヒーローまたはRoshanからダメージを受けると%blink_damage_cooldown%秒間使用できなくなる。
+
+DOTA_Tooltip_ability_item_blink_Note0: |-
+  自身にキャストすると味方の泉の方向にテレポートする。
+
+DOTA_Tooltip_ability_item_overwhelming_blink_Description: |-
+  <h1>アクティブ: Overwhelming Blink</h1>最大距離%blink_range%以内の選択した地点にテレポートする。<br><br>テレポート後、周囲%radius%内にいるすべての敵に(%damage_base% + 自身のStrengthの%damage_pct_instant%%%)に等しいダメージと、時間経過による%damage_pct_over_time%%%ダメージ与える。また、%duration%秒間、移動速度%movement_slow%%%減少、攻撃速度%attack_slow%減少も与える。<br><br>Overwhelming Blinkは敵ヒーローまたはRoshanからダメージを受けると%blink_damage_cooldown%秒間使用できなくなる。
+
 DOTA_Tooltip_modifier_item_overwhelming_blink_debuff_Description: |-
   持続ダメージを受けている。移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少する。
+
+DOTA_Tooltip_ability_item_swift_blink_Description: |-
+  <h1>アクティブ: Swift Blink</h1>最大距離%blink_range%以内の選択した地点にテレポートする。<br><br>テレポート後、%duration%秒間自身はユニットをすり抜けるようになり、%bonus_movement%%%ボーナス移動速度と+%bonus_agi_active% Agilityを獲得する。<br><br>Swift Blinkは敵ヒーローまたはRoshanからダメージを受けると%blink_damage_cooldown%秒間使用できなくなる。
 
 DOTA_Tooltip_modifier_item_swift_blink_buff_Description: |-
   Agilityが%dMODIFIER_PROPERTY_STATS_AGILITY_BONUS%増加している。移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加し、ユニットをすり抜けて移動できる。
 
+DOTA_Tooltip_ability_item_arcane_blink_Description: |-
+  <h1>アクティブ: Arcane Blink</h1>最大距離%blink_range%以内の選択した地点にテレポートする。<br><br>テレポート後、%heal_amount%体力と%mana_amount%マナを回復する。<br><br>Arcane Blinkは敵ヒーローまたはRoshanからダメージを受けると%blink_damage_cooldown%秒間使用できなくなる。
+
 DOTA_Tooltip_modifier_item_arcane_blink_buff_Description: |-
   キャスト範囲が%dMODIFIER_PROPERTY_CAST_RANGE_BONUS%%%増加している。
+
+DOTA_Tooltip_ability_item_bloodstone_Description: |-
+  <h1>アクティブ: Bloodpact</h1>Bloodstoneのスペルライフスティール効果を%spell_lifesteal_while_active%%%倍に増加させる。%buff_duration%秒間持続する。 
+
+  <h1>パッシブ: Spell Weakness Aura</h1>周囲の敵ユニットが受けるスペルによるダメージは%aura_spell_vulnerability%%%増加する。<br><br>範囲: %aura_radius%
 
 DOTA_Tooltip_ability_item_bloodstone_Lore: |-
   Bloodstoneの鮮やかなルビー色は、戦場では紛れもなく、持ち主は無限の活力と精神力を持つように見える。
 
+DOTA_Tooltip_ability_item_bloodstone_Note0: |-
+  Spell Weakness AuraはVeil of DiscordのSpell Weaknessとスタックしない。
+
+DOTA_Tooltip_ability_item_bloodstone_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_bloodstone_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_bloodstone_bonus_hp_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_bloodstone_bonus_intellect: |-
+  +$int
+
 DOTA_Tooltip_ability_item_bloodstone_spell_lifesteal: |-
   %+$spell_lifesteal
 
+DOTA_Tooltip_modifier_item_bloodstone_aura: |-
+  Spell Weakness Aura
+
+DOTA_Tooltip_modifier_item_bloodstone_aura_Description: |-
+  スペルによって受けるダメージが%dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%%増加している。
+
 DOTA_Tooltip_modifier_item_bloodstone_active: |-
   Bloodpact
+
+DOTA_Tooltip_modifier_item_bloodstone_active_Description: |-
+  スペルライフスティールが増加している。
+
+DOTA_Tooltip_ability_item_boots_bonus_movement_speed: |-
+  +$move_speed
 
 DOTA_Tooltip_ability_item_bottle_Note1: |-
   保存されているバウンティ、ウォータールーンを使用すると、ルーンを保存した時点でボトルがフルチャージであれば完全に補充され、そうでなければ2チャージ補充されます。
