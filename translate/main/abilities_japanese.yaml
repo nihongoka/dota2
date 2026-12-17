@@ -33964,17 +33964,32 @@ DOTA_Tooltip_modifier_item_book_of_shadows_buff: |-
 DOTA_Tooltip_modifier_item_book_of_shadows_buff_Description: |-
   攻撃を受けず、サイレンス、ミュート、ディスアームがかけられている。
 
+DOTA_Tooltip_ability_item_giants_ring_Description: |-
+  <h1>パッシブ: Giant's Foot</h1>どんな地形でも歩けるようになり、踏んだユニットに自身のStrengthの%pct_str_damage_per_second%%%を秒間ダメージとして与える。
+
 DOTA_Tooltip_ability_item_giants_ring_model_scale: |-
   %+サイズ
 
+DOTA_Tooltip_ability_item_magic_stick_Description: |-
+  <h1>アクティブ: Energy Charge</h1> チャージごとに%restore_per_charge%体力とマナを即座に回復する。<br><br> 最大%max_charges%チャージ。見えている敵が周囲%charge_radius%以内でスキルを使用したとき、チャージがたまる。
+
 DOTA_Tooltip_ability_item_magic_stick_Note0: |-
   範囲1200の中にいる見えている敵がスキルを使用した時にチャージを得る。
+
+DOTA_Tooltip_ability_item_magic_wand_Description: |-
+  <h1>アクティブ: Energy Charge</h1> チャージごとに%restore_per_charge%体力とマナを即座に回復する。<br><br> 最大%max_charges%チャージ。見えている敵が周囲%charge_radius%以内でスキルを使用したとき、チャージがたまる。
 
 DOTA_Tooltip_ability_item_magic_wand_Note0: |-
   範囲1200の中にいる見えている敵がスキルを使用した時にチャージを得る。
 
 DOTA_Tooltip_ability_item_magic_wand_Note1: |-
   特定のスキルやアイテムによってはチャージが得られない。
+
+DOTA_Tooltip_ability_item_magic_wand_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_ability_item_manta_Description: |-
+  <h1>アクティブ: Mirror Image</h1>%illusion_duration%秒間、イリュージョンを%images_count%体生成する。<br><br>メレーの場合、%tooltip_damage_outgoing_melee%%%のダメージを与え、レンジの場合%tooltip_damage_outgoing_ranged%%%のダメージを与える。イリュージョンは%tooltip_damage_incoming_total_pct%%%のダメージを受け、%illusion_effectiveness%%%のアイテム効力を持つ。<br><br>ディスペルタイプ: <span class="GameplayValues GameplayVariable">基本ディスペル</span>
 
 DOTA_Tooltip_ability_item_manta_Note0: |-
   %invuln_duration%秒のキャストタイムがあり、その間は無敵になる。
@@ -33985,11 +34000,48 @@ DOTA_Tooltip_ability_item_manta_Note1: |-
 DOTA_Tooltip_ability_item_manta_Note2: |-
   Yashaに由来する移動速度ボーナスは重複しない。
 
+DOTA_Tooltip_ability_item_manta_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_manta_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_manta_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_manta_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_manta_bonus_movement_speed: |-
+  %+$move_speed
+
+DOTA_Tooltip_ability_item_mantle_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_mask_of_madness_Description: |-
+  <h1>アクティブ: Berserk</h1>攻撃速度を%berserk_bonus_attack_speed%と、移動速度を%berserk_bonus_movement_speed%%%/%berserk_bonus_movement_speed_melee%%%(レンジ/メレー)と、スロー耐性を%berserk_slow_resist%%%/%berserk_slow_resist_melee%%%(レンジ/メレー)増加させるが、自分のアーマーが%berserk_armor_reduction%減少し、サイレンス状態になる。  %berserk_duration% 秒間続く。
+
+  <h1>パッシブ: Lifesteal</h1>与えた物理ダメージの割合で回復する。
+
+DOTA_Tooltip_ability_item_mask_of_madness_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_mask_of_madness_bonus_attack_speed: |-
+  +$attack
+
 DOTA_Tooltip_ability_item_mask_of_madness_lifesteal_percent: |-
   %+$lifesteal
 
 DOTA_Tooltip_modifier_item_mask_of_madness_berserk: |-
   Berserk
+
+DOTA_Tooltip_modifier_item_mask_of_madness_berserk_Description: |-
+  攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%、移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、スロー耐性が%dMODIFIER_PROPERTY_SLOW_RESISTANCE_STACKING%%%増加しているが、アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少し、サイレンス状態になっている。
+
+DOTA_Tooltip_ability_item_mekansm_Description: |-
+  <h1>アクティブ: Restore</h1>範囲%heal_radius%内にいる味方ユニットの体力を%heal_amount%回復する。
+
+  <h1>パッシブ: Mekansm Aura</h1>範囲%aura_radius%内にいる味方ユニットに体力自然回復%aura_health_regen%増加させる。
 
 DOTA_Tooltip_ability_item_mekansm_Note0: |-
   MekansmやGuardian Greavesのクールダウン中にRestoreを受けたユニットに対しては、Restoreは機能しない。
@@ -33997,14 +34049,28 @@ DOTA_Tooltip_ability_item_mekansm_Note0: |-
 DOTA_Tooltip_ability_item_mekansm_Note1: |-
   複数のMekansmによってオーラは重複しない。
 
+DOTA_Tooltip_ability_item_mekansm_bonus_armor: |-
+  +$armor
+
 DOTA_Tooltip_modifier_item_mekansm_aura: |-
   Mekansm Aura
+
+DOTA_Tooltip_modifier_item_mekansm_aura_Description: |-
+  %fMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%体力自然回復を受けている。
 
 DOTA_Tooltip_modifier_item_mekansm_noheal: |-
   Healing Cooldown
 
 DOTA_Tooltip_modifier_item_mekansm_noheal_Description: |-
   MekansmのRestoreとGuardian GreavesのMendは最近RestoreかMendを受けたため、効果が無い。
+
+DOTA_Tooltip_ability_item_mithril_hammer_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_mjollnir_Description: |-
+  <h1>アクティブ: Static Charge</h1>対象に%static_duration%秒間、%static_chance%%%の確率で攻撃してきた者とその周り%static_strikes%体の敵に%static_damage%魔法ダメージを放つ電気の盾を付与する。
+
+  <h1>パッシブ: Chain Lightning</h1>攻撃時に、%chain_chance%%%の確率で範囲%chain_radius%内にいる%chain_strikes%体の敵の間を駆け巡り、%chain_damage%魔法ダメージを与える電撃を放出する。電撃は回避率を無視する。
 
 DOTA_Tooltip_ability_item_mjollnir_Note0: |-
   Static Chargeは1秒間に2回以上発動しない。
@@ -34015,17 +34081,98 @@ DOTA_Tooltip_ability_item_mjollnir_Note1: |-
 DOTA_Tooltip_ability_item_mjollnir_Note2: |-
   Static Chargeは透明な敵や視界によって見えない敵には発動しない。
 
+DOTA_Tooltip_ability_item_mjollnir_Note3: |-
+  イリュージョンが攻撃してもChain Lightningは発動しない。
+
+DOTA_Tooltip_ability_item_mjollnir_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_mjollnir_bonus_attack_speed: |-
+  +$attack
+
 DOTA_Tooltip_modifier_item_mjollnir_static: |-
   Mjollnir Static Charge
 
 DOTA_Tooltip_modifier_item_mjollnir_static_Description: |-
   攻撃されたとき、%dMODIFIER_PROPERTY_TOOLTIP%%%の確率で攻撃者とその周りにいる敵%dMODIFIER_PROPERTY_TOOLTIP%体に電撃を放出する。
 
+DOTA_Tooltip_ability_item_monkey_king_bar_Description: |-
+  <h1>パッシブ: Pierce</h1>通常攻撃が%bonus_chance%%%の確率で回避を無視し、攻撃者がヒーローなら%bonus_chance_damage%、イリュージョンなら%bonus_chance_damage_illu%の魔法ダメージも与える。
+
+DOTA_Tooltip_ability_item_monkey_king_bar_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_monkey_king_bar_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_mystic_staff_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_necronomicon_Description: |-
+  <h1>アクティブ: Demonic Summoning</h1>共に戦ってくれるWarriorとArcherを%summon_duration%秒間召喚する。<br><br><h1>Warrior:</h1>攻撃の度に敵のマナを燃やす。また、自身を殺したユニットに対して魔法ダメージを与える。レベル3でTrue Sightを得る。<br>体力: %warrior_health_tooltip%<br>攻撃力: %warrior_damage_tooltip%<br>マナ燃焼ダメージ: %warrior_mana_break_tooltip%<br>Last Willダメージ: %explosion%<br><br><h1>Archer:</h1>移動速度と攻撃速度を増加させるオーラを持つ。レベル3でPurgeを得る。<br>体力: %archer_health_tooltip%<br>攻撃力: %archer_damage_tooltip%<br>移動速度増加オーラ: %archer_move_speed%<br>オーラ範囲: %archer_aura_radius_tooltip%
+
+DOTA_Tooltip_ability_item_necronomicon_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_necronomicon_bonus_mana_regen: |-
+  +$mana_regen
+
 DOTA_Tooltip_modifier_necronomicon_archer_aura: |-
   Archer Aura
 
 DOTA_Tooltip_modifier_necronomicon_archer_aura_Description: |-
   移動速度が %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_ability_item_necronomicon_2_Description: |-
+  <h1>アクティブ: Demonic Summoning</h1>共に戦ってくれるWarriorとArcherを%summon_duration%秒間召喚する。<br><br><h1>Warrior:</h1>攻撃の度に敵のマナを燃やす。また、自身を殺したユニットに対して魔法ダメージを与える。レベル3でTrue Sightを得る。<br>体力: %warrior_health_tooltip%<br>攻撃力: %warrior_damage_tooltip%<br>マナ燃焼ダメージ: %warrior_mana_break_tooltip%<br>Last Willダメージ: %explosion%<br><br><h1>Archer:</h1>移動速度と攻撃速度を増加させるオーラを持つ。レベル3でPurgeを得る。<br>体力: %archer_health_tooltip%<br>攻撃力: %archer_damage_tooltip%<br>移動速度増加オーラ: %archer_move_speed%<br>オーラ範囲: %archer_aura_radius_tooltip%
+
+DOTA_Tooltip_ability_item_necronomicon_2_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_necronomicon_2_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_necronomicon_3_Description: |-
+  <h1>アクティブ: Demonic Summoning</h1>共に戦ってくれるWarriorとArcherを%summon_duration%秒間召喚する。<br><br><h1>Warrior:</h1>攻撃の度に敵のマナを燃やす。また、自身を殺したユニットに対して魔法ダメージを与える。レベル3でTrue Sightを得る。<br>体力: %warrior_health_tooltip%<br>攻撃力: %warrior_damage_tooltip%<br>マナ燃焼ダメージ: %warrior_mana_break_tooltip%<br>Last Willダメージ: %explosion%<br><br><h1>Archer:</h1>移動速度と攻撃速度を増加させるオーラを持つ。レベル3でPurgeを得る。<br>体力: %archer_health_tooltip%<br>攻撃力: %archer_damage_tooltip%<br>移動速度増加オーラ: %archer_move_speed%<br>オーラ範囲: %archer_aura_radius_tooltip%
+
+DOTA_Tooltip_ability_item_necronomicon_3_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_necronomicon_3_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_null_talisman_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_null_talisman_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_null_talisman_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_null_talisman_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_null_talisman_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_oblivion_staff_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_oblivion_staff_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_oblivion_staff_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_oblivion_staff_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_witch_blade_Description: |-
+  <h1>パッシブ: Witch Blade</h1>次の攻撃で対象に %slow_duration% 秒間 、%slow%%% の移動速度減少と自身のIntelligence × %int_damage_multiplier% の秒間ダメージを与える。この攻撃はトゥルーストライクとなる。
+
+DOTA_Tooltip_ability_item_witch_blade_Note0: |-
+  イリュージョンにWitch Bladeの効果は適用されない
 
 DOTA_Tooltip_ability_item_witch_blade_bonus_intellect: |-
   +$int
@@ -34039,17 +34186,44 @@ DOTA_Tooltip_ability_item_witch_blade_bonus_armor: |-
 DOTA_Tooltip_ability_item_witch_blade_projectile_speed: |-
   +$projectile_speed
 
+DOTA_Tooltip_ability_item_witch_blade_bonus_mana_regen: |-
+  +$mana_regen
+
 DOTA_Tooltip_modifier_item_witch_blade_slow: |-
   Witch Blade
 
 DOTA_Tooltip_modifier_item_witch_blade_slow_Description: |-
   移動速度が %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し、毎秒ダメージを受けている。
 
+DOTA_Tooltip_ability_item_ogre_axe_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_orchid_Description: |-
+  <h1>アクティブ: Soul Burn</h1>対象ユニットに%silence_duration%秒間サイレンスをかける。サイレンスが切れる時、サイレンス中に受けていたダメージの%silence_damage_percent%%%を追加の魔法ダメージとして与える。
+
+DOTA_Tooltip_ability_item_orchid_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_orchid_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_orchid_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_orchid_bonus_mana_regen: |-
+  +$mana_regen
+
 DOTA_Tooltip_modifier_orchid_malevolence_debuff: |-
   Soul Burn
 
 DOTA_Tooltip_modifier_orchid_malevolence_debuff_Description: |-
   サイレンスを受けている。サイレンスが切れる時、サイレンス中に受けたダメージの30%%を追加魔法ダメージとして受ける。
+
+DOTA_Tooltip_ability_item_pers_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_pers_bonus_mana_regen: |-
+  +$mana_regen
 
 DOTA_Tooltip_ability_item_cornucopia_bonus_health_regen: |-
   +$hp_regen
@@ -34060,14 +34234,47 @@ DOTA_Tooltip_ability_item_cornucopia_bonus_mana_regen: |-
 DOTA_Tooltip_ability_item_cornucopia_bonus_damage: |-
   +$damage
 
+DOTA_Tooltip_ability_item_phase_boots_Description: |-
+  <h1>アクティブ: Phase</h1>%phase_duration%秒間、移動速度をメレーヒーローなら%phase_movement_speed%%%、レンジヒーローなら%phase_movement_speed_range%%%増加させる。効果中、ユニットをすり抜けられるようになり、より早く振り向くことができる。
+  複数の靴を所持していても移動速度ボーナスは重複しない。
+
+DOTA_Tooltip_ability_item_phase_boots_bonus_movement_speed_ranged: |-
+  +移動速度 (レンジ)
+
+DOTA_Tooltip_ability_item_phase_boots_bonus_movement_speed_melee: |-
+  +移動速度 (メレー)
+
+DOTA_Tooltip_ability_item_phase_boots_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_phase_boots_bonus_armor: |-
+  +$armor
+
 DOTA_Tooltip_modifier_item_phase_boots_active: |-
   Phase Boots
 
 DOTA_Tooltip_modifier_item_phase_boots_active_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加し、ユニットをすり抜けられる。
 
+DOTA_Tooltip_ability_item_pipe_Description: |-
+  <h1>アクティブ: Barrier</h1>%barrier_duration%秒間、周囲の味方に%barrier_block%魔法ダメージバリアを与える。<br><br>範囲: %barrier_radius%
+
+  <h1>パッシブ: Insight Aura</h1>範囲%aura_radius%内の味方ユニットに%magic_resistance_aura%%%魔法耐性を与える。
+
+DOTA_Tooltip_ability_item_pipe_Note0: |-
+  バリアはPipe of Insightがクールダウンの間、再獲得することができない。
+
 DOTA_Tooltip_ability_item_pipe_Note1: |-
   他の魔法耐性とは重複する。
+
+DOTA_Tooltip_ability_item_pipe_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_pipe_magic_resistance: |-
+  %+$spell_resist
+
+DOTA_Tooltip_modifier_item_pipe_aura_Description: |-
+  魔法耐性が+%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%増加している。
 
 DOTA_Tooltip_modifier_item_pipe_barrier: |-
   Barrier
@@ -34075,14 +34282,80 @@ DOTA_Tooltip_modifier_item_pipe_barrier: |-
 DOTA_Tooltip_modifier_item_pipe_barrier_Description: |-
   受ける魔法ダメージを %dMODIFIER_PROPERTY_INCOMING_SPELL_DAMAGE_CONSTANT% だけ吸収する魔法ダメージバリア。
 
+DOTA_Tooltip_modifier_item_pipe_debuff: |-
+  Barrierクールダウン
+
+DOTA_Tooltip_modifier_item_pipe_debuff_Description: |-
+  最近バリアを受けたユニットはバリアを獲得できない。
+
+DOTA_Tooltip_ability_item_platemail_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_point_booster_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_point_booster_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_poor_mans_shield_Description: |-
+  <h1>パッシブ: Damage Block</h1>100%%の確率でメレーヒーローからの攻撃を%damage_block_melee%、レンジヒーローからの攻撃を%damage_block_ranged%軽減する。<br><br>クリープの場合は%block_chance%%%の確率でダメージを軽減する。
+
 DOTA_Tooltip_ability_item_poor_mans_shield_Note0: |-
   他のダメージ軽減効果とは重複しない。
+
+DOTA_Tooltip_ability_item_power_treads_Description: |-
+  <h1>アクティブ: Switch Attribute</h1>属性ボーナス+%bonus_stat% Strength、+%bonus_stat% Agility、+%bonus_stat% Intelligenceを切り替える。
+  複数の靴を所持していても移動速度ボーナスは重複しない。
+
+DOTA_Tooltip_ability_item_power_treads_Note0: |-
+  Power TreadsはBelt of StrengthかBand of ElvenskinまたはRobe of the Magiのうちどれか1つを使用して作成できる。
+
+DOTA_Tooltip_ability_item_power_treads_bonus_movement_speed_ranged: |-
+  +移動速度 (レンジ)
+
+DOTA_Tooltip_ability_item_power_treads_bonus_movement_speed_melee: |-
+  +移動速度 (メレー)
+
+DOTA_Tooltip_ability_item_power_treads_bonus_stat: |-
+  +$selected_attrib
+
+DOTA_Tooltip_ability_item_power_treads_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_quarterstaff_bonus_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_quarterstaff_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_blitz_knuckles_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_quelling_blade_Description: |-
+  <h1>アクティブ: Chop Tree</h1> 木を破壊する。
+
+  <h1>パッシブ: Quell</h1>ヒーロー以外を対象とした通常攻撃のダメージをメレーヒーローの場合%damage_bonus%、レンジヒーローの場合%damage_bonus_ranged%増加させる。
+
+DOTA_Tooltip_ability_item_quelling_blade_Note0: |-
+  Quelling Bladeを複数持っても効果は重複しない。
+
+DOTA_Tooltip_ability_item_radiance_Description: |-
+  <h1>トグル: Burn</h1>アクティブ時、周囲の敵を燃やし続け、毎秒 %aura_damage%の魔法ダメージを与える。 イリュージョンは%aura_damage_illusions%の魔法ダメージを与える。<br><br>範囲範囲: %aura_radius%
+
+DOTA_Tooltip_ability_item_radiance_bonus_damage: |-
+  +$damage
 
 DOTA_Tooltip_ability_item_radiance_evasion: |-
   %+$evasion
 
 DOTA_Tooltip_modifier_item_radiance_debuff: |-
   燃焼ダメージ
+
+DOTA_Tooltip_modifier_item_radiance_debuff_Description: |-
+  毎秒60ダメージを受けている。
+
+DOTA_Tooltip_ability_item_rapier_Note1: |-
+  複数のDivine Rapierによるスペル増幅はスタックしない。
 
 DOTA_Tooltip_ability_item_rapier_bonus_damage_base: |-
   +$damage
@@ -34093,11 +34366,32 @@ Dota_Rapier_Attack_Tooltip: |-
 Dota_Rapier_Spell_Tooltip: |-
   ボーナススペル増幅
 
+DOTA_Tooltip_ability_item_splintmail_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_aeon_disk_Description: |-
+  <h1>パッシブ: Combo Breaker</h1>ダメージを受けたときに自身の体力の割合が%health_threshold_pct%%%未満だった場合、強化ディスペルが付与され%buff_duration%秒間、+%status_resistance%%%の異常耐性と、自身が与えるダメージと受けるダメージを0にするバフが付与される。この効果はプレイヤーによるダメージによってのみ起動する。発動するたびにクールダウンが増加していく。<br/><br/>ディスペルタイプ: <span class="GameplayValues GameplayVariable">強化ディスペル</span>
+
+DOTA_Tooltip_ability_item_aeon_disk_lore: |-
+  その昔、Ivory Incubariumから密輸された強力なアーティファクト。あるいは、多くの人がそう信じている。
+
+DOTA_Tooltip_ability_item_aeon_disk_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_aeon_disk_bonus_mana: |-
+  +$mana
+
 DOTA_Tooltip_ability_item_aeon_disk_cooldown_duration: |-
   クールダウン:
 
 DOTA_Tooltip_modifier_item_aeon_disk_buff: |-
   Combo Breaker
+
+DOTA_Tooltip_ability_item_kaya_lore: |-
+  高名な魔術師の杖で、何千年もの昔から行方がわからなくなっていた。
+
+DOTA_Tooltip_ability_item_kaya_bonus_intellect: |-
+  +$int
 
 DOTA_Tooltip_ability_item_kaya_spell_amp: |-
   %+スペル増幅
@@ -34105,11 +34399,52 @@ DOTA_Tooltip_ability_item_kaya_spell_amp: |-
 DOTA_Tooltip_ability_item_kaya_mana_regen_multiplier: |-
   %+マナ自然回復増幅
 
+DOTA_Tooltip_ability_item_reaver_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_refresher_Description: |-
+  <h1>アクティブ: Reset Cooldowns</h1>全てのアビリティのクールダウンをリセットする。Refresher Shardとクールダウンを共有する。このアイテムのクールダウンはヒーローのメインインベントリ内でのみ進行する。
+
+DOTA_Tooltip_ability_item_refresher_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_refresher_bonus_mana_regen: |-
+  +$mana_regen
+
 DOTA_Tooltip_ability_item_refresher_bonus_damage: |-
   +$damage
 
+DOTA_Tooltip_ability_item_orb_of_renewal_Description: |-
+  <h1>アクティブ: Reset Cooldowns</h1>全てのアビリティのクールダウンをリセットする。Refresher ShardやRefresher Orbとクールダウンを共有する。このアイテムのクールダウンはヒーローのメインインベントリ内でのみ進行する。
+
+DOTA_Tooltip_ability_item_orb_of_renewal_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_orb_of_renewal_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_orb_of_renewal_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_orb_of_renewal_cooldown_duration: |-
+  クールダウン:
+
+DOTA_Tooltip_ability_item_relic_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_ring_of_basilius_Description: |-
+  <h1>パッシブ: Basilius Aura</h1>%aura_mana_regen%のマナ自然回復効果を味方に付与する。  <br><br>効果範囲: %aura_radius%
+
 DOTA_Tooltip_ability_item_ring_of_basilius_mana_regen: |-
   +$mana_regen
+
+DOTA_Tooltip_ability_item_holy_locket_Description: |-
+  <h1>アクティブ: Energy Charge</h1>指定した味方ユニットに、受ける回復を%incoming_heal_increase_active%%%増加させるバフを%active_buff_duration%秒間与え、体力とマナをチャージ毎の%restore_per_charge%即座に回復させる。<br><br>%AbilityChargeRestoreTime%秒ごと、または見えている敵が範囲%charge_radius%の中でスキルを使用したとき、チャージがたまる。
+
+  <h1>パッシブ: Holy Blessing</h1>所有者がもたらす回復効果を%heal_increase_passive%%%増幅する。
+
+DOTA_Tooltip_ability_item_holy_locket_bonus_all_stats: |-
+  +$all
 
 DOTA_Tooltip_ability_item_holy_locket_use_cooldown: |-
   クールダウン:
@@ -34117,8 +34452,68 @@ DOTA_Tooltip_ability_item_holy_locket_use_cooldown: |-
 DOTA_Tooltip_modifier_item_holy_locket_aura: |-
   Holy Locket Aura
 
+DOTA_Tooltip_modifier_item_holy_locket_aura_Description: |-
+  毎秒%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%体力回復している。
+
+DOTA_Tooltip_modifier_holy_locket_active_buff: |-
+  Holy Locket回復増幅
+
+DOTA_Tooltip_modifier_holy_locket_active_buff_Description: |-
+  受ける回復が%dMODIFIER_PROPERTY_HEAL_AMPLIFY_PERCENTAGE_TARGET%%%増幅している。
+
+DOTA_Tooltip_modifier_item_ring_of_basilius_effect: |-
+  Basiliusオーラ
+
+DOTA_Tooltip_modifier_item_ring_of_basilius_effect_Description: |-
+  マナ自然回復が%fMODIFIER_PROPERTY_MANA_REGEN_CONSTANT%上昇している。
+
+DOTA_Tooltip_ability_item_ring_of_health_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_ring_of_protection_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_ring_of_regen_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_ring_of_tarrasque_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_ring_of_tarrasque_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_robe_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_rod_of_atos_Description: |-
+  <h1>アクティブ: Cripple</h1>%duration%秒間、対象をルートする。
+
+DOTA_Tooltip_ability_item_rod_of_atos_bonus_intellect: |-
+  +$int
+
 DOTA_Tooltip_ability_item_rod_of_atos_bonus_hp: |-
   +$health
+
+DOTA_Tooltip_modifier_rod_of_atos_debuff_Description: |-
+  移動を制限されている。
+
+DOTA_Tooltip_ability_item_sange_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_sange_slow_resistance: |-
+  %+スロー耐性
+
+DOTA_Tooltip_ability_item_sange_hp_regen_amp: |-
+  %+$restoration_amp
+
+DOTA_Tooltip_ability_item_kaya_and_sange_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_kaya_and_sange_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_kaya_and_sange_bonus_intellect: |-
+  +$int
 
 DOTA_Tooltip_ability_item_kaya_and_sange_spell_amp: |-
   %+スペル増幅
@@ -34126,11 +34521,35 @@ DOTA_Tooltip_ability_item_kaya_and_sange_spell_amp: |-
 DOTA_Tooltip_ability_item_kaya_and_sange_mana_regen_multiplier: |-
   %+マナ自然回復増幅
 
+DOTA_Tooltip_ability_item_kaya_and_sange_slow_resistance: |-
+  %+スロー耐性
+
+DOTA_Tooltip_ability_item_kaya_and_sange_hp_regen_amp: |-
+  %+$restoration_amp
+
+DOTA_Tooltip_ability_item_kaya_and_sange_manacost_reduction: |-
+  %+マナコスト/消失減少
+
+DOTA_Tooltip_ability_item_yasha_and_kaya_bonus_intellect: |-
+  +$int
+
 DOTA_Tooltip_ability_item_yasha_and_kaya_spell_amp: |-
   %+スペル増幅
 
 DOTA_Tooltip_ability_item_yasha_and_kaya_mana_regen_multiplier: |-
   %+マナ自然回復増幅
+
+DOTA_Tooltip_ability_item_yasha_and_kaya_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_yasha_and_kaya_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_yasha_and_kaya_movement_speed_percent_bonus: |-
+  %+移動速度
+
+DOTA_Tooltip_ability_item_yasha_and_kaya_cast_speed_pct: |-
+  %+キャスト速度ボーナス
 
 DOTA_Tooltip_modifier_sange_buff: |-
   Maim
@@ -34138,20 +34557,102 @@ DOTA_Tooltip_modifier_sange_buff: |-
 DOTA_Tooltip_modifier_sange_buff_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
 
+DOTA_Tooltip_ability_item_heavens_halberd_Description: |-
+  <h1>アクティブ: Disarm</h1>%disarm_melee%秒間、対象を攻撃不能状態にする。
+
+DOTA_Tooltip_ability_item_heavens_halberd_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_heavens_halberd_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_heavens_halberd_bonus_armor: |-
+  +$armor
+
 DOTA_Tooltip_modifier_heavens_halberd_debuff: |-
   ディスアーム
 
 DOTA_Tooltip_modifier_heavens_halberd_debuff_Description: |-
   攻撃できない状態にある。
 
+DOTA_Tooltip_ability_item_skypiercer_Description: |-
+  <h1>アクティブ: Disarm</h1>対象が%disarm_duration%秒間攻撃できなくなる。
+
+  <h1>パッシブ: Riposte</h1>自分の周囲%close_radius%以内に敵ヒーローがいる間、このDisarmのクールダウンは%buff_cooldown_acceleration_pct%%%促進される。
+
+DOTA_Tooltip_ability_item_skypiercer_Note0: |-
+  イリュージョンや視界外の敵ヒーローであってもRiposteの効果は発動する。
+
+DOTA_Tooltip_ability_item_skypiercer_Note1: |-
+  透明のヒーローからはRiposteは発動されない。
+
+DOTA_Tooltip_ability_item_skypiercer_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_skypiercer_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_skypiercer_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_skypiercer_slow_resistance: |-
+  %+スロー耐性
+
+DOTA_Tooltip_ability_item_skypiercer_hp_regen_amp: |-
+  %+$restoration_amp
+
+DOTA_Tooltip_ability_item_skypiercer_bonus_evasion: |-
+  %+$evasion
+
+DOTA_Tooltip_modifier_skypiercer_debuff: |-
+  Skypiercer
+
+DOTA_Tooltip_modifier_skypiercer_debuff_Description: |-
+  ディスアームを受けたので攻撃できない。
+
+DOTA_Tooltip_modifier_item_skypiercer: |-
+  Riposte
+
+DOTA_Tooltip_modifier_item_skypiercer_Description: |-
+  構えろ。敵が近くにいる。
+
+DOTA_Tooltip_ability_item_sange_and_yasha_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_sange_and_yasha_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_sange_and_yasha_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_sange_and_yasha_movement_speed_percent_bonus: |-
+  %+移動速度
+
 DOTA_Tooltip_ability_item_sange_and_yasha_status_resistance: |-
   %+異常耐性
+
+DOTA_Tooltip_ability_item_sange_and_yasha_hp_regen_amp: |-
+  %+$restoration_amp
+
+DOTA_Tooltip_ability_item_sange_and_yasha_slow_resistance: |-
+  %+スロー耐性
 
 DOTA_Tooltip_modifier_sange_and_yasha_buff: |-
   Maim
 
 DOTA_Tooltip_modifier_sange_and_yasha_buff_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
+
+DOTA_Tooltip_ability_item_satanic_Description: |-
+  <h1>アクティブ: Unholy Rage</h1>Lifesteal量を %unholy_duration%秒間、%unholy_lifesteal_total_tooltip%%%増加させる。<br><br>ディスペルタイプ: <span class="GameplayValues GameplayVariable">基本ディスペル</span> 
+
+  <h1>パッシブ: Lifesteal</h1>与えた物理ダメージの割合で回復する。
+
+DOTA_Tooltip_ability_item_satanic_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_satanic_bonus_damage: |-
+  +$damage
 
 DOTA_Tooltip_ability_item_satanic_lifesteal_percent: |-
   %+$lifesteal
