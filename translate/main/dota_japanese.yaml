@@ -47981,6 +47981,9 @@ DOTA_Crownfall_Tab_Candy: |-
 DOTA_Crownfall_Store_Title: |-
   クラウンフォールストア
 
+DOTA_Crownfall_Store_Description: |-
+  全領域で最高級品を扱うワンストップショップ。
+
 DOTA_Overworld_ReplayDialog: |-
   会話をリプレイ
 
@@ -48071,6 +48074,9 @@ DOTA_Crownfall_EncounterDesc_StoryRecap_Act1: |-
 DOTA_Crownfall_EncounterName_Candlemaker: |-
   いつも閉まっているロウソク職人のお店
 
+DOTA_Crownfall_EncounterDesc_Candlemaker: |-
+  小さな寺院のロウソク屋。この人はいつも休暇中のようだ。
+
 DOTA_Crownfall_EncounterName_Candlemaker_Open: |-
   ロウソク職人のお店
 
@@ -48079,6 +48085,9 @@ DOTA_Crownfall_EncounterDesc_Candlemaker_Open: |-
 
 DOTA_Crownfall_EncounterName_RipplesInTheDark: |-
   闇の中の波紋
+
+DOTA_Crownfall_EncounterDesc_RipplesInTheDark: |-
+  暗闇の中でゲームプレイパッチ7.36の変更点の一部を垣間見る...
 
 DOTA_Crownfall_Encounter_Generic_TokensReceivedPopupTitle: |-
   報酬獲得済み
@@ -48091,6 +48100,9 @@ DOTA_Crownfall_Encounter_Chapter1_TokenQuest_ClaimButton: |-
 
 DOTA_Crownfall_Encounter_TokenTrader_TokensReceivedPopupTitle: |-
   トレード成功
+
+DOTA_Crownfall_Encounter_TokenQuest_CandyShopRerollRefresh: |-
+  キャンディワークのリロールをすべて更新
 
 DOTA_Crownfall_EncounterName_WaterWheel: |-
   見習い蛇使いファドー
@@ -48222,8 +48234,23 @@ DOTA_Overworld_Inventory_HeroTrayTitle_2: |-
 DOTA_Overworld_Inventory_HeroTrayTitle_3: |-
   <span class="TokenName">{s:token_name_0}</span>、<span class="TokenName">{s:token_name_1}</span>、<span class="TokenName">{s:token_name_2}</span>トークンを獲得可能なヒーロー:
 
+DOTA_Overworld_Inventory_HeroTrayNoHeroesForTokens: |-
+  このチケットの組み合わせを持つヒーローはいません。
+
+DOTA_Overworld_Inventory_HeroTrayTooManyTokens: |-
+  選択したチケットが多すぎます。各ヒーローが持っているチケットはちょうど3つです。
+
+DOTA_Overworld_Inventory_HeroTrayPremium: |-
+  <b>秘密の部屋</b>チケットはダークカーニバルストアで購入できる<b>{s:expansion_pack_name}</b>に入ってます。ユニークな報酬がもらえる特別なサイドクエストの開放に必要です。
+
+DOTA_Overworld_Inventory_HeroTrayHidden: |-
+  この特別なチケットは、エンカウンターで獲得したものです。
+
 DOTA_Crownfall_Encounter_UnableToClaimReward: |-
   報酬が受け取れません
+
+DOTA_Crownfall_Encounter_TokenExchangeFailed: |-
+  チケットの交換に失敗
 
 DOTA_Overworld_EncounterShortcuts: |-
   ショートカット
@@ -48663,6 +48690,12 @@ DOTA_Crownfall_Overworld_Inventory_FailedToLoad: |-
 DOTA_Crownfall_Filters_TokensNeeded: |-
   必要なトークン
 
+DOTA_Crownfall_Filters_TokensNeededShort: |-
+  トークン
+
+DOTA_Crownfall_ActPassDescription: |-
+  <b>{s:premium_pack_name}</b>を購入してすべての報酬を獲得しましょう。
+
 DOTA_Crownfall_ActPassButtonLabel: |-
   詳細を見る
 
@@ -48762,6 +48795,12 @@ DOTA_Crownfall_Overworld_ActLockedCountdown: |-
 DOTA_Crownfall_Overworld_Unlock_Date_I: |-
   現在プレイ可能
 
+DOTA_Crownfall_Overworld_Unlock_Date_II: |-
+  現在プレイ可能
+
+DOTA_Crownfall_Overworld_Unlock_Date_III: |-
+  6月39日に開放
+
 DOTA_Crownfall_Overworld_Unlock_Date_IV: |-
   未開放
 
@@ -48836,6 +48875,15 @@ DOTA_Crownfall_OverworldInventory_Inventory: |-
 
 DOTA_Crownfall_OverworldInventory_MultiselectInfo: |-
   インベントリまたはマップ上のトークンをクリックすることで、どのヒーローがそれらのトークンを持っているかを確認できます。<br/><br/>Shiftキーを押したままクリックすることで、一度に複数のトークンを選択できます。
+
+DOTA_CrownfallNotification_MissingRewardsGranted: |-
+  あなたのアカウントは約2時間の間、クラウンフォールのバグの影響を受けており、ゲーム終了後のトークンやマップロケーションのアンロックによる報酬が受け取れていませんでした。このバグは修正され、すべての報酬とトークンが過去にさかのぼって付与されました。
+
+DOTA_CrownfallNotification_MissingTokensFiveHoursGranted: |-
+  あなたのアカウントはクラウンフォールのバグの影響を受けていました。短時間の間、Dotaをプレイしてもゲーム終了後のトークンを受け取れていませんでした。このバグは修正され、全てのトークンが遡及して付与されました。
+
+DOTA_CrownfallNotification_ArcanaBaseItems: |-
+  JuggernautとPudgeのアルカナをそれぞれ2つのアイテムに分割しました: Juggernautアルカナには個別の頭が、Pudgeアルカナには個別の背中が含まれるようになりました。 これらの新しいアイテムは、新しいコレクターズキャッシュセットを含む、これらのヒーローの他のアイテムセットとアルカナの効果を装備することを可能にします。 現在アルカナを所持している人全員に、自動的に新しいアイテムが配布されます。
 
 DOTA_CrownfallProfileCard_Act2: |-
   クラウンフォール Act II
@@ -48944,6 +48992,12 @@ DOTA_HUD_Pregame_TokenRewards: |-
 
 DOTA_HUD_Pregame_TurboTokenRewardsTooltip: |-
   ターボマッチに勝利すると2トークン獲得できます。欲しいトークンを選んでください。
+
+DOTA_HeroGrid_Overworld: |-
+  ダークカーニバル
+
+DOTA_HeroGrid_Overworld_Description: |-
+  ダークカーニバルのマップで有効になっている道を開放するのに必要なチケットを獲得できるヒーローをハイライト。
 
 DOTA_CrownfallLeaderboard_Act1_Title: |-
   Act I 進捗
@@ -49486,6 +49540,9 @@ DOTA_FightingGame_FriendState_LookingForFight: |-
 DOTA_FightingGame_Style_Default: |-
   デフォルト
 
+DOTA_FightingGame_Style_Custom: |-
+  カスタム<panel class="CustomStyleInfo"></panel>
+
 DOTA_FightingGame_Style_Custom_Tooltip: |-
   装備画面のアイテムを使用する。
 
@@ -49744,6 +49801,9 @@ DOTA_NeutralCurrencyName: |-
 DOTA_NeutralTooltip_Title: |-
   {s:item_affix} {s:item_name}
 
+DOTA_NeutralTooltip_Subtitle_Both: |-
+  <span class="NeutralItemTier">Tier {d:neutral_item_tier}</span> 中立アイテム
+
 DOTA_NeutralTooltip_Subtitle_Trinket: |-
   <span class="NeutralItemTier">ティア {d:neutral_item_tier}</span> アーティファクト
 
@@ -49756,6 +49816,9 @@ DOTA_NeutralTooltip_EnhancementSeparatorTitle: |-
 DOTA_MadstoneStatus_AcquiredMax: |-
   チームのMadstone制限: {d:madstone_acquired} / {d:max_madstone_acquired}
 
+DOTA_CraftHUD_Craft: |-
+  中立アイテムを作製
+
 DOTA_CraftHUD_ChooseOption: |-
   アーティファクトとエンチャントを1つずつ選択
 
@@ -49767,6 +49830,9 @@ DOTA_CraftHUD_ChooseEnhancement: |-
 
 DOTA_CraftHUD_FinalizeOptions: |-
   クラフト
+
+DOTA_Toast_CraftAvailableTitle: |-
+  新しい中立アイテムが獲得可能
 
 DOTA_Toast_CraftAvailableBody: |-
   新しいアーティファクトとエンチャントを選ぼう！
@@ -49804,17 +49870,128 @@ DOTA_MadstoneStatus_AltDescription: |-
 DOTA_Madstone_Explaination_1: |-
   1つの中立キャンプのクリープを倒しきることで自身に2個、ランダムな味方に1個 Madstoneを与えられます。（エンシェントキャンプの場合は自身に3つ、味方に2つ）
 
+DOTA_Madstone_Explaination_2: |-
+  中立アイテムを作成するのに必要なMadstoneの数:<br>- ティア1 = Madstone 6個<br>- ティア2, 3, 4, 5 = Madstone 10個
+
 DOTA_Madstone_Explaination_3: |-
   Madstoneを最大数まで獲得しても、他の味方のために集めることができます。
 
 DOTA_AdjNounWordOrder: |-
   {s:adj} {s:noun}
 
+DOTA_Chat_MadstoneAlert_NeedMadstone_Self: |-
+  <font color='#4BEE81'>Madstone</font> %s1 <font color='%s4'>ティア%s3</font>中立アイテムをクラフトするのに後%s2個必要。
+
+DOTA_Chat_MadstoneAlert_NeedMadstone_Ally: |-
+  <font color='#4BEE81'>Madstone</font> %s1 <font color='%s5'>%s6</font>は<font color='%s4'>ティア%s3</font>中立アイテムをクラフトするのに後%s2個必要。
+
+DOTA_Chat_MadstoneAlert_CanCraft_Self: |-
+  <font color='%s2'>ティア%s1</font>の中立アイテムがクラフトできる。
+
+DOTA_Chat_MadstoneAlert_CanCraft_Ally: |-
+  <font color='%s3'>%s4</font>は<font color='%s2'>ティア%s1</font>の中立アイテムをクラフトできる。
+
+DOTA_Chat_MadstoneAlert_WaitingForNextTier: |-
+  <font color='#4BEE81'>Madstone</font> %s1 <font color='%s3'>ティア%s2</font>の中立アイテムのものは後%s4でドロップし始める。
+
+DOTA_Chat_MonsterHunter_HuntAlert_HuntSelection: |-
+  <font color='#ffdda9e2'>モンスターハンター</font>%s1 %s2<font color='%s4'>%s3</font>を狩るつもりだ。
+
+DOTA_Chat_MonsterHunter_HuntAlert_MainObjective: |-
+  <font color='#ffdda9e2'>モンスターハンター</font>%s1 %s2<font color='%s4'>%s3</font>を狩っている。
+
+DOTA_Chat_MonsterHunter_HuntAlert_MainObjectiveFailed: |-
+  <font color='#ffdda9e2'>モンスターハンター</font>%s1 %s2<font color='%s4'>%s3</font>を狩るのに失敗した。
+
+DOTA_Chat_MonsterHunter_HuntAlert_MainObjectiveSuccess: |-
+  <font color='#ffdda9e2'>モンスターハンター</font>%s1 %s2<font color='%s4'>%s3</font>を狩るのに成功した!
+
+DOTA_Chat_MonsterHunter_HuntAlert_MainObjectiveAll_01: |-
+  今向かってるからな、%s2 <font color='%s4'>%s3</font>!
+
+DOTA_Chat_MonsterHunter_HuntAlert_MainObjectiveAll_02: |-
+  後ろに気をつけろよ、%s2 <font color='%s4'>%s3</font>!
+
+DOTA_Chat_MonsterHunter_HuntAlert_MainObjectiveAll_03: |-
+  対象を発見%s2 <font color='%s4'>%s3</font>!
+
+DOTA_Chat_MonsterHunter_HuntAlert_MainObjectiveAll_04: |-
+  おい、%s2 <font color='%s4'>%s3</font>! すぐに終わらせてやるよ。
+
+DOTA_Chat_MonsterHunter_HuntAlert_MainObjectiveAll_05: |-
+  大丈夫だ、%s2 <font color='%s4'>%s3</font>! 名誉ある死を迎えさせてやるよ。
+
+DOTA_Chat_MonsterHunter_HuntAlert_MainObjectiveAll_06: |-
+  おいで、%s2 <font color='%s4'>%s3</font>! すぐに終わらせてやるよ。
+
+DOTA_Chat_MonsterHunter_HuntAlert_MainObjectiveAll_07: |-
+  ショータイムだ、%s2 <font color='%s4'>%s3</font>!
+
+DOTA_Chat_MonsterHunter_HuntAlert_HuntedBy: |-
+  <font color='#ffdda9e2'>モンスターハンター</font>%s1 %s2<font color='%s4'>%s3</font>が自分を狩ろうとしている。
+
+DOTA_Chat_MonsterHunter_HuntAlert_HuntedByFailed: |-
+  <font color='#ffdda9e2'>モンスターハンター</font>%s1 %s2<font color='%s4'>%s3</font>に狩られた。
+
+DOTA_Chat_MonsterHunter_HuntAlert_HuntedBySuccess: |-
+  <font color='#ffdda9e2'>モンスターハンター</font>%s1 %s2<font color='%s4'>%s3</font>を狩り返してやった!
+
+DOTA_Chat_MonsterHunter_HuntAlert_HuntedByAll_01: |-
+  まだ探してるのかい、%s2 <font color='%s4'>%s3</font>?
+
+DOTA_Chat_MonsterHunter_HuntAlert_HuntedByAll_02: |-
+  よくわかってないようだな、%s2 <font color='%s4'>%s3</font>?
+
+DOTA_Chat_MonsterHunter_HuntAlert_HuntedByAll_03: |-
+  試してみるといいんじゃないか、%s2 <font color='%s4'>%s3</font>!
+
+DOTA_Chat_MonsterHunter_HuntAlert_HuntedByAll_04: |-
+  悪い選択だったな、%s2 <font color='%s4'>%s3</font>!
+
+DOTA_Chat_MonsterHunter_HuntAlert_HuntedByAll_05: |-
+  自信過剰なようだな、%s2 <font color='%s4'>%s3</font>!
+
+DOTA_Chat_MonsterHunter_HuntAlert_HuntedByAll_06: |-
+  いいぜ、%s2 <font color='%s4'>%s3</font>! 試してみろよ。
+
+DOTA_Chat_MonsterHunter_HuntAlert_HuntedByAll_07: |-
+  どうせ無理だ、%s2 <font color='%s4'>%s3</font>!
+
+DOTA_Chat_MonsterHunter_HuntAlert_HunterDuel: |-
+  <font color='#ffdda9e2'>モンスターハンター</font>%s1 %s2<font color='%s4'>%s3</font>と互いに狩りあっている。
+
+DOTA_Chat_MonsterHunter_HuntAlert_HunterDuelAll_01: |-
+  川の端っこで会おうぜ、%s2 <font color='%s4'>%s3</font>!
+
+DOTA_Chat_MonsterHunter_HuntAlert_HunterDuelAll_02: |-
+  さっさと終わらせようぜ、%s2 <font color='%s4'>%s3</font>!
+
+DOTA_Chat_MonsterHunter_HuntAlert_HunterDuelAll_03: |-
+  もううんざりだよ、%s2 <font color='%s4'>%s3</font>、どこで会おうか?
+
+DOTA_Chat_MonsterHunter_HuntAlert_HunterDuelAll_04: |-
+  本日のメインイベントだぞ、%s2 <font color='%s4'>%s3</font>!
+
+DOTA_Chat_MonsterHunter_HuntAlert_HunterDuelAll_05: |-
+  ちょっと仕事の話でもどうだい、%s2 <font color='%s4'>%s3</font>。
+
+DOTA_Chat_MonsterHunter_HuntAlert_HunterDuelAll_06: |-
+  最高のハンターを決めよう、%s2 <font color='%s4'>%s3</font>!
+
+DOTA_Chat_MonsterHunter_HuntAlert_HunterDuelAll_07: |-
+  %s2 <font color='%s4'>%s3</font>のチョイスはいいね。かかってこいよ!
+
+DOTA_NeutralCrafting_TooltipHeader: |-
+  中立アイテム
+
 DOTA_NeutralCraft_TierName: |-
   ティア{d:neutral_item_tier}
 
 DOTA_NeutralCrafting_TooltipExplain: |-
   中立キャンプを倒しきることで中立アイテムを作成するのに必要なMadstoneをチームが獲得する。
+
+DOTA_NeutralCrafting_TooltipTeamHeader: |-
+  味方の中立アイテム
 
 DOTA_Patchnotes_NewFacet: |-
   New
@@ -49839,4 +50016,310 @@ DOTA_HUD_Shop_Neutral_Tier4: |-
 
 DOTA_HUD_Shop_Neutral_Tier5: |-
   ティア5
+
+dota_settings_bind_HeroSelect: |-
+  ヒーローを選択
+
+dota_settings_bind_SelectAll: |-
+  すべての支配下のユニットを選択
+
+dota_settings_bind_HeroAttack: |-
+  アタックムーブ / 強制攻撃
+
+dota_settings_bind_HeroHold: |-
+  待機
+
+dota_settings_bind_LearnAbilities: |-
+  アビリティ習得
+
+dota_settings_bind_LearnStats: |-
+  タレント習得
+
+dota_settings_bind_TalentUpgradeStatLeft: |-
+  左のタレント習得
+
+dota_settings_bind_TalentUpgradeStatRight: |-
+  右のタレント習得
+
+dota_settings_bind_TalentUpgradeAttribute: |-
+  属性を習得
+
+dota_settings_bind_HeroMove: |-
+  移動
+
+dota_settings_bind_HeroMoveDirection: |-
+  直線移動
+
+dota_settings_bind_HeroPatrol: |-
+  パトロール
+
+dota_settings_bind_HeroStop: |-
+  現在のコマンドを中止
+
+dota_settings_bind_SelectAllOthers: |-
+  自身以外のすべてのユニットを選択
+
+dota_settings_bind_ActivateGlyph: |-
+  Glyphの起動
+
+dota_settings_bind_ActivateRadar: |-
+  スキャンの起動
+
+dota_settings_bind_HeroTaunt: |-
+  挑発
+
+dota_settings_bind_ToggleAutoattack: |-
+  オートアタック切り替え
+
+dota_settings_bind_CameraGrip: |-
+  カメラのグリップ
+
+dota_settings_bind_ScoreboardToggle: |-
+  スコアボード
+
+dota_settings_bind_Pause: |-
+  ポーズ
+
+dota_settings_bind_CombatLogToggle: |-
+  戦闘ログ
+
+dota_settings_bind_ScreenshotSettings: |-
+  スクリーンショット
+
+dota_settings_bind_Console: |-
+  コンソール
+
+dota_settings_bind_DeathSummary: |-
+  デスサマリー
+
+dota_settings_bind_DotaAlt: |-
+  Altモディファイア
+
+dota_settings_bind_DotaAlternativeCastSwitch: |-
+  オルトキャスト切り替え
+
+dota_settings_bind_CourierSelect: |-
+  クーリエを選択
+
+dota_settings_bind_CourierDeliver: |-
+  アイテム運送
+
+dota_settings_bind_CourierAutoCourier: |-
+  自動クーリエモード
+
+dota_settings_bind_CourierBurst: |-
+  クーリエバースト
+
+dota_settings_bind_CourierShield: |-
+  クーリエシールド
+
+dota_settings_bind_PurchaseQuickbuy: |-
+  クイックバイ購入
+
+dota_settings_bind_PurchaseSticky: |-
+  スティッキー購入
+
+dota_settings_bind_GrabStashItems: |-
+  スタッシュのアイテムを受け取る
+
+dota_settings_bind_ShopToggle: |-
+  ショップを開く
+
+dota_settings_bind_ControlGroupCycle: |-
+  次のユニット
+
+dota_settings_bind_ControlGroup1: |-
+  グループ1
+
+dota_settings_bind_ControlGroup3: |-
+  グループ3
+
+dota_settings_bind_ControlGroup5: |-
+  グループ5
+
+dota_settings_bind_ControlGroup7: |-
+  グループ7
+
+dota_settings_bind_ControlGroup9: |-
+  グループ9
+
+dota_settings_bind_ControlGroupCyclePrev: |-
+  前のユニット
+
+dota_settings_bind_ControlGroup2: |-
+  グループ2
+
+dota_settings_bind_ControlGroup4: |-
+  グループ4
+
+dota_settings_bind_ControlGroup6: |-
+  グループ6
+
+dota_settings_bind_ControlGroup8: |-
+  グループ8
+
+dota_settings_bind_ControlGroup10: |-
+  グループ10
+
+dota_settings_bind_CameraUp: |-
+  カメラ上
+
+dota_settings_bind_CameraDown: |-
+  カメラ下
+
+dota_settings_bind_CameraLeft: |-
+  カメラ左
+
+dota_settings_bind_CameraRight: |-
+  カメラ右
+
+dota_settings_bind_CameraZoomIn: |-
+  カメラズームイン
+
+dota_settings_bind_CameraZoomOut: |-
+  カメラズームアウト
+
+dota_settings_bind_RecentEvent: |-
+  最近のイベントを表示
+
+dota_settings_bind_InspectHeroInWorld: |-
+  ショーケースビュー
+
+dota_settings_bind_CameraSavedPosition1: |-
+  位置1
+
+dota_settings_bind_CameraSavedPosition3: |-
+  位置3
+
+dota_settings_bind_CameraSavedPosition5: |-
+  位置5
+
+dota_settings_bind_CameraSavedPosition7: |-
+  位置7
+
+dota_settings_bind_CameraSavedPosition9: |-
+  位置9
+
+dota_settings_bind_CameraSavedPosition2: |-
+  位置2
+
+dota_settings_bind_CameraSavedPosition4: |-
+  位置4
+
+dota_settings_bind_CameraSavedPosition6: |-
+  位置6
+
+dota_settings_bind_CameraSavedPosition8: |-
+  位置8
+
+dota_settings_bind_CameraSavedPosition10: |-
+  位置10
+
+dota_settings_bind_ChatTeam: |-
+  味方にチャット
+
+dota_settings_bind_ChatGlobal: |-
+  全員にチャット
+
+dota_settings_bind_ChatVoiceParty: |-
+  ボイスチャット(パーティ)
+
+dota_settings_bind_ChatVoiceTeam: |-
+  ボイスチャット(チーム)
+
+dota_settings_bind_ChatWheel: |-
+  チャットホイール1
+
+dota_settings_bind_ChatWheel2: |-
+  チャットホイール2
+
+dota_settings_bind_HeroChatWheel: |-
+  ヒーローチャットホイール
+
+dota_settings_bind_SelectAlly1: |-
+  味方1
+
+dota_settings_bind_SelectAlly3: |-
+  味方3
+
+dota_settings_bind_SelectAlly5: |-
+  味方5
+
+dota_settings_bind_SelectAlly2: |-
+  味方2
+
+dota_settings_bind_SelectAlly4: |-
+  味方4
+
+dota_settings_bind_ChatWheelCare: |-
+  気を付けて
+
+dota_settings_bind_ChatWheelGetBack: |-
+  戻れ
+
+dota_settings_bind_ChatWheelNeedWards: |-
+  ワードが必要
+
+dota_settings_bind_ChatWheelStun: |-
+  スタン
+
+dota_settings_bind_ChatWheelHelp: |-
+  助けて
+
+dota_settings_bind_ChatWheelGetPush: |-
+  プッシュ
+
+dota_settings_bind_ChatWheelGoodJob: |-
+  ナイスプレイ
+
+dota_settings_bind_ChatWheelMissing: |-
+  見失った
+
+dota_settings_bind_ChatWheelMissingTop: |-
+  トップで見失った
+
+dota_settings_bind_ChatWheelMissingMiddle: |-
+  ミドルで見失った
+
+dota_settings_bind_ChatWheelMissingBottom: |-
+  ボトムで見失った
+
+dota_settings_bind_NeutralItemSelect1: |-
+  中立アイテム1を選択
+
+dota_settings_bind_NeutralItemSelect2: |-
+  中立アイテム2を選択
+
+dota_settings_bind_NeutralItemSelect3: |-
+  中立アイテム3を選択
+
+dota_settings_bind_NeutralItemSelect4: |-
+  中立アイテム4を選択
+
+dota_settings_bind_Inventory1: |-
+  インベントリ1のアイテムを使用
+
+dota_settings_bind_Inventory2: |-
+  インベントリ2のアイテムを使用
+
+dota_settings_bind_Inventory3: |-
+  インベントリ3のアイテムを使用
+
+dota_settings_bind_Inventory4: |-
+  インベントリ4のアイテムを使用
+
+dota_settings_bind_Inventory5: |-
+  インベントリ5のアイテムを使用
+
+dota_settings_bind_Inventory6: |-
+  インベントリ6のアイテムを使用
+
+dota_settings_bind_InventoryTP: |-
+  Teleport Scrollを使用
+
+dota_settings_bind_InventoryNeutral: |-
+  中立アイテムを使用
+
+dota_settings_bind_Inventory1QuickCast: |-
+  インベントリ1のクイックキャスト
 
