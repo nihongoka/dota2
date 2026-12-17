@@ -38,7 +38,6 @@ jobs:
           file="dota2jp-$stamp.zip"
           ./kit --repo-path "$GITHUB_WORKSPACE" build -l japanese -o "$file"
           echo "FILE=$RUNNER_TEMP/$file" >> "$GITHUB_ENV"
-          echo "STAMP=$stamp" >> "$GITHUB_ENV"
 
       - name: Compare with the last ZIP sent to Discord
         id: compare
@@ -76,7 +75,13 @@ jobs:
             const { total } = JSON.parse(execFileSync(RUNNER_TEMP + '/kit', args, { encoding: 'utf8' }))
             const { added, modified, removed } = total
             const fmt = n => n.toLocaleString('ja-JP')
-            core.setOutput('summary', `日本語の翻訳キー数（全ファイル合計） 追加: ${fmt(added)} 変更: ${fmt(modified)} 削除: ${fmt(removed)}`)
+            core.setOutput('summary', [
+              `**${fmt(added + modified + removed)}件の翻訳が更新されました。**`,
+              '',
+              `・追加：${fmt(added)}件`,
+              `・修正：${fmt(modified)}件`,
+              `・削除：${fmt(removed)}件`
+            ].join('\n'))
 
       - uses: actions/create-github-app-token@v3
         if: steps.compare.outputs.changed == 'true'
@@ -93,9 +98,7 @@ jobs:
         shell: bash
         run: |
           : "${DISCORD_WEBHOOK:?DISCORD_UPLOAD_WEBHOOK is not configured}"
-          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$GITHUB_SHA"
-          payload=$(jq -nc --arg title "Dota 2 日本語化 $STAMP" --arg url "$url" \
-            --arg summary "$SUMMARY" '{embeds:[{title:$title,url:$url,description:$summary}]}')
+          payload=$(jq -nc --arg summary "$SUMMARY" '{embeds:[{description:$summary}]}')
           curl -fsS --form-string "payload_json=$payload" -F "files[0]=@$FILE" \
             "${DISCORD_WEBHOOK}?wait=true" | jq -e '.id and (.attachments | length > 0)' > /dev/null
 
