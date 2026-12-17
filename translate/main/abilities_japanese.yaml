@@ -7939,8 +7939,80 @@ DOTA_Tooltip_ability_riki_backstab_bonus_xp_assist: |-
 DOTA_Tooltip_ability_riki_innate_backstab: |-
   Backstab
 
+DOTA_Tooltip_ability_riki_innate_backstab_Description: |-
+  Rikiが敵の背後から攻撃する場合Agilityの割合分のボーナスダメージが増加し、アイテム効力も強化される。
+
+DOTA_Tooltip_ability_riki_innate_backstab_damage_multiplier: |-
+  AGI倍率:
+
+DOTA_Tooltip_ability_riki_innate_backstab_bonus_potency: |-
+  %ボーナスアイテム効力:
+
+DOTA_Tooltip_ability_riki_innate_backstab_Facet_riki_contract_killer: |-
+  Rikiはキルやアシストでボーナス経験値を得る。
+
+DOTA_Tooltip_ability_riki_innate_backstab_Note0: |-
+  味方をディナイする場合は%ally_multiplier%%%の効果で発動する。
+
+DOTA_Tooltip_ability_riki_innate_backstab_Note1: |-
+  RikiのイリュージョンもBackstabのアニメーションをするが、ボーナスダメージは与えない。
+
+DOTA_Tooltip_ability_riki_innate_backstab_bonus_xp_kill: |-
+  ヒーローキルボーナス経験値:
+
+DOTA_Tooltip_ability_riki_innate_backstab_bonus_xp_assist: |-
+  アシストボーナス経験値:
+
+DOTA_Tooltip_ability_riki_innate_backstab_bonus_xp_assist_other: |-
+  ワード/クーリエキルボーナス経験値:
+
+DOTA_Tooltip_Facet_riki_exterminator: |-
+  Exterminator
+
+DOTA_Tooltip_Facet_riki_contract_killer: |-
+  Contract Killer
+
+DOTA_Tooltip_Facet_riki_contract_killer_Description: |-
+  Rikiはキルやアシストでボーナス経験値を得る。
+
+DOTA_Tooltip_Facet_riki_exterminator_Description: |-
+  非ヒーローユニットを攻撃する場合、Tricks of the Tradeは{s:bonus_creep_agility_multiplier}倍のAgilityボーナスを得る。RikiがTricks of Trade中にヒーローでないユニットをキルした場合、クールダウンが{s:bonus_cooldown_reduction_per_creep_kill}秒減少する。
+
+DOTA_Tooltip_Facet_riki_riki: |-
+  Cutthroat
+
+DOTA_Tooltip_Facet_riki_riki_Description: |-
+  このファセットはまだ何もしない。RikiはまだTahlin家の仇を打とうとしている...
+
+DOTA_Tooltip_ability_riki_blink_strike_Description: |-
+  対象ユニットの背後にテレポートし、それが敵の場合は一瞬by %slow_pct_tooltip%%%のスローを与え、更にボーナスダメージ付きの攻撃もする。
+
 DOTA_Tooltip_ability_riki_blink_strike_slow: |-
   スロー効果時間:
+
+DOTA_Tooltip_ability_riki_tricks_of_the_trade_Description: |-
+  チャネリング - Rikiは世界から消失し、周囲のランダムな%interval_targets%体の敵ユニットを背後から攻撃する。この間、Rikiの攻撃ダメージは固定値となる。
+
+DOTA_Tooltip_ability_riki_tricks_of_the_trade_Note1: |-
+  Backstabのダメージは命中したすべてのユニットに追加される。
+
+DOTA_Tooltip_ability_riki_tricks_of_the_trade_Facet_riki_exterminator: |-
+  非ヒーローユニットを攻撃する場合、Tricks of the Tradeは%creep_agility_multiplier%倍のAgilityボーナスを得る。RikiがTricks of Trade中にヒーローでないユニットをキルした場合、クールダウンが%cooldown_reduction_per_creep_kill%秒減少する。
+
+DOTA_Tooltip_ability_riki_tricks_of_the_trade_scepter_description: |-
+  キャスト範囲を%AbilityCastRange%に伸ばす。味方ユニットを対象として発動できるようになり、その味方の中に隠れる。味方に隠れている場合、その味方の移動速度は%scepter_movespeed%%%上昇し、Tricks of the Tradeの効果時間が%scepter_bonus_duration%秒長くなって攻撃回数が%scepter_bonus_attacks%増える。
+
+DOTA_Tooltip_ability_riki_tricks_of_the_trade_attack_damage: |-
+  攻撃ダメージ:
+
+DOTA_Tooltip_ability_riki_tricks_of_the_trade_agility_pct: |-
+  AGIボーナス:
+
+DOTA_Tooltip_ability_riki_tricks_of_the_trade_additional_targets_tooltip: |-
+  攻撃対象数:
+
+DOTA_Tooltip_ability_riki_tricks_of_the_trade_attack_count: |-
+  攻撃間隔:
 
 DOTA_Tooltip_modifier_riki_smoke_screen_Description: |-
   サイレンスを受けており、%dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%の確率で攻撃をミスする。
@@ -7951,6 +8023,12 @@ DOTA_Tooltip_modifier_riki_blinkstrike_slow: |-
 DOTA_Tooltip_modifier_riki_blinkstrike_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_modifier_riki_tricks_of_the_trade_speed: |-
+  Tricks of the Trade
+
+DOTA_Tooltip_modifier_riki_tricks_of_the_trade_speed_Description: |-
+  ポケットの中にRikiが隠れている! 移動速度が上昇している。
+
 DOTA_Tooltip_ability_enigma_malefice_Description: |-
   Enigmaのパワーを対象に集中し、ダメージとスタンを何度も与える。攻撃は%tick_rate%秒ごとに発生する。
 
@@ -7959,6 +8037,9 @@ DOTA_Tooltip_ability_enigma_malefice_damage: |-
 
 DOTA_Tooltip_ability_enigma_malefice_stun_instances: |-
   回数:
+
+DOTA_Tooltip_ability_enigma_malefice_shard_description: |-
+  Maleficeのスタン持続時間が%shard_bonus_stun_duration_tooltip%秒長くなり、MaleficeのスタンごとにそのヒーローのそばにEidolonを召喚するようになる。これらのEidolonは増殖しない。
 
 DOTA_Tooltip_ability_enigma_demonic_conversion: |-
   Demonic Summoning
@@ -7978,14 +8059,35 @@ DOTA_Tooltip_ability_enigma_demonic_conversion_eidolon_magic_resist: |-
 DOTA_Tooltip_ability_enigma_demonic_conversion_eidolon_attack_range: |-
   Eidolon 攻撃範囲:
 
+DOTA_Tooltip_ability_enigma_midnight_pulse_Description: |-
+  辺りを闇の共鳴で包み込み、(%base_damage% + 対象の敵の現在の体力の割合)分のダメージを与える。
+
 DOTA_Tooltip_ability_enigma_midnight_pulse_Note0: |-
   このアビリティは範囲内の木を破壊する。
 
 DOTA_Tooltip_ability_enigma_midnight_pulse_Note1: |-
   複数のMidnight Pulseは重複しない。
 
+DOTA_Tooltip_ability_enigma_midnight_pulse_damage_percent: |-
+  %現在体力割合ダメージ:
+
 DOTA_Tooltip_ability_enigma_black_hole_Description: |-
   チャネリング - 近くの敵ユニットを吸い込む渦を召喚する。 Black Holeの影響を受ける敵は、移動、攻撃、スペルの使用ができない。
+
+DOTA_Tooltip_ability_enigma_black_hole_scepter_description: |-
+  Black Holeはユニットの1秒毎に最大体力の%scepter_pct_damage%%%を追加ダメージとして与えるようになり、効果範囲%scepter_radius%内にいる敵ユニットを中心に向かって引き付けるようになる。引き付けは中断できず、速度は%scepter_drag_speed%。
+
+DOTA_Tooltip_ability_enigma_gravity_well: |-
+  Gravity Well
+
+DOTA_Tooltip_ability_enigma_gravity_well_Description: |-
+  Enigmaの周囲%max_dist%にいる味方は最大%damage_reduction%%%のダメージ軽減を得る。この効果は最大距離だと0%%で、味方が%min_dist%まで近づけば効果が最大になる。この効果はEnigma自身は影響を受けない。
+
+DOTA_Tooltip_modifier_enigma_gravity_well: |-
+  Gravity Well
+
+DOTA_Tooltip_modifier_enigma_gravity_well_Description: |-
+  受けるダメージが減っている。
 
 DOTA_Tooltip_modifier_enigma_midnight_pulse_damage: |-
   Midnight Pulse
@@ -8005,14 +8107,86 @@ DOTA_Tooltip_modifier_enigma_black_hole_pull_scepter: |-
 DOTA_Tooltip_modifier_enigma_black_hole_pull_scepter_Description: |-
   事象の地平面に向かって引っ張られている。
 
+DOTA_Tooltip_ability_enigma_splitting_image: |-
+  Splitting Image
+
+DOTA_Tooltip_ability_enigma_splitting_image_Description: |-
+  Enigmaがダメージを受けるたびにEidolonを召喚する。
+
+DOTA_Tooltip_ability_enigma_splitting_image_Note0: |-
+  Enigmaが何かしらから%damage_threshold%のダメージを受けるたびに、すぐそばにEidolonを召喚する。%damage_reset_interval%秒間ダメージを受けなかった場合、0にリセットされる。この方法で生成されたEidolonは%non_splitting_bounty_reduction_tooltip%%%少ない経験値とゴールドを与える。
+
+DOTA_Tooltip_ability_enigma_event_horizon: |-
+  Event Horizon
+
+DOTA_Tooltip_ability_enigma_event_horizon_Description: |-
+  Enigmaの周囲%radius%内にいるユニットは移動速度が減少する。
+
+DOTA_Tooltip_ability_enigma_event_horizon_speed_bonus: |-
+  %移動速度スロー:
+
+DOTA_Tooltip_modifier_enigma_event_horizon_aura_effect: |-
+  Event Horizon
+
+DOTA_Tooltip_modifier_enigma_event_horizon_aura_effect_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度が減少している。
+
+DOTA_Tooltip_ability_tinker_laser_Description: |-
+  強力なエネルギービームを発射し、ダメージを与えて盲目にし、すべての物理攻撃をミスさせる。
+
+DOTA_Tooltip_ability_tinker_laser_scepter_description: |-
+  レーザーにスモールライト機能を追加する。指定した対象のサイズと最大体力と現在の体力を%scepter_reduction_pct%%%減少させる(この効果はスタックする)。デバフ耐性は貫通しない。
+
+DOTA_Tooltip_ability_tinker_laser_miss_rate: |-
+  %攻撃ミス確率:
+
+DOTA_Tooltip_ability_tinker_laser_duration: |-
+  盲目効果時間:
+
+DOTA_Tooltip_ability_tinker_laser_radius_explosion: |-
+  範囲:
+
 DOTA_Tooltip_ability_tinker_warp_grenade: |-
   Warp Flare
+
+DOTA_Tooltip_ability_tinker_warp_grenade_Description: |-
+  敵にフレアを発射してダメージを与え、遠くにテレポートさせ、%debuff_duration%秒間の間キャスト範囲と攻撃範囲の減少とスローを与える。<br><br>Tinkerからの距離が近いほど遠くにテレポートさせる。
+
+DOTA_Tooltip_ability_tinker_warp_grenade_Note0: |-
+  最大テレポート距離はWarp Flareのキャスト範囲の%warp_distance_pct_tooltip%%%以内で、そこから最大キャスト範囲に近づくに連れて0まで短くなっていく。
 
 DOTA_Tooltip_ability_tinker_warp_grenade_damage: |-
   ダメージ:
 
 DOTA_Tooltip_ability_tinker_warp_grenade_range_reduction: |-
   %キャスト/攻撃範囲減少:
+
+DOTA_Tooltip_ability_tinker_warp_grenade_movement_slow_pct: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_tinker_march_of_the_machines_Description: |-
+  Tinkerの周囲にロボット軍団を大行進させて広範囲の敵ユニットを蹂躙する。
+
+DOTA_Tooltip_ability_tinker_march_of_the_machines_scepter_description: |-
+  March of the Machinesがその上を取った味方ヒーローに対してスタックしない時間経過回復を与えるようになる。
+
+DOTA_Tooltip_ability_tinker_march_of_the_machines_facet_tinker_repair_bots: |-
+  March of the Machinesはスタックしない一時的な回復を味方ヒーローに与える。
+
+DOTA_Tooltip_ability_tinker_march_of_the_machines_heal_per_second: |-
+  毎秒回復量:
+
+DOTA_Tooltip_ability_tinker_march_of_the_machines_heal_duration: |-
+  回復時間:
+
+DOTA_Tooltip_ability_tinker_rearm_abilitydraft_note: |-
+  アビリティがチャージ式である場合、Rearmを使ってリフレッシュされるのは1チャージのみ。
+
+DOTA_Tooltip_ability_tinker_rearm_Description: |-
+  チャネリング - Tinkerのスキルのクールダウンをリセットする。
+
+DOTA_Tooltip_ability_tinker_rearm_magic_resistance: |-
+  %ボーナス魔法耐性:
 
 DOTA_Tooltip_ability_tinker_defense_matrix_damage_absorb: |-
   ダメージバリア:
@@ -8023,8 +8197,14 @@ DOTA_Tooltip_ability_tinker_defense_matrix_status_resistance: |-
 DOTA_Tooltip_ability_tinker_defense_matrix_barrier_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_tinker_defense_matrix_flicker_range: |-
+  ブリンク範囲:
+
 DOTA_Tooltip_ability_tinker_defense_matrix_Description: |-
   味方を指定し、全ダメージバリアと異常耐性を付与する。
+
+DOTA_Tooltip_ability_tinker_defense_matrix_facet_tinker_translocator: |-
+  Tinker自身に張られたDefense Matrixが完全になくなったとき、Tinkerは前方のランダムな場所にブリンクする。<br><br>ディスペルタイプ: 基本ディスペル
 
 DOTA_Tooltip_ability_tinker_keen_teleport: |-
   Keen Conveyance
@@ -8038,17 +8218,110 @@ DOTA_Tooltip_ability_tinker_keen_teleport_Description: |-
 DOTA_Tooltip_ability_tinker_keen_teleport_channel_time_tooltip: |-
   詠唱時間:
 
+DOTA_Tooltip_modifier_tinker_laser_blind_Description: |-
+  攻撃が%dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%の確率でミスしている。
+
+DOTA_Tooltip_modifier_tinker_rearm_Description: |-
+  クールダウンをリセットする。
+
+DOTA_Tooltip_modifier_tinker_rearmor: |-
+  Rearmor
+
 DOTA_Tooltip_modifier_tinker_rearmor_Description: |-
   魔法耐性が%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%増加している。
 
 DOTA_Tooltip_modifier_tinker_warp_grenade: |-
   Warp Flare
 
+DOTA_Tooltip_modifier_tinker_warp_grenade_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少してる。ワープによるふらつきで、キャスト範囲が%dMODIFIER_PROPERTY_CAST_RANGE_BONUS_PERCENTAGE%%%、攻撃範囲が%dMODIFIER_PROPERTY_ATTACK_RANGE_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_Facet_tinker_repair_bots: |-
+  Repair Bots
+
+DOTA_Tooltip_Facet_tinker_translocator: |-
+  Translocator
+
+DOTA_Tooltip_Facet_tinker_repair_bots_Description: |-
+  March of the Machinesはスタックしない一時的な回復を味方ヒーローに与える。
+
+DOTA_Tooltip_Facet_tinker_translocator_Description: |-
+  Tinker自身に張られたDefense Matrixが完全になくなったとき、Tinkerは前方のランダムな場所にブリンクする。<br><br>ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_tinker_eureka: |-
+  Eureka!
+
+DOTA_Tooltip_ability_tinker_eureka_Description: |-
+  Tinkerは3 Intelligence毎に%one_percent_tooltip%%%のアイテムのクールダウン減少を持つ。最大%max_cdr%%%。
+
+DOTA_Tooltip_ability_tinker_eureka_item_cooldown_tooltip: |-
+  %アイテムクールダウン減少:
+
+DOTA_Tooltip_modifier_tinker_repair_bots: |-
+  Repair Bots
+
+DOTA_Tooltip_modifier_tinker_repair_bots_Description: |-
+  Repair Botsに回復されている。
+
+npc_dota_tinker_turret1: |-
+  Keen Cannon
+
+DOTA_Tooltip_ability_tinker_deploy_turrets: |-
+  Deploy Turrets
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_description: |-
+  対象地点に<b>3</b>台の操作不能なタレットを設置する。設置時に巻き込まれた敵はダメージを受けて設置地点から押しのけられる。Tinkerが設置時に巻き込まれた場合、より遠くに弾き飛ばされる。設置されたタレットは自動で周囲の敵ヒーローにミサイルを発射し続ける。
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_scepter_description: |-
+  タレットのミサイルの発射間隔と射程と攻撃速度が%bonus_missile_range%%%増加する。
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_turret_duration: |-
+  タレット効果時間:
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_turret_hp: |-
+  タレット体力:
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_missile_spawn_interval: |-
+  攻撃間隔:
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_drop_delay: |-
+  キャスト遅延:
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_drop_damage: |-
+  設置ダメージ:
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_missile_damage: |-
+  ミサイルダメージ:
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_drop_knockback_distance: |-
+  敵押しのけ距離:
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_drop_knockback_distance_tinker: |-
+  TINKER弾き飛ばし距離:
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_splash_pct: |-
+  %ミサイル範囲ダメージ:
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_radius_explosion: |-
+  ミサイルダメージ範囲:
+
+DOTA_Tooltip_ability_tinker_deploy_turrets_missile_target_range: |-
+  タレット射程:
+
 DOTA_Tooltip_ability_sniper_shrapnel_Description: |-
   チャージを消費し、指定エリアに爆発性の小弾を浴びせるShrapnelの弾を発射する。敵はダメージと移動速度減少を受ける。指定エリアの視界を得る。Shrapnelのチャージは%abilitychargerestoretime%秒ごとに回復する。
 
+DOTA_Tooltip_ability_sniper_shrapnel_Facet_sniper_scattershot: |-
+  Shrapnelのスローとダメージは増加するが、効果時間は短くなる。
+
 DOTA_Tooltip_ability_sniper_shrapnel_Note1: |-
   建造物にはダメージを与えない。
+
+DOTA_Tooltip_ability_sniper_headshot_Description: |-
+  Sniperは自身の精度を高め、敵に対して追加の%damage%ダメージとノックバックを与える確率を得る。ノックバック距離はSniperに近いほど長くなる。また、Headshot成功時、短い間敵の移動速度と攻撃速度を%slow%%%減少させる。
+
+DOTA_Tooltip_ability_sniper_headshot_knockback_distance: |-
+  最大ノックバック距離:
 
 DOTA_Tooltip_ability_sniper_headshot_slow_duration: |-
   スロー効果時間:
@@ -8056,17 +8329,64 @@ DOTA_Tooltip_ability_sniper_headshot_slow_duration: |-
 DOTA_Tooltip_ability_sniper_headshot_damage: |-
   ダメージ:
 
+DOTA_Tooltip_ability_sniper_take_aim_Description: |-
+  Sniperの攻撃射程をパッシブで%passive_attack_range_bonus%伸ばす。
+
+  キャストすることでSniperの視界が広がり、Headshotの確率、攻撃射程を増加させる。効果中、自身は%slow%%%のスローを受け、視界が前方のコーン状に制限される。
+
 DOTA_Tooltip_ability_sniper_take_aim_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_sniper_take_aim_bonus_vision: |-
+  視界ボーナス:
+
+DOTA_Tooltip_ability_sniper_take_aim_headshot_chance: |-
+  %HEADSHOT確率:
+
+DOTA_Tooltip_ability_sniper_take_aim_active_attack_range_bonus: |-
+  アクティブボーナス攻撃範囲:
+
+DOTA_Tooltip_ability_sniper_take_aim_attack_speed: |-
+  攻撃速度:
+
+DOTA_Tooltip_ability_sniper_take_aim_stop: |-
+  Stop Take Aim
+
+DOTA_Tooltip_ability_sniper_take_aim_stop_Description: |-
+  Stop Take Aim
+
+DOTA_Tooltip_ability_sniper_assassinate_Description: |-
+  Sniperは獲物に狙いを定め、短時間標的となる敵ユニットをロックオンした後、ミニスタン付きで強烈なボーナスダメージとアイテム効力ボーナスもついているSniperの攻撃を遠距離から撃ち込む。また、Sniperがヒーローをキルするたびに、Assassinateのクールダウンはリセットされる。
+
 DOTA_Tooltip_ability_sniper_assassinate_scepter_description: |-
   Assassinateの照準にかかる時間が短縮され、当たった敵にスタンを与えるようになる。
+
+DOTA_Tooltip_ability_sniper_assassinate_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_sniper_assassinate_bonus_potency: |-
+  %ボーナスアイテム効力:
 
 DOTA_Tooltip_ability_sniper_assassinate_scepter_stun_duration: |-
   スタン効果時間:
 
 DOTA_Tooltip_ability_sniper_assassinate_scepter_cast_point: |-
   照準効果時間:
+
+DOTA_Tooltip_ability_sniper_keen_scope: |-
+  Keen Scope
+
+DOTA_Tooltip_ability_sniper_keen_scope_Description: |-
+  Sniperの攻撃ダメージは対象との距離が%bonus_damage_distance%離れるごとに増加する。
+
+DOTA_Tooltip_ability_sniper_keen_scope_bonus_damage_for_range: |-
+  %ボーナスダメージ:
+
+DOTA_Tooltip_ability_sniper_ghillie_suit: |-
+  Ghillie Suit
+
+DOTA_Tooltip_ability_sniper_concussive_grenade_Description: |-
+  指定した地点にグレネードを投擲し、当たった敵にダメージを与え、その敵と自身をノックバックさせる。当たった敵はノックバックのあと、ディスアームと移動速度スローを受ける。
 
 DOTA_Tooltip_ability_sniper_concussive_grenade_damage: |-
   ダメージ:
@@ -8083,17 +8403,140 @@ DOTA_Tooltip_ability_sniper_concussive_grenade_debuff_duration: |-
 DOTA_Tooltip_ability_sniper_concussive_grenade_knockback_distance: |-
   ノックバック距離:
 
+DOTA_Tooltip_ability_sniper_concussive_grenade_shard_description: |-
+  クールダウンを減少させ、ダメージも増加し、更にSniper自身もノックバックするようになる。
+
 DOTA_Tooltip_modifier_sniper_concussive_grenade_slow: |-
   Concussive Grenade Slow
+
+DOTA_Tooltip_modifier_sniper_take_aim_bonus_Description: |-
+  Headshotの確率が増加し、移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加している。
+
+DOTA_Tooltip_Facet_sniper_ghillie_suit: |-
+  Ghillie Suit
+
+DOTA_Tooltip_Facet_sniper_scattershot: |-
+  Scattershot
+
+DOTA_Tooltip_Facet_sniper_ghillie_suit_Description: |-
+  Take Aimが有効な間、Sniperは攻撃しても敵の視界に映らない。
+
+DOTA_Tooltip_Facet_sniper_scattershot_Description: |-
+  Shrapnelのスローとダメージは増加するが、効果時間は短くなる。
+
+DOTA_Tooltip_ability_necrolyte_heartstopper_aura_Description: |-
+  Necrophosは近くにいる敵ユニットの心臓を止め、時間とともに最大体力を元にした一定の割合で現在の体力を失わせる。
+
+DOTA_Tooltip_ability_necrolyte_heartstopper_aura_scepter_description: |-
+  Heartstopper AuraのHealth Decayは、現在の体力自然回復の%heal_regen_to_damage%%%分増加する。
+
+DOTA_Tooltip_ability_necrolyte_heartstopper_aura_Note0: |-
+  このダメージでBlink Daggerのようなアイテムは無効化されない。
 
 DOTA_Tooltip_ability_necrolyte_heartstopper_aura_Note1: |-
   エンシェントクリープには影響が無い。
 
+DOTA_Tooltip_Facet_necrolyte_profane_potency: |-
+  Profane Potency
+
+DOTA_Tooltip_Facet_necrolyte_profane_potency_Description: |-
+  SadistはNecrophosのアビリティやアイテムの効果範囲もキル毎に増やす。
+
+DOTA_Tooltip_Facet_necrolyte_rapid_decay: |-
+  Rapid Decay
+
+DOTA_Tooltip_Facet_necrolyte_rapid_decay_Description: |-
+  Ghost Shroudは敵から移動速度を奪い、回復力を減少させる。
+
+DOTA_Tooltip_ability_necrolyte_sadist: |-
+  Sadist
+
+DOTA_Tooltip_ability_necrolyte_sadist_Description: |-
+  Necrophosはユニットを倒すたびにスタックする%regen_duration%秒間の自然回復を得る。ヒーロを倒した場合は効果に倍率がかかる。
+
+DOTA_Tooltip_ability_necrolyte_sadist_Note0: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_necrolyte_sadist_Note1: |-
+  ブレイクしても既存のスタックからのボーナスを無効にしない。
+
+DOTA_Tooltip_ability_necrolyte_sadist_regen: |-
+  体力/マナ回復:
+
+DOTA_Tooltip_ability_necrolyte_sadist_hero_multiplier: |-
+  ヒーローキル時倍率:
+
+DOTA_Tooltip_ability_necrolyte_sadist_regen_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_necrolyte_sadist_bonus_aoe: |-
+  キル毎範囲ボーナス:
+
+DOTA_Tooltip_ability_necrolyte_ghost_shroud: |-
+  Ghost Shroud
+
+DOTA_Tooltip_ability_necrolyte_ghost_shroud_Description: |-
+  Necrophosは生と死の隙間に入り込む。この間、攻撃することもされることもなくなり、その周囲のオーラはスローを与えるようになる。Necrophosはこの間、追加の魔法ダメージを受けるが、回復能力も増幅される。
+
+DOTA_Tooltip_ability_necrolyte_ghost_shroud_Facet_necrolyte_rapid_decay: |-
+  Necrophosは敵が失った移動速度の%movement_transfer%%%と同じだけ移動速度が増加する。敵はNecrophosの回復増幅の%enemies_negative_heal_bonus_as_pct_of_self%%%分、回復を阻害される。
+
+DOTA_Tooltip_ability_necrolyte_ghost_shroud_abilitydraft_note: |-
+  Ghost Shroudは魔法耐性になるスペルを発動した際解除される。(例えば、Bladefury、Rage、など)
+
+DOTA_Tooltip_ability_necrolyte_ghost_shroud_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_necrolyte_ghost_shroud_heal_bonus: |-
+  %回復増幅:
+
+DOTA_Tooltip_ability_necrolyte_ghost_shroud_movement_speed: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_necrolyte_ghost_shroud_slow_aoe: |-
+  スロー範囲:
+
+DOTA_Tooltip_ability_necrolyte_ghost_shroud_bonus_damage: |-
+  %魔法ダメージ増幅:
+
 DOTA_Tooltip_ability_necrolyte_reapers_scythe_Description: |-
   指定した敵ヒーローをスタンさせ、失われているHPに応じたダメージを与える。Necrophosがこのスキルで敵をキルした場合、永続的に体力とマナの自然回復が増加する。効果中のすべてのキルはNecrophosのものとして扱われる。
 
+DOTA_Tooltip_ability_necrolyte_reapers_scythe_hp_per_kill: |-
+  体力自然回復:
+
+DOTA_Tooltip_ability_necrolyte_reapers_scythe_mana_per_kill: |-
+  マナ自然回復:
+
 DOTA_Tooltip_ability_necrolyte_death_seeker_Description: |-
   指定した対象にDeath Pulseとなって飛んでいく。到達地点からはさらにDeath Pulseが敵や味方に広がっていく。
+
+DOTA_Tooltip_ability_necrolyte_death_seeker_Note0: |-
+  スペル反射を誘発しない。
+
+DOTA_Tooltip_modifier_necrolyte_ghost_shroud_active: |-
+  Ghost Shroud
+
+DOTA_Tooltip_modifier_necrolyte_ghost_shroud_active_Description: |-
+  ゴースト状態。周囲の敵をスローしている。回復力が増幅している。
+
+DOTA_Tooltip_modifier_necrolyte_ghost_shroud_aura_effect: |-
+  Ghost Shroud
+
+DOTA_Tooltip_modifier_necrolyte_ghost_shroud_aura_effect_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_modifier_necrolyte_sadist_counter: |-
+  Sadist
+
+DOTA_Tooltip_modifier_necrolyte_sadist_counter_Description: |-
+  %dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%の体力自然回復と%dMODIFIER_PROPERTY_MANA_REGEN_CONSTANT%のマナ自然回復を得ている。
+
+DOTA_Tooltip_modifier_necrolyte_heartstopper_aura: |-
+  Heartstopperオーラ
+
+DOTA_Tooltip_modifier_necrolyte_heartstopper_aura_effect: |-
+  Heartstopperオーラ
 
 DOTA_Tooltip_modifier_necrophos_death_seeker_ethereal: |-
   Death Seeker
@@ -8104,14 +8547,50 @@ DOTA_Tooltip_modifier_necrophos_death_seeker_ethereal_Description: |-
 DOTA_Tooltip_modifier_necrolyte_reapers_scythe_respawn_time: |-
   Reaper's Scythe
 
+DOTA_Tooltip_modifier_necrolyte_reapers_scythe_respawn_time_Description: |-
+  キルによって永続的に%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%体力自然回復、%dMODIFIER_PROPERTY_MANA_REGEN_CONSTANT%マナ自然回復を得ている。
+
 DOTA_Tooltip_modifier_necrolyte_reapers_scythe_respawn_time_PostGame: |-
   Reaper's Scytheでキルした敵の数
+
+DOTA_Tooltip_ability_slardar_seaborn_sentinel: |-
+  Seaborn Sentinel
+
+DOTA_Tooltip_ability_slardar_seaborn_sentinel_Description: |-
+  Slardarは水たまりや川、水流の中にいる間、移動速度、体力自然回復、攻撃ダメージ、アーマーのボーナスを得る。
+
+DOTA_Tooltip_ability_slardar_seaborn_sentinel_river_speed: |-
+  %ボーナス移動速度:
+
+DOTA_Tooltip_ability_slardar_seaborn_sentinel_puddle_regen: |-
+  体力自然回復:
+
+DOTA_Tooltip_ability_slardar_seaborn_sentinel_puddle_armor: |-
+  ボーナスアーマー:
+
+DOTA_Tooltip_ability_slardar_seaborn_sentinel_puddle_status_resistance: |-
+  %異常耐性:
+
+DOTA_Tooltip_ability_slardar_seaborn_sentinel_river_damage_pct: |-
+  %ボーナス攻撃ダメージ:
+
+DOTA_Tooltip_ability_slardar_seaborn_sentinel_scepter_description: |-
+  水たまり、川や水流にいる間、追加の体力自然回復、アーマー、異常耐性を得る。水たまりや水流の半径を%scepter_puddle_radius_tooltip%%%広くし、効果時間を%scepter_puddle_duration_increase_tooltip%秒長くする。
+
+DOTA_Tooltip_ability_slardar_sprint_Description: |-
+  Slardarは滑って移動するようになり、移動速度が増加してユニットをすり抜けて移動できるようになる。また発動時、Slardarは%speed_burst_max_duration%秒間、%slow_resistance_tooltip%%%のスロー耐性も獲得する。このスロー耐性はその後、移動速度上昇の残り時間とともに徐々に減っていく。
+
+DOTA_Tooltip_ability_slardar_sprint_Facet_slardar_leg_day: |-
+  Slardarはスロー耐性を持ち、Guardian Sprintの追加移動速度をさらに増やす。
 
 DOTA_Tooltip_ability_slardar_slithereen_crush_Description: |-
   地面を叩きつけ、周囲に水たまりをつくり、近くの敵ユニットにダメージとスタンを与える。スタンの後、スローを与える。
 
 DOTA_Tooltip_ability_slardar_slithereen_crush_scepter_description: |-
   Slithereen Crushの水たまり範囲と効果時間が増加する。
+
+DOTA_Tooltip_ability_slardar_slithereen_crush_shard_description: |-
+  Slithereen Crushは短時間のCorrosive Hazeも与える。
 
 DOTA_Tooltip_ability_slardar_slithereen_crush_crush_damage: |-
   ダメージ:
@@ -8121,6 +8600,12 @@ DOTA_Tooltip_ability_slardar_slithereen_crush_puddle_duration: |-
 
 DOTA_Tooltip_ability_slardar_slithereen_crush_puddle_radius: |-
   水たまり範囲:
+
+DOTA_Tooltip_ability_slardar_slithereen_crush_shard_amp_duration: |-
+  HAZE効果時間:
+
+DOTA_Tooltip_ability_slardar_bash_Description: |-
+  %attack_count%回の攻撃後、次の攻撃はバッシュが発生する。
 
 DOTA_Tooltip_ability_slardar_bash_abilitydraft_note: |-
   アビリティドラフト限定でSkull Basherと<b>重複する</b>。
