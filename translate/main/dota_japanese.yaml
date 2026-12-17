@@ -1260,6 +1260,9 @@ dota_chatwheel_message_Split_Push: |-
 dota_chatwheel_message_Coming_To_Gank: |-
   ギャンクに向かう
 
+dota_chatwheel_message_Request_Gank: |-
+  ギャンクに来てほしい
+
 dota_chatwheel_message_Fight_Under_Tower: |-
   タワーの下で戦おう
 
@@ -1311,6 +1314,9 @@ dota_chatwheel_message_Jungling: |-
 dota_chatwheel_message_Roshan: |-
   Roshanに行こう
 
+dota_chatwheel_message_Affirmative: |-
+  了解
+
 dota_chatwheel_message_Wait: |-
   待って
 
@@ -1322,6 +1328,9 @@ dota_chatwheel_message_Current_Time: |-
 
 dota_chatwheel_message_Check_Runes: |-
   ルーンをチェックして
+
+dota_chatwheel_message_Smoke_Gank: |-
+  スモークギャンクしよう！
 
 dota_chatwheel_message_GLHF: |-
   Good luck, have fun
@@ -1352,6 +1361,15 @@ dota_chatwheel_message_My_Bad: |-
 
 dota_chatwheel_message_Regret: |-
   後悔してる
+
+dota_chatwheel_message_Relax: |-
+  落ち着いて、みんなよくやってる
+
+"dota_chatwheel_message_MissingHero:f": |-
+  {hero_name}{hero_name, gender, other{を見失った!}}
+
+"dota_chatwheel_message_ReturnedHero:f": |-
+  {hero_name}{hero_name, gender, other{が戻った!}}
 
 dota_chatwheel_message_GG: |-
   Good game
@@ -1418,6 +1436,9 @@ dota_chatwheel_message_Drum_Roll: |-
 
 dota_chatwheel_message_Headshake: |-
   あばばばば
+
+dota_chatwheel_message_Crybaby: |-
+  おんぎゃー
 
 dota_chatwheel_message_TimeAndBothRunes_Before: |-
   %s1 (あと%s2秒でバウンティルーンとパワールーンが出現します)
@@ -1698,6 +1719,12 @@ DOTA_Item_WillPurchaseAlert_Suggestion: |-
 DOTA_Item_WillPurchaseAlert_Suggestion_Player: |-
   %s4は購入すべきだと思う %s1 <font color='%s2'>%s3</font>
 
+DOTA_Item_WillPurchaseAlert_Suggestion_DropInFountain: |-
+  %s4は中立スタッシュに送るべきだと思う %s1 <font color='%s2'>%s3</font>
+
+DOTA_Item_WillPurchaseAlert_Suggestion_InFountain: |-
+  <font color='%s2'>%s3</font> %s1 利用可能(中立スタッシュ中)
+
 DOTA_BuyBackStateAlert_Ready: |-
   バイバック %s1準備完了
 
@@ -1800,6 +1827,12 @@ DOTA_AghsScepter_Ping_Ally_Ready: |-
 DOTA_AghsScepter_Ping_Ally_Unlearned: |-
   味方 <font color='%s4'>%s5</font> <font color='#DAAF01'>Aghanim's Scepter</font>: %s3未習得
 
+DOTA_AghsScepter_Ping_Enemy_Ready: |-
+  要注意, 敵<font color='%s4'>%s5</font>の<font color='#DAAF01'>Aghanim's Scepter</font>: %s1 %s3準備完了
+
+DOTA_AghsScepter_Ping_Enemy_Unlearned: |-
+  敵 <font color='%s4'>%s5</font> <font color='#DAAF01'>Aghanim's Scepter</font>: %s3未習得
+
 DOTA_AghsShard_Ping_Ready: |-
   <font color='#DAAF01'>Aghanim's Shard</font>: %s1 %s3準備完了
 
@@ -1812,6 +1845,9 @@ DOTA_AghsShard_Ping_Ally_Ready: |-
 DOTA_AghsShard_Ping_Ally_Unlearned: |-
   味方 <font color='%s4'>%s5</font> <font color='#DAAF01'>Aghanim's Shard</font>: %s3未習得
 
+DOTA_AghsShard_Ping_Enemy_Ready: |-
+  要注意, 敵<font color='%s4'>%s5</font>の<font color='#DAAF01'>Aghanim's Shard</font>: %s1 %s3準備完了
+
 DOTA_AghsShard_Ping_Enemy_Unlearned: |-
   敵 <font color='%s4'>%s5</font><font color='#DAAF01'>Aghanim's Shard</font>: %s3未習得
 
@@ -1821,20 +1857,71 @@ DOTA_Item_Ping_Ready: |-
 DOTA_Item_Ping_ReadyPassive: |-
   %s1%s2 %s3準備完了
 
+DOTA_Item_Ping_ReadyCharges: |-
+  %s1%s2 %s3残りチャージ数: %s4
+
+DOTA_Item_Ping_ReadyPassiveCharges: |-
+  %s1%s2 %s3残りチャージ数: %s4
+
 DOTA_Item_Time_Remaining: |-
   %s1%s2 %s3残り時間: %s4:%s5
+
+DOTA_Item_Ping_Mana: |-
+  %s1%s2 %s3マナが足りない(後%s4)
+
+DOTA_Item_Ping_Cooldown: |-
+  %s1%s2 %s3クールダウン中(後%s4秒)
 
 DOTA_Item_Ping_InBackpack: |-
   %s1%s2 %s3バックパック内
 
+DOTA_Item_Ping_InBackpackCooldown: |-
+  %s1%s2 %s3バックパック内でクールダウン中(後%s4秒)
+
 DOTA_Item_Ping_InStash: |-
   %s1%s2 %s3スタッシュ内
+
+DOTA_Item_Ping_InStashCooldown: |-
+  %s1%s2 %s3スタッシュ内でクールダウン中(後%s4秒)
 
 DOTA_Item_Ping_OnCourier: |-
   %s1%s2 %s3クーリエ内
 
+DOTA_Item_Ping_OnCourierDead: |-
+  %s1%s2 %s3クーリエ内(復活まで%s4秒)
+
+DOTA_Item_Ping_OnCourierCooldown: |-
+  %s1%s2 %s3クーリエ内でクールダウン中(後%s4秒)
+
+DOTA_Item_Ping_InCourierBackpack: |-
+  %s1%s2 %s3クーリエのバックパック内
+
+DOTA_Item_Ping_InCourierBackpackCooldown: |-
+  %s1%s2 %s3クーリエのバックパック内でクールダウン中(後%s4秒)
+
+DOTA_Item_Ping_NameExtended: |-
+  %s1 (<font color='%s2'>%s3</font>)
+
+DOTA_Item_Ping_Neutral_Offer: |-
+  誰かこれいる? %s1 %s4
+
+DOTA_Item_Ping_Neutral_Request: |-
+  %s3が欲しい %s1 %s4
+
+DOTA_Item_Ping_Neutral_Equip: |-
+  %s3は装備すべき%s1 %s4
+
 DOTA_Innate_Ping: |-
   %s1 %s2はイネイトアビリティを持っている %s3
+
+DOTA_EnemyAbility_Ping: |-
+  要注意 %s1 %s2%s3%s4
+
+DOTA_EnemyAbility_Ping_Cooldown: |2-
+   (多分クールダウン中)
+
+DOTA_Item_Charge_Ward_Dispenser: |-
+  <font color='%s1'>Observer</font>(%s2本)と<font color='%s3'>Sentry</font>(%s4本)
 
 DOTA_Item_Black_King_Bar_Duration: |-
   %s1 (%s2秒間)
@@ -1842,8 +1929,17 @@ DOTA_Item_Black_King_Bar_Duration: |-
 DOTA_Item_With_Level: |-
   %s1 (レベル %s2)
 
+"DOTA_Item_Charge_StackableDescription:f": |2-
+   (x{charges})
+
+"DOTA_Item_Charge_Description:f": |2-
+   ({charges}チャージ)
+
 DOTA_Item_Charge_Empty: |2-
    (空)
+
+DOTA_Item_With_TimeRemaining: |-
+  %s1 (残り時間: %s2:%s3)
 
 DOTA_QuickBuyAlert_Cooldown: |2-
    (クールダウン中, 後%s1秒)
@@ -1859,6 +1955,15 @@ DOTA_QuickBuyAlert_Buyback: |-
 
 DOTA_QuickBuyAlert_Enough_Buyback: |-
   %s1 十分なゴールドを持っています <font color='%s2'>%s3</font>%s4 と <font color='#00FF00'>バイバック</font>
+
+DOTA_Buyback_Protection: |-
+  バイバック保護({s:buyback_protection_status})<br>オンの場合、バイバックができなくなる購入ができなくなる。
+
+DOTA_Buyback_Protection_On: |-
+  オン
+
+DOTA_Buyback_Protection_Off: |-
+  オフ
 
 DOTA_EnemyItem_Alert: |-
   敵 <font color='%s1'>%s2</font> %s3%s4 を持っている
@@ -1896,6 +2001,12 @@ DOTA_Modifier_Alert_Ally_SB_ChargeOfDarknessTarget: |-
 DOTA_Modifier_Alert_Enemy_SB_ChargeOfDarknessTarget: |-
   敵 <font color='%s4'>%s5</font> 影響を受けている: <font color='%s1'>%s2</font>
 
+DOTA_Modifier_Alert_Oracle_Rune_Prediction: |-
+  %s1の予言%s2<font color='%s3'>%s4</font>が%s5に沸いた。次は<font color='%s6'>%s7</font>が%s8で%s9に沸く。
+
+DOTA_Modifier_Alert_Oracle_Rune_Prediction_FirstSpawn: |-
+  %s1の予言%s2最初のルーンは<font color='#FF7800'>バウンティー</font>ルーン、その後は2度も<font color='#0ba0c1'>ウォーター</font>ルーンだ。
+
 DOTA_Modifier_Alert_Oracle_Rune_Bottom: |-
   ボトム
 
@@ -1916,6 +2027,15 @@ DOTA_EmptyTeleport_Alert_Ally_OnCooldown: |-
 
 DOTA_EmptyTeleport_Alert_Enemy_Ready: |-
   敵 <font color='%s3'>%s4</font> %s2 <font color='#FFFFFF'>Town Portal Scroll</font>未所持
+
+DOTA_EmptyNeutralItem_Alert_Self: |-
+  私は<font color='#FFFFFF'>中立アイテム</font>を所持していません。
+
+DOTA_EmptyNeutralItem_Alert_Ally: |-
+  味方 <font color='%s3'>%s4</font> %s2 <font color='#FFFFFF'>中立アイテム</font>未所持
+
+DOTA_EmptyNeutralItem_Alert_Enemy: |-
+  敵 <font color='%s3'>%s4</font> %s2 <font color='#FFFFFF'>中立アイテム</font>未所持
 
 DOTA_HPMana_Percentage: |-
   %s1%
@@ -2079,6 +2199,9 @@ DOTA_Chat_TowerDenied: |-
 DOTA_Chat_FirstBlood: |-
   %s1 %s2 が %s3 をキルしてファーストブラッド
 
+DOTA_Chat_Poogie_Flee: |-
+  %s1のプーギーは逃げ出した！
+
 DOTA_Chat_DoubleKill: |-
   %s1 %s2 がダブルキル！
 
@@ -2099,6 +2222,12 @@ DOTA_Chat_PenguinKilledPlayer: |-
 
 DOTA_Chat_PlayerInGameBanText: |-
   %s1 はこの試合の間ミュートされました。
+
+DOTA_Chat_MinibossKilledGood: |-
+  Radiantがトーメンターを倒した!
+
+DOTA_Chat_MinibossKilledBad: |-
+  Direがトーメンターを倒した!
 
 DOTA_Chat_DoubleKill_noname: |-
   さらにダブルキル！
@@ -2171,6 +2300,12 @@ DOTA_Chat_SentryWardGood: |-
 
 DOTA_Chat_SentryWardBad: |-
   DireはSentry Wardを破壊した！
+
+DOTA_Chat_SmokeActivated: |-
+  <font color='#FF80FF'><b>Smoke of Deceit</b></font>を発動した。
+
+DOTA_Chat_RoshanRoar: |-
+  Roshanが唸っている！
 
 DOTA_Chat_SuperCreepsGood: |-
   Direのバラックがすべて破壊された。Radiantのメガクリープが目を覚ます！
@@ -2283,6 +2418,9 @@ DOTA_AD_HeroCollision_Generic_PopupMessage: |-
 DOTA_Chat_NewPlayerReminder: |-
   初心者の方に対するご理解とご協力をお願いいたします。
 
+DOTA_Chat_Rune_DoubleDamage: |-
+  %s1が<font color='#82CAFF'>アンプダメージ</font>ルーンを獲得した。
+
 DOTA_Chat_Rune_Haste: |-
   %s1が<font color='#F62817'>ヘイスト</font>ルーンを獲得した。
 
@@ -2304,6 +2442,12 @@ DOTA_Chat_Rune_Water: |-
 DOTA_Chat_Rune_Bounty: |-
   %s1が<font color='#FF7800'>バウンティ</font>ルーンを獲得した。
 
+DOTA_Chat_Rune_XP: |-
+  %s1が<font color='#FFC0CB'>ウィズダムの神殿</font>を起動した。
+
+DOTA_Chat_Rune_Bottle_DoubleDamage: |-
+  %s1がボトルの中に<font color='#82CAFF'>アンプダメージ</font>ルーンを入れている。
+
 DOTA_Chat_Rune_Bottle_Haste: |-
   %s1がボトルの中に<font color='#F62817'>ヘイスト</font>ルーンを入れている。
 
@@ -2324,6 +2468,9 @@ DOTA_Chat_Rune_Bottle_Bounty: |-
 
 DOTA_Chat_Rune_Bottle_Water: |-
   %s1がボトルの中に<font color='#74A7F7'>ウォーター</font>ルーンを入れている。
+
+DOTA_Chat_Rune_DoubleDamage_Spotted: |-
+  <font color='#82CAFF'>アンプダメージ</font>ルーンがある(%s1)。
 
 DOTA_Chat_Rune_Haste_Spotted: |-
   <font color='#F62817'>ヘイスト</font>ルーンがある(%s1)。
@@ -2352,8 +2499,26 @@ DOTA_Chat_Rune_Neutral_Bounty_Spotted: |-
 DOTA_Chat_Rune_Pumpkin_Spotted: |-
   <font color='#FF7D40'>パンプキン</font>がここにある！
 
+DOTA_Chat_Rune_XP_Spotted: |-
+  <font color='#FFC0CB'>ウィズダムの神殿</font>が使える!
+
 DOTA_Chat_Rune_Shield_Spotted: |-
   <font color='#555555'>シールド</font>ルーンがここにある！ (%s1)
+
+DOTA_Chat_Rune_XP_Time_Remaining: |-
+  <font color='#c642fe'>ウィズダムの神殿</font>が使用可能になるまで後%s1 (%s2)
+
+DOTA_Chat_Lotus_Pool_Timer: |-
+  後%s1後に<font color='#58C0F1'>ロータス</font>がスポーン(%s2)
+
+DOTA_Chat_Lotus_Pool_Timer_RecentlyOccurred: |-
+  <font color='#58C0F1'>ロータス</font>が%s1前にスポーンした。(次は%s2)
+
+DOTA_Chat_Rune_XP_Time_Remaining_RecentlyOccurred: |-
+  <font color='#c642fe'>ウィズダムの神殿</font>が%s1前に使用可能になった。(次は%s2)
+
+DOTA_Timer_Jungle_Camps_Title: |-
+  ジャングルキャンプ
 
 DOTA_Chat_Item_Spotted: |-
   <font color='%s1'>%s2</font> がここに落ちています。
@@ -2490,6 +2655,9 @@ DOTA_Match_Details: |-
 DOTA_PauseScriptedDemo_Resume: |-
   はい
 
+npc_dota_hero_bristleback_hype: |-
+  Bristleback は戦闘になると、戦闘から本当に背を向ける。背中と側面で受けるすべてのダメージを減少し、注意深く戦闘に身を乗り出し、針を噴射しダメージを与え、鼻水でスローをかける。
+
 npc_dota_hero_dawnbreaker_hype: |-
   Dawnbreakerは戦闘の中心で輝き、<b>天空のハンマーで敵を粉砕</b>し、<b>近くの味方を回復する</b>ことを楽しんでいる。彼女は、複数の敵にハンマーを投げつけ、燃え盛る軌道で近づき、常に自分の真の宇宙の力を利用して<b>チームメートの助けに飛ぶ</b>のを待っている。敵がどこにいようと、戦場で追い払うことを熱望している。
 
@@ -2529,6 +2697,9 @@ DOTA_Shop_Category_7_Hotkey: |-
 DOTA_Shop_Category_8_Hotkey: |-
   防具 (%s1)
 
+DOTA_Shop_Category_9_Hotkey: |-
+  武装 (%s1)
+
 DOTA_Shop_Category_10_Hotkey: |-
   ページ1 (%s1)
 
@@ -2564,6 +2735,9 @@ DOTA_Shop_Category_7: |-
 
 DOTA_Shop_Category_8: |-
   防具
+
+DOTA_Shop_Category_9: |-
+  武装
 
 DOTA_Shop_Category_10: |-
   ページ1
@@ -2658,6 +2832,12 @@ DOTA_Shop_NeutralTier: |-
 DOTA_Shop_NeutralItemsDescription: |-
   中立ユニットからドロップします。売れません。
 
+DOTA_Shop_TeamNeutralTokens: |-
+  チームの中立トークン
+
+DOTA_Shop_YourNeutralItems: |-
+  あなたの中立アイテム
+
 DOTA_Shop_NeutralTierNoTokensAvailable: |-
   使えるトークンがありません
 
@@ -2736,6 +2916,9 @@ DOTA_Item_Build_Other_Options_Items: |-
 DOTA_Item_Build_Options_Items: |-
   人気のアイテム
 
+DOTA_Item_Build_Neutral_Items: |-
+  使用可能な中立アイテム
+
 DOTA_Item_Build_Core_Items_Secondary: |-
   重要なアイテム (Bear)
 
@@ -2808,11 +2991,56 @@ DOTA_Inventory_BuybackCost_Surplus: |-
 DOTA_Inventory_Item_Owned_By: |-
   所有者: %s1
 
+DOTA_InventoryMenu_Sell: |-
+  売却
+
+DOTA_InventoryMenu_Disassemble: |-
+  分解
+
+DOTA_InventoryMenu_ShowInShop: |-
+  ショップ内で表示
+
+DOTA_InventoryMenu_DropFromStash: |-
+  スタッシュから落とす
+
+DOTA_InventoryMenu_MoveToStash: |-
+  スタッシュに入れる
+
+DOTA_InventoryMenu_Alertable: |-
+  味方に呼びかけ
+
+DOTA_InventoryMenu_LockCombine: |-
+  合成を禁止
+
+DOTA_InventoryMenu_UnlockCombine: |-
+  合成を許可
+
+DOTA_InventoryMenu_DropAtFountain: |-
+  泉に落とす
+
+DOTA_InventoryMenu_TeleportToNeutralStash: |-
+  中立スタッシュに転送
+
 DOTA_InventoryMenu_DropImmediate: |-
   その場に落とす
 
+DOTA_InventoryMenu_ConsumeItem: |-
+  アイテムを消費
+
+DOTA_InventoryMenu_MarkForSell: |-
+  売却予約
+
+DOTA_InventoryMenu_UnmarkForSell: |-
+  売却予約解除
+
+DOTA_InventoryMenu_MarkForSell_Tooltip: |-
+  売却可能になったときに即座に売却するようにする。(生存しており、ベースかシークレットショップにいる場合。または、クーリエが自動で持ち帰る。)
+
 DOTA_Inventory_KDA: |-
   K / D / A
+
+DOTA_Inventory_LHD: |-
+  LH / DN
 
 Inventory_Default_Courier: |-
   デフォルトのクーリエ
@@ -2822,6 +3050,12 @@ DOTA_Inventory_Courier_Purchaser: |-
 
 DOTA_Inventory_Courier_Delivery: |-
   クーリエにアイテムを輸送させる
+
+DOTA_AutoCourier_TurnOn: |-
+  自動配達をオン
+
+DOTA_AutoCourier_TurnOff: |-
+  自動配達をオフ
 
 DOTA_Scoreboard_GoodGuys: |-
   THE RADIANT
@@ -3476,6 +3710,9 @@ dota_region_pw: |-
 dota_region_pw_telecom: |-
   中国TC
 
+dota_region_pw_telecom_shanghai: |-
+  中国 上海
+
 dota_region_pw_telecom_guangdong: |-
   中国TC 広東
 
@@ -3580,6 +3817,9 @@ dota_matchgroup_pw: |-
 
 dota_matchgroup_pw_telecom: |-
   中国TC
+
+dota_matchgroup_pw_telecom_shanghai: |-
+  中国 上海
 
 dota_matchgroup_pw_telecom_guangdong: |-
   中国TC 広東
@@ -3695,6 +3935,12 @@ DOTA_Hero_Selection_AdvFilter_SoloMid: |-
 DOTA_Hero_Selection_AdvFilter_Offlaner: |-
   オフレーナー
 
+DOTA_Hero_Selection_AdvFilter_Attack_Melee: |-
+  メレー
+
+DOTA_Hero_Selection_AdvFilter_Attack_Ranged: |-
+  レンジ
+
 DOTA_Hero_Selection_AdvFilter_MyHero_Favorites: |-
   お気に入り
 
@@ -3755,11 +4001,17 @@ DOTA_Hero_Selection_AllDraft_YouPicking_LosingGold: |-
 DOTA_Hero_Selection_AllDraft_TheyPicking_LosingGold: |-
   敵のチームは誰かがピックするまでゴールドを失い続けます！
 
+DOTA_Hero_Selection_Ban_Roster: |-
+  試合中にBANしたいヒーローを4体選べます。設定したヒーローのうち、最低でも必ず1体はBANされます。<br><br>ヒーローBAN設定はオールピックの試合のみ適用されます。 
+
 DOTA_Hero_Selection_AllPick_BanPhase_Label: |-
   バンフェーズ
 
 DOTA_Hero_Selection_AllPick_Banning_Nominate: |-
   バンにノミネートするヒーローを1人選択してください
+
+DOTA_Hero_Selection_AllPick_Banning_Nominated: |-
+  他のプレイヤーの選択待ち
 
 DOTA_Hero_Selection_AllPick_PickPhase_Label: |-
   ピックフェーズ
@@ -3772,6 +4024,12 @@ DOTA_Hero_Selection_AllPick_PickPhase_PickOneMore: |-
 
 DOTA_Hero_Selection_AllPick_PickPhase_PickOne: |-
   チーム内で1人ヒーローを選択してください
+
+DOTA_Hero_Selection_AllPick_PickPhase_WaitingRadiant: |-
+  Radiantの選択待ち
+
+DOTA_Hero_Selection_AllPick_PickPhase_WaitingDire: |-
+  Direの選択待ち
 
 DOTA_Hero_Selection_AllPick_StrategyPhase_Label: |-
   作戦フェーズ
@@ -3908,6 +4166,12 @@ jump_ahead: |-
 jump_ahead_draft_phase: |-
   ゲームへジャンプ
 
+DOTA_Hero_Selection_RADIANT_Phase_Ban: |-
+  <font color='#009900'>RADIANT</font> BAN #%s1
+
+DOTA_Hero_Selection_DIRE_Phase_Ban: |-
+  <font color='#CC0000'>DIRE</font> BAN #%s1
+
 DOTA_Hero_Selection_RADIANT: |-
   <font color='#006600'>RADIANT</font>
 
@@ -3916,6 +4180,9 @@ DOTA_Hero_Selection_DIRE: |-
 
 DOTA_Onstage_Side_TeamName_Phase_Pick: |-
   %s1 ピック #%s2
+
+DOTA_Onstage_Side_TeamName_Phase_Ban: |-
+  %s1 BAN #%s2
 
 DOTA_Hero_Selection_Instruction: |-
   %s1人ヒーローを選んでください。
@@ -4061,6 +4328,9 @@ DOTA_Hero_Selection_BattlePassNotActive: |-
 DOTA_Hero_Selection_RandomConfirm_Title: |-
   ランダムで選択
 
+"DOTA_Hero_Selection_RandomConfirm_AutoConfirm:f": |-
+  後{d:confirm_seconds_remaining}秒であなたのヒーローが自動選択されます。
+
 DOTA_Hero_Selection_AssignedHero_CaptainsMode: |-
   は
 
@@ -4126,6 +4396,15 @@ DOTA_Combatlog_Refresh_Tooltip: |-
 
 DOTA_QuestLogHeader: |-
   クエストログ
+
+DOTA_Tip_Temp1: |-
+  これはサンプルティップス1です
+
+DOTA_Tip_Temp2: |-
+  これはサンプルティップス2です
+
+DOTA_Tip_Temp3: |-
+  これはサンプルティップス3です
 
 DOTA_ToolTip_Ability: |-
   アビリティ:
@@ -4271,6 +4550,12 @@ DOTA_ToolTip_Dispellable_Item_Yes_Soft: |-
 DOTA_ToolTip_Disabled_By_Root: |-
   ルート中はキャストできない。
 
+DOTA_ToolTip_Item_Effectiveness_Disclaimer: |-
+  <img class="InlineIcon PotencyIcon" src="file://{images}/status_icons/ability_effectiveness_icon.png" />いくつかのパラメーターはアイテム効力によって変動する
+
+DOTA_ToolTip_Affected_By_AoE_Increase: |-
+  このアビリティのいくつかの数値はAoEボーナスの影響を受ける。
+
 DOTA_ToolTip_Aghanim: |-
   Aghanim's Scepterでアップグレード可能。
 
@@ -4279,6 +4564,9 @@ DOTA_ToolTip_Level: |-
 
 DOTA_Hero_Tooltip_Level: |-
   レベル %s1
+
+DOTA_Hero_Tooltip_Duration: |-
+  効果時間%s1秒
 
 AbilityDuration: |-
   効果時間:
@@ -4295,11 +4583,20 @@ dota_dashboard_welcome: |-
 dota_dashboard_start_playing: |-
   プレイ
 
+dota_dashboard_action_matchmaking: |-
+  マッチメイキング
+
+dota_dashboard_action_private: |-
+  プライベート
+
 dota_dashboard_action_items: |-
   アイテム
 
 dota_dashboard_category_play: |-
   プレイ
+
+dota_watch_live_tab: |-
+  生中継
 
 dota_watch_recent_tab: |-
   最近の試合
@@ -4415,6 +4712,9 @@ player_report_fail_generic: |-
 DOTA_ReportReminder: |-
   不正行為をしたプレイヤーを通報したり、一緒にプレイして楽しかったプレイヤーを称賛したりすることを忘れないでください。ゲーム終了後の画面で、プレイヤー名の上にあるアイコンから称賛または通報することができます。
 
+PopupManageTeammates_Avoid_Title: |-
+  {d:slots_used}/{d:slots_total} 避けているプレイヤー
+
 PopupManageTeammates_Empty: |-
   なし
 
@@ -4499,6 +4799,9 @@ findmatch: |-
 dota_profile_losses: |-
   敗北
 
+dota_profile_leaves: |-
+  試合放棄
+
 DOTA_ProfileRequestFailed: |-
   データの取得に失敗しました。
 
@@ -4546,6 +4849,9 @@ dota_return_to_game: |-
 
 dota_safe_to_abandon: |-
   このゲームは安全に退出できます。
+
+dota_safe_to_abandon_match_not_scored: |-
+  このゲームはスコアに反映されません。安全に退出できます。
 
 dota_play_tournament: |-
   トーナメント
@@ -4821,6 +5127,9 @@ game_mode_5: |-
 
 game_mode_6: |-
   -
+
+game_mode_7: |-
+  イベントゲーム
 
 game_mode_8: |-
   リバースキャプテンズモード
@@ -5116,6 +5425,9 @@ dota_hud_error_cant_cast_on_other_units: |-
 dota_hud_error_cant_cast_on_illusions: |-
   イリュージョン対象不可
 
+dota_hud_error_cant_cast_scepter_buff: |-
+  既にセプターのバフが掛かっています
+
 dota_hud_error_cant_cast_on_non_tree_ward: |-
   木と敵ワードのみ対象可能
 
@@ -5322,6 +5634,9 @@ dota_hud_error_only_cast_only_self_units: |-
 
 dota_hud_error_already_capturing: |-
   アウトポストは既に敵に占拠されている
+
+dota_hud_error_no_more_famangos: |-
+  プールにロータスがない。
 
 dota_hud_error_glimmmer_building: |-
   すぐには建造物にキャストできない
@@ -5563,6 +5878,15 @@ dota_hud_error_can_only_use_on_unpainted_river: |-
 dota_hud_error_stronger_paint: |-
   より強いペイントが使用されているので使用できない
 
+dota_hud_error_autoattack_always: |-
+  オートアタック: 常時
+
+dota_hud_error_autoattack_after_spellcast: |-
+  オートアタック: 標準
+
+dota_hud_error_autoattack_never: |-
+  オートアタック: 全く行わない
+
 dota_hud_error_cant_swap_cosmetics: |-
   死亡中か泉の近くでしか衣装は交換できない
 
@@ -5599,6 +5923,9 @@ dota_hud_error_cant_change_tree_model: |-
 dota_hud_error_no_dispersion_targets: |-
   最近の攻撃者がいない
 
+dota_hud_error_cant_lockcombine_neutral_items: |-
+  中立アイテムは合成を禁止できない
+
 dota_hud_error_cant_share_ward: |-
   そのユニットにはワードを共有できない
 
@@ -5622,6 +5949,9 @@ dota_hud_error_cant_use_neutral_token_outside_main_inventory: |-
 
 dota_hud_error_comms_restricted: |-
   現在コミュニケーションが制限されている
+
+dota_hud_error_cant_craft_neutral_no_space: |-
+  中立アイテムをクラフトできない。スロットに空きがありません。
 
 dota_cursor_silenced: |-
   サイレンス中！
@@ -5683,6 +6013,9 @@ DOTA_SUBSHOP_DEFENSE: |-
 DOTA_SUBSHOP_WEAPONS: |-
   武器
 
+DOTA_SUBSHOP_ARTIFACTS: |-
+  武装
+
 DOTA_SUBSHOP_CONSUMABLES: |-
   消耗品
 
@@ -5709,6 +6042,9 @@ DOTA_SUBSHOP_RECIPE_DEFENSE: |-
 
 DOTA_SUBSHOP_RECIPE_WEAPONS: |-
   武器
+
+DOTA_SUBSHOP_RECIPE_ARTIFACTS: |-
+  武装
 
 DOTA_SUBSHOP_SECRETSHOP: |-
   シークレットショップ
@@ -5841,6 +6177,9 @@ DOTA_Gold_Graph_Total_Net_Worth: |-
 
 DOTA_XP_Graph_Total: |-
   稼いだ経験値の合計
+
+DOTA_WinChance_Graph_Title: |-
+  勝機
 
 DOTA_WinChance_Graph_Total: |-
   チームが勝てる確率
@@ -6077,11 +6416,17 @@ MD_ITEMS_L: |-
 dota_game_end_signout_delayed: |-
   ゲームサーバーが試合結果をゲームコーディネーターに送信しています...
 
+dota_game_end_signout_pending_title: |-
+  マッチサインアウトが遅延中
+
 dota_game_end_signout_pending: |-
   サーバーの負荷が大きいため、結果が保留になっています。アイテムや報酬はゲームコーディネーターによって試合結果が確定した後獲得できます。
 
 DOTA_RP_INIT: |-
   メインメニュー
+
+DOTA_RP_IDLE: |-
+  メインメニュー(退席中)
 
 DOTA_RP_WAIT_FOR_PLAYERS_TO_LOAD: |-
   %s1: ローディング中
@@ -6170,6 +6515,9 @@ DOTA_RP_UNKNOWN_EVENT_GAME: |-
 DOTA_RP_SPECTATING_WHILE_FINDING: |-
   マッチを検索中&観戦中
 
+DOTA_RP_PENDING: |-
+  フレンドリクエストを申請中
+
 DOTA_RP_ONLINE: |-
   オンライン
 
@@ -6229,6 +6577,12 @@ DOTA_Friends_AddToFavoritesLabel: |-
 
 DOTA_Friends_RemoveFromFavoritesLabel: |-
   お気に入りから除外
+
+DOTA_SteamVideo_Title_TormentorKill: |-
+  トーメンター破壊
+
+DOTA_SteamVideo_Desc_TormentorKill: |-
+  あなたのチームがトーメンターを倒した
 
 DOTA_VoiceTextBanned_Notify_Players: |-
   1人または複数のプレイヤーが悪質なコミュニケーションにより、デフォルトでミュートされています。スコアボードでミュートを解除することができます。
@@ -6690,14 +7044,38 @@ base: |-
 unique: |-
   スタンダード
 
+genuine: |-
+  ジュニュイン
+
 unusual: |-
   アンユージュアル
+
+strange: |-
+  刻印
+
+tournament: |-
+  ヒロイック
+
+favored: |-
+  お気に入り
+
+autographed: |-
+  サイン入り
 
 ascendant: |-
   アセンダント
 
 legacy: |-
   レガシー
+
+exalted: |-
+  高揚
+
+frozen: |-
+  Frozen
+
+corrupted: |-
+  Corrupted
 
 lucky: |-
   オースピシャス
@@ -6875,6 +7253,9 @@ LoadoutSlot_Shapeshift: |-
 
 LoadoutSlot_Taunt: |-
   挑発
+
+LoadoutSlot_ambient_effects: |-
+  環境エフェクト
 
 LoadoutSlot_Ability_Attack: |-
   デフォルトアタック
@@ -7215,6 +7596,9 @@ LoadoutSlot_Earthshaker_Totem: |-
 LoadoutSlot_ElderTitan_AstralSpirit: |-
   アストラルスピリット
 
+LoadoutSlot_Enigma_Eidolons: |-
+  Eidolons
+
 LoadoutSlot_Gyrocopter_Guns: |-
   銃
 
@@ -7301,6 +7685,9 @@ LoadoutSlot_Venomancer_StingerLimbs: |-
 
 LoadoutSlot_Venomancer_PlagueWard: |-
   Plague Wards
+
+LoadoutSlot_Warlock_Golem: |-
+  ゴーレム
 
 LoadoutSlot_Warlock_Lantern: |-
   ランタン
@@ -7499,6 +7886,9 @@ KillEaterEvent_PhantomAssassin_CoupDeGraceCritDamage: |-
 
 KillEaterEventType_ChaosKnight_FourSecondStunBolts: |-
   3秒スタン
+
+KillEaterEvent_Warlock_ThreeHeroFatalBonds: |-
+  Fatal Bondを3ヒーロー
 
 KillEaterEvent_Barracks_Destroyed: |-
   破壊したバラック
@@ -8247,6 +8637,9 @@ DOTA_CoachControls_Ping: |-
 DOTA_CoachControls_VoiceChat: |-
   ボイス切り替え
 
+DOTA_CoachControls_TextChat: |-
+  チャット
+
 DOTA_CoachControls_VoiceBind: |-
   <font color='#83caed'>{g:dota_keybind:ally_voice_chat_keybind}</font>でボイスチャット
 
@@ -8258,6 +8651,12 @@ DOTA_CoachControls_NoCoach: |-
 
 DOTA_CoachControls_CoachNotHere: |-
   あなたのコーチが現在試合内にいません。
+
+DOTA_CoachControls_Draw_Hotkey: |-
+  Ctrl+クリック
+
+DOTA_CoachControls_Ping_Hotkey: |-
+  Alt+クリック
 
 DOTA_CoachControls_TeamCoach: |-
   チームコーチ
@@ -8551,6 +8950,9 @@ DOTA_AbilityDraft_Ultimates: |-
 DOTA_AbilityDraft_AbilityDraft: |-
   アビリティドラフト
 
+DOTA_AbilityDraft_Explanation: |-
+  5回のドラフトラウンドでヒーローを作り上げましょう。ヒーローと3つの基本アビリティと1つのUltアビリティを好きな順番でドラフトすることができます。
+
 DOTA_AbilityDraft_NextRound: |-
   次のラウンド開始まで:
 
@@ -8756,6 +9158,9 @@ DOTA_AllHeroChallengeNotification_HeroCompleted: |-
 DOTA_TrophyCategory_BattleCup: |-
   バトルカップ
 
+DOTA_TrophyCategory_Nemestice2021: |-
+  Nemestice 2021
+
 DOTA_TrophyCategory_International2023: |-
   The International 2023
 
@@ -8780,8 +9185,17 @@ DOTA_TrophyDesc_AllHeroChallenge: |-
 DOTA_TrophyName_PlusBattleCup: |-
   Dota Plusバトルカップ
 
+DOTA_TrophyName_Nemestice2021BattlePass_Level: |-
+  Nemestice 2021バトルパスレベル
+
+DOTA_TrophyDesc_Nemestice2021BattlePass_Level: |-
+  Nemestice 2021バトルパスのレベル
+
 DOTA_TrophyName_Nemestice2021BattlePass_CavernChallenge: |-
   カーバンクロールアワード
+
+DOTA_TrophyDesc_Nemestice2021BattlePass_CavernChallenge: |-
+  Nemestice 2021のカーバンクロールでヒーローセットを受け取りました。
 
 DOTA_TrophyName_AghsLab2021BattlePass_Level: |-
   The Aghanim's Labyrinth 2021 バトルパスレベル
@@ -9114,6 +9528,9 @@ DOTA_ChallengeDesc_TechiesSuicide: |-
 DOTA_ChallengeDesc_SniperAssassinate: |-
   <font color='#ffffff'>Assassinate</font>で<font color='#ffffff'>%s1</font>キルする。
 
+DOTA_ChallengeDesc_BountyHunterTrackKills: |-
+  Track中の敵から<font color='#ffffff'>%s1</font>回賞金をいただく。
+
 DOTA_ChallengeDesc_TinyCombo: |-
   単一の敵ヒーローに<font color='#ffffff'>%s1</font>回、<font color='#ffffff'>Avalanche/Toss</font>コンボを与える。
 
@@ -9218,6 +9635,12 @@ DOTA_ChallengeDesc_PlaceWardsAndDeward_Sub1: |-
 
 DOTA_ChallengeDesc_PlaceWardsAndDeward_Sub2: |-
   敵のObserver Wardを<font color='#ffffff'>%s2</font>本以上デワードする。
+
+DOTA_ChallengeDesc_StackCampsAncients: |-
+  中立キャンプを<font color='#ffffff'>%s1</font>回 (内<font color='#ffffff'>%s2</font>回はエンシェント) スタックする。
+
+DOTA_ChallengeDesc_StackCampsAncients_Sub1: |-
+  任意の中立キャンプを<font color='#ffffff'>%s1</font>回スタックする。
 
 DOTA_ChallengeDesc_StackCampsAncients_Sub2: |-
   エンシェントクリープキャンプを<font color='#ffffff'>%s2</font>回スタックする。
@@ -9576,6 +9999,9 @@ DOTA_ChallengeDesc_UseHalberd_Ranked: |-
 DOTA_ChallengeDesc_KillstreakEnded: |-
   <font color='#ffffff'>%s1</font>回、敵の連続キルを止める。
 
+DOTA_ChallengeDesc_DoubleHeroStuns: |-
+  <span class='ChallengeValue'>%s1</span>回、<span class='ChallengeValue'>2体以上</span>のヒーローを同時にスタンさせる。
+
 DOTA_ChallengeDesc_PurgeDebuffs: |-
   味方ヒーローのデバフを<font color='#ffffff'>%s1</font>回解除する。
 
@@ -9602,6 +10028,9 @@ DOTA_ChallengeDesc_FirstBloodMultiGame: |-
 
 DOTA_ChallengeDesc_ReachLevelByTime: |-
   試合時間が<font color='#ffffff'>%s2</font>になる前にレベル<font color='#ffffff'>%s1</font>になる。
+
+DOTA_ChallengeDesc_KillSingleEnemy: |-
+  単独の敵を<font color='#ffffff'>%s1</font>体キルする。
 
 DOTA_ChallengeDesc_KillAncientCreeps: |-
   エンシェントクリープを<font color='#ffffff'>%s1</font>体キルする。
@@ -10777,6 +11206,9 @@ DOTA_HUD_Gold_Each: |-
 DOTA_HUD_Gold_Split: |-
   共有ゴールド
 
+"DOTA_HUD_Gold_Among_Heroes:f": |-
+  と他{d:num_heroes}人
+
 DOTA_HUD_Gold_To_One_hero: |-
   1ヒーローへ
 
@@ -10785,6 +11217,12 @@ DOTA_HUD_Graph_RadiantCourierKilled: |-
 
 DOTA_HUD_Graph_DireCourierKilled: |-
   Direクーリエが殺された
+
+DOTA_HUD_Rune_DoubleDamage: |-
+  <font color='#82CAFF'>アンプダメージ</font>ルーン
+
+DOTA_HUD_Rune_DenyDoubleDamage: |-
+  <font color='#82CAFF'>アンプダメージ</font>ルーンをディナイした
 
 DOTA_HUD_Rune_Haste: |-
   <font color='#F62817'>ヘイスト</font>ルーン
@@ -10828,6 +11266,9 @@ DOTA_HUD_Rune_Bounty: |-
 DOTA_HUD_Rune_DenyBounty: |-
   <font color='#FF7800'>バウンティ</font>ルーンをディナイした
 
+DOTA_HUD_Rune_XP: |-
+  <font color='#FFC0CB'>ウィズダムの神殿</font>({d:xp}XP)
+
 DOTA_HUD_Rune_DenyXP: |-
   <font color='#FFC0CB'>ウィズダム</font>ルーンをディナイした
 
@@ -10861,6 +11302,9 @@ DOTA_HUD_DireCourierKilled: |-
 DOTA_HUD_Tower_Killed: |-
   {s:killer}{s:killed_icon}{s:tower_name}{s:gold}
 
+DOTA_HUD_Tower_Denied: |-
+  {s:killer} {s:denied_icon} {s:tower_name}をディナイした
+
 DOTA_HUD_Shrine_Killed: |-
   {s:killer}{s:killed_icon}{s:shrine_name}{s:gold}
 
@@ -10872,6 +11316,12 @@ DOTA_HUD_RadiantGlyphUsed: |-
 
 DOTA_HUD_DireGlyphUsed: |-
   {s:glyph_icon}Direの建造物が防衛を固めた
+
+DOTA_HUD_RadiantBannerPlanted: |-
+  RadiantチームがBannerを設置した
+
+DOTA_HUD_DireBannerPlanted: |-
+  DireチームがBannerを設置した
 
 DOTA_HUD_Shop_Restock: |-
   リストックまで: {s:restock_time}
@@ -10890,6 +11340,24 @@ DOTA_HUD_KilledHUDFlippedRoshanGood: |-
 
 DOTA_HUD_KilledHUDFlippedRoshanBad: |-
   The Dire {s:killed_icon}{s:roshan_icon} Roshan{s:gold}
+
+DOTA_HUD_KilledMinibossGood: |-
+  Radiant {s:killed_icon} トーメンター {s:player_name}{s:shard_icon}
+
+DOTA_HUD_KilledMinibossBad: |-
+  Dire {s:killed_icon} トーメンター {s:player_name}{s:shard_icon}
+
+DOTA_HUD_KilledMinibossNoShardGood: |-
+  Radiant {s:killed_icon} トーメンター {s:gold}
+
+DOTA_HUD_KilledMinibossNoShardBad: |-
+  Dire {s:killed_icon} トーメンター {s:gold}
+
+DOTA_HUD_RadiantRoshanRoar: |-
+  Roshanが唸っている！Radiantチームに襲われているに違いない！
+
+DOTA_HUD_DireRoshanRoar: |-
+  Roshanが唸っている！Direチームに襲われているに違いない！
 
 DOTA_HUD_ScanUsed: |-
   {s:team} {s:radar_icon} スキャン
@@ -10933,6 +11401,9 @@ DOTA_HUD_KillStreak_10_Ended: |-
 DOTA_HUD_PlayerDeniedSelf: |-
   {s:victim_name} {s:denied_icon} ディナイした
 
+DOTA_HUD_PlayerDenied: |-
+  {s:killer_name} {s:denied_icon} {s:victim_name}をディナイした
+
 DOTA_HUD_OutpostCaptured: |-
   {s:outpost_captured_icon} 味方チームが <span class="OutpostName">{s:outpost_icon}{s:outpost_name}</span> をキャプチャーした
 
@@ -10951,11 +11422,20 @@ DOTA_HUD_BackpackHintTitle: |-
 DOTA_HUD_BackpackHint: |-
   このインベントリーに入っているアイテムは有効にならず、ボーナスも得られません。
 
+DOTA_HUD_AlchemistGrantedScepter: |-
+  {s:alchemist_name}が{s:grantee_name}に{s:scepter_icon}を与えた
+
+DOTA_HUD_HornOfBattleUsed: |-
+  {s:caster_name}が<font color='#FF8040'>Greater Horn of Battle</font>の音を鳴らした! メガクリープが行進しだした。
+
 DOTA_Guide_WorkshopSubtitle: |-
   {g:dota_persona:nl:guide_creator}
 
 DOTA_Guide_WorkshopAuthor: |-
   {g:dota_persona:nl:guide_creator}
+
+DOTA_Guide_WorkshopUpdateTime: |-
+  {t:s:m:updated_date} 更新
 
 DOTA_Guide_Subtitle: |-
   {s:guide_subtitle}
@@ -10996,6 +11476,9 @@ DOTA_Guide_PlusAssistantAvailable: |-
 
 DOTA_HUD_SelectCourier: |-
   クーリエを選択 ({s:select_courier_hotkey})
+
+DOTA_HUD_CourierDeliver: |-
+  クーリエに配達をさせる ({s:courier_deliver_hotkey})<br/>右クリックでオプションを表示。
 
 DOTA_HUD_CourierBurst: |-
   クーリエバースト ({s:courier_burst_hotkey})
