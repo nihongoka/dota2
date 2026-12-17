@@ -107,7 +107,7 @@ assets:
     panorama/localization/addon_$LANG$.txt:
       key: tutorial_basics
       translate:
-        path: addons/tutorial_basics
+        path: addons/tutorial_basics_$LANG$.yaml
         format: flat-tokens
         root: dota
 
