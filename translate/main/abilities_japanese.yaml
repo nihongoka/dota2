@@ -11014,6 +11014,9 @@ DOTA_Tooltip_modifier_beastmaster_boar_poison_effect: |-
 DOTA_Tooltip_modifier_beastmaster_boar_poison_effect_Description: |-
   移動速度%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少、攻撃速度%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少。
 
+DOTA_Tooltip_modifier_beastmaster_primal_roar_speed: |-
+  Primal Roar
+
 DOTA_Tooltip_modifier_beastmaster_primal_roar_speed_Description: |-
   移動速度%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加。
 
@@ -19943,8 +19946,14 @@ DOTA_Tooltip_ability_meepo_sticky_fingers: |-
 DOTA_Tooltip_ability_meepo_sticky_fingers_Description: |-
   中立アイテムを選ぶとき、普通より多い候補が出てくるようになる。
 
+DOTA_Tooltip_ability_visage_grave_chill: |-
+  Grave Chill
+
 DOTA_Tooltip_ability_visage_grave_chill_Description: |-
   Viageは対象のユニットから移動速度と攻撃速度を吸収し、自身と近くの Familiar達に付与する。
+
+DOTA_Tooltip_ability_visage_grave_chill_Note0: |-
+  対象とVisageのバフはそれぞれディスペルできる。
 
 DOTA_Tooltip_ability_visage_grave_chill_Note1: |-
   対象の速度減少とは独立して速度増加効果を得る。
@@ -19955,6 +19964,9 @@ DOTA_Tooltip_ability_visage_grave_chill_Note2: |-
 DOTA_Tooltip_ability_visage_grave_chill_movespeed_bonus: |-
   %移動速度吸収:
 
+DOTA_Tooltip_ability_visage_grave_chill_attackspeed_bonus: |-
+  攻撃速度吸収:
+
 DOTA_Tooltip_ability_visage_grave_chill_target_radius: |-
   範囲:
 
@@ -19963,6 +19975,9 @@ DOTA_Tooltip_ability_visage_grave_chill_penalty: |-
 
 DOTA_Tooltip_ability_visage_grave_chill_chill_duration: |-
   効果時間:
+
+DOTA_Tooltip_ability_visage_soul_assumption: |-
+  Soul Assumption
 
 DOTA_Tooltip_ability_visage_soul_assumption_Description: |-
   周囲のヒーローが%damage_limit%ダメージ受ける毎に霊魂をチャージする。霊魂を打ち出すと、基本ダメージに加えてチャージ数分のダメージを与える。
@@ -19976,14 +19991,29 @@ DOTA_Tooltip_ability_visage_soul_assumption_Note0: |-
 DOTA_Tooltip_ability_visage_soul_assumption_soul_base_damage: |-
   基本ダメージ:
 
+DOTA_Tooltip_ability_visage_soul_assumption_soul_charge_damage: |-
+  チャージ毎のダメージ:
+
 DOTA_Tooltip_ability_visage_soul_assumption_soul_charge_gold: |-
   チャージ毎のキル時追加ゴールド:
 
 DOTA_Tooltip_ability_visage_soul_assumption_gold_creep_pct: |-
   %クリープゴールド:
 
+DOTA_Tooltip_ability_visage_soul_assumption_stack_limit: |-
+  最大チャージ数:
+
+DOTA_Tooltip_ability_visage_soul_assumption_stack_duration: |-
+  チャージ保持時間:
+
 DOTA_Tooltip_ability_visage_soul_assumption_damage_limit: |-
   必要ダメージ閾値:
+
+DOTA_Tooltip_ability_visage_soul_assumption_radius: |-
+  ダメージチャージ範囲:
+
+DOTA_Tooltip_ability_visage_gravekeepers_cloak: |-
+  Gravekeeper's Cloak
 
 DOTA_Tooltip_ability_visage_gravekeepers_cloak_Description: |-
   ダメージを吸収するバリア層を展開する。  Visageがプレイヤーからダメージを受けると、バリアが1つ剥がれるが、時間経過で修復される。<br><br>Visageの周囲%radius%以内にいるFamiliar達も同じバリアで守られており、Visageが持つバリア層の数に依存する。
@@ -20773,8 +20803,26 @@ DOTA_Tooltip_ability_disruptor_thunder_strike_Facet_disruptor_thunderstorm: |-
 DOTA_Tooltip_ability_disruptor_thunder_strike_shard_description: |-
   Thunder Strikeのキャスト範囲と雷撃回数を増加させる。また、地点指定できるようになり、その場で最大%shard_ground_delay%秒間発動しないまま留まり、範囲内に入った最初の敵に付く。
 
+DOTA_Tooltip_ability_disruptor_thunder_strike_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_disruptor_thunder_strike_strikes: |-
+  雷撃回数:
+
+DOTA_Tooltip_ability_disruptor_thunder_strike_strike_interval: |-
+  雷撃間隔:
+
+DOTA_Tooltip_ability_disruptor_thunder_strike_strike_damage: |-
+  雷撃ダメージ:
+
+DOTA_Tooltip_ability_disruptor_glimpse: |-
+  Glimpse
+
 DOTA_Tooltip_ability_disruptor_glimpse_Description: |-
   対象ヒーローを%backtrack_time%秒前の位置にテレポートさせる。  対象がイリュージョンの場合は即死させる。移動させた距離に応じたダメージを上限付きで与える。
+
+DOTA_Tooltip_ability_disruptor_glimpse_Note0: |-
+  転送時間は対象が移動する距離の影響を受ける。
 
 DOTA_Tooltip_ability_disruptor_glimpse_damage_to_distance_pct: |-
   %GLIMPSE距離毎のダメージ:
@@ -20803,6 +20851,9 @@ DOTA_Tooltip_Facet_disruptor_conduit: |-
 DOTA_Tooltip_Facet_disruptor_conduit_Description: |-
   Electromagnetic Repulsionが味方に対して手動で発動できるようになり、更にDisruptorの現在の体力の割合に応じたダメージを与えるようになる。
 
+DOTA_Tooltip_ability_disruptor_kinetic_field: |-
+  Kinetic Field
+
 DOTA_Tooltip_ability_disruptor_kinetic_field_Description: |-
   少しの時間をかけて、敵が通り抜けることが出来ない運動エネルギーでできた円形のバリアを作り出す。
 
@@ -20815,11 +20866,29 @@ DOTA_Tooltip_ability_disruptor_kinetic_field_formation_time: |-
 DOTA_Tooltip_ability_disruptor_kinetic_field_duration: |-
   持続時間:
 
+DOTA_Tooltip_ability_disruptor_kinetic_field_radius: |-
+  範囲:
+
 DOTA_Tooltip_ability_disruptor_kinetic_field_shard_Description: |-
   Kinetic Fieldに触れた敵に%strike_knockback_pct_tooltip_only%%%弱いElectromagnetic Repulsionによるノックバックを与えるようになる。
 
+DOTA_Tooltip_ability_disruptor_static_storm: |-
+  Static Storm
+
 DOTA_Tooltip_ability_disruptor_static_storm_Description: |-
   Static Stormを発生させ、範囲内の敵をサイレンス状態にし、ダメージを与える。<br>ダメージは時間経過で徐々に大きくなる。
+
+DOTA_Tooltip_ability_disruptor_static_storm_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_disruptor_static_storm_damage_max: |-
+  毎秒最大ダメージ:
+
+DOTA_Tooltip_ability_disruptor_static_storm_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_disruptor_static_storm_pulses: |-
+  与ダメージ回数:
 
 DOTA_Tooltip_ability_disruptor_static_storm_scepter_description: |-
   アイテムをミュートさせる。
