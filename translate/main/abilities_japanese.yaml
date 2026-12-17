@@ -28670,14 +28670,32 @@ DOTA_Tooltip_ability_special_bonus_unique_naga_siren_net_cooldown: |-
 DOTA_Tooltip_ability_special_bonus_unique_naga_siren_net_breaks: |-
   EnsnareはBreakを与える
 
+DOTA_Tooltip_ability_special_bonus_unique_naga_siren_reel_in_speed: |-
+  +{s:bonus_pull_strength} Reel In引っ張り速度
+
+DOTA_Tooltip_ability_special_bonus_unique_naga_siren_eelskin_evasion: |-
+  +{s:bonus_evasion_per_naga}% Eelskin Naga毎回避
+
 DOTA_Tooltip_ability_special_bonus_unique_oracle: |-
   +{s:bonus_duration}秒 False Promise 効果時間
 
 DOTA_Tooltip_ability_special_bonus_unique_oracle_2: |-
   +{s:bonus_maximum_purge_duration}秒 Fortune's End 効果時間
 
+DOTA_Tooltip_ability_special_bonus_unique_oracle_3: |-
+  +{s:bonus_radius} Fortune's End範囲
+
+DOTA_Tooltip_ability_special_bonus_unique_oracle_5: |-
+  -{s:bonus_AbilityCooldown}秒Purifying Flamesクールダウン
+
 DOTA_Tooltip_ability_special_bonus_unique_oracle_6: |-
   -{s:bonus_AbilityCooldown}秒 False Promise クールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_oracle_7: |-
+  Fortune's Endがディスペルし続ける
+
+DOTA_Tooltip_ability_special_bonus_unique_oracle_8: |-
+  +{s:bonus_damage_modifier}% Purifying Flames敵へのダメージ
 
 DOTA_Tooltip_ability_special_bonus_unique_oracle_9: |-
   +{s:bonus_bonus_armor} False Promise アーマー
@@ -28685,17 +28703,86 @@ DOTA_Tooltip_ability_special_bonus_unique_oracle_9: |-
 DOTA_Tooltip_ability_special_bonus_unique_oracle_fortunes_end_damage: |-
   +{s:bonus_damage} Fortune's End ダメージ
 
+DOTA_Tooltip_ability_special_bonus_unique_oracle_damage_per_purge: |-
+  Fortune's Endがディスペルする毎に{s:bonus_damage_per_buff}回復/ダメージを与える
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king: |-
+  +{s:bonus_epicenter_pulses} Epicenterパルス数
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king_2: |-
+  +{s:bonus_sand_storm_damage} Sand Storm秒間ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king_3: |-
+  +{s:bonus_strike_slow}% Stingerスロー
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king_4: |-
+  {s:bonus_sand_storm_slow}% Sand Stormスロー/盲目
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king_4_Description: |-
+  Sand Stormの中にいる敵ユニットは{s:bonus_sand_storm_slow}%の移動速度スローを受け、攻撃の{s:bonus_blind_pct}%をミスする。
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king_5: |-
+  +{s:bonus_epicenter_radius_base}/{s:bonus_epicenter_radius_increment} Epicenter基本/増加範囲
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king_6: |-
+  +{s:value}% Caustic Finaleスロー
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king_7: |-
+  -{s:bonus_AbilityCooldown}秒Burrowstrikeクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king_8: |-
+  -{s:bonus_AbilityCooldown}秒Epicenterクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king_burrowstrike_stun: |-
+  +{s:bonus_burrow_duration}秒Burrowstrikeスタン
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king_scorpion_strike_damage: |-
+  +{s:bonus_attack_damage} Stingerダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king_caustic_finale_radius: |-
+  +{s:bonus_caustic_finale_radius} Caustic Finale範囲
+
+DOTA_Tooltip_ability_special_bonus_unique_sand_king_epicenter_passive_proc: |-
+  3秒ごとに範囲{s:bonus_shard_radius}のEpicenterパルス発生
+
+DOTA_Tooltip_ability_special_bonus_unique_shadow_demon_1: |-
+  +{s:bonus_purge_damage} Demonic Purgeダメージ
+
 DOTA_Tooltip_ability_special_bonus_unique_shadow_demon_2: |-
   -{s:value}秒 Soul Catcher クールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_shadow_demon_3: |-
+  -{s:bonus_AbilityCooldown}秒Shadow Posionクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_shadow_demon_4: |-
+  +{s:bonus_stack_damage}% Shadow Poisonダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_shadow_demon_5: |-
+  +{s:bonus_disruption_duration}秒Disruption追放時間
+
+DOTA_Tooltip_ability_special_bonus_unique_shadow_demon_7: |-
+  {s:bonus_AbilityCharges} Disruptionチャージ数
 
 DOTA_Tooltip_ability_special_bonus_unique_shadow_demon_8: |-
   +{s:value}秒 Soul Catcher 効果時間
 
+DOTA_Tooltip_ability_special_bonus_unique_shadow_demon_9: |-
+  -{s:bonus_AbilityCooldown}秒Demonic Purgeクールダウン
+
 DOTA_Tooltip_ability_special_bonus_unique_shadow_demon_disseminate_damage: |-
   +{s:bonus_damage_reflection_pct}% Disseminate 共有ダメージ
 
+DOTA_Tooltip_ability_special_bonus_unique_shadow_demon_purge_poison: |-
+  Demonic PurgeがShadow Poisonも与え続ける
+
+DOTA_Tooltip_ability_special_bonus_unique_shadow_demon_purge_poison_Description: |-
+  毎秒Shadow Poisonの1スタックが付与される
+
 DOTA_Tooltip_ability_special_bonus_unique_drow_ranger_1: |-
   +{s:bonus_arrow_damage_pct}% Multishot ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_drow_ranger_2: |-
+  +{s:bonus_arrow_count_per_wave} Multishotウェーブ毎の矢数
 
 DOTA_Tooltip_ability_special_bonus_unique_drow_ranger_3: |-
   +{s:bonus_chance}% Marksmanship 確率
@@ -28709,6 +28796,9 @@ DOTA_Tooltip_ability_special_bonus_unique_drow_ranger_5: |-
 DOTA_Tooltip_ability_special_bonus_unique_drow_ranger_6: |-
   -{s:bonus_AbilityCooldown}秒 Multishot クールダウン
 
+DOTA_Tooltip_ability_special_bonus_unique_drow_ranger_7: |-
+  -{s:bonus_AbilityManaCost}% Frost Arrowsマナコスト
+
 DOTA_Tooltip_ability_special_bonus_unique_drow_ranger_8: |-
   +{s:bonus_wave_count} Multishot回数
 
@@ -28718,8 +28808,38 @@ DOTA_Tooltip_ability_special_bonus_unique_drow_ranger_gust_invis: |-
 DOTA_Tooltip_ability_special_bonus_unique_drow_ranger_gust_invis_Description: |-
   ワードは看破できない
 
+DOTA_Tooltip_ability_special_bonus_unique_drow_ranger_gust_selfmovespeed: |-
+  {s:bonus_bonus_movespeed}% Gust自身の移動速度
+
 DOTA_Tooltip_ability_special_bonus_unique_slardar: |-
   +{s:bonus_crush_damage} Slithereen Crushダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_slardar_2: |-
+  +{s:bonus_bonus_damage} Bash of the Deepダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_slardar_3: |-
+  Corrosive Hazeディスペル不可
+
+DOTA_Tooltip_ability_special_bonus_unique_slardar_4: |-
+  -{s:bonus_AbilityCooldown}秒Slithereen Crushクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_slardar_5: |-
+  -{s:bonus_armor_reduction} Corrosive Hazeアーマー
+
+DOTA_Tooltip_ability_special_bonus_unique_slardar_6: |-
+  +{s:bonus_river_damage_pct}% Seaborn Sentinelボーナス攻撃ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_slardar_7: |-
+  +{s:bonus_duration}秒Guardian Sprint効果時間
+
+DOTA_Tooltip_ability_special_bonus_unique_slardar_8: |-
+  +{s:value}% Slithereen Crush攻撃/移動速度減少
+
+DOTA_Tooltip_ability_special_bonus_unique_slardar_slithereen_crush_stun: |-
+  +{s:bonus_stun_duration}秒Slithereen Crushスタンダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_slardar_bash_attacks: |-
+  -{s:bonus_attack_count} Bash of the Deep発動攻撃数
 
 DOTA_Tooltip_ability_special_bonus_unique_lina_1: |-
   -{s:bonus_AbilityCooldown}秒 Dragon Slave クールダウン
@@ -28727,14 +28847,47 @@ DOTA_Tooltip_ability_special_bonus_unique_lina_1: |-
 DOTA_Tooltip_ability_special_bonus_unique_lina_2: |-
   +{s:bonus_fiery_soul_attack_speed_bonus}/{s:bonus_fiery_soul_move_speed_bonus}% Fiery Soul スタック効果
 
+DOTA_Tooltip_ability_special_bonus_unique_lina_3: |-
+  +{s:bonus_light_strike_array_damage} Light Strike Arrayダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_lina_4: |-
+  +{s:bonus_AbilityCastRange} Light Strike Arrayキャスト範囲
+
 DOTA_Tooltip_ability_special_bonus_unique_lina_5: |-
   +{s:bonus_damage} Laguna Blade ダメージ
 
 DOTA_Tooltip_ability_special_bonus_unique_lina_6: |-
   -{s:bonus_AbilityCooldown}秒 Laguna Blade クールダウン
 
+DOTA_Tooltip_ability_special_bonus_unique_lina_7: |-
+  +{s:bonus_burn_duration}秒Slow Burn効果時間
+
+DOTA_Tooltip_ability_special_bonus_unique_lina_7_Description: |-
+  Slow Burnのダメージが{s:bonus_additional_tick_total_damage_tooltip}%増加する
+
+DOTA_Tooltip_ability_special_bonus_unique_lina_dragon_slave_crits: |-
+  Dragon Slaveの効果を受けた敵に+{s:bonus_target_crit_multiplier}%クリティカル
+
+DOTA_Tooltip_ability_special_bonus_unique_lina_dragon_slave_crits_Description: |-
+  Linaの攻撃にだけ適用される
+
+DOTA_Tooltip_ability_special_bonus_unique_lina_crit_debuff: |-
+  {s:bonus_target_crit_multiplier}%の確率でSlow Burnを受けてる敵への攻撃がクリティカル
+
+DOTA_Tooltip_ability_special_bonus_unique_lina_supercharge_stacks: |-
+  +{s:bonus_supercharge_stacks} Laguna Blade スーパーチャージスタック
+
+DOTA_Tooltip_ability_special_bonus_unique_lina_supercharge_duration: |-
+  +{s:bonus_supercharge_duration}秒Laguna BladeのSupercharge時間
+
+DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_1: |-
+  {s:bonus_area_of_effect} Cold Feet範囲化
+
 DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_2: |-
   +{s:bonus_damage} Chilling Touch ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_3: |-
+  Cold Feet束縛
 
 DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_4: |-
   +{s:bonus_movement_speed_pct}% Ice Vortex スロー/魔法ダメージ増加
@@ -28742,14 +28895,62 @@ DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_4: |-
 DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_5: |-
   +{s:bonus_kill_pct}% Ice Blast Kill 閾値
 
+DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_6: |-
+  +{s:bonus_damage}% Death Rimeスロー/ダメージ
+
 DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_7: |-
   +{s:bonus_attack_range_bonus} Chilling Touch 攻撃射程
+
+DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_8: |-
+  +{s:bonus_strength_decrease} Death Rime STR減少
+
+DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_bone_chill: |-
+  {s:bonus_movement_slow_pct}% Bone Chillスロー
+
+DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_vortex_slow: |-
+  +{s:bonus_movement_speed_pct}% Ice Vortexスロー
+
+DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_cold_feet_distance: |-
+  +{s:bonus_break_distance} Cold Feet呪い距離
+
+DOTA_Tooltip_ability_special_bonus_unique_ancient_apparition_ice_vortex_duration: |-
+  +{s:bonus_frostbite_duration}秒 Ice Blast Frostbitten 効果時間
+
+DOTA_Tooltip_ability_special_bonus_unique_disruptor: |-
+  +{s:bonus_damage_max} Static Storm毎秒最大ダメージ
 
 DOTA_Tooltip_ability_special_bonus_unique_disruptor_2: |-
   -{s:value}秒 Kinetic Field クールダウン
 
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_2_Facet_disruptor_line_walls: |-
+  +{s:bonus_AbilityChargeRestoreTime}秒Kinetic Fenceチャージ回復時間
+
 DOTA_Tooltip_ability_special_bonus_unique_disruptor_3: |-
   +{s:bonus_radius} Thunder Strike 範囲
+
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_4: |-
+  {s:bonus_AbilityCharges} Glimpseチャージ数
+
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_5: |-
+  +{s:bonus_duration}秒Kinetic Field時間
+
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_5_Description: |-
+  Kinetic Fenceも影響する
+
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_5_Facet_disruptor_line_walls: |-
+  +{s:bonus_AbilityCharges} Kinetic Fenceチャージ数
+
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_fence_charge: |-
+  +{s:bonus_AbilityCharges} Kinetic Fenceチャージ数
+
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_7: |-
+  +{s:bonus_effect_radius} Electromagnetic Repulsion範囲/ノックバック距離
+
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_8: |-
+  +{s:bonus_radius}Static Storm範囲
+
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_9: |-
+  +{s:bonus_damage_to_distance_pct}%/{s:bonus_max_damage} Glimpse距離当たりのダメージ/最大
 
 DOTA_Tooltip_ability_special_bonus_unique_disruptor_consecutive_strike_damage: |-
   +{s:bonus_strike_damage_bonus} Thunder Strike 雷撃ダメージ
@@ -28757,26 +28958,89 @@ DOTA_Tooltip_ability_special_bonus_unique_disruptor_consecutive_strike_damage: |
 DOTA_Tooltip_ability_special_bonus_unique_disruptor_consecutive_strike_damage_Description: |-
   各雷撃はデバフが切れるまで、次の電撃のダメージが増加させる。
 
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_kinetic_cooldown_share: |-
+  Kinetic Fieldのクールダウンは独立している
+
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_kinetic_damage: |-
+  +{s:bonus_damage_per_second} Kinetic Field接触毎秒ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_thunder_strike_strikes: |-
+  +{s:bonus_strikes} Thunder Strike雷撃数
+
+DOTA_Tooltip_ability_special_bonus_unique_disruptor_thunder_strike_strikes_Description: |-
+  雷撃の間隔は50%速くなる
+
+DOTA_Tooltip_ability_special_bonus_unique_gyrocopter_1: |-
+  -{s:bonus_AbilityCooldown}秒Flak Cannonクールダウン
+
 DOTA_Tooltip_ability_special_bonus_unique_gyrocopter_2: |-
   +{s:bonus_max_attacks} Flak Cannon 攻撃数
+
+DOTA_Tooltip_ability_special_bonus_unique_gyrocopter_3: |-
+  +{s:bonus_rocket_damage} Rocket Barrageダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_gyrocopter_4: |-
+  {s:bonus_bonus_movement_speed_per_hit}倍Afterburner移動速度
+
+DOTA_Tooltip_ability_special_bonus_unique_gyrocopter_5: |-
+  -{s:bonus_AbilityCooldown}秒Call Downクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_gyrocopter_6: |-
+  +{s:bonus_stun_duration}秒Homing Missileスタン時間
 
 DOTA_Tooltip_ability_special_bonus_unique_gyrocopter_flak_cannon_bonus_damage: |-
   +{s:bonus_bonus_damage} Flak Cannon ダメージ
 
+DOTA_Tooltip_ability_special_bonus_unique_gyrocopter_homing_missile_damage: |-
+  +{s:bonus_hit_damage}% Homing Missileダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_gyrocopter_flak_cannon_range: |-
+  +{s:bonus_radius} Flak Cannon攻撃範囲
+
 DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light: |-
   +{s:bonus_total_damage} Illuminate ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_2: |-
+  +{s:bonus_duration}秒Spirit Form持続時間
+
+DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_3: |-
+  +{s:bonus_magic_resistance}% Solar Bind魔法耐性減少
+
+DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_5: |-
+  +{s:bonus_damage} Blinding Lightダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_6: |-
+  +{s:value} Will-O-Wisp効果範囲
 
 DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_7: |-
   -{s:bonus_AbilityCooldown}秒 Chakra Magic クールダウン
 
+DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_8: |-
+  +{s:bonus_miss_rate}%Blinding Lightミス確率
+
 DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_9: |-
   +{s:value}% Illuminate 日中回復量
+
+DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_10: |-
+  Solar Bindスロー最大時 +{s:bonus_stun_duration}秒スタン
+
+DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_10_facet_keeper_of_the_light_facet_recall: |-
+  -{s:bonus_teleport_delay}秒Recallテレポート遅延
+
+DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_11: |-
+  +{s:bonus_movement_speed}% Spirit Form Bright Speedボーナス
 
 DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_12: |-
   {s:value} Blinding Light チャージ
 
 DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_13: |-
   {s:value} Solar Bind チャージ
+
+DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_13_facet_keeper_of_the_light_facet_recall: |-
+  {s:value} Recallチャージ数
+
+DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_14: |-
+  Chakra Magic 強化ディスペル
 
 DOTA_Tooltip_ability_special_bonus_unique_keeper_of_the_light_illuminate_cooldown: |-
   -{s:bonus_AbilityCooldown}秒 Illuminate クールダウン
@@ -28787,17 +29051,59 @@ DOTA_Tooltip_ability_special_bonus_unique_legion_commander: |-
 DOTA_Tooltip_ability_special_bonus_unique_legion_commander_2: |-
   +{s:bonus_radius} Overwhelming Odds 範囲
 
+DOTA_Tooltip_ability_special_bonus_unique_legion_commander_3: |-
+  -{s:bonus_trigger_attacks} Moment of Courage発動攻撃数
+
 DOTA_Tooltip_ability_special_bonus_unique_legion_commander_4: |-
   +{s:bonus_damage_per_hero} Overwhelming Odds ヒーローごとのダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_legion_commander_5: |-
+  Press The Attack {s:bonus_radius}範囲化
+
+DOTA_Tooltip_ability_special_bonus_unique_legion_commander_6: |-
+  +{s:bonus_hp_regen} Press The Attack 体力自然回復
 
 DOTA_Tooltip_ability_special_bonus_unique_legion_commander_7: |-
   +{s:bonus_hp_leech_percent}% Moment of Courage ライフスティール
 
+DOTA_Tooltip_ability_special_bonus_unique_legion_commander_8: |-
+  Press the Attack {s:bonus_immunity_duration}秒デバフ無効
+
+DOTA_Tooltip_ability_special_bonus_unique_legion_commander_8_Description: |-
+  受ける魔法ダメージが{s:bonus_immunity_resist}%減る
+
 DOTA_Tooltip_ability_special_bonus_unique_legion_commander_9: |-
   -{s:bonus_AbilityCooldown}秒 Overwhelming Odds クールダウン
 
+DOTA_Tooltip_ability_special_bonus_unique_legion_commander_pta_movespeed: |-
+  +{s:bonus_move_speed}% Press The Attack 移動速度
+
+DOTA_Tooltip_ability_special_bonus_unique_legion_commander_duel_duration: |-
+  +{s:bonus_duration}秒Duel効果時間
+
+DOTA_Tooltip_ability_special_bonus_unique_legion_commander_duel_refresh_on_victory: |-
+  Duel勝利時{s:bonus_duel_refresh_on_victory}秒クールダウン減少
+
+DOTA_Tooltip_ability_special_bonus_unique_legion_commander_outfight_them_armor: |-
+  +{s:bonus_armor} Outfight Them!アーマー
+
+DOTA_Tooltip_ability_special_bonus_unique_legion_commander_moment_of_courage_crit: |-
+  Moment of Courage {s:bonus_crit_mult}%クリティカル
+
+DOTA_Tooltip_ability_special_bonus_unique_legion_commander_overwhelming_odds_attack_speed: |-
+  +{s:bonus_bonus_attack_speed} Overwhelming Odds攻撃速度
+
+DOTA_Tooltip_ability_special_bonus_unique_puck: |-
+  -{s:bonus_AbilityCooldown}秒Dream Coilクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_puck_2: |-
+  -{s:bonus_AbilityCooldown}秒Waning Riftクールダウン
+
 DOTA_Tooltip_ability_special_bonus_unique_puck_4: |-
   +{s:bonus_coil_stun_duration}秒 Dream Coil スタン効果時間
+
+DOTA_Tooltip_ability_special_bonus_unique_puck_5: |-
+  +{s:bonus_mana_and_health_restore_pct}% Puckish体力/マナ回復量
 
 DOTA_Tooltip_ability_special_bonus_unique_puck_6: |-
   +{s:bonus_damage} Waning Rift ダメージ
@@ -28817,14 +29123,47 @@ DOTA_Tooltip_ability_special_bonus_unique_puck_coil_damage: |-
 DOTA_Tooltip_ability_special_bonus_unique_puck_rift_radius: |-
   +{s:bonus_radius} Waning Rift 範囲/最大距離
 
+DOTA_Tooltip_ability_special_bonus_unique_pugna_1: |-
+  +{s:bonus_life_drain} Life Drain毎秒吸収量
+
+DOTA_Tooltip_ability_special_bonus_unique_pugna_2: |-
+  +{s:bonus_blast_damage} Nether Blastダメージ
+
 DOTA_Tooltip_ability_special_bonus_unique_pugna_3: |-
   +{s:bonus_mana_multiplier} Nether Ward マナ毎ダメージ
 
 DOTA_Tooltip_ability_special_bonus_unique_pugna_5: |-
   +{s:bonus_AbilityDuration}秒 Decrepify 効果時間
 
+DOTA_Tooltip_ability_special_bonus_unique_pugna_6: |-
+  -{s:bonus_AbilityCooldown}秒Life Drainクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_pugna_decrepify_ally_movespeed: |-
+  +{s:bonus_bonus_movement_speed_allies}% Decrepify 味方移動速度
+
+DOTA_Tooltip_ability_special_bonus_unique_timbersaw: |-
+  +{s:bonus_tree_damage_scale} Whirling Death木破壊時ボーナスダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_timbersaw_2: |-
+  +{s:bonus_stack_limit}最大スタック / +{s:bonus_stacks_per_hero_attack}ヒーロー攻撃時スタック増加数
+
+DOTA_Tooltip_ability_special_bonus_unique_timbersaw_3: |-
+  +{s:bonus_AbilityCastRange}% Timber Chain射程/弾速
+
+DOTA_Tooltip_ability_special_bonus_unique_timbersaw_4: |-
+  +{s:bonus_slow}% Chakram スロー
+
 DOTA_Tooltip_ability_special_bonus_unique_timbersaw_5: |-
   +{s:bonus_stat_loss_pct}% Whirling Death 失う属性の割合
+
+DOTA_Tooltip_ability_special_bonus_unique_timbersaw_reactive_armor_regen_per_stack: |-
+  +{s:bonus_bonus_hp_regen} Reactive Armorスタック毎自然回復
+
+DOTA_Tooltip_ability_special_bonus_unique_timbersaw_exposure_therapy_health: |-
+  {s:bonus_health_restore} Exposure Therapy体力回復
+
+DOTA_Tooltip_ability_special_bonus_unique_bloodseeker: |-
+  -{s:bonus_damage_pct}% Bloodrage最大体力持続ダメージ
 
 DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_2: |-
   +{s:bonus_damage} Blood Rite ダメージ
@@ -28832,8 +29171,29 @@ DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_2: |-
 DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_3: |-
   +{s:bonus_AbilityCastRange} Rupture キャスト範囲
 
+DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_4: |-
+  +{s:bonus_bonus_movement_speed}% Thirst最大移動速度
+
 DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_5: |-
   +{s:bonus_attack_speed} Bloodrage 攻撃速度
+
+DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_6: |-
+  {s:bonus_spell_amp}% Bloodrageスペル増幅
+
+DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_6_facet_bloodseeker_old_blood: |-
+  +{s:bonus_base_damage_amp}% Bloodrage基本ダメージ増幅
+
+DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_overheal_barrier: |-
+  超過回復が最大体力の{s:bonus_max_shield_pct}%まで全ダメージバリア化
+
+DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_overheal_barrier_Description: |-
+  自身のアビリティで最大体力を超えて回復した場合、Bloodseekerの最大体力の{s:bonus_max_shield_pct}%分まで獲得する。バリアは毎秒{s:bonus_barrier_decay_pct}%失われる。
+
+DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_pure_damage_lifesteal: |-
+  +{s:bonus_pure_damage_lifesteal_pct}%ピュアダメージライフスティール
+
+DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_7: |-
+  +{s:bonus_silence_duration}s Blood Riteサイレンス効果時間
 
 DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_rupture_charges: |-
   Rupture {s:bonus_AbilityCharges} チャージ
@@ -28841,20 +29201,71 @@ DOTA_Tooltip_ability_special_bonus_unique_bloodseeker_rupture_charges: |-
 DOTA_Tooltip_ability_special_bonus_unique_outworld_devourer: |-
   +{s:bonus_mana_pool_damage_pct}% Arcane Orb ダメージ
 
+DOTA_Tooltip_ability_special_bonus_unique_outworld_devourer_4: |-
+  +{s:bonus_mana_capacity_steal}% Astral Imprisonmentマナスティール
+
+DOTA_Tooltip_ability_special_bonus_unique_outworld_devourer_3: |-
+  +{s:bonus_mana_as_ms}%マナ毎移動速度
+
+DOTA_Tooltip_ability_special_bonus_unique_outworld_devourer_5: |-
+  -{s:bonus_AbilityCooldown}秒Sanity's Eclipseクールダウン
+
 DOTA_Tooltip_ability_special_bonus_unique_outworld_devourer_astral_castrange: |-
   +{s:bonus_AbilityCastRange} Astral Imprisonment キャスト範囲
+
+DOTA_Tooltip_ability_special_bonus_unique_outworld_devourer_barrier: |-
+  -{s:bonus_AbilityCooldown}秒Objurgationクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_outworld_devourer_prison_duration: |-
+  +{s:bonus_prison_duration}秒Astral Imprisonment投獄時間
+
+DOTA_Tooltip_ability_special_bonus_unique_outworld_devourer_flux_restore: |-
+  +{s:bonus_mana_restore}% Essence Fluxマナ回復
 
 DOTA_Tooltip_ability_special_bonus_unique_broodmother_1: |-
   -{s:bonus_bat_bonus}秒 Insatiable Hunger中の基本攻撃時間
 
+DOTA_Tooltip_ability_special_bonus_unique_broodmother_2: |-
+  +{s:bonus_attack_damage} Incapacitating Biteボーナス攻撃力
+
 DOTA_Tooltip_ability_special_bonus_unique_broodmother_3: |-
   +{s:bonus_damage} Spawn Spiderling ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_broodmother_4: |-
+  +{s:bonus_miss_chance}% Incapacitating Biteスロー/ミス確率
 
 DOTA_Tooltip_ability_special_bonus_unique_broodmother_5: |-
   -{s:bonus_AbilityChargeRestoreTime}秒 Spin Web チャージ時間
 
+DOTA_Tooltip_ability_special_bonus_unique_broodmother_6: |-
+  +{s:bonus_lifesteal_pct}% Insatiable Hungerライフスティール
+
+DOTA_Tooltip_ability_special_bonus_unique_broodmother_7: |-
+  +{s:bonus_hp_bonus} Spiderling体力
+
+DOTA_Tooltip_ability_special_bonus_unique_broodmother_web_hpregen: |-
+  +{s:bonus_health_regen} Spin Web 体力自然回復
+
 DOTA_Tooltip_ability_special_bonus_unique_chen_1: |-
   +{s:bonus_AbilityCharges} Holy Persuasion最大ユニット数/チャージ
+
+DOTA_Tooltip_ability_special_bonus_unique_chen_2: |-
+  Hand of GodはChenのクリープを全回復
+
+DOTA_Tooltip_ability_special_bonus_unique_chen_2_description: |-
+  最初の回復で全回復し、継続回復も付与される。
+
+DOTA_Tooltip_ability_special_bonus_unique_chen_3: |-
+  +{s:bonus_attack_speed} Convert攻撃速度
+
+DOTA_Tooltip_ability_special_bonus_unique_chen_4: |-
+  +{s:bonus_health_min} Zealotユニット最低体力
+
+DOTA_Tooltip_ability_special_bonus_unique_chen_5: |-
+  +{s:bonus_damage_bonus}% Zealotユニットダメージ/スペル増幅
+
+DOTA_Tooltip_ability_special_bonus_unique_chen_8: |-
+  +{s:bonus_bonus_movement_speed}% Penitenceスロー
 
 DOTA_Tooltip_ability_special_bonus_unique_chen_9: |-
   Holy Persuasionはエンシェントクリープを対象にできる
@@ -28862,8 +29273,23 @@ DOTA_Tooltip_ability_special_bonus_unique_chen_9: |-
 DOTA_Tooltip_ability_special_bonus_unique_chen_10: |-
   Divine Favor グローバルオーラ
 
+DOTA_Tooltip_ability_special_bonus_unique_chen_11: |-
+  +{s:bonus_damage} Penitenceダメージ
+
 DOTA_Tooltip_ability_special_bonus_unique_chen_12: |-
   Hand of Godが強化ディスペルを与える
+
+DOTA_Tooltip_ability_special_bonus_unique_chen_divine_favor_healing: |-
+  +{s:bonus_heal_amp}% Divine Favor回復増幅
+
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_1: |-
+  +{s:bonus_damage} Entangleルート毎秒ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_1_Description: |-
+  Spirit BearのEntangling Clawsのルートにも適用する。
+
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_2: |-
+  +{s:bonus_duration}秒True Form効果時間
 
 DOTA_Tooltip_ability_special_bonus_unique_lone_druid_3: |-
   +{s:bonus_bonus_building_damage} Demolish 建造物アーマー減少
@@ -28873,6 +29299,9 @@ DOTA_Tooltip_ability_special_bonus_unique_lone_druid_4: |-
 
 DOTA_Tooltip_ability_special_bonus_unique_lone_druid_7: |-
   +{s:bonus_bonus_bear_hp} True FormとSpirit Bearの体力
+
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_8: |-
+  True Formに{s:bonus_bonus_slow_resistance}%スロー耐性
 
 DOTA_Tooltip_ability_special_bonus_unique_lone_druid_9: |-
   Entangle Claws クールダウン0秒
@@ -28886,11 +29315,65 @@ DOTA_Tooltip_ability_special_bonus_unique_lone_druid_11: |-
 DOTA_Tooltip_ability_special_bonus_unique_lone_druid_12: |-
   Entangle ディスアーム
 
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_entangle_cd: |-
+  -{s:bonus_AbilityCooldown}s Lone Druid Entangling Clawsクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_spirit_link_attack_speed: |-
+  +{s:bonus_bonus_attack_speed} Spirit Link攻撃速度
+
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_entangle_duration: |-
+  +{s:bonus_entangle_duration}秒Entangleルート時間
+
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_entangle_duration_Description: |-
+  Spirit BearのEntangling Clawsのルートにも適用する。
+
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_savage_roar_aoe: |-
+  +{s:bonus_radius} Savage Roar範囲
+
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_spirit_bear_damage_against_entangled: |-
+  +{s:bonus_bonus_damage_against_entangled}% Entangleユニットへのダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_spirit_bear_demolish: |-
+  +{s:bonus_bonus_building_damage}% Demolishボーナス建造物ダメージ
+
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_spirit_bear_return_channel: |-
+  -{s:bonus_AbilityChannelTime}秒Returnチャネリング時間
+
+DOTA_Tooltip_ability_special_bonus_unique_lone_druid_spirit_bear_return_cd: |-
+  Returnのクールダウンがなくなり、チャネリング時間が{s:bonus_AbilityChannelTime}秒少なくなる。
+
+DOTA_Tooltip_ability_special_bonus_unique_wisp: |-
+  +{s:bonus_hero_damage}% Spiritsダメージ
+
 DOTA_Tooltip_ability_special_bonus_unique_wisp_3: |-
   +{s:bonus_movespeed}% Tether 移動速度
 
+DOTA_Tooltip_ability_special_bonus_unique_wisp_4: |-
+  Tetherで繋がった味方と同時に攻撃 ({s:bonus_tether_attack_damage_pct}%ダメージ)
+
+DOTA_Tooltip_ability_special_bonus_unique_wisp_6: |-
+  -{s:bonus_AbilityCooldown}秒Relocateクールダウン
+
+DOTA_Tooltip_ability_special_bonus_unique_wisp_8: |-
+  Overchargeが{s:bonus_bonus_attack_speed}攻撃速度与える
+
+DOTA_Tooltip_ability_special_bonus_unique_wisp_9: |-
+  Overcharge中スローを受けない
+
+DOTA_Tooltip_ability_special_bonus_unique_wisp_10: |-
+  +{s:bonus_hp_regen}% Overcharge 最大体力自然回復ボーナス
+
 DOTA_Tooltip_ability_special_bonus_unique_wisp_11: |-
   +{s:bonus_slow}% Tether 移動速度/攻撃速度減少
+
+DOTA_Tooltip_ability_special_bonus_unique_wisp_overcharge_duration: |-
+  +{s:bonus_duration}秒Overcharge効果時間
+
+DOTA_Tooltip_ability_special_bonus_unique_wisp_relocate_delay: |-
+  -{s:bonus_cast_delay}秒Relocateキャスト遅延
+
+DOTA_Tooltip_ability_special_bonus_unique_techies: |-
+  +{s:bonus_damage} Blast Off!ダメージ
 
 DOTA_Tooltip_ability_special_bonus_unique_arc_warden_2: |-
   +{s:bonus_damage_per_second} Flux ダメージ
