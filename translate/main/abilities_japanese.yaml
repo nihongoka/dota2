@@ -16177,17 +16177,184 @@ DOTA_Tooltip_ability_visage_gravekeepers_cloak_Note0: |-
 DOTA_Tooltip_ability_visage_gravekeepers_cloak_Note1: |-
   範囲%radius%以内のFamiliarもGravekeeper's Cloakの現在のダメージ軽減を受ける。
 
+DOTA_Tooltip_ability_visage_gravekeepers_cloak_Note2: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_visage_gravekeepers_cloak_Note3: |-
+  ブレイクしても既存のスタックからのボーナスを無効にしない。
+
+DOTA_Tooltip_ability_visage_summon_familiars: |-
+  Summon Familiars
+
+DOTA_Tooltip_ability_visage_summon_familiars_Description: |-
+  Familiarを%familiar_count%体召喚する。<br>FamiliarはStone Formのアビリティを持つ。<br>Stone Fromを使うとFamiliarは石になって落下し、敵をスタンする。Stone From中のFamiliarは無敵状態になり、体力が急速に回復する。<br>Familiarは倒されると、多くのゴールドを落とす。
+
+  オルトキャストが可能で、Familiar達を%recall_duration%秒後にVisageの場所にてレポートさせるが、テレポート中Familiarは何もできない。
+
+DOTA_Tooltip_ability_visage_summon_familiars_recall: |-
+  Recall Familiar
+
+DOTA_Tooltip_ability_visage_summon_familiars_recall_Description: |-
+  %recall_duration%秒の遅延の後、FamiliarをVisageの元へ呼び戻すが、遅延待機中は攻撃も行動も行えなくなる。
+
+DOTA_Tooltip_ability_visage_summon_familiars_Facet_visage_sepulchre: |-
+  このアビリティがオルトキャストできるようになり、Familiarが%recall_duration%秒後にVisageの場所にテレポートするようになる。テレポート中Familiarは攻撃も行動もできない。
+
+DOTA_Tooltip_ability_visage_summon_familiars_Facet_visage_gold_assumption: |-
+  このアビリティがオルトキャストできるようになり、%recall_duration%秒後にFamiliarがVisageの場所にテレポートするようになる。テレポート中Visageは攻撃や行動ができない。
+
+DOTA_Tooltip_ability_visage_lurker: |-
+  Lurker
+
+DOTA_Tooltip_ability_visage_lurker_Description: |-
+  Visageが一定時間ダメージを受けてない間、アビリティのクールダウンが促進される。<br><br>%stack_gain_time%秒間ダメージ受けない毎にスタックが得られる。それぞれのスタックはクールダウンを%cooldown_speed_per_stack%%%促進させ、最大%max_stacks%スタックまで貯まる。スタックはダメージを受けると%linger_duration%秒かけて徐々に失われる。
+
+DOTA_Tooltip_ability_visage_lurker_Note0: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_visage_lurker_Note1: |-
+  ブレイクしても既存のスタックからのボーナスを無効にしない。
+
+DOTA_Tooltip_ability_visage_lurker_Note2: |-
+  すでにクールダウン状態のVisageのアビリティにも効果がある。
+
+DOTA_Tooltip_modifier_visage_lurker: |-
+  Lurker
+
+DOTA_Tooltip_modifier_visage_lurker_Description: |-
+  アビリティのクールダウンが%dMODIFIER_PROPERTY_TOOLTIP%%%促進されている。
+
+DOTA_Tooltip_ability_visage_summon_familiars_Note0: |-
+  Summon Familiarsをキャストすると今までいた全てのFamiliarは置き換えられる。
+
+DOTA_Tooltip_ability_visage_summon_familiars_Note1: |-
+  一定範囲以内のFamiliarはVisageのGravekeeper's CloakとGrave Chillのボーナスを受ける。
+
+DOTA_Tooltip_ability_visage_summon_familiars_familiar_base_movespeed: |-
+  FAMILIAR移動速度:
+
 DOTA_Tooltip_ability_visage_summon_familiars_familiar_attack_damage: |-
   Familiar 攻撃力:
+
+DOTA_Tooltip_ability_visage_summon_familiars_familiar_hp: |-
+  FAMILIAR体力:
+
+DOTA_Tooltip_ability_visage_summon_familiars_familiar_armor: |-
+  FAMILIARアーマー:
+
+DOTA_Tooltip_ability_visage_summon_familiars_familiar_bounty: |-
+  FAMILIAR落とすゴールド:
+
+DOTA_Tooltip_ability_visage_summon_familiars_familiar_attack_range: |-
+  FAMILIAR攻撃範囲:
+
+DOTA_Tooltip_ability_visage_summon_familiars_stone_form: |-
+  Stone Form
+
+DOTA_Tooltip_ability_visage_summon_familiars_stone_form_Description: |-
+  短い時間の後、Familiarは石になり地面を叩きつけ、周囲の全ての対象にダメージとスタンを与える。<br>そしてFamiliarは無敵になり、急速に体力を回復する。<br>%stone_duration%秒後にFamiliarは自動的にStone Formを終了する。<br><br>オルトキャストが可能で、FamiliarがStone Formになる場所を指定することができる。
+
+DOTA_Tooltip_ability_visage_summon_familiars_stone_form_stun_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_visage_summon_familiars_stone_form_stun_radius: |-
+  スタン範囲:
+
+DOTA_Tooltip_ability_visage_summon_familiars_stone_form_stun_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_visage_summon_familiars_stone_form_stone_duration: |-
+  石化時間:
+
+DOTA_Tooltip_ability_visage_summon_familiars_stone_form_hp_regen: |-
+  ボーナス回復:
+
+DOTA_Tooltip_ability_visage_stone_form_self_cast: |-
+  Stone Form
+
+DOTA_Tooltip_ability_visage_stone_form_self_cast_Description: |-
+  短い時間の後、最も近いFamiliarが石になり地面を叩きつけ、周囲の全ての対象にダメージとスタンを与える。<br>そしてFamiliarは無敵になり、急速に体力を回復する。<br>%stone_duration%秒後にFamiliarは自動的にStone Formを終了する。<br><br>オルトキャストが可能で、最も近いFamiliarがStone Formになる場所を指定できる。
+
+DOTA_Tooltip_ability_visage_stone_form_self_cast_stun_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_visage_stone_form_self_cast_stun_radius: |-
+  スタン範囲:
+
+DOTA_Tooltip_ability_visage_stone_form_self_cast_stun_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_visage_stone_form_self_cast_hp_regen: |-
+  ボーナス回復:
+
+DOTA_Tooltip_ability_visage_stone_form_self_cast_Note0: |-
+  Stone Formはディスペルできないが、スタンは強化ディスペルでディスペルできる。
+
+DOTA_Tooltip_ability_visage_silent_as_the_grave_Description: |-
+  Viageは地形を無視した移動ができるようになり、ボーナス移動速度を得る。  効果中に攻撃かスペルの発動を行うと、地形無視と移動速度の効果は失われるが、代わりにVisageとFamiliar達にも%bonus_duration%秒間攻撃ダメージのボーナスを与える。
+
+DOTA_Tooltip_ability_visage_silent_as_the_grave_scepter_Description: |-
+  移動速度、ダメージ、効果時間を増やす。VisageとFamiliar達は地形無視と共に透明化も獲得するようになる。
+
+DOTA_Tooltip_ability_visage_silent_as_the_grave_AbilityCooldown: |-
+  クールダウン:
+
+DOTA_Tooltip_ability_visage_silent_as_the_grave_flight_duration: |-
+  飛行時間:
+
+DOTA_Tooltip_ability_visage_silent_as_the_grave_bonus_damage: |-
+  %ボーナスダメージ:
 
 DOTA_Tooltip_ability_visage_silent_as_the_grave_movespeed_bonus: |-
   %ボーナス移動速度:
 
+DOTA_Tooltip_modifier_visage_silent_as_the_grave_bonus: |-
+  Silent as the Grave
+
+DOTA_Tooltip_modifier_visage_silent_as_the_grave_bonus_Description: |-
+  ボーナスダメージを得ている。
+
+DOTA_Tooltip_modifier_visage_silent_as_the_grave_passive: |-
+  Silent as the Grave
+
+DOTA_Tooltip_modifier_visage_silent_as_the_grave_passive_Description: |-
+  飛行中で、%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%ボーナス移動速度も得ている。
+
+DOTA_Tooltip_modifier_visage_grave_chill_buff: |-
+  Grave Chill
+
 DOTA_Tooltip_modifier_visage_grave_chill_buff_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加している。
 
+DOTA_Tooltip_modifier_visage_grave_chill_debuff: |-
+  Grave Chill
+
 DOTA_Tooltip_modifier_visage_grave_chill_debuff_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
+
+DOTA_Tooltip_modifier_visage_soul_assumption: |-
+  霊魂数
+
+DOTA_Tooltip_modifier_visage_soul_assumption_Description: |-
+  Soul Assumptionによってチャージされている霊魂の数。
+
+DOTA_Tooltip_modifier_visage_gold_assumption_delay: |-
+  Death Toll
+
+DOTA_Tooltip_modifier_visage_gold_assumption_delay_Description: |-
+  キルされた場合、相手にボーナスゴールドを与える。
+
+DOTA_Tooltip_modifier_visage_gravekeepers_cloak: |-
+  Gravekeeper's Cloak
+
+DOTA_Tooltip_modifier_visage_summon_familiars_stone_form_buff: |-
+  Stone Form
+
+DOTA_Tooltip_modifier_visage_gravekeepers_cloak_secondary: |-
+  Gravekeeper's Cloak
+
+DOTA_Tooltip_modifier_visage_silent_as_the_grave_Description: |-
+  移動速度が増加し、飛行している。
 
 DOTA_Tooltip_modifier_visage_armor_reduction: |-
   Corruption
@@ -16195,11 +16362,53 @@ DOTA_Tooltip_modifier_visage_armor_reduction: |-
 DOTA_Tooltip_modifier_visage_armor_reduction_Description: |-
   アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
 
+DOTA_Tooltip_modifier_visage_summon_familiars_recall: |-
+  Recall
+
+DOTA_Tooltip_modifier_visage_summon_familiars_recall_Description: |-
+  Visageによって呼び戻されている
+
+DOTA_Tooltip_modifier_visage_summon_familiars_stone_form_precastroot: |-
+  Stone Form
+
+DOTA_Tooltip_Facet_visage_sepulchre: |-
+  Sepulchre
+
+DOTA_Tooltip_Facet_visage_sepulchre_Description: |-
+  Grave Chillが対象の周囲のユニットにも影響を与えるようになり。更にVisageは自身の場所にFamiliarをテレポートできるようになる。
+
+DOTA_Tooltip_Facet_visage_faithful_followers: |-
+  Faithful Followers
+
+DOTA_Tooltip_Facet_visage_faithful_followers_Description: |-
+  Familiarが自動的にVisageについていくようになり、一緒に攻撃するようになる。
+
+DOTA_Tooltip_Facet_visage_gold_assumption: |-
+  Death Toll
+
+DOTA_Tooltip_Facet_visage_gold_assumption_Description: |-
+  Soul Assumptionのキルはボーナスゴールドを追加する。VisageはFamiliarをRecallできるようにもなる。
+
+DOTA_Tooltip_modifier_visage_summon_familiars_in_formation: |-
+  In Formation
+
+DOTA_Tooltip_modifier_visage_summon_familiars_in_formation_Description: |-
+  FamiliarはVisageの指示なしに攻撃や移動をすることができない。
+
+DOTA_Tooltip_ability_undying_decay: |-
+  Decay
+
 DOTA_Tooltip_ability_undying_decay_Description: |-
   Undyingは範囲内の全ての敵ヒーローからStrengthを奪い、基本ダメージを与えて敵のStrengthを自分のものにする。クリープに対しては%creep_damage_multiplier%倍のダメージを与える。
 
 DOTA_Tooltip_ability_undying_decay_Lore: |-
   生者の力は、死者の力を借りているに過ぎない。
+
+DOTA_Tooltip_ability_undying_decay_Note0: |-
+  Strength奪取は重複するが、ヒーローのStrengthを1未満にすることはできない。
+
+DOTA_Tooltip_ability_undying_decay_Note1: |-
+  Strength奪取効果はダメージを与える前に発生する。
 
 DOTA_Tooltip_ability_undying_decay_decay_damage: |-
   基本ダメージ:
@@ -16209,6 +16418,12 @@ DOTA_Tooltip_ability_undying_decay_str_steal: |-
 
 DOTA_Tooltip_ability_undying_decay_scepter_Description: |-
   Strength奪取量が増加する。
+
+DOTA_Tooltip_ability_undying_soul_rip: |-
+  Soul Rip
+
+DOTA_Tooltip_ability_undying_soul_rip_Description: |-
+  Undyingは付近にいる全てのユニットから体力を剥ぎ取り、味方を回復させるか敵にダメージを与える。Soul RipはTombstoneを回復させることもできる。
 
 DOTA_Tooltip_ability_undying_soul_rip_Lore: |-
   Undyingの前では、味方ですら絶望を感じる。
@@ -16222,6 +16437,30 @@ DOTA_Tooltip_ability_undying_soul_rip_Note1: |-
 DOTA_Tooltip_ability_undying_soul_rip_Note2: |-
   ゾンビを含む、スペル耐性を持つ味方はカウントする。
 
+DOTA_Tooltip_ability_undying_soul_rip_damage_per_unit: |-
+  ユニット毎のダメージ/回復:
+
+DOTA_Tooltip_ability_undying_soul_rip_max_units: |-
+  最大ユニット数:
+
+DOTA_Tooltip_ability_undying_soul_rip_radius: |-
+  RIP範囲:
+
+DOTA_Tooltip_ability_undying_soul_rip_tombstone_heal: |-
+  TOMBSTONE回復:
+
+DOTA_Tooltip_ability_undying_soul_rip_strength_share_percent: |-
+  %STR増加:
+
+DOTA_Tooltip_ability_undying_soul_rip_strength_share_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_undying_tombstone: |-
+  Tombstone
+
+DOTA_Tooltip_ability_undying_tombstone_Description: |-
+  墓石を指定地点に召喚する。Zombieが範囲内の全敵ユニットの隣に次々と生まれ、攻撃する。ZombieはDeathlustスキルを持ち、攻撃は対象にスローを与える。対象の体力が一定未満になると、Zombieの攻撃速度と移動速度が増加する。
+
 DOTA_Tooltip_ability_undying_tombstone_Lore: |-
   Dirgeは倒れた兄弟に死神のために戦おうと呼びかける。
 
@@ -16234,8 +16473,104 @@ DOTA_Tooltip_ability_undying_tombstone_Note1: |-
 DOTA_Tooltip_ability_undying_tombstone_Note2: |-
   最初の対象が死ぬか視界から外れた場合、ゾンビは死ぬ。
 
+DOTA_Tooltip_ability_undying_tombstone_hits_to_destroy_tooltip: |-
+  目盛り体力:
+
+DOTA_Tooltip_ability_undying_tombstone_duration: |-
+  TOMBSTONE効果時間:
+
+DOTA_Tooltip_ability_undying_tombstone_radius: |-
+  ZOMBIE発生範囲:
+
+DOTA_Tooltip_ability_undying_tombstone_zombie_interval: |-
+  ZOMBIE発生間隔:
+
+DOTA_Tooltip_ability_undying_tombstone_zombie_damage_tooltip: |-
+  ZOMBIEダメージ:
+
+DOTA_Tooltip_ability_undying_tombstone_zombie_deathstrike: |-
+  Deathlust
+
+DOTA_Tooltip_ability_undying_tombstone_zombie_deathstrike_Description: |-
+  攻撃が敵ユニットにスローを与える。攻撃を受けたユニットの体力が閾値未満になると、ゾンビの移動速度と攻撃速度は強化を受ける。
+
+DOTA_Tooltip_ability_undying_tombstone_zombie_deathstrike_health_threshold_pct: |-
+  %体力閾値割合:
+
 DOTA_Tooltip_ability_undying_tombstone_zombie_deathstrike_duration: |-
   スロー効果時間:
+
+DOTA_Tooltip_ability_undying_tombstone_zombie_deathstrike_bonus_move_speed: |-
+  %ボーナス移動速度:
+
+DOTA_Tooltip_ability_undying_tombstone_zombie_deathstrike_bonus_attack_speed: |-
+  ボーナス攻撃速度:
+
+DOTA_Tooltip_ability_undying_tombstone_shard_description: |-
+  味方ヒーローを対象にキャストして、1人までTombstoneの中に入れれるようになる。1度Tombstoneの中に入ると%tombstone_bunker_cd%秒間出られず、また出た後%tombstone_bunker_cd%秒間再び入ることが出来ない。ヒーローが中に入っている状態でTombstoneが破壊された場合、そのヒーローは%tombstone_stun_penalty%秒間のスタンを受ける。
+
+DOTA_Tooltip_ability_undying_bite: |-
+  Zombie Bite
+
+DOTA_Tooltip_ability_undying_bite_Description: |-
+  Undyingは対象に牙を突き立て、攻撃ダメージとボーナス物理ダメージを与え、与えたダメージに応じた量回復する。<br><br>ヒーローに噛みついた場合、対象を%zombie_duration%秒間Zombieに変身させる。ゾンビになった敵はメレーとなり、サイレンス、%zombie_slow%%%スロー、%zombie_damage_reduction%%%ダメージ減少を受ける。クリープに噛みついた場合は即死し、%creep_zombie_duration%秒間操作可能なZonbieとして生まれ変わる。
+
+DOTA_Tooltip_ability_undying_bite_Note0: |-
+  Zombie Biteは%bonus_attack_range%の攻撃範囲ボーナスを持つ。
+
+DOTA_Tooltip_ability_undying_bite_Note1: |-
+  Zombie Biteは必ず命中する。
+
+DOTA_Tooltip_ability_undying_bite_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_undying_bite_zombie_duration: |-
+  ヒーローZOMBIE効果時間:
+
+DOTA_Tooltip_ability_undying_bite_zombie_damage_reduction: |-
+  %ZOMBIEダメージ減少:
+
+DOTA_Tooltip_ability_undying_bite_zombie_slow: |-
+  %ZOMBIEスロー:
+
+DOTA_Tooltip_ability_undying_bite_creep_zombie_duration: |-
+  クリープZOMBIE効果時間:
+
+DOTA_Tooltip_modifier_undying_bite_zombie: |-
+  Zombie
+
+DOTA_Tooltip_modifier_undying_bite_zombie_Description: |-
+  ゾンビになっている。メレー化、サイレンス、%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%スロー、%dMODIFIER_PROPERTY_TOTALDAMAGEOUTGOING_PERCENTAGE%%%ダメージ減少を受けている。
+
+DOTA_Tooltip_ability_undying_ceaseless_dirge: |-
+  Ceaseless Dirge
+
+DOTA_Tooltip_ability_undying_ceaseless_dirge_description: |-
+  Undyingが死んだとき、即座に泉にリスポーンする。ゲーム開始時はクールダウン状態。リフレッシュできず、クールダウン減少の効果を受けない。
+
+DOTA_Tooltip_ability_undying_ceaseless_dirge_bonus_move_speed: |-
+  %移動速度:
+
+DOTA_Tooltip_ability_undying_ceaseless_dirge_bonus_attack_speed: |-
+  攻撃速度:
+
+DOTA_Tooltip_ability_undying_ceaseless_dirge_AbilityChannelTime: |-
+  チャネリング時間:
+
+DOTA_Tooltip_modifier_undying_ceaseless_dirge_buff: |-
+  Relentlessly Returning
+
+DOTA_Tooltip_modifier_undying_ceaseless_dirge_buff_Description: |-
+  すぐに泉にリスポーンする...
+
+DOTA_Tooltip_ability_undying_flesh_golem: |-
+  Flesh Golem
+
+DOTA_Tooltip_ability_undying_flesh_golem_Description: |-
+  Undyingは恐ろしい肉のゴーレムに変身し、その状態の間、Strengthの割合増加とボーナス移動速度を得て、攻撃時にスローとダメージ増幅を与えてTombstoneのZombieも1体出現させる。
+
+DOTA_Tooltip_ability_undying_flesh_golem_Facet_undying_rotting_mitts: |-
+  Flesh Golemに変身中に攻撃するとZombieが出現する。
 
 DOTA_Tooltip_ability_undying_flesh_golem_Lore: |-
   死んだ者の肉は、Dirgeの疫病の威力を増大させる。
@@ -16243,14 +16578,56 @@ DOTA_Tooltip_ability_undying_flesh_golem_Lore: |-
 DOTA_Tooltip_ability_undying_flesh_golem_damage_amp: |-
   %ダメージ増幅:
 
+DOTA_Tooltip_ability_undying_flesh_golem_slow: |-
+  %攻撃時スロー:
+
+DOTA_Tooltip_ability_undying_flesh_golem_slow_duration: |-
+  ダメージ増幅効果時間:
+
 DOTA_Tooltip_ability_undying_flesh_golem_movement_bonus: |-
   ボーナス移動速度:
+
+DOTA_Tooltip_ability_undying_flesh_golem_str_percentage: |-
+  %STR増加乗数:
+
+DOTA_Tooltip_modifier_undying_decay_buff_counter: |-
+  Decay
 
 DOTA_Tooltip_modifier_undying_decay_buff_counter_Description: |-
   %dMODIFIER_PROPERTY_TOOLTIP% Strength奪っている。
 
+DOTA_Tooltip_modifier_undying_decay_debuff_counter: |-
+  Decay
+
+DOTA_Tooltip_modifier_undying_decay_debuff_counter_Description: |-
+  %dMODIFIER_PROPERTY_TOOLTIP% Strengthを失っている。
+
+DOTA_Tooltip_modifier_undying_flesh_golem: |-
+  Flesh Golem
+
 DOTA_Tooltip_modifier_undying_flesh_golem_Description: |-
   Strengthが%dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS_PERCENTAGE%%%増加している。攻撃すると敵をスローし、時間経過でボーナスダメージを与える。
+
+DOTA_Tooltip_modifier_undying_flesh_golem_slow: |-
+  Flesh Golem Plague
+
+DOTA_Tooltip_modifier_undying_flesh_golem_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%遅くなり、全ての受けるダメージが増加する。
+
+DOTA_Tooltip_modifier_undying_tombstone_zombie_modifier: |-
+  Deathlust Slow
+
+DOTA_Tooltip_modifier_undying_tombstone_zombie_modifier_Description: |-
+  UndyingのZombieの攻撃は対象をスローにする。
+
+DOTA_Tooltip_modifier_undying_tombstone_zombie_deathstrike_slow_counter: |-
+  Deathlustスロー
+
+DOTA_Tooltip_modifier_undying_tombstone_zombie_deathstrike_slow_counter_Description: |-
+  UndyingのZombieにより%dMODIFIER_PROPERTY_TOOLTIP%%%スローされている。
+
+DOTA_Tooltip_modifier_undying_tombstone_zombie_deathlust: |-
+  Deathlust Frenzy
 
 DOTA_Tooltip_modifier_undying_tombstone_zombie_deathlust_Description: |-
   %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度と攻撃速度が増加している。
@@ -16258,11 +16635,119 @@ DOTA_Tooltip_modifier_undying_tombstone_zombie_deathlust_Description: |-
 DOTA_Tooltip_modifier_undying_tombstone_bunker_cooldown: |-
   Tombstone Bunker
 
+DOTA_Tooltip_modifier_undying_tombstone_bunker_cooldown_Description: |-
+  Tombstoneから出るまたは入ることが出来ない。
+
 DOTA_Tooltip_modifier_undying_tombstone_bunker_friendly: |-
   Tombstone Bunker
 
+DOTA_Tooltip_modifier_undying_tombstone_bunker_friendly_Description: |-
+  Tombstoneの中にいる。無敵だが、行動できない。
+
+DOTA_Tooltip_Facet_undying_ripped: |-
+  Ripped
+
+DOTA_Tooltip_Facet_undying_rotting_mitts: |-
+  Rotting Mitts
+
+DOTA_Tooltip_Facet_undying_ripped_Description: |-
+  Soul Ripを味方に使うと、UndyingのStrengthの割合分、その味方のStrengthが増加する。
+
+DOTA_Tooltip_Facet_undying_rotting_mitts_Description: |-
+  Flesh Golemに変身中に攻撃するとZombieが出現する。
+
+DOTA_Tooltip_modifier_undying_soul_rip_share_strength: |-
+  Ripped
+
+DOTA_Tooltip_modifier_undying_soul_rip_share_strength_Description: |-
+  UndyingのSoul Ripにより%fMODIFIER_PROPERTY_STATS_STRENGTH_BONUS% Strengthを得ている。
+
+DOTA_Tooltip_ability_undying_deathlust: |-
+  Deathlust
+
+DOTA_Tooltip_ability_undying_deathlust_Description: |-
+  UndyingかそのZombieが体力が%health_threshold_pct%%%未満の敵に攻撃したとき、UndyingとそのZombieは%bonus_move_speed%%%移動速度増加と%bonus_attack_speed%攻撃速度を攻撃の後に%duration%秒間獲得する。  Zombieに対しての移動速度増加は倍になる。
+
+DOTA_Tooltip_ability_rubick_telekinesis: |-
+  Telekinesis
+
+DOTA_Tooltip_ability_rubick_telekinesis_shard_description: |-
+  Telekinesisを自身または味方に使用可能になる。この場合、落下地点までの距離が%max_land_distance%長くなり、落下までの時間が%shard_teammate_throw_delay%秒に減少する。
+
+DOTA_Tooltip_ability_rubick_telekinesis_Note0: |-
+  対象が浮遊している間、Rubickは置き換えられたアビリティで対象が落ちる場所を指定することができる。
+
+DOTA_Tooltip_ability_rubick_telekinesis_Note1: |-
+  対象が叩きつけられても、その対象自体はスタンを受けない。
+
+DOTA_Tooltip_ability_rubick_telekinesis_land: |-
+  Telekinesis Land
+
+DOTA_Tooltip_ability_rubick_telekinesis_land_Description: |-
+  Telekinesisの終了時に対象が着地する場所を指定する。
+
+DOTA_Tooltip_ability_rubick_fade_bolt: |-
+  Fade Bolt
+
+DOTA_Tooltip_ability_rubick_fade_bolt_Description: |-
+  Rubickは敵ユニット間を跳ね回り、ダメージを与えて攻撃とスペルのダメージを減少させる強力な魔術エネルギーのストリームを作り出す。跳ねる毎にダメージは少なくなっていく。
+
+DOTA_Tooltip_ability_rubick_fade_bolt_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_rubick_fade_bolt_jump_damage_reduction_pct: |-
+  %跳ねる距離:
+
+DOTA_Tooltip_ability_rubick_fade_bolt_damage_reduction: |-
+  %ダメージ軽減:
+
+DOTA_Tooltip_ability_rubick_fade_bolt_duration: |-
+  デバフ時間:
+
+DOTA_Tooltip_ability_rubick_arcane_supremacy: |-
+  Arcane Supremacy
+
+DOTA_Tooltip_ability_rubick_arcane_supremacy_Description: |-
+  魔術に熟練したRubickはより長いキャスト範囲とボーナススペル増幅を得る。
+
+DOTA_Tooltip_ability_rubick_arcane_supremacy_Facet_rubick_arcane_accumulation: |-
+  スペルを発動するとそれ以降のスペルの効果範囲が一時的に増加する。
+
+DOTA_Tooltip_ability_rubick_arcane_supremacy_cast_range: |-
+  キャスト範囲:
+
 DOTA_Tooltip_ability_rubick_arcane_supremacy_spell_amp: |-
   %スペル増幅:
+
+DOTA_Tooltip_ability_special_bonus_unique_rubick_fade_bolt_attack_reduction: |-
+  +{s:bonus_attack_damage_reduction}% Fade Bolt攻撃力奪取
+
+DOTA_Tooltip_ability_special_bonus_unique_rubick_arcane_supremacy: |-
+  +{s:bonus_spell_amp}% Arcane Supremacyスペル増幅
+
+DOTA_Tooltip_ability_special_bonus_unique_rubick_fade_bolt_spell_reduction: |-
+  +{s:bonus_damage_reduction}% Fade Boltダメージ減少
+
+DOTA_Tooltip_ability_rubick_curiosity: |-
+  Curiosity
+
+DOTA_Tooltip_ability_rubick_curiosity_Description: |-
+  Rubickはレベルが上がるごとに%curiosity_per_level%のCuriosityスタックを獲得する。これは1つにつき%curiosity_attack_damage%基本ダメージと、%curiosity_modifier_amp%%%のバフとデバフ両方の増幅と、%curiosity_aoe_bonus%効果範囲ボーナスを与える。<br><br>Rubickの周囲%charge_radius%以内にいる敵ヒーローがアビリティを使っているところを見ても、%curiosity_duration%秒間持続する%curiosity_per_spell_cast%つのCuriosityスタックを獲得する。  敵ヒーローが死んだとき、その敵がRubickに与えたCuriosityがまだ存在し、直近%grace_period%秒以内にRubickがダメージを与えていた場合、Rubickは永続的な%curiosity_per_kill%つのCuriosityスタックを獲得する。
+
+DOTA_Tooltip_ability_rubick_curiosity_curiosity_permanent_gain: |-
+  獲得したCURIOSITY:
+
+DOTA_Tooltip_ability_rubick_curiosity_current_debuff_amp: |-
+  %バフ/デバフ増幅:
+
+DOTA_Tooltip_ability_rubick_curiosity_current_aoe_bonus: |-
+  効果範囲ボーナス:
+
+DOTA_Tooltip_modifier_rubick_curiosity: |-
+  Curiosity
+
+DOTA_Tooltip_modifier_rubick_curiosity_Description: |-
+  アビリティを使ったヒーローを倒して得たCuriosity。
 
 DOTA_Tooltip_ability_rubick_spell_steal_Note1: |-
   自身がAghanim's Shardを持っている場合、Aghanim's Shardの能力を盗む。
