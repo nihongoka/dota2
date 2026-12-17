@@ -3579,11 +3579,17 @@ DOTA_Tooltip_Facet_windrunner_tangled: |-
 DOTA_Tooltip_Facet_windrunner_tangled_Description: |-
   Shackleshotはより多くの敵に発動し、その数に応じたボーナスダメージももたらすようになる。
 
+DOTA_Tooltip_ability_lion_impale: |-
+  Earth Spike
+
 DOTA_Tooltip_ability_lion_impale_Description: |-
   地面から直線的な道筋に沿って岩石のスパイクが炸裂する。敵ユニットは空中に飛ばされ、落下時にスタンしてダメージを受ける。
 
 DOTA_Tooltip_ability_lion_impale_Lore: |-
   Demon Witchは悪魔の契約を行使し、地獄の亀裂を開く。
+
+DOTA_Tooltip_ability_lion_impale_Note0: |-
+  Spikeは秒速 %speed% 単位で移動する。
 
 DOTA_Tooltip_ability_lion_impale_Note1: |-
   スペルブロックとスペル反射を誘発させない。
@@ -3641,6 +3647,9 @@ DOTA_Tooltip_ability_lion_mana_drain_break_distance: |-
 
 DOTA_Tooltip_ability_lion_mana_drain_movespeed: |-
   %移動速度減少/ボーナス:
+
+DOTA_Tooltip_ability_lion_finger_of_death: |-
+  Finger of Death
 
 DOTA_Tooltip_ability_lion_finger_of_death_Description: |-
   敵ユニットを裏返し、甚大なダメージを与える。<br><br>Finger of Deathの発動後、Lionの拳は強化され、範囲%punch_attack_range%のクリーブ付きのメレー形態となり、ボーナス移動速度も得る。<br><br>Finger of Deathのダメージや拳の強化のダメージは、これで敵ヒーローを倒すたびに永続的に強化される。<br><br>オルトキャストすることでメレー形態にならないようにできる。
@@ -3857,6 +3866,9 @@ DOTA_Tooltip_ability_vengefulspirit_nether_swap_Note0: |-
 
 DOTA_Tooltip_ability_vengefulspirit_nether_swap_Note1: |-
   Vengeful Spiritと対象の近くの木は、スペルが唱えられると破壊される。
+
+DOTA_Tooltip_ability_vengefulspirit_nether_swap_Note2: |-
+  詠唱中のスペルはNether Swapにより中断される。
 
 DOTA_Tooltip_ability_vengefulspirit_nether_swap_damage_reduction_duration: |-
   シールド効果時間:
@@ -42938,6 +42950,9 @@ DOTA_Tooltip_ability_item_soul_booster_bonus_mana: |-
 
 DOTA_Tooltip_ability_item_soul_ring_Description: |-
   <h1>アクティブ: Sacrifice</h1>  %AbilityHealthCost%体力を消費することで%mana_gain%のマナを得る。効果は %duration% 秒間継続する.<br><br>もしマナ増加がマナプールを超えてしまう場合、マナプールを使用するより先に消費されるマナを作り出す。
+
+DOTA_Tooltip_ability_item_soul_ring_Note0: |-
+  効果時間内にマナが使われなかった場合、追加で得たマナは失われる。
 
 DOTA_Tooltip_ability_item_soul_ring_bonus_strength: |-
   +$str
