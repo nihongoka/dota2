@@ -31948,17 +31948,41 @@ DOTA_Spring2021_Quest_Nemestice_Plays_Description: |-
 DOTA_Spring2021_Quest_Nemestice_Wins_Name: |-
   Nemestice生まれ
 
+DOTA_Spring2021_Quest_Nemestice_Wins_Name_Week8: |-
+  正当なるNemesticeのネメシス
+
+DOTA_Spring2021_Quest_Nemestice_Wins_Description: |-
+  {s:current_tier_score}回Nemesticeで勝利する
+
 DOTA_Spring2021_Quest_Nemestice_Channels_Name: |-
   炎えていく
+
+DOTA_Spring2021_Quest_Nemestice_Channels_Description: |-
+  {s:current_tier_score}回Nemesticeの炎をチャネリングする
 
 DOTA_Spring2021_Quest_Nemestice_Gathers_Name: |-
   チャンネルの切り替え
 
+DOTA_Spring2021_Quest_Nemestice_Gathers_Description: |-
+  {s:current_tier_score}回地面に落ちているNemesticeの炎を拾う
+
 DOTA_Spring2021_Quest_Nemestice_MeteorKills_Name: |-
   チャージして準備完了
 
+DOTA_Spring2021_Quest_Nemestice_MeteorKills_Description: |-
+  Nemesticeのエンバーチャージ中に{s:current_tier_score}キルする
+
 DOTA_Spring2021_Quest_Nemestice_Towers_Name: |-
   強くなることは素晴らしい
+
+DOTA_Spring2021_Quest_Nemestice_Towers_Description: |-
+  Nemesticeゲームで{s:current_tier_score}回タワーを破壊する
+
+DOTA_Spring2021_Quest_Nemestice_Placeholder_Name: |-
+  Nemesticeの代替
+
+DOTA_Spring2021_Quest_Nemestice_Placeholder_Description: |-
+  Nemesticeの代替についての説明
 
 DOTA_Spring2021_Quest_Placeholder_Name: |-
   代替クエスト
@@ -32062,6 +32086,12 @@ DOTA_SeasonalItemReceived_ShardTitle: |-
 DOTA_SeasonalItemReceived_ShardSubtitle: |-
   Dota Plusシャードを使って限定セットやヒーローレリックをアンロックしよう！
 
+DOTA_SeasonalItemReceived_ConsumableItemChargesText: |-
+  {d:quantity}x {g:dota_item_name:item_def}
+
+DOTA_SeasonalItemReceived_ConsumableItemChargesTitle: |-
+  {s:event_name}の消耗アイテムを獲得しました！
+
 DOTA_SeasonalItemReceived_SteamPackageTitle: |-
   Steamでゲームをアンロックしました！
 
@@ -32118,6 +32148,9 @@ DOTA_PlusPickBanWinStats_PickPercent: |-
 
 DOTA_PlusPickBanWinStats_WinPercent: |-
   勝率
+
+DOTA_PlusPickBanWinStats_BanPercent: |-
+  BAN率
 
 DOTA_PlusPickBanWinStats_Header: |-
   直近8週間のトレンド
@@ -32635,6 +32668,9 @@ DOTA_DPC_VersatilityStat: |-
 DOTA_DPC_TopHeroes: |-
   過去4ヶ月で最も成功しているヒーロー
 
+DOTA_DPCLeagueName: |-
+  {s:league_name}
+
 DOTA_DPCTeams_SupporterClub: |-
   サポータークラブ
 
@@ -32751,6 +32787,60 @@ DOTA_CoachFriend_RejectFailed: |-
 
 DOTA_PlayerMatchSurvey_Title: |-
   試合は楽しめましたか？
+
+DOTA_PlayerMatchSurvey_Desc: |-
+  1つ選んでください。この回答は、あなたにより良いマッチを提供するために役立たれます。
+
+DOTA_PlayerMatchSurvey_Submitted: |-
+  フィードバックしてくれてありがとう!
+
+DOTA_PlayerMatchSurvey_Skip: |-
+  スキップ
+
+DOTA_PlayerMatchSurveyPostGame_PlayerMatchSurvey: |-
+  マッチ品質
+
+DOTA_PlayerMatchSurvey_Positive_Title: |-
+  もちろん!
+
+DOTA_PlayerMatchSurvey_Positive_Teamwork: |-
+  チームの連携が良かった
+
+DOTA_PlayerMatchSurvey_Positive_MatchBalance: |-
+  いい試合だった
+
+DOTA_PlayerMatchSurvey_Positive_TeamBehavior: |-
+  味方が友好的だった
+
+DOTA_PlayerMatchSurvey_Positive_IndividualPerformance: |-
+  うまくプレイできた
+
+DOTA_PlayerMatchSurvey_Positive_HeroChoice: |-
+  ヒーローの選択が良かった
+
+DOTA_PlayerMatchSurvey_Positive_Comeback: |-
+  逆転勝利した
+
+DOTA_PlayerMatchSurvey_Negative_Title: |-
+  あんまり。
+
+DOTA_PlayerMatchSurvey_Negative_Teamwork: |-
+  チームの連携が取れなかった
+
+DOTA_PlayerMatchSurvey_Negative_MatchBalance: |-
+  ボロ負けした
+
+DOTA_PlayerMatchSurvey_Negative_TeamBehavior: |-
+  失礼な味方がいた
+
+DOTA_PlayerMatchSurvey_Negative_IndividualPerformance: |-
+  うまく自分のヒーローを使えなかった
+
+DOTA_PlayerMatchSurvey_Negative_HeroChoice: |-
+  ヒーロー選択が良くなかった
+
+DOTA_PlayerMatchSurvey_Negative_Smurf: |-
+  初心者狩りが試合にいた
 
 DOTA_ClipBuilder_RangeSliderFillTooltip: |-
   クリップの長さ: {d:duration_seconds}秒
@@ -32878,6 +32968,9 @@ DOTA_Collectors_Cache_Vote_Downvoted: |-
 DOTA_Collectors_Cache_Vote_Learn: |-
   今すぐ投票
 
+DOTA_Collectors_2024_Cell_Description: |-
+  16個の新しいヒーローセット。期間限定で購入可能です。
+
 DOTA_Collectors_Cache_2024_Crownfall_Discounts_Message: |-
   クラウンフォールストアで<b>割引 & バンドル</b>が利用可能。
 
@@ -32940,6 +33033,9 @@ DOTA_TI10_CollectorsCache_2_Treasure_2: |-
 
 DOTA_TI10_CollectorsCache_2_Treasure_3: |-
   14 トレジャー
+
+DOTA_SplashAd_Nemestice2021_CollectorsCache_Title: |-
+  Nemestice 2021 コレクターズキャッシュ
 
 DOTA_SplashAd_Nemestice2021_CollectorsCache_Exclusive_Header: |-
   新しいトレジャー
@@ -33049,8 +33145,20 @@ DOTA_Plus_Fall2023_Update_Title: |-
 DOTA_Plus_Fall2023_Update_Desc: |-
   新しいシーズンクエストがDota Plusに登場しました。
 
+DOTA_FoundNeutralItem_ItemTier: |-
+  <span class="TierLabel">ティア{d:tier_number}</span> 中立アイテム
+
 DOTA_FoundNeutralItem_ItemTierCount: |-
   <span class="TierFound">[{d:tier_item_count} / {d:tier_item_max_count}発見済]</span>
+
+DOTA_FoundNeutralItem_FoundBy: |-
+  作成者: {g:dota_player_name:nh:nc:nt:player_id}
+
+DOTA_NeutralItemTier: |-
+  <span class="TierLabel">ティア{d:neutral_item_tier_number}</span> 中立アイテム
+
+DOTA_NeutralItemTierToast_Header: |-
+  <span class="TierLabel">ティア{d:tier_number}</span> 中立アイテム
 
 DOTA_NeutralItemTierToast_FoundLine: |-
   {d:tier_item_count} / {d:tier_item_max_count} 発見済
@@ -33103,8 +33211,29 @@ DOTA_TeamNeutralItemState_NotYours: |2-
 DOTA_TeamNeutralItems_Hint: |-
   <span class="ShortcutLabel">Altキー+クリック</span> でチームメイトにアイテムを要求する。
 
+DOTA_TeamNeutralItems_ViewAll: |-
+  すべての中立アイテムを見る
+
+DOTA_TeamNeutralItems_ViewTeam: |-
+  チームの中立アイテムを見る
+
+DOTA_TeamNeutralItems_ViewCrafting: |-
+  チームの中立クラフトを見る
+
+DOTA_TeamNeutralItems_Enhancements: |-
+  中立エンチャント
+
+DOTA_NeutralItemSlot_Title: |-
+  中立アイテムスロット
+
+DOTA_NeutralItemSlot_Description: |-
+  ここに装備した中立アイテムのみ使用できます。
+
 DOTA_NeutralItemSlot_TimeTip: |-
   このティアのアイテムがドロップするようになる試合時間
+
+DOTA_EmoticonReward: |-
+  絵文字 {s:emoticon_text}
 
 DOTA_BattlePass_Reward: |-
   新しいバトルパスの報酬をアンロックしました！
@@ -33836,6 +33965,9 @@ DOTA_Guilds_RequiredRank_None: |-
 DOTA_GuildChallengeDesc_Deward: |-
   Observer Wardを<span class='ChallengeValue'>%s1</span>本デワードする。
 
+DOTA_GuildChallengeDesc_Creep_Kills_By_Controlled_Units: |-
+  <span class='ChallengeValue'>支配下のユニット</span>でクリープを<span class='ChallengeValue'>%s1</span>体キルする。
+
 DOTA_GuildChallengeDesc_KillFromInvis: |-
   透明状態から敵ヒーローを<span class='ChallengeValue'>%s1</span>体キルする。
 
@@ -34028,6 +34160,9 @@ DOTA_Settings_Tooltip_AnonymousMode: |-
 DOTA_GuildSearch_AnonymousMode_header: |-
   現在匿名モード
 
+DOTA_GuildSearch_AnonymousMode_body: |-
+  現在匿名モードです。検索によってフレンドではないユーザーのアバター、ギルド名、ギルドタグが表示されます。   続行しますか？
+
 DOTA_GuildSearch_AnonymousMode_error: |-
   匿名モードが有効です。 結果は表示されません。
 
@@ -34061,6 +34196,9 @@ DOTA_RewardTooltip_ArcaneFragments: |-
 dota_page_match_details_ti10_event_game_store: |-
   祝福を受け取る
 
+DOTA_BattlePassPostGame_EventGameProgress_2021: |-
+  Nemesticeイベント
+
 DOTA_BattlePassPostGame_EventGameNemestice_WeeklyCap: |-
   1週間のバトルポイント
 
@@ -34069,6 +34207,15 @@ DOTA_BattlePassPostGame_EventGameNemestice_WeeklyProgress: |-
 
 dota_chatwheel_header_nemestice_sounds: |-
   ネメティス2021サウンド
+
+dota_chatwheel_header_nemestice_sounds_desc: |-
+  これらはNemestice 2021期間内限定の報酬です。
+
+dota_chatwheel_header_nemestice_sprays: |-
+  Nemestice 2021スプレー
+
+dota_chatwheel_header_nemestice_sprays_desc: |-
+  地形に自分の足跡を残そう！Nemestice 2021バトルパスをお持ちの方のみご利用いただけます。
 
 dota_chatwheel_header_ti2021_caster_voice_lines: |-
   The International 2021 キャスターライン
@@ -34153,6 +34300,9 @@ DOTA_TI10_EventGame_EarnedBattlePoints: |-
 
 DOTA_TI10_EventGame_EarnedArcaneFragments: |-
   魔法の欠片
+
+DOTA_TI10_EventGame_PlayMenu_SelectDifficuly: |-
+  難易度を選択:
 
 DOTA_TI10_EventGame_PlayMenu_BlessingsTree: |-
   スキルツリーを表示
@@ -34890,8 +35040,14 @@ DOTA_Plus_ItemAssistant_Title: |-
 DOTA_Plus_ItemAssistant_Instructions: |-
   左クリックでクイックバイに追加。<br />右クリックで購入。
 
+DOTA_Plus_NeutralItemAssistant_Title: |-
+  中立アイテムの提案
+
 DOTA_Plus_NeutralItemAssistant_Instructions: |-
   クリックでアイテムを受け取れます。
+
+DOTA_Plus_NeutralItemAssistant_Help: |-
+  クリックしてDota Plusによる中立アイテムの提案を見る。
 
 DOTA_SeasonalTreasure: |-
   <span class="BoldTitle">Dota Plus</span> 季節限定トレジャー
@@ -34937,6 +35093,12 @@ DOTA_PlusSeason_SeasonSpring2022_Name: |-
 
 DOTA_PlusSeason_SeasonSpring2022_Quests: |-
   2022 春シーズンクエスト
+
+DOTA_PlusSeason_SeasonSpring2022_Subtitle: |-
+  2022年6月8日春シーズン終了まで。
+
+DOTA_PlusSeason_SeasonSpring2022_TreasureDescription: |-
+  2022年6月8日春シーズン終了までの限定販売。
 
 DOTA_PlusSeason_SeasonSummer2022_Name: |-
   2022年夏シーズン
@@ -35073,6 +35235,9 @@ DOTA_Item_Has_Gems: |-
 DOTA_ManageProInfo_Header: |-
   プロ情報とチーム
 
+DOTA_ManageProInfo_Button: |-
+  公式情報とチームを管理する
+
 DOTA_DDB_Watch: |-
   観戦する
 
@@ -35136,11 +35301,17 @@ DOTA_Frontpage_NPX_NFPageLink: |-
 DOTA_Frontpage_NPX_CellTitle: |-
   新機能
 
+DOTA_Ability_Movie_Label: |-
+  カスタムアビリティエフェクト
+
 DOTA_Immortal_Movie_Label: |-
   イモータルアビリティエフェクト
 
 DOTA_Emblem_Movie_Label: |-
   エンブレムエフェクト
+
+DOTA_Treasure_KeyPurchase: |-
+  キーを購入する:
 
 diretide2020_game_info_dont_show_again: |-
   今後は表示しない
@@ -35372,6 +35543,9 @@ DOTA_Overwatch_Case_Help_1: |-
 DOTA_Overwatch_Case_Help_2_Title: |-
   チート/ハッキング、嫌がらせ、疑わしい行為、などのフラグが立てられている場合があります。
 
+DOTA_Overwatch_Case_Help_2: |-
+  <b>チート/ハッキング:</b> スクリプトやチートを使って不正行為をしているプレイヤーに警戒してください。<br><br><b>嫌がらせ:</b> 利敵行為やアビリティの悪用など、他のプレイヤーに対して悪影響を及ぼす行為をしているプレイヤーに警戒してください。<br><br><b>疑わしい行為:</b> このマーカーは両方が混在している可能性があります。
+
 DOTA_Overwatch_Case_Help_3_Title: |-
   マークされたセッションを確認した後、「判定を提出」をクリックして審議を確定させます。
 
@@ -35380,6 +35554,9 @@ DOTA_Overwatch_Case_Help_3: |-
 
 DOTA_Overwatch_Convict_Error_Header: |-
   判定を提出に失敗
+
+DOTA_Overwatch_Convict_Error_Body: |-
+  判定の送信中にエラー ({d:error_code}) が発生しました。再度試してください。
 
 DOTA_Overwatch_Convict_Success_Header: |-
   判定が提出されました
@@ -35489,6 +35666,9 @@ npc_dota_hero_axe_npedesc1: |-
 npc_dota_hero_beastmaster_npedesc1: |-
   狩りを助けるビーストを召喚する
 
+npc_dota_hero_brewmaster_npedesc1: |-
+  別々のスキルを持った4体のスピリットに分身する
+
 npc_dota_hero_bristleback_npedesc1: |-
   敵に背を向けているとダメージが軽減される
 
@@ -35500,6 +35680,9 @@ npc_dota_hero_chaos_knight_npedesc1: |-
 
 npc_dota_hero_rattletrap_npedesc1: |-
   フックショットで敵に突っ込む
+
+npc_dota_hero_doom_bringer_npedesc1: |-
+  単体の敵のスペルの発動と回復封じる
 
 npc_dota_hero_dragon_knight_npedesc1: |-
   強力な遠距離のドラゴンに変身する
@@ -35680,6 +35863,9 @@ npc_dota_hero_templar_assassin_npedesc1: |-
 
 npc_dota_hero_terrorblade_npedesc1: |-
   強力な遠距離攻撃のデーモンに変身する
+
+npc_dota_hero_troll_warlord_npedesc1: |-
+  遠距離攻撃と近接攻撃を自在に切り替える
 
 npc_dota_hero_ursa_npedesc1: |-
   攻撃する度、より多くのダメージを与える
@@ -35878,6 +36064,9 @@ item_overwhelming_blink_npedesc: |-
 
 item_swift_blink_npedesc: |-
   アクティブ: 近くの場所にテレポートしてより多くのダメージを与える
+
+item_arcane_blink_npedesc: |-
+  アクティブ: 近くの場所にテレポートして体力とマナを回復する
 
 item_blades_of_attack_npedesc: |-
   攻撃速度ボーナス
@@ -36128,6 +36317,9 @@ DOTA_NPH_TierInfo: |-
 DOTA_NPH_TierDesc_1: |-
   ティア1 <span class='ObjectivesSectionTitle'>- そうして君はヒーローに...</span>
 
+npe_wizard_learn_tier_one_intro: |-
+  5人のヒーロー、マップ、そして夢。
+
 npe_wizard_learn_tier_one_desc: |-
   まずは基本的なことから。ゲームの重要な仕組みとコンセプトを学ぶための特訓を始めましょう。
 
@@ -36206,6 +36398,9 @@ DOTA_ScenarioType_Coach: |-
 DOTA_Scenario_IntroVideo: |-
   これが Dota
 
+npe_wizard_learn_feature_video: |-
+  読むのにはうんざりですか？これは絵を読むようなものです。私はこれを「視聴」と呼んでいます。
+
 DOTA_Scenario_Tutorial: |-
   基本の仕組み
 
@@ -36251,14 +36446,23 @@ DOTA_Scenario_Roshan: |-
 DOTA_Scenario_Glossary: |-
   用語集を見よう
 
+npe_wizard_learn_feature_glossary: |-
+  もし質問があって、まだ私が答えていない場合は、こちらをご覧ください。
+
 DOTA_Scenario_Spectate: |-
   試合を観戦しよう
+
+npe_wizard_learn_feature_watch_game: |-
+  見て学びましょう。他のプレイヤーを見ることで、たくさんの新しい戦略を得ることができます。
 
 DOTA_Scenario_LastHit: |-
   ラストヒット
 
 DOTA_Scenario_Invisibility: |-
   透明を看破
+
+DOTA_Scenario_Stacking: |-
+  中立クリープのスタック
 
 DOTA_Scenario_Pulling: |-
   クリープをプルする
@@ -36495,6 +36699,9 @@ DOTA_Glossary_Advanced_AcquisitionRange_Desc: |-
 DOTA_Glossary_Advanced_AttackPriority: |-
   攻撃優先度
 
+DOTA_Glossary_Advanced_AttackPriority_Desc: |-
+  敵クリープは攻撃範囲に複数のユニットがいる場合、次の優先順位で攻撃する: ヒーロー、他のクリープ、シージクリープ、建造物、ワード、クーリエ。
+
 DOTA_Glossary_Advanced_CreepAggro: |-
   クリープアグロ
 
@@ -36510,6 +36717,9 @@ DOTA_Glossary_Advanced_TowerAggro: |-
 DOTA_Glossary_Advanced_TowerAggro_Desc: |-
   タワーは攻撃対象を選択するときにクリープと似た振る舞いをする。範囲{s:DOTA_UNIT_ANGER_RADIUS}いないのヒーローがタワーを攻撃した場合、タワーは攻撃対象をヒーローに切り替えるが、この時ヒーローは味方ユニットを攻撃しようとすることでタワーのターゲットをそらすことが出来る。この時、タワーに近い味方ユニットがいる場合、そのユニットにターゲットを変更する。
 
+DOTA_Glossary_Advanced_NeutralCreepAggro: |-
+  中立アグロ
+
 DOTA_Glossary_Advanced_NeutralCreepAggro_Desc: |-
   中立クリープに対するアグロはよりシンプルである。ユニットがダメージを与えた場合、そのユニットを一定時間（クリープごとに異なる）追いかけて攻撃するようになる。昼時間では、ヒーローまたはプレイヤーが操作するユニット（クーリエを除く）が、中立クリープの周囲{d:DOTA_NEUTRAL_CREEP_AGGRO_RANGE}以内に入るとターゲットとなる。
 
@@ -36524,6 +36734,12 @@ DOTA_Glossary_Items_ShopItems: |-
 
 DOTA_Glossary_Items_ShopItems_Description: |-
   アイテムはゲームにおいてとても重要な要素であり、ヒーローに属性ボーナスや特別な能力を与えてくれます。マップ上の複数のショップで、ゴールドを消費してアイテムを購入することができます。基本的なアイテムを組み合わせて上位のアップグレードを行うことができますが、その多くにはレシピが必要です。ヒーローはインベントリに6つのメインアイテムスロット、3つのバックパックスロット、さらに6つのスタッシュを持っています。また、プレイヤーはクーリエに購入したアイテムを配達させることができます。
+
+DOTA_Glossary_Items_NeutralItems_Description: |-
+  ヒーローは中立アイテムを使うことができる。これは購入できない特殊なアイテムで、Madstoneをクラフトすることで入手できる。中立キャンプを狩りきることでMadstoneを自身に2つとランダムな味方に1つ入手する。十分貯まったら独自の組み合わせのアーティファクトとエンチャントを選んで、戦況に応じたアイテムを入手できる。普通のアイテムとは違い、中立アイテムは破壊できない。それぞれのプレイヤーは1つだけ専用の中立アイテムスロットを持っている。
+
+DOTA_Glossary_Items_NeutralItems: |-
+  中立アイテム
 
 DOTA_Glossary_Items_Inventory: |-
   インベントリ
@@ -36542,6 +36758,13 @@ DOTA_Glossary_Items_Inventory_BackpackSlots: |-
 
 DOTA_Glossary_Items_Inventory_BackpackSlots_Desc: |-
   各ヒーローは{d:DOTA_ITEM_BACKPACK_SIZE}つのバックパックスロットを持っている。メインインベントリがいっぱいになると、アイテムは自動的にバックパックのスロットに入る。ヒーローはバックパック内のアイテムを持ち運ぶことはできるが、アクティブにはならず、使用することはできない。
+
+DOTA_Glossary_Items_Inventory_NeutralItemSlot: |-
+  中立アイテム
+  スロット
+
+DOTA_Glossary_Items_Inventory_NeutralItemSlot_Desc: |-
+  各ヒーローは中立アイテムを装備するための専用スロットを1つ持っている。中立アイテムをクラフトしたときにこのスロットが空ならば自動的に入る。新しく中立アイテムを手に入れた時、既存のものと入れ替わる。
 
 DOTA_Glossary_Items_Inventory_TownPortalScrollSlot: |-
   タウンポータル
@@ -36718,11 +36941,17 @@ DOTA_Glossary_IntroLanes_LastHits: |-
 DOTA_Glossary_IntroLanes_Towers: |-
   各レーンには間隔を置いて3つの強力なタワーが設置されており、近づいた敵ヒーローやクリープを自動的に攻撃します。
 
+DOTA_Glossary_IntroLanes_Neutrals: |-
+  レーンクリープに加えて、マップ上の様々な場所に中立クリープキャンプがあり、中立クリープを倒すことででゴールドや経験値、特別な中立アイテムを獲得することができます。
+
 DOTA_Glossary_Level_Header: |-
   ユニットレベル
 
 DOTA_Glossary_Level_Intro: |-
   ヒーローはレベル1から始まり、クリープや他のヒーローを倒すことで経験値を獲得して最大レベル30まで上げることができます。レベルは、あるヒーローが他のヒーローよりも強いかどうかを判断する最も簡単な指標です。
+
+DOTA_Glossary_Level_Points: |-
+  レベルが上がるごとにスキルポイントを獲得し、新しいアビリティを習得したり、習得済みのアビリティや属性をレベルアップすることができます。また、特定のレベルに到達すると新しいタレントを習得することができます。タレントを習得するのにスキルポイントは必要ありません。
 
 DOTA_Glossary_Level_AttributeGain: |-
   レベルが上がるごとにStrength、Agility、Intelligenceが増加します。いくつかのヒーローは他のヒーローよりも多く属性を獲得し、ゲームの進行とともに強くなっていきます。
@@ -36741,6 +36970,9 @@ DOTA_Glossary_Gold_HeroBounty: |-
 
 DOTA_Glossary_Gold_KillStreak: |-
   連続キル中の敵を倒すと、連続キルの長さに比例した追加のボーナスゴールドを獲得できます。
+
+DOTA_Glossary_Gold_BountyRunes: |-
+  バウンティルーンは、各チームのジャングルで4分ごとに出現し、チームの誰かが拾うとチームの各プレイヤーにゴールドが与えられる。
 
 DOTA_Glossary_Experience_Header: |-
   経験値
@@ -36846,6 +37078,9 @@ DOTA_Glossary_PureDamage_Desc: |-
 
 DOTA_Glossary_Damage_Armor: |-
   アーマー
+
+DOTA_Glossary_Damage_Armor_Desc: |-
+  アーマー(物理耐性とも呼ばれる)はユニットから受けた物理ダメージを軽減する。アーマーが高いほど、受ける物理ダメージが軽減される。すべてのヒーローは基本アーマーを持っており、アイテムやタレント、Agilityによって増加する。 アーマーを減少させるアビリティやエフェクトによってアーマー値がマイナスになった場合、受ける物理ダメージは増加する。<child id="ArmorTooltip">
 
 DOTA_Glossary_Damage_ArmorTooltip: |-
   ダメージの変化率の方程式: {s:DOTA_ARMOR_CONSTANT} × アーマー値 / ( 1 + {s:DOTA_ARMOR_CONSTANT} × アーマー値 )
@@ -37075,6 +37310,12 @@ DOTA_Glossary_Map_Structures_Ancient: |-
 DOTA_Glossary_Map_Structures_Ancient_Desc: |-
   敵のベースの中央にあるエンシェントを破壊する事こそが唯一の勝利条件である。エンシェントは緩やかなHP自然回復をもつが、防衛能力を持たないため、すべてのコストを割いてでも守らなければならない。
 
+DOTA_Glossary_Map_Structures_Shrine_Of_Wisdom: |-
+  ウィズダムの神殿
+
+DOTA_Glossary_Map_Structures_Shrine_Of_Wisdom_Desc: |-
+  ウィズダムの神殿はマップの左右の端に配置されている。それぞれの神殿は7分ごとに起動可能になる。ヒーローが近くに立ち続けると起動し、そのヒーローとそのヒーロー以外のチーム内で一番レベルが低いヒーローの2体に経験値を与える。
+
 DOTA_Glossary_Map_Structures_Towers: |-
   タワー
 
@@ -37126,8 +37367,14 @@ DOTA_Glossary_Map_Structures_Barracks: |-
 DOTA_Glossary_Map_Structures_Barracks_Melee: |-
   メレー
 
+DOTA_Glossary_Map_Structures_Barracks_Melee_Desc: |-
+  レーンのメレークリープをスポーンする。破壊されると、敵側のレーンからスーパーメレークリープがスポーンするようになる。  ラストヒットしたプレイヤーは{d:DOTA_BARRACKS_BOUNTY_GOLD}ゴールド獲得でき、破壊する事で各プレイヤーは{d:DOTA_MELEE_BARRACKS_GOLD_PER_PLAYER}ゴールド獲得する。
+
 DOTA_Glossary_Map_Structures_Barracks_Ranged: |-
   レンジ
+
+DOTA_Glossary_Map_Structures_Barracks_Ranged_Desc: |-
+  レーンのレンジクリープをスポーンする。破壊されると、敵側のレーンからスーパーレンジクリープがスポーンするようになる。ラストヒットしたプレイヤーは{d:DOTA_BARRACKS_BOUNTY_GOLD}ゴールド獲得でき、破壊する事で各プレイヤーは{d:DOTA_RANGED_BARRACKS_GOLD_PER_PLAYER}ゴールド獲得する。
 
 DOTA_Glossary_Map_Structures_BackdoorProtection: |-
   Backdoor Protection
@@ -37189,6 +37436,9 @@ DOTA_Glossary_Map_Runes: |-
 DOTA_Glossary_Map_Runes_Bounty: |-
   バウンティルーン
 
+DOTA_Glossary_Map_Runes_Bounty_Desc: |-
+  0分になると、川とジャングルにバウンティルーンが出現します。以後{f:1:DOTA_BOUNTY_RUNE_GOLD_INCREASE_PER_MINUTE}分毎に、ジャングルのみにバウンティルーンが出現します。バウンティルーンを取ると、各プレイヤーは{d:DOTA_BOUNTY_RUNE_INITIAL_GOLD}ゴールド (試合時間に応じて毎分{d:DOTA_BOUNTY_RUNE_GOLD_INCREASE_PER_MINUTE}ゴールド増加) 獲得します。
+
 DOTA_Glossary_Map_Runes_Power: |-
   パワールーン
 
@@ -37204,8 +37454,17 @@ DOTA_Glossary_Map_Roshan_Desc: |-
 DOTA_Glossary_Map_Roshan_Aegis_Desc: |-
   Roshanを倒すと必ずAegis of the Immortalをドロップします。
 
+DOTA_Glossary_Map_Roshan_Cheese_Desc: |-
+  2回目以降のRoshanを倒すとRoshan's Bannerをドロップする。
+
+DOTA_Glossary_Map_Roshan_Shards_Desc: |-
+  3回目以降のRoshanを倒すと、CheeseとRefresher Shardもドロップする。
+
 DOTA_Glossary_Map_Tormentor: |-
   トーメンター
+
+DOTA_Glossary_Map_Tormentor_Desc: |-
+  トーメンターはRadiantとDireのセーフレーンの近くにある強力な魔法の建造物です。強力なシールドとダメージ反射アビリティを持ち、破壊する事で強力な消費アイテムを獲得することができます。破壊されるとトーメンターは10分後に復活します。
 
 DOTA_Glossary_Teamwork: |-
   チームワーク
@@ -37458,6 +37717,9 @@ DOTA_Glossary_Search_Item: |-
 DOTA_Glossary_Search_ItemAbbreviations: |-
   アイテム: <b>%s1</b> (略称 "%s2")
 
+DOTA_ContextualTips_LowHealthTooLong_Text: |-
+  体力が少なくなってきたら、TangoやSalveを使うか、泉に戻って死なないようにしましょう。
+
 DOTA_ContextualTips_TangoShare_Text: |-
   体力が必要な味方にTangoをあげることができます。
 
@@ -37647,6 +37909,11 @@ DOTA_TeamFanContent_SupportersClub: |-
 DOTA_TeamFanContent_TeamPerksTitle: |-
   期間限定のチーム特典
 
+DOTA_TeamFanContent_TeamPerksText: |-
+  チームの絵文字、スプレー、ローティング画面、チャットホイールラインは永久的に使用可能で、その他の特典はイベント終了時まで使用可能です。クラブメンバーシップは毎年リセットされます。
+
+  売り上げの50%が{g:dota_team_name:team_id}に寄付されます。
+
 DOTA_TeamFanContent_CompendiumCardPacksTitle: |-
   DPCツアー期間中のスペシャル
 
@@ -37731,6 +37998,12 @@ DOTA_TeamFanContent_Sale: |-
 DOTA_TeamFanContent_Sale75: |-
   75%オフ
 
+DOTA_EventGameName_Nemestice: |-
+  Nemestice
+
+DOTA_EventPlayButtonLabel_Nemestice: |-
+  Nemesticeをプレイ
+
 DOTA_Nemestice_Brief: |-
   強大な隕石の力を使って敵のタワーを消し去ろう
 
@@ -37747,14 +38020,41 @@ DOTA_Nemestice_HowToPlay_Subhead: |-
 DOTA_Nemestice_HowToPlay1_Title: |-
   隕石の欠片を集める
 
+DOTA_Nemestice_HowToPlay1_Desc: |-
+  3分毎にNemesticeの嵐によってマップ中央に巨大な隕石が落下します。隕石をチャネリングすることで<span>Nemesticeの炎</span>を集めましょう。落ちてくる隕石は当たらないように避けましょう。
+
 DOTA_Nemestice_HowToPlay2_Title: |-
   嵐による力
+
+DOTA_Nemestice_HowToPlay2_Desc: |-
+  Nemesticeの炎を集めると、攻撃力、スペル増幅率、移動速度を上昇させる<span>エンバーチャージ</span>を得られます。十分なエンバーチャージを得ると、近くの敵にショックを与えることもできます。
+
+DOTA_Nemestice_HowToPlay3_Title: |-
+  Nemesticeタワーとクリープ
+
+DOTA_Nemestice_HowToPlay3_Desc: |-
+  タワーが破壊される度に、味方のタワーに力が分散されて<span>より強くなり</span>、<span>Nemesticeに狂ったクリープ</span>に注目され支援を受けることができます。敵のタワーをすべて破壊したら勝利です。
 
 DOTA_Nemestice_HowToPlay_Points_Label: |-
   プレイしてバトルポイントを稼ごう
 
+DOTA_Nemestice_HowToPlay_Points_Desc: |-
+  <b>125ポイント: </b>中央の隕石からすべての炎をチームでチャネリングする。<br><br><b>100ポイント: </b>チームで敵のタワーを最初に破壊する。<br><br><b>50ポイント: </b>敵の中立アイテムを盗む。<br><br><b>50ポイント: </b>アビリティやアイテムを使って隕石の下にトラップする。<br><br><font color="#999999">ポイントボーナスは、チームの各プレイヤーに与えられます。各ボーナスは1ゲームにつき1回のみ獲得できます。</font>
+
+DOTA_Nemestice_Promo_Label: |-
+  Nemestice - 今すぐプレイ
+
+DOTA_Nemestice_Promo_Title: |-
+  全く新しいゲームモードでNemesticeの力を使おう
+
+DOTA_Nemestice_Promo_Desc: |-
+  巨大なNemesticeの嵐が、強力な隕石を戦場に降らせます。敵のタワーを一掃して主導権を握りましょう。
+
 DOTA_Nemestice2021_Ended: |-
   イベント終了
+
+DOTA_Spring2021PostGame_Progress: |-
+  Nemesticeプログレス
 
 DOTA_Spring2021PostGame_LevelProgress: |-
   レベルプログレス
@@ -37810,6 +38110,9 @@ DOTA_Spring2021UpcomingRewards_SpectreArcanaTitle: |-
 DOTA_Spring2021UpcomingRewards_SpectreArcanaDesc: |-
   死神の出没を体現したSpectreの新しいアルカナバンドルで、アンロック可能な別スタイルを完備しています。
 
+DOTA_PlusPostGame_Spring2021Progress: |-
+  Nemesticeプログレス
+
 DOTASpring2021EventSummaryWeekStarCountTitle: |-
   ウィークリークエスト
 
@@ -37822,6 +38125,9 @@ DOTASpring2021EventSummaryWeekStarProgressLabel: |-
 Spring2021_BP_Buy_End_Date: |-
   <b>{t:l:event_end_date}</b>まで購入可能
 
+Spring2021_BP_Buy_Block_Desc: |-
+  バトルパスは、夏に開催されるイベント「Nemestice」のお供です。バトルレベルを上げることで、Spectreのアルカナ、Dragon Knightのペルソナ、新しいイモータルアイテム、限定のアイテムセットなどの報酬が入手できます！
+
 Spring2021_BP_Buy_Discount: |-
   {d:percent_discount}%レベル分お得
 
@@ -37833,6 +38139,9 @@ DOTA_Compendium_EndDate_Purchase: |-
 
 DOTA_Nemestice_Frontpage_ViewWebsite: |-
   ウェブサイトを見る
+
+DOTA_Armory_Category_Spring2021: |-
+  Nemestice 2021
 
 DOTA_Spring2021_SeasonalSpray: |-
   期間限定のスプレー
@@ -37851,6 +38160,9 @@ DOTA_BattlePass_RandomReward: |-
 
 DOTA_BattlePass_RandomReward_Info: |-
   ランダムな報酬を1つ獲得できます。重複はしません。
+
+DOTA_BattlePass_RandomReward_Info_Labyrinth: |-
+  Aghanim's Labyrinthで使える追加ヒーロー1体をアンロックします。すべてのヒーローがアンロックされている場合、代わりに1,000魔法の欠片を獲得できます。
 
 DOTA_BattlePass_RandomReward_Info_Labyrinth_Desc: |-
   <b><i>Aghanim's Labyrinth</b></i>の追加プレイアブルヒーローアンロック
@@ -38248,6 +38560,9 @@ DOTA_Spectator_ConfirmDisconnectMessage: |-
 DOTA_Spectator_GraphHeader_Teams: |-
   チーム
 
+DOTA_Spectator_GraphHeader_WinProb: |-
+  勝機
+
 DOTA_Spectator_GraphHeader_NetWorth: |-
   純資産
 
@@ -38506,6 +38821,9 @@ DOTA_Tooltip_ability_aghsfort_undying_flesh_golem_damage_amp: |-
 DOTA_Tooltip_ability_aghsfort_undying_flesh_golem_slow_duration: |-
   スロー効果時間:
 
+DOTA_Tooltip_ability_aghsfort_undying_flesh_golem_str_percentage: |-
+  %STR増加乗数:
+
 DOTA_Tooltip_ability_aghsfort_undying_flesh_golem_movement_bonus: |-
   ボーナス移動速度:
 
@@ -38589,6 +38907,9 @@ DOTA_Tooltip_Ability_aghsfort_special_undying_decay_spawn_zombies: |-
 
 DOTA_Tooltip_ability_aghsfort_special_undying_decay_spawn_zombies_Description: |-
   Decayを与えた敵の隣にゾンビを出現させる。
+
+DOTA_Tooltip_ability_aghsfort_special_undying_decay_on_attack_Description: |-
+  攻撃した後、 %value%%%の確率でDecayをキャストする。
 
 DOTA_Tooltip_Ability_aghsfort_special_undying_decay_reverberation: |-
   恐ろしい残響
@@ -39010,6 +39331,9 @@ DOTA_International2022_CandyShop_Released_Rules_03: |-
 DOTA_International2022_CandyShop_Released_Rules_04: |-
   シシルやクワートが気に入らない？<b>試合をプレイしてリロールを獲得</b>して、商品棚を更新しましょう - 1週間に最大10個のリロールを獲得できます。
 
+DOTA_CandyShop_HelpText: |-
+  キャンディとアイテムを交換。
+
 DOTA_CandyShop_Purchase: |-
   交換する
 
@@ -39033,6 +39357,9 @@ DOTA_CandyShop_WeeklyRerolls: |-
 
 DOTA_CandyShop_EarnedAll: |-
   あと<span class="ResetTime">{t:d:t:T:countdown_time}</span>で更新
+
+DOTA_CandyShop_OutOfRolls: |-
+  試合に勝利してもっとリロールを獲得しよう。
 
 DOTA_CandyShop_RerollItems: |-
   アイテムをリロール
@@ -39100,11 +39427,17 @@ DOTA_CandyShop_ConfirmReroll: |-
 DOTA_CandyShop_ConfirmReroll_EmptyInventory: |-
   キャンディがなく、何も買えません。 新しい商品を棚に補充しますか？
 
+DOTA_CandyShop_CandySackInfo_Crownfall: |-
+  Dark Carnivalのマップを探索してキャンディー袋を集めよう。
+
 DOTA_CandyShop_InventorySlotInfo_Crownfall: |-
   より多くのキャンディショップを訪れて、インベントリを拡張しよう。
 
 DOTA_CandyShop_View_Crownfall: |-
   キャンディワークキャラバンを訪れる
+
+DOTA_CandyShop_InventorySizeIncrease: |-
+  +{d:int_val} キャンディショップインベントリスロット数
 
 DOTA_CandyShop_ExchangeRecipeRefreshTimer: |-
   新しいレシピまで {i:refresh_days}日 {s:refresh_hours}時間 {s:refresh_minutes}分 {s:refresh_seconds}秒
@@ -39213,6 +39546,9 @@ DOTA_CandyShop_Crownfall_Visit_Upgrade_4: |-
 
 DOTA_CandyShop_Crownfall_Entry: |-
   中へどうぞ
+
+DOTA_CandyShop_Crownfall_PostGame_RerollsEarned: |-
+  {s:weekly_earned_s} / {d:weekly_max} ウィークリーリロール獲得済み
 
 DOTA_CandyShop_Crownfall_PostGame_RerollCap: |-
   現時点でリロールを増やすことはできません。
@@ -40137,6 +40473,9 @@ aghsfort_luna_eclipse_percent_cooldown_mana_cost: |-
 aghsfort_luna_eclipse_radius: |-
   +{s:value} {s:ability_name} 範囲
 
+DOTA_Tooltip_ability_aghsfort_lich_frost_shield_movement_slow: |-
+  %スロー:
+
 DOTA_Tooltip_ability_aghsfort_special_lich_frost_nova_root_disarm_Description: |-
   Frost Novaの爆風は敵を氷に包み込み、ルートとディスアーム状態にする。
 
@@ -40250,6 +40589,9 @@ DOTA_Tooltip_ability_aghsfort_void_spirit_astral_step_Note0: |-
 
 DOTA_Tooltip_ability_aghsfort_void_spirit_astral_step_Lore: |-
   Inaiの小さな一歩が、人間界に大きな破壊をもたらす。
+
+DOTA_Tooltip_ability_aghsfort_void_spirit_astral_step_bonus_damage: |-
+  ボーナス攻撃ダメージ:
 
 DOTA_Tooltip_ability_aghsfort_void_spirit_astral_step_max_charges: |-
   最大チャージ数:
@@ -43124,6 +43466,9 @@ DOTA_MapUpdate2023Tooltip_PersonalStatNumber_Roshan: |-
 DOTA_MapUpdate2023Tooltip_Header_Tree: |-
   ロータスプール
 
+DOTA_MapUpdate2023Tooltip_Description_Tree: |-
+  ロータスプールでは定期的にマナと体力を回復することができるアイテムのHealing Lotuseが出現します。
+
 DOTA_MapUpdate2023Tooltip_GlobalStat_Tree: |-
   全世界で収穫されたロータスの数
 
@@ -43256,6 +43601,9 @@ DOTA_MapUpdate2023_NewMap_Outposts: |-
 DOTA_MapUpdate2023_MajorGameplay: |-
   大きなゲームアップデート
 
+DOTA_MapUpdate2023_MajorGameplay_Desc: |-
+  あたらしいユニバーサル属性、Black King Barのリワーク、新アイテム、新中立アイテムやその他色々。
+
 DOTA_MapUpdate2023_Matchmaking: |-
   マッチメイキング
 
@@ -43267,6 +43615,12 @@ DOTA_MapUpdate2023_UserInterface: |-
 
 DOTA_MapUpdate2023_UserInterface_Desc: |-
   新しいバリア、HPバー、HPコストアビリティ表示など。
+
+DOTA_NeutralItemPicker_Title: |-
+  <span class="NeutralItemTier">ティア{d:neutral_item_tier}</span>
+
+DOTA_NeutralItemPicker_Subtitle: |-
+  中立アイテムをクラフト
 
 DOTA_Miniboss_Scepter: |-
   %s1がAghanim's Scepterバフを獲得しました
@@ -43859,6 +44213,9 @@ DOTA_Collection_Progression: |-
 DOTA_Loadout_CosmeticGroup_Persona: |-
   ペルソナ
 
+DOTA_Loadout_CosmeticGroup_Default: |-
+  クラシック
+
 DOTA_Loadout_PrimaryAttribute_Strength_Tooltip: |-
   Strengthヒーローの場合、Strengthが1ポイント増加するごとに攻撃力が1増加する。
 
@@ -43867,6 +44224,9 @@ DOTA_Loadout_PrimaryAttribute_Agility_Tooltip: |-
 
 DOTA_Loadout_PrimaryAttribute_Intelligence_Tooltip: |-
   Inteligenceヒーローの場合、Inteligenceが1ポイント増加するごとに攻撃力が1増加する。
+
+DOTA_Loadout_PrimaryAttribute_Universal_Tooltip: |-
+  Universalヒーローの場合、Strength/Agility/Inteligenceが1ポイント増加するごとに攻撃力が0.45増加する。
 
 DOTA_Loadout_CustomizeGlobalItemsHeading: |-
   グローバルアイテム
@@ -44270,6 +44630,9 @@ DOTA_PlayerBehavior_Restricion_CommType12: |-
 DOTA_PlayerBehavior_Restricion_CommType13: |-
   コミュニケーションスコアが低い、新規プレイヤーのガイドができません。
 
+DOTA_PlayerBehavior_Restricion_CommType14: |-
+  行動/コミュニケーションスコアが低いため、コーチングをリクエストできません。
+
 DOTA_PlayerBehavior_Restricion_CommType15: |-
   コミュニケーションスコアが低いため、マップへの書き込みができません。
 
@@ -44350,6 +44713,15 @@ DOTA_FantasyCraft_NoCompendium: |-
 
 DOTA_FantasyCraft_Player: |-
   {s:tablet_prefix} {s:tablet_player} {s:tablet_suffix}
+
+DOTA_FantasyCraft_PlayerTooltip_Player: |-
+  <b>{s:tablet_player_tooltip}:</b><br>{s:tablet_team}の選手
+
+DOTA_FantasyCraft_PlayerTooltip_Prefix: |-
+  <b>{s:tablet_prefix_individual}:</b><br>{s:tablet_prefix_body}
+
+DOTA_FantasyCraft_PlayerTooltip_Suffix: |-
+  <b>{s:tablet_suffix_individual}:</b><br>{s:tablet_suffix_body}
 
 DOTA_FantasyCraft_TitleTooltip: |-
   <font color='#FFF'>{s:tablet_prefix_individual}: </font>{s:tablet_prefix_body}<br><font color='#FFF'>{s:tablet_suffix_individual}: </font>{s:tablet_suffix_body}
@@ -44630,6 +45002,9 @@ DOTA_FantasyCraft_Prefix_Clutch_Body: |-
 DOTA_FantasyCraft_Prefix_LastPick_Body: |-
   プレイするヒーローを最後にピックしたとき +{d:prefix_bonus}%
 
+DOTA_FantasyCraft_Prefix_Beastial_Body: |-
+  プレイするヒーローが角または翼を持っているとき +{d:prefix_bonus}%
+
 DOTA_FantasyCraft_Prefix_GreenHero_Body: |-
   緑のヒーローをプレイするとき +{d:prefix_bonus}%
 
@@ -44659,6 +45034,30 @@ DOTA_FantasyCraft_Prefix_Otherworldly_Body: |-
 
 DOTA_FantasyCraft_Prefix_Hairy_Body: |-
   髭のある、または毛深いヒーローをプレイするとき +{d:prefix_bonus}%
+
+DOTA_FantasyCraft_Prefix_RedHero_Body_MouseOver: |-
+  <a class="PrefixUnderline" onmouseover="event:DOTAShowFantasy2026PlayerMiniTooltip( 1 )" onmouseout="event:DOTAHideFantasy2026PlayerTooltip()">赤いヒーロー</a>をプレイするとき +{d:prefix_bonus}%
+
+DOTA_FantasyCraft_Prefix_Sad_Body_MouseOver: |-
+  <a class="PrefixUnderline" onmouseover="event:DOTAShowFantasy2026PlayerMiniTooltip( 3 )" onmouseout="event:DOTAHideFantasy2026PlayerTooltip()">青いヒーロー</a>をプレイするとき +{d:prefix_bonus}%
+
+DOTA_FantasyCraft_Prefix_Beastial_Body_MouseOver: |-
+  <a class="PrefixUnderline" onmouseover="event:DOTAShowFantasy2026PlayerMiniTooltip( 7 )" onmouseout="event:DOTAHideFantasy2026PlayerTooltip()">角または翼をもつヒーロー</a>をプレイするとき +{d:prefix_bonus}%
+
+DOTA_FantasyCraft_Prefix_GreenHero_Body_MouseOver: |-
+  <a class="PrefixUnderline" onmouseover="event:DOTAShowFantasy2026PlayerMiniTooltip( 6 )" onmouseout="event:DOTAHideFantasy2026PlayerTooltip()">緑のヒーロー</a> +{d:prefix_bonus}%
+
+DOTA_FantasyCraft_Prefix_EleHero_Body_MouseOver: |-
+  <a class="PrefixUnderline" onmouseover="event:DOTAShowFantasy2026PlayerMiniTooltip( 14 )" onmouseout="event:DOTAHideFantasy2026PlayerTooltip()">水、炎、氷のヒーロー</a>をプレイするとき +{d:prefix_bonus}%
+
+DOTA_FantasyCraft_Prefix_Otherworldly_Body_MouseOver: |-
+  <a class="PrefixUnderline" onmouseover="event:DOTAShowFantasy2026PlayerMiniTooltip( 15 )" onmouseout="event:DOTAHideFantasy2026PlayerTooltip()">アンデッド、悪魔、霊体のヒーロー</a>をプレイするとき +{d:prefix_bonus}%
+
+DOTA_FantasyCraft_Prefix_Hairy_Body_MouseOver: |-
+  <a class="PrefixUnderline" onmouseover="event:DOTAShowFantasy2026PlayerMiniTooltip( 16 )" onmouseout="event:DOTAHideFantasy2026PlayerTooltip()">髭のある、または毛深いヒーロー</a>をプレイするとき +{d:prefix_bonus}%
+
+DOTA_FantasyCraft_Suffix_Tormented_Body: |-
+  +{d:suffix_bonus}% 誰かがトーメンターに殺される。
 
 DOTA_FantasyCraft_Suffix_MostDeaths_Body: |-
   その選手が試合内で最も死亡回数が多かった場合 +{d:suffix_bonus}%
@@ -44963,6 +45362,12 @@ DOTA_FantasyCraftHelp_GemShapeDetails: |-
 DOTA_FantasyCraftHelp_GemShape_ShapeList: |-
   特性リスト
 
+DOTA_FantasyCraft_GroupStageRolls: |-
+  +{d:rolls} グループステージクラフトロール数
+
+DOTA_FantasyCraft_PlayoffRolls: |-
+  +{d:rolls} The Internationalファンタジークラフト リロール回数
+
 DOTA_FantasyCraft_MainEventRolls: |-
   +{d:rolls} ファンタジークラフト リロール回数 (The Internationalでアンロック)
 
@@ -45020,8 +45425,29 @@ DOTA_FantasyCraft_Tutorial_ViewTablet_YourTitles: |-
 DOTA_FantasyCraft_Tutorial_Emblems_Body: |-
   戦旗は、プレイヤーが獲得するファンタジーポイントを制御する複数のエンブレムを持っています。エンブレムには4つの異なる属性があります:
 
+DOTA_FantasyCraft_Tutorial_Emblems_Type: |-
+  <b>色:</b> エンブレムは赤、緑、青のいずれかの色を持ちます。また、戦旗の色の分布は変更できず、選手のロールによって決まっています。
+
+DOTA_FantasyCraft_Tutorial_Emblems_Stat: |-
+  <b>スタッツ:</b> エンブレムが計上する選手の統計です。前シーズンとは異なり、エンブレムのあるスタッツだけポイントを獲得します。スタッツをリロールする際、何のスタッツになるかはエンブレムの色によって決まります。
+
+DOTA_FantasyCraft_Tutorial_Emblems_Quality: |-
+  <b>品質:</b> 基本ファンタジースコアに対する割合ボーナスを与えます。
+
+DOTA_FantasyCraft_Tutorial_Emblems_Trait: |-
+  <b>特性:</b> 特定の条件下で、基本ファンタジースコアに追加の割合ボーナスを与えます。
+
+DOTA_FantasyCraft_Tutorial_Operations_Body: |-
+  選手の戦旗はクラフトメニューから変更できます。どの操作に関してもロールトークンが1つ必要です。また、すべての操作は選択した選手にのみ適用され、任意の操作を選択した際に置き換えられます。オプションが気に入らない場合、ロールトークンを消費することで操作を置き換えることができます。
+
+DOTA_FantasyCraft_Tutorial_Results_Body: |-
+  あなたの名簿は期間中、他のすべての名簿と競り合っています。選手のスコアは、シリーズ内での最も高いスコアを記録した2試合に基づきます。もし、選手が複数のシリーズに参加した場合、最高のスコアを記録したシリーズがスコアに使用されます。
+
 DOTA_FantasyCraft_Tutorial_Locked_Body: |-
   この期間の名簿は、前期間の試合が始まったときにアンロックされます。名簿は期間ごとに引き継がれるため、名簿を改善するたびに今後のパフォーマンスは上がっていきます。
+
+DOTA_FantasyCraft_Tutorial_ForgotTokens_Body: |-
+  選手の戦旗を変更するには、ロールトークンが必要です。始めるために、最初のトークンを受け取りましょう！
 
 DOTA_FantasyCraft_Tutorial_Continue: |-
   続ける
@@ -45058,6 +45484,12 @@ DOTA_FantasyCraftHelp_GPM: |-
 
 DOTA_FantasyCraftHelp_GPM_Explainer: |-
   GPM × {f:helpstat_3}
+
+DOTA_FantasyCraftHelp_NeutralTokensFound: |-
+  Madstone獲得数
+
+DOTA_FantasyCraftHelp_NeutralTokensFound_Explainer: |-
+  +{f:helpstat_13} × Madstone獲得数
 
 DOTA_FantasyCraftHelp_TowerKills: |-
   タワーキル数
@@ -45137,6 +45569,9 @@ DOTA_FantasyCraftHelp_EmblemDetailsBody: |-
 DOTA_FantasyCraftHelp_Rewards: |-
   報酬
 
+DOTA_FantasyCraftHelp_RewardsDetails: |-
+  期間内の試合が終了すると、あなたの名簿のスコアは、その期間に提出された他のすべての名簿のスコアと比較されます。そして、パフォーマンスに基づいてポイントを獲得することができます。
+
 DOTA_FantasyCraftHelp_RewardsBottom25: |-
   • 下位25%: 合計 1,000 コンペンディウムポイント
 
@@ -45172,6 +45607,9 @@ DOTA_FantasyCraftHelp_BlueSubHeader: |-
 
 DOTA_FantasyCraftHelp_GreenSubHeader: |-
   緑
+
+DOTA_FantasyCraftHelp_RedStats: |-
+  キル数, デス数, クリープスコア, GPM, Madstone獲得数, タワー破壊数
 
 DOTA_FantasyCraftHelp_BlueStats: |-
   ワード設置数, キャンプスタック数, ルーン獲得数, ウォッチャー起動数, ロータス獲得数
@@ -45233,11 +45671,17 @@ DOTA_PlayerCardBonusExplainer11: |-
 DOTA_PlayerCardBonusExplainer12: |-
   そのプレイヤーがSmoke of Deceitを使用したとき{f:fantasy_stat}ポイント
 
+DOTA_PlayerCardBonusExplainer13: |-
+  そのプレイヤーがMadstoneを集めると{f:fantasy_stat}ポイント
+
 DOTA_PlayerCardBonusExplainer14: |-
   そのプレイヤーがウォッチャーを起動したとき{f:fantasy_stat}ポイント
 
 DOTA_PlayerCardBonusExplainer15: |-
   そのプレイヤーがプールからロータスを獲得したとき{f:fantasy_stat}ポイント
+
+DOTA_PlayerCardBonusExplainer16: |-
+  そのプレイヤーがトーメンターキルに参加したとき{f:fantasy_stat}ポイント。
 
 DOTA_PlayerCardBonusExplainer17: |-
   そのプレイヤーがクーリエをキルしたら{f:fantasy_stat}ポイント
@@ -45719,6 +46163,9 @@ DOTA_Bingo_HowToPlay_Title: |-
 DOTA_Bingo_HowToPlay_Line1: |-
   各プレイヤーは、トーナメントの各ステージでランダムなビンゴカードを獲得できます。
 
+DOTA_Bingo_HowToPlay_Line2: |-
+  トーナメントの各ステージ期間内に行われた公式試合に基づいて、ビンゴカードの進捗を進めることができます。
+
 DOTA_Bingo_HowToPlay_Line3: |-
   行、列、対角線を完成させることでポイントを獲得することができます。
 
@@ -45736,6 +46183,9 @@ DOTA_Bingo_StatDescription_FirstBloodBeforeHorn: |-
 
 DOTA_Bingo_StatName_AtLeast1KillsWithDDRune: |-
   倍プッシュ
+
+DOTA_Bingo_StatDescription_AtLeast1KillsWithDDRune: |-
+  試合中、誰かがアンプダメージルーン効果中にキルする。
 
 DOTA_Bingo_StatName_AtLeast1KillsWithArcaneRune: |-
   魔法による破壊
@@ -47063,6 +47513,9 @@ DOTA_Match_Region_Ping_Label: |-
 DOTA_Match_SkillRange_Label: |-
   全プレイヤー: {s:match_skillrange}
 
+DOTA_Match_PartySkillRange_Label: |-
+  パーティー: {s:party_skillrange}
+
 DOTA_Match_Behavior_Label: |-
   全プレイヤー: {s:match_behavior}
 
@@ -47165,6 +47618,9 @@ DOTA_CrownfallStore_SkywrathMageArcana_Name: |-
 DOTA_CrownfallStore_SkywrathMageArcana_Subtitle: |-
   Skywrath Mage アルカナ
 
+DOTA_CrownfallStore_View: |-
+  <b>クラウンフォールストア</b>を見る
+
 DOTA_CrownfallStore_QuestRewards: |-
   クエスト報酬
 
@@ -47191,6 +47647,9 @@ DOTA_CrownfallStore_Act2Pass_Tokens: |-
 
 DOTA_CrownfallStore_Act2Pass_MusicPack: |-
   ソングオブキャラバン ミュージックパック
+
+DOTA_CrownfallStore_Act3Pass_Tokens: |-
+  <child id='PathfinderToken' />トークン×2 : サイドクエストを解放できます
 
 DOTA_CrownfallStore_NewForAct2: |-
   Act II で新登場
@@ -47270,8 +47729,17 @@ DOTA_CrownfallStore_DoubleDownTokens_Desc: |-
 DOTA_DoubleDown_RequiresCalibration: |-
   あなたのMMRはキャリブレーションされていません。ダブルダウンはキャリブレーション後に可能となります。
 
+DOTA_CrownfallStore_ActPass_CheckingOwnership: |-
+  所有権を確認中...
+
 DOTA_CrownfallStore_ActPass_LoadingFailed: |-
   所有権を特定できません
+
+DOTA_CrownfallStore_ActPass_AlreadyOwned: |-
+  既に所有済み
+
+DOTA_CrownfallStore_ActPass_ActivateNow: |-
+  今すぐ有効化
 
 DOTA_CrownfallStore_ArcanaStyleUnlock_1: |-
   Act IVのメインクエスト完了時にアンロック
@@ -47306,11 +47774,26 @@ DOTA_Crownfall_TooltipOverworldToken_Separator: |-
 DOTA_Crownfall_TooltipOverworldPath_RequiresPremium: |-
   パスファインダーパックが必要
 
+DOTA_Crownfall_TooltipOverworldPath_RequiresQuest: |-
+  特別な場所とやり取りをして、このユニークなトークンを見つけてください。 {s:path_flavor}
+
 DOTA_Crownfall_TooltipOverworldPath_ActionRegular: |-
   クリックしてヒーローを見る
 
 DOTA_Crownfall_TooltipOverworldPath_ActionPopup: |-
   クリックして未所有のトークンを選択
+
+DOTA_Crownfall_TooltipOverworldPath_Requirement_1Types: |-
+  {s:token1}が必要です。 {s:path_flavor}
+
+DOTA_Crownfall_TooltipOverworldPath_Requirement_2Types: |-
+  {s:token1}と{s:token2}が必要です。 {s:path_flavor}
+
+DOTA_Crownfall_TooltipOverworldPath_Requirement_3Types: |-
+  {s:token1}、{s:token2}、{s:token3}が必要です。 {s:path_flavor}
+
+DOTA_Crownfall_TooltipOverworldPath_Requirement_4Types: |-
+  {s:token1}、{s:token2}、{s:token3}、{s:token4}が必要です。 {s:path_flavor}
 
 DOTA_Crownfall_Guide_Header: |-
   クラウンフォールへようこそ
@@ -47353,6 +47836,9 @@ DOTA_Crownfall_Guide_Scrap_1: |-
 
 DOTA_Crownfall_Guide_Scrap_2: |-
   ターボマッチ以外の試合では、勝敗に関わらず2個のスクラップを獲得できます。ターボマッチでは、勝敗にかかわらず1個のスクラップを獲得できます。スクラップはマップを探索することでも見つけることができます。
+
+DOTA_Crownfall_Guide_Scrap_3: |-
+  <b>トークントレーダー</b>で、スクラップ6個をその章の好きなヒーロートークン1つと交換することができます。
 
 DOTA_Crownfall_Guide_SubHeader_Coins: |-
   コイン
