@@ -12692,8 +12692,65 @@ DOTA_Tooltip_ability_gyrocopter_homing_missile_hits_to_kill_tooltip: |-
 DOTA_Tooltip_ability_gyrocopter_homing_missile_hit_damage: |-
   ダメージ:
 
+DOTA_Tooltip_ability_gyrocopter_flak_cannon: |-
+  Flak Cannon
+
+DOTA_Tooltip_ability_gyrocopter_flak_cannon_Description: |-
+  Gyrocopterの攻撃は、回数限定で周囲にいるすべての敵ユニット命中する。追加の攻撃はクリティカルとライフスティール以外のアタックモディファイアを発動させるが、効果は弱くなる。<br>%abilityduration%秒間経つか、攻撃を使い切るまで持続する。
+
+DOTA_Tooltip_ability_gyrocopter_flak_cannon_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_gyrocopter_flak_cannon_attack_effectiveness: |-
+  %アイテム効力:
+
+DOTA_Tooltip_ability_gyrocopter_flak_cannon_bonus_night_vision: |-
+  ボーナス夜間視界:
+
+DOTA_Tooltip_ability_gyrocopter_side_gunner_spawn_ability: |-
+  Side Gunner
+
+DOTA_Tooltip_ability_gyrocopter_side_gunner_spawn_ability_description: |-
+  Gyrocopterは周囲%AbilityCastRange%内の敵を%sidegunner_fire_rate%秒ごとに攻撃し続けるSide Gunnerを獲得する。射程内で最も遠い敵を優先して攻撃する。
+
+DOTA_Tooltip_ability_gyrocopter_side_gunner_spawn_ability_Note0: |-
+  Gyrocopterがディセーブル中でもSide Gunnerは攻撃し続ける。
+
+DOTA_Tooltip_ability_gyrocopter_side_gunner_spawn_ability_attack_effectiveness: |-
+  %アイテム効力:
+
+DOTA_Tooltip_ability_gyrocopter_call_down: |-
+  Call Down
+
+DOTA_Tooltip_ability_gyrocopter_call_down_Description: |-
+  対象範囲内の敵ユニットにダメージとスローを与える空中ミサイル攻撃を%total_strikes%発発射する。それぞれのミサイルは%strike_separation%の距離離れて発射される。
+
+DOTA_Tooltip_ability_gyrocopter_call_down_damage: |-
+  ミサイルダメージ:
+
+DOTA_Tooltip_ability_gyrocopter_call_down_slow: |-
+  %ミサイルスロー:
+
+DOTA_Tooltip_ability_gyrocopter_call_down_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_gyrocopter_call_down_strike_delay: |-
+  攻撃間隔:
+
+DOTA_Tooltip_ability_gyrocopter_call_down_tracking_strike_radius: |-
+  第2爆撃範囲:
+
+DOTA_Tooltip_modifier_gyrocopter_rocket_barrage: |-
+  Rocket Barrage
+
+DOTA_Tooltip_modifier_gyrocopter_flak_cannon: |-
+  Flak Cannon
+
 DOTA_Tooltip_modifier_gyrocopter_flak_cannon_Description: |-
   近くのすべての対象に攻撃する。
+
+DOTA_Tooltip_modifier_gyrocopter_call_down_slow: |-
+  Call Down
 
 DOTA_Tooltip_modifier_gyrocopter_call_down_slow_Description: |-
   Gyrocopterのミサイルによって%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度が減少している。
@@ -12704,20 +12761,104 @@ DOTA_Tooltip_modifier_gyrocopter_homing_rocket_barrage: |-
 DOTA_Tooltip_modifier_gyrocopter_homing_rocket_barrage_Description: |-
   ロケットが一斉に発射している。
 
+DOTA_Tooltip_modifier_gyrocopter_rocket_barrage_movespeed: |-
+  Afterburner
+
+DOTA_Tooltip_modifier_gyrocopter_rocket_barrage_movespeed_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT%増加している。
+
+DOTA_Tooltip_Facet_gyrocopter_secondary_strikes: |-
+  Secondary Strikes
+
+DOTA_Tooltip_Facet_gyrocopter_secondary_strikes_Description: |-
+  Call Downが命中した敵ヒーローに追加のミサイルを発射するようになる。
+
+DOTA_Tooltip_Facet_gyrocopter_afterburner: |-
+  Afterburner
+
+DOTA_Tooltip_Facet_gyrocopter_afterburner_Description: |-
+  敵ヒーローにRocket Barrageのロケットが命中するたびにGyrocopterの移動速度が増加するようになる。
+
+DOTA_Tooltip_ability_spirit_breaker_charge_of_darkness: |-
+  Charge of Darkness
+
+DOTA_Tooltip_ability_spirit_breaker_charge_of_darkness_Description: |-
+  Spirit Breakerはひとつの敵ユニットに視点を固定して、すべての物体を通り抜けて突撃する。最初はボーナス速度の%min_movespeed_bonus_pct%%%から始まり、その効果は徐々に増え、%windup_time%秒間突撃し続けると最大ボーナス速度となる。進路上にいたすべての敵ユニットと目標になったユニットはGreater Bushを受ける。目標ユニットが死ぬと、その目標に最も近い敵ユニットに対象を変更する。
+
+DOTA_Tooltip_ability_spirit_breaker_charge_of_darkness_Facet_spirit_breaker_bull_rush: |-
+  Charge of Darknessのボーナス移動速度はスキル終了後にも少し残る。
+
 DOTA_Tooltip_ability_spirit_breaker_charge_of_darkness_Note0: |-
   Spirit Breakerは木や地形、ユニットをすり抜ける。
+
+DOTA_Tooltip_ability_spirit_breaker_charge_of_darkness_linger_time_min: |-
+  最小引き延ばし秒数:
+
+DOTA_Tooltip_ability_spirit_breaker_charge_of_darkness_linger_time_max: |-
+  最大引き延ばし秒数:
+
+DOTA_Tooltip_ability_spirit_breaker_charge_of_darkness_charge_for_max_linger: |-
+  最大引き延ばしまでのCHARGE時間:
 
 DOTA_Tooltip_ability_spirit_breaker_charge_of_darkness_shard_description: |-
   Charge of Darknessのボーナス移動速度を%bonus_movement_speed%増加させる。
 
+DOTA_Tooltip_ability_spirit_breaker_charge_of_darkness_abilitydraft_note: |-
+  Greater Bashをドラフトしていなければ、他の対象をスタンさせることはない。 Greater Bashをドラフトしていなくても、Charge of Darknessの対象にした敵だけはスタンさせることができる。
+
+DOTA_Tooltip_ability_spirit_breaker_bulldoze: |-
+  Bulldoze
+
+DOTA_Tooltip_ability_spirit_breaker_greater_bash: |-
+  Greater Bash
+
+DOTA_Tooltip_ability_spirit_breaker_greater_bash_Description: |-
+  攻撃時に敵ユニットにスタンを与えノックバックするチャンスを得る。移動速度の割合に応じたダメージを与える。
+
+DOTA_Tooltip_ability_spirit_breaker_greater_bash_Facet_spirit_breaker_bulls_hit: |-
+  過去%bonus_chance_duration%秒以内に複数のヒーローに対してGreater Bashが発動すると、その確率が増加する。最初のヒーローから1人増える毎にGreater Bashの確率は%bonus_chance_pct%%%増加する。
+
+DOTA_Tooltip_ability_spirit_breaker_greater_bash_Note1: |-
+  ブレイクは攻撃時のバッシュの発動を無効化する。ただし、Charge of DarknessやNether StrikeからのGreater Bashは無効化しない。
+
 DOTA_Tooltip_ability_spirit_breaker_greater_bash_abilitydraft_note: |-
   アビリティドラフト限定でSkull Basherと<b>重複する</b>。
+
+DOTA_Tooltip_ability_spirit_breaker_greater_bash_knockback_distance: |-
+  ノックバック距離:
+
+DOTA_Tooltip_ability_spirit_breaker_greater_bash_scepter_description: |-
+  ノックバック距離を伸ばす。ノックバックした敵が他の敵と衝突すると、衝突された敵もバッシュを食らうようになり(クリープは%cascading_bashes_creep_penalty%%%ダメージ受ける)、元の対象はGreater Bashのダメージの%cascading_bashes_damage_multiplier%%%を再度食らう。
+
+DOTA_Tooltip_ability_spirit_breaker_nether_strike: |-
+  Nether Strike
+
+DOTA_Tooltip_ability_spirit_breaker_nether_strike_Facet_spirit_breaker_imbalanced: |-
+  Nether Strikeを食らった敵は一定時間味方によるノックバック距離が増える。
 
 DOTA_Tooltip_ability_spirit_breaker_nether_strike_Note0: |-
   対象の背後に現れたSpirit Breakerがバッシュを与える。
 
+DOTA_Tooltip_ability_spirit_breaker_nether_strike_abilitydraft_note: |-
+  Greater Bashをドラフトしてない場合、スタンさせない。  ただしGreater Bashなしでもボーナスダメージは発生する。
+
+DOTA_Tooltip_ability_spirit_breaker_nether_strike_knockback_amp: |-
+  %ノックバック増幅:
+
+DOTA_Tooltip_ability_spirit_breaker_nether_strike_knockback_amp_duration: |-
+  ノックバック増幅効果時間:
+
+DOTA_Tooltip_ability_spirit_breaker_nether_strike_scepter_description: |-
+  ノックバック距離を大幅に増やす。
+
 DOTA_Tooltip_ability_spirit_breaker_planar_pocket: |-
   Planar Pocket
+
+DOTA_Tooltip_ability_spirit_breaker_planar_pocket_Description: |-
+  Barathrumは魔法耐性を得て、選択したヒーローの周囲の空間を歪め、敵ヒーローが対象にキャストしたスペルをSphirit Breakerに対して対象を置き換える。味方ヒーローにも敵ヒーローにも使うことができるが、Spirit Breakerの敵が発動したスペルのみ対象の置き換えが発生する。
+
+DOTA_Tooltip_ability_spirit_breaker_planar_pocket_Note0: |-
+  対象からBarathrumが距離%break_distance%離れると、Planar Pocketの効果は終了する。
 
 DOTA_Tooltip_ability_spirit_breaker_planar_pocket_duration: |-
   効果時間:
@@ -12725,23 +12866,134 @@ DOTA_Tooltip_ability_spirit_breaker_planar_pocket_duration: |-
 DOTA_Tooltip_ability_spirit_breaker_planar_pocket_magic_resistance: |-
   %魔法耐性:
 
+DOTA_Tooltip_modifier_knockback: |-
+  Greater Bash
+
+DOTA_Tooltip_modifier_knockback_Description: |-
+  スタンを受けている。
+
+DOTA_Tooltip_modifier_spirit_breaker_greater_bash: |-
+  Bull's Hit
+
+DOTA_Tooltip_modifier_spirit_breaker_greater_bash_Description: |-
+  Greater Bashの発動確率は%dMODIFIER_PROPERTY_TOOLTIP%%%になっている。
+
+DOTA_Tooltip_modifier_spirit_breaker_charge_of_darkness: |-
+  Charge of Darkness
+
+DOTA_Tooltip_modifier_spirit_breaker_charge_of_darkness_Description: |-
+  突進中!
+
 DOTA_Tooltip_modifier_spirit_breaker_charge_of_darkness_target: |-
   Charge of Darkness の対象
+
+DOTA_Tooltip_modifier_spirit_breaker_charge_of_darkness_target_Description: |-
+  このヒーローに突進中!
+
+DOTA_Tooltip_modifier_spirit_breaker_nether_knockback_amp: |-
+  Imbalanced
+
+DOTA_Tooltip_modifier_spirit_breaker_nether_knockback_amp_Description: |-
+  敵のノックバック効果は増幅される。
+
+DOTA_Tooltip_modifier_spirit_breaker_bull_rush_intrinsic: |-
+  Empowering Haste
+
+DOTA_Tooltip_modifier_spirit_breaker_bull_rush_intrinsic_Description: |-
+  Spirit Breakerはスタンさせたユニットから移動速度を獲得している。
+
+DOTA_Tooltip_modifier_spiritbreaker_greater_bash_knockback: |-
+  Greater Bash
+
+DOTA_Tooltip_modifier_spiritbreaker_greater_bash_knockback_Description: |-
+  スタンを受けている。
+
+DOTA_Tooltip_modifier_spirit_breaker_bulldoze: |-
+  Bulldoze
 
 DOTA_Tooltip_modifier_spirit_breaker_planar_pocket_aura: |-
   Planar Pocket
 
+DOTA_Tooltip_modifier_spirit_breaker_planar_pocket_aura_Description: |-
+  敵のスペルの対象をSpirit Breakerに置き換える。
+
 DOTA_Tooltip_modifier_spirit_breaker_planar_pocket: |-
   Planar Pocket
+
+DOTA_Tooltip_modifier_spirit_breaker_planar_pocket_Description: |-
+  敵のスペルの対象をSpirit Breakerに置き換える。
+
+DOTA_Tooltip_Facet_spirit_breaker_bull_rush: |-
+  Bull Rush
+
+DOTA_Tooltip_Facet_spirit_breaker_imbalanced: |-
+  Imbalanced
+
+DOTA_Tooltip_Facet_spirit_breaker_bull_rush_Description: |-
+  Charge of Darknessのボーナス移動速度はスキル終了後にも少し残る。
+
+DOTA_Tooltip_Facet_spirit_breaker_imbalanced_Description: |-
+  Nether Strikeを食らった敵は一定時間味方による強制移動の距離が増える。
+
+DOTA_Tooltip_Facet_spirit_breaker_bulls_hit: |-
+  Bull's Hit
+
+DOTA_Tooltip_Facet_spirit_breaker_bulls_hit_Description: |-
+  短時間で1体以上の敵ヒーローにGreater Bashが発動するとその確率が上昇する。
+
+DOTA_Tooltip_ability_spirit_breaker_bull_rush: |-
+  Empowering Haste
+
+DOTA_Tooltip_ability_spirit_breaker_bull_rush_Description: |-
+  Spirit Breakerは敵をスタンさせるたびに短時間移動速度のボーナスを得る。複数スタンさせてもスタックし、独立した持続時間を持つ。Charge of Darkness発動中は持続時間が経過しない。
+
+DOTA_Tooltip_ability_spirit_breaker_bull_rush_Note0: |-
+  Empowering HasteのバフはSpirit Breakerの移動速度の上限を無視する。
+
+DOTA_Tooltip_ability_spirit_breaker_bull_rush_Note1: |-
+  ブレイクは新しいスタックの獲得を無効にする。
+
+DOTA_Tooltip_ability_spirit_breaker_bull_rush_Note2: |-
+  ブレイクしても既存のスタックからのボーナスは無効にならない。
+
+DOTA_Tooltip_ability_spirit_breaker_bull_rush_creep_duration: |-
+  クリープ効果時間:
+
+DOTA_Tooltip_ability_spirit_breaker_bull_rush_hero_duration: |-
+  ヒーロー効果時間:
+
+DOTA_Tooltip_ability_spirit_breaker_bull_rush_hero_movespeed_percent: |-
+  %ヒーロー移動速度:
+
+DOTA_Tooltip_ability_spirit_breaker_bull_rush_creep_movespeed_percent: |-
+  %クリープ移動速度:
+
+DOTA_Tooltip_ability_spirit_breaker_herd_mentality: |-
+  Herd Mentality
+
+DOTA_Tooltip_ability_alchemist_acid_spray: |-
+  Acid Spray
 
 DOTA_Tooltip_ability_alchemist_acid_spray_Description: |-
   指定した範囲に高圧の酸を散布する。汚染された領域に足を踏み入れている敵ユニットは1秒ごとにダメージを受け、アーマーが減少する。
 
+DOTA_Tooltip_ability_alchemist_acid_spray_damage: |-
+  秒間ダメージ
+
 DOTA_Tooltip_ability_alchemist_acid_spray_armor_reduction: |-
   アーマー減少:
 
+DOTA_Tooltip_ability_alchemist_unstable_concoction_throw: |-
+  Unstable Concoction Throw
+
+DOTA_Tooltip_ability_alchemist_unstable_concoction: |-
+  Unstable Concoction
+
 DOTA_Tooltip_ability_alchemist_unstable_concoction_Description: |-
   敵に投げつけられる不安定な薬品を調合し、爆発した地点周辺にスタンとダメージを与える。調合中はより早く動ける。調合時間を増やすほど、ダメージとスタン時間も増える。%brew_time% 秒以上調合すると、最大品質の薬効を得る。ただし、投げつけずに %brew_explosion% 秒以上調合を続けてしまうと、薬品は Alchemist の手元で爆発してしまう。
+
+DOTA_Tooltip_ability_alchemist_unstable_concoction_Facet_alchemist_mixologist: |-
+  AlchemistがChemical Rageの効果を受けている間、クールダウンが%chemical_rage_cooldown_reduction_pct%%%減少する。
 
 DOTA_Tooltip_ability_alchemist_unstable_concoction_Note3: |-
   Unstable Concoction はディスジョイント不可であり、一度投げたら調合が停止する。
@@ -12749,11 +13001,60 @@ DOTA_Tooltip_ability_alchemist_unstable_concoction_Note3: |-
 DOTA_Tooltip_ability_alchemist_unstable_concoction_Note4: |-
   Unstable Concoctionの爆発はヒーローとクリープにダメージを与える。
 
+DOTA_Tooltip_ability_alchemist_unstable_concoction_move_speed: |-
+  移動速度ボーナス:
+
+DOTA_Tooltip_ability_alchemist_goblins_greed: |-
+  Greevil's Greed
+
+DOTA_Tooltip_ability_alchemist_goblins_greed_Facet_alchemist_dividends: |-
+  Alchemistは味方に付与したセプター1つにつき%gpm_increase_per_stack%のゴールド毎分を得る。
+
+DOTA_Tooltip_ability_alchemist_goblins_greed_scepter_description: |-
+  Alchemistはセプターを溶かして味方ヒーローに与えることができる。セプターをあげる毎にAlchemistはボーナス%scepter_bonus_damage%ダメージ増え、Greevil's Greedの基本ボーナスゴールドと最大追加ゴールドが%bonus_gold_per_scepter%増える。
+
+DOTA_Tooltip_ability_alchemist_goblins_greed_abilitydraft_note: |-
+  アビリティドラフトでChemical Rageのセプター効果はGreevil's Greedに移動している。セプターを使うことで味方ヒーローにすべてのセプターアップグレードを付与することができる。自分自身がセプターを所持していれば、他にあげたセプターからボーナスダメージとスペル増幅が得られる。
+
+DOTA_Tooltip_ability_alchemist_goblins_greed_bonus_gold_tooltip: |-
+  基本ボーナスゴールド:
+
+DOTA_Tooltip_ability_alchemist_goblins_greed_bonus_gold_cap_tooltip: |-
+  キル毎最大ボーナスゴールド:
+
+DOTA_Tooltip_ability_alchemist_chemical_rage: |-
+  Chemical Rage
+
+DOTA_Tooltip_ability_alchemist_chemical_rage_Description: |-
+  自身のOgreを化学的に誘発した憤怒へ引き込み、基本攻撃クールダウンを減少させ移動速度と体力自然回復を増加させる。
+
+  ディスペルタイプ: 基本ディスペル
+
 DOTA_Tooltip_ability_alchemist_chemical_rage_base_attack_time: |-
   基本攻撃速度:
 
+DOTA_Tooltip_ability_alchemist_chemical_rage_bonus_health_regen: |-
+  ボーナス体力自然回復:
+
+DOTA_Tooltip_ability_alchemist_aghanims_potion: |-
+  Blessing Potion
+
+DOTA_Tooltip_modifier_alchemist_aghanims_potion_buff: |-
+  Blessing Buff
+
+DOTA_Tooltip_modifier_alchemist_aghanims_potion_selfbuff: |-
+  Blessing Buff
+
+DOTA_Tooltip_modifier_alchemist_aghanims_potion_selfbuff_description: |-
+  ゴールド毎分が%dMODIFIER_PROPERTY_TOOLTIP%増加していいる。
+
 DOTA_Tooltip_ability_alchemist_corrosive_weaponry: |-
   Corrosive Weaponry
+
+DOTA_Tooltip_ability_alchemist_corrosive_weaponry_Description: |-
+  Alchemistは武器やスペルを酸でコーティングして攻撃した敵にスローと基礎ダメージ減少を与える。
+
+  攻撃すると%stacks_per_attack%スタック与え、Unstable Concoctionは混ぜた秒数ごとに%one_tooltip%スタック与える。
 
 DOTA_Tooltip_ability_alchemist_corrosive_weaponry_max_stacks: |-
   最大スタック数:
@@ -12761,11 +13062,29 @@ DOTA_Tooltip_ability_alchemist_corrosive_weaponry_max_stacks: |-
 DOTA_Tooltip_ability_alchemist_corrosive_weaponry_debuff_duration: |-
   デバフ効果時間:
 
+DOTA_Tooltip_ability_alchemist_corrosive_weaponry_slow_per_stack: |-
+  スタック毎移動速度減少:
+
+DOTA_Tooltip_ability_alchemist_corrosive_weaponry_attack_dmg_per_stack: |-
+  スタック毎基本ダメージ減少:
+
 DOTA_Tooltip_modifier_alchemist_corrosive_weaponry_debuff: |-
   Corrosive Weaponry
 
+DOTA_Tooltip_modifier_alchemist_corrosive_weaponry_debuff_description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、基本ダメージが%dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_ability_alchemist_berserk_potion_Description: |-
+  ポーションを味方に投げつけ、基本ディスペル、攻撃速度、移動速度、体力自然回復を与える。<br><br>ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_alchemist_berserk_potion_Facet_alchemist_mixologist: |-
+  AlchemistがChemical Rageの効果を受けている間、クールダウンが%chemical_rage_cooldown_reduction_pct%%%減少する。
+
 DOTA_Tooltip_ability_alchemist_berserk_potion_move_speed: |-
   移動速度:
+
+DOTA_Tooltip_ability_alchemist_berserk_potion_hp_regen: |-
+  体力自然回復ボーナス:
 
 DOTA_Tooltip_modifier_alchemist_unstable_concoction: |-
   Unstable Concoction
@@ -12773,17 +13092,185 @@ DOTA_Tooltip_modifier_alchemist_unstable_concoction: |-
 DOTA_Tooltip_modifier_alchemist_unstable_concoction_Description: |-
   調合中！移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加している。
 
+DOTA_Tooltip_modifier_alchemist_acid_spray: |-
+  Acid Spray
+
 DOTA_Tooltip_modifier_alchemist_acid_spray_Description: |-
   持続ダメージを受け、アーマーが %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
 
 DOTA_Tooltip_modifier_alchemist_acid_spray_ally_Description: |-
   アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%増加している。
 
+DOTA_Tooltip_modifier_alchemist_goblins_greed: |-
+  Greevil's Greed
+
+DOTA_Tooltip_modifier_alchemist_chemical_rage: |-
+  Chemical Rage
+
+DOTA_Tooltip_modifier_alchemist_chemical_rage_Description: |-
+  攻撃速度が %fMODIFIER_PROPERTY_BASE_ATTACK_TIME_CONSTANT% になり、体力回復が %dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%、移動速度が %dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT% 増加している。
+
+DOTA_Tooltip_modifier_alchemist_scepter_bonus_damage: |-
+  Aghanim's Granted
+
+DOTA_Tooltip_modifier_alchemist_scepter_bonus_damage_Description: |-
+  味方に与えたセプターからGreevil's Greedの追加%dMODIFIER_PROPERTY_TOOLTIP%スタックと%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%ボーナス攻撃力を得ている。
+
+DOTA_Tooltip_modifier_alchemist_berserk_potion_Description: |-
+  攻撃速度、移動速度、体力自然回復のボーナスを得ている。
+
+DOTA_Tooltip_facet_alchemist_mixologist: |-
+  Mixologist
+
+DOTA_Tooltip_facet_alchemist_mixologist_Description: |-
+  Chemical Rage中はUnstable ConcoctionとBerserk Potionのリチャージ速度が速くなる。
+
+DOTA_Tooltip_facet_alchemist_seed_money: |-
+  Seed Money
+
+DOTA_Tooltip_facet_alchemist_seed_money_Description: |-
+  Alchemistは{s:bonus_starting_gold_bonus}多い初期ゴールドでゲームを開始する。
+
+DOTA_Tooltip_facet_alchemist_dividends: |-
+  Dividends
+
+DOTA_Tooltip_facet_alchemist_dividends_Description: |-
+  AlchemistはAghanim's Scepterを味方に渡すたびに+{s:bonus_gpm_increase_per_stack}ゴールド毎分を得る。
+
+DOTA_Tooltip_ability_invoker_quas: |-
+  Quas
+
+DOTA_Tooltip_ability_invoker_quas_Description: |-
+  氷のエレメントの操作が可能になる。操っている<font color='#7998b5'>Quas</font>毎にInvokerはボーナス体力自然回復を得る。パッシブで<font color='#7998b5'>Quas</font>のレベルに応じたStrengthを獲得する。
+
+DOTA_Tooltip_ability_invoker_quas_scepter_description: |-
+  スペルの現在のレベルと最大レベルを%scepter_bonus_levels%増やす。
+
+DOTA_Tooltip_ability_invoker_quas_Note0: |-
+  Invokerは3つまでオーブを操ることができる。
+
+DOTA_Tooltip_ability_invoker_quas_Note1: |-
+  発動しても透明化は解除されず、チャネリングを妨害することもない。
+
+DOTA_Tooltip_ability_invoker_quas_max_level: |-
+  最大レベル:
+
+DOTA_Tooltip_ability_invoker_quas_hp_regen_per_instance: |-
+  オーブ毎体力自然回復:
+
+DOTA_Tooltip_ability_invoker_quas_strength_bonus: |-
+  レベル毎ボーナスSTR:
+
+DOTA_Tooltip_ability_invoker_quas_facet_invoker_quas_focus: |-
+  <font color='#7998b5'>Quas</font>に追加の最大レベルを与える。Invokerがレベル6になったとき、<font color='#7998b5'>Quas</font>は追加でレベルを得る。
+
+DOTA_Tooltip_ability_invoker_wex: |-
+  Wex
+
+DOTA_Tooltip_ability_invoker_wex_Description: |-
+  嵐のエレメントの操作が可能になる。操っている<font color='#d671a9'>Wex</font>毎にInvokerはボーナス移動速度と攻撃速度を得る。パッシブで<font color='#d671a9'>Wex</font>のレベルに応じたAgilityを獲得する。
+
+DOTA_Tooltip_ability_invoker_wex_scepter_description: |-
+  スペルの現在のレベルと最大レベルを%scepter_bonus_levels%増やす。
+
+DOTA_Tooltip_ability_invoker_wex_Note0: |-
+  Invokerは3つまでオーブを操ることができる。
+
+DOTA_Tooltip_ability_invoker_wex_Note1: |-
+  発動しても透明化は解除されず、チャネリングを妨害することもない。
+
+DOTA_Tooltip_ability_invoker_wex_max_level: |-
+  最大レベル:
+
+DOTA_Tooltip_ability_invoker_wex_agility_bonus: |-
+  レベル毎ボーナスAGI:
+
+DOTA_Tooltip_ability_invoker_wex_move_speed_per_instance: |-
+  %オーブ毎移動速度:
+
+DOTA_Tooltip_ability_invoker_wex_attack_speed_per_instance: |-
+  オーブ毎攻撃速度:
+
+DOTA_Tooltip_ability_invoker_wex_facet_invoker_wex_focus: |-
+  <font color='#d671a9'>Wex</font>に追加の最大レベルを与える。Invokerがレベル6になったとき、<font color='#d671a9'>Wex</font>は追加でレベルを得る。
+
+DOTA_Tooltip_ability_invoker_exort: |-
+  Exort
+
+DOTA_Tooltip_ability_invoker_exort_Description: |-
+  炎のエレメントの操作が可能になる。操っている<font color='#cabe68'>Exort</font>毎にInvokerはボーナス攻撃力を得る。パッシブで<font color='#cabe68'>Exort</font>のレベルに応じたIntelligenceを獲得する。
+
+DOTA_Tooltip_ability_invoker_exort_scepter_description: |-
+  スペルの現在のレベルと最大レベルを%scepter_bonus_levels%増やす。
+
+DOTA_Tooltip_ability_invoker_exort_Note0: |-
+  Invokerは3つまでオーブを操ることができる。
+
+DOTA_Tooltip_ability_invoker_exort_Note1: |-
+  発動しても透明化は解除されず、チャネリングを妨害することもない。
+
+DOTA_Tooltip_ability_invoker_exort_max_level: |-
+  最大レベル:
+
+DOTA_Tooltip_ability_invoker_exort_intelligence_bonus: |-
+  レベル毎ボーナスINT:
+
+DOTA_Tooltip_ability_invoker_exort_bonus_damage_per_instance: |-
+  オーブ毎攻撃力:
+
+DOTA_Tooltip_ability_invoker_exort_facet_invoker_exort_focus: |-
+  <font color='#cabe68'>Exort</font>に追加の最大レベルを与える。Invokerがレベル6になったとき、<font color='#cabe68'>Exort</font>は追加でレベルを得る。
+
+DOTA_Tooltip_Facet_invoker_quas_focus: |-
+  Scholar of Koryx
+
+DOTA_Tooltip_Facet_invoker_quas_focus_Description: |-
+  <font color='#7998b5'>Quas</font>の最大レベルを増やす。Invokerがレベル6になったとき、<font color='#7998b5'>Quas</font>は追加のレベルを獲得する。<br><br><font color='#92acf5'>Aghanim's Scepter</font>は<b>Ice Wall</b>をアップグレードする。<br><br><font color='#92acf5'>Aghanim's Shard</font>は<b>Ghost Walk</b>をアップグレードする。
+
+DOTA_Tooltip_Facet_invoker_wex_focus: |-
+  Mind of Tornarus
+
+DOTA_Tooltip_Facet_invoker_wex_focus_Description: |-
+  <font color='#d671a9'>Wex</font>の最大レベルを増やす。Invokerがレベル6になったとき、<font color='#d671a9'>Wex</font>は追加のレベルを獲得する。<br><br><font color='#92acf5'>Aghanim's Scepter</font>は<b>Tornado</b>をアップグレードする。<br><br><font color='#92acf5'>Aghanim's Shard</font>は<b>E.M.P.</b>をアップグレードする。
+
+DOTA_Tooltip_Facet_invoker_exort_focus: |-
+  Agent of Gallaron
+
+DOTA_Tooltip_Facet_invoker_exort_focus_Description: |-
+  <font color='#cabe68'>Exort</font>の最大レベルを増やす。Invokerがレベル6になったとき、<font color='#cabe68'>Exort</font>は追加のレベルを獲得する。<br><br><font color='#92acf5'>Aghanim's Scepter</font>は<b>Sun Strike</b>をアップグレードする。<br><br><font color='#92acf5'>Aghanim's Shard</font>は<b>Sun Strike</b>をアップグレードする。
+
+DOTA_Tooltip_Facet_invoker_elitist: |-
+  Elitist
+
+DOTA_Tooltip_Facet_invoker_elitist_Description: |-
+  発動しているオーブ毎に、<font color='#7998b5'>ライフスティール</font>、<font color='#d671a9'>移動速度</font>、<font color='#cabe68'>スペル増幅</font>を得る。
+
+DOTA_Tooltip_Facet_invoker_agnostic: |-
+  Agnostic
+
+DOTA_Tooltip_Facet_invoker_agnostic_Description: |-
+  オーブのレベル毎にパッシブで、<font color='#7998b5'>時間経過ダメージ</font>、<font color='#d671a9'>攻撃速度</font>、<font color='#cabe68'>攻撃ダメージ</font>を与える。
+
+DOTA_Tooltip_ability_invoker_empty1: |-
+  Invoked Spell
+
 DOTA_Tooltip_ability_invoker_empty1_Description: |-
   Invokeをキャストすることでスロットを、現在アクティブなInvokerの<font color='#7998b5'>Quas</font>、<font color='#d671a9'>Wex</font>、<font color='#cabe68'>Exort</font>に基づいた10個のスペルのうちの1個に置き換える。
 
+DOTA_Tooltip_ability_invoker_empty2: |-
+  Invoked Spell
+
 DOTA_Tooltip_ability_invoker_empty2_Description: |-
   Invokeをキャストすることでスロットを、現在アクティブなInvokerの<font color='#7998b5'>Quas</font>、<font color='#d671a9'>Wex</font>、<font color='#cabe68'>Exort</font>に基づいた10個のスペルのうちの1個に置き換える。
+
+DOTA_Tooltip_ability_invoker_invoke: |-
+  Invoke
+
+DOTA_Tooltip_ability_invoker_invoke_Description: |-
+  現在操作されているエレメントを組み合わせて、Invokerが使用する新しい呪文を作成する。Invokeのクールダウンは、全オーブのレベルごとに%cooldown_reduction_per_orb%秒ずつ減少する。  Invokerはレベルが%first_ability_level%か%second_ability_level%か%third_ability_level%になったとき、追加のエレメントのアビリティポイントを獲得する。<br><br>Invokerは高度な魔法の知識があるのでセプターやシャードを獲得した際に複数の選択肢から何を強化するか選択することができる。  これらは有効にする前に選択する必要があり、1度選択すると他の強化に変更することはできない。<br><br> ヘルプボタンをクリックすると、使用可能な呪文の一覧が表示される。
+
+DOTA_Tooltip_ability_invoker_invoke_Note2: |-
+  Invokeは透明化を解除せず、チャネリングも妨害しない。
 
 DOTA_Tooltip_ability_invoker_cold_snap_freeze_damage: |-
   凍結によるダメージ (<font color='#7998b5'>QUAS</font>):
