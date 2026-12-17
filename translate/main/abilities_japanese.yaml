@@ -13790,8 +13790,128 @@ DOTA_Tooltip_ability_invoker_chaos_meteor_ad_Note0: |-
 DOTA_Tooltip_ability_invoker_chaos_meteor_ad_Note1: |-
   流星は%travel_speed%のスピードで移動する。
 
+DOTA_Tooltip_ability_invoker_chaos_meteor_ad_land_time: |-
+  着地遅延:
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_ad_area_of_effect: |-
+  大きさ:
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_ad_travel_distance: |
+  距離:
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_ad_main_damage: |
+  接触ダメージ:
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_ad_damage_interval: |-
+  接触ダメージ間隔:
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_ad_burn_duration: |-
+  燃焼時間:
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_ad_burn_dps: |
+  秒間燃焼ダメージ:
+
+DOTA_Tooltip_ability_invoker_sun_strike_ad: |-
+  Sun Strike (AD)
+
+DOTA_Tooltip_ability_invoker_sun_strike_ad_Description: |-
+  太陽からの激しい壊滅的なエネルギー光線を任意の目標地点に発射し、地球に到達した瞬間にその下に立っている全ての敵を焼却する。このダメージは命中した全ての敵に均等に分散されてしまう。
+
+DOTA_Tooltip_ability_invoker_sun_strike_ad_Note0: |-
+  光線が到達する前に目標地点の視界を得る事ができる。
+
+DOTA_Tooltip_ability_invoker_sun_strike_ad_Note1: |-
+  InvokerはSun Strikeでキルした時、その敵が通常経験値を得られる範囲外であっても経験値を得ることができる。
+
+DOTA_Tooltip_ability_invoker_sun_strike_ad_area_of_effect: |-
+  範囲:
+
+DOTA_Tooltip_ability_invoker_sun_strike_ad_delay: |-
+  遅延:
+
+DOTA_Tooltip_ability_invoker_sun_strike_ad_damage: |
+  ダメージ:
+
 DOTA_Tooltip_ability_invoker_sun_strike_ad_scepter_description: |-
   Cataclysmを習得する。Sun Strikeを自身にキャストすることで敵の全ヒーローにSun Strikeをキャストする。このSun Strikeはヒーロー1人につき周囲%cataclysm_min_range%-%cataclysm_max_range%以内に%cataclysm_count% 発落ちる。クールダウン:%cataclysm_cooldown%
+
+DOTA_Tooltip_ability_invoker_forge_spirit_ad: |-
+  Forge Spirit (AD)
+
+DOTA_Tooltip_ability_invoker_forge_spirit_ad_Description: |-
+  Invokerは炎の力強さと氷の忍耐強さを持つ精霊を鍛造し、具現化する。この精霊は攻撃するたびに上限付きで敵ヒーローのアーマーを溶かす。
+
+DOTA_Tooltip_ability_invoker_forge_spirit_ad_Note0: |-
+  キャストすると元いたForged Spiritと置き換えられる。
+
+DOTA_Tooltip_ability_invoker_forge_spirit_ad_spirit_damage: |
+  攻撃する対象数:
+
+DOTA_Tooltip_ability_invoker_forge_spirit_ad_spirit_mana: |
+  マナ
+
+DOTA_Tooltip_ability_invoker_forge_spirit_ad_spirit_armor: |
+  アーマー:
+
+DOTA_Tooltip_ability_invoker_forge_spirit_ad_spirit_attack_range: |
+  攻撃範囲:
+
+DOTA_Tooltip_ability_invoker_forge_spirit_ad_spirit_hp: |
+  体力
+
+DOTA_Tooltip_ability_invoker_forge_spirit_ad_spirit_duration: |
+  効果時間:
+
+DOTA_Tooltip_ability_invoker_forge_spirit_ad_spirit_count_ad: |
+  SPIRIT数:
+
+DOTA_Tooltip_ability_invoker_ice_wall_ad: |-
+  Ice Wall (AD)
+
+DOTA_Tooltip_ability_invoker_ice_wall_ad_Description: |-
+  Invokerの前方に氷の壁を生成する。それから発せられる寒波により、近くの敵に強力なスローと毎秒ダメージを与える。
+
+DOTA_Tooltip_ability_invoker_ice_wall_ad_Note0: |-
+  デバフ無効がIce Wallの効果を受けたあとに発動していたなら、このスローはデバフ無効の敵に対しても発生する。
+
+DOTA_Tooltip_ability_invoker_ice_wall_ad_duration: |
+  壁の時間:
+
+DOTA_Tooltip_ability_invoker_ice_wall_ad_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_invoker_ice_wall_ad_damage_per_second: |
+  秒間ダメージ
+
+DOTA_Tooltip_ability_invoker_deafening_blast_ad: |-
+  Deafening Blast
+
+DOTA_Tooltip_ability_invoker_deafening_blast_ad_Description: |-
+  Invokerは前方に強力な音波を発射し、ダメージを命中した全ての敵ユニットに与える。その衝撃は敵をノックバックさせ、ディスアームにもする。
+
+DOTA_Tooltip_ability_invoker_deafening_blast_ad_travel_distance: |-
+  移動距離:
+
+DOTA_Tooltip_ability_invoker_deafening_blast_ad_damage: |
+  ダメージ:
+
+DOTA_Tooltip_ability_invoker_deafening_blast_ad_knockback_duration: |
+  ノックバック時間:
+
+DOTA_Tooltip_ability_invoker_deafening_blast_ad_disarm_duration: |
+  ディスアーム効果時間:
+
+DOTA_Tooltip_ability_invoker_mastermind: |-
+  Mastermind
+
+DOTA_Tooltip_ability_invoker_mastermind_Description: |-
+  Invokerがレーンクリープをディナイした場合、経験値の%xp_on_deny_percent%%%を得る。
+
+DOTA_Tooltip_ability_silencer_curse_of_the_silent: |-
+  Arcane Curse
+
+DOTA_Tooltip_ability_silencer_curse_of_the_silent_Description: |-
+  対象範囲を呪い、ダメージを与え、敵に時間経過によるダメージと移動速度のスローを与える。<br><br>影響を受けている敵がスペルを発動すると持続時間が増加する。この持続時間は対象がサイレンスを受けている間カウントしない。
 
 DOTA_Tooltip_ability_silencer_curse_of_the_silent_Note0: |-
   クリープにも影響する。
@@ -13799,14 +13919,143 @@ DOTA_Tooltip_ability_silencer_curse_of_the_silent_Note0: |-
 DOTA_Tooltip_ability_silencer_curse_of_the_silent_duration: |-
   基本効果時間:
 
+DOTA_Tooltip_ability_silencer_curse_of_the_silent_penalty_duration: |-
+  追加効果時間:
+
+DOTA_Tooltip_ability_silencer_curse_of_the_silent_application_damage: |-
+  初期ダメージ:
+
+DOTA_Tooltip_Facet_silencer_irrepressible: |-
+  Irrepressible
+
+DOTA_Tooltip_Facet_silencer_irrepressible_Description: |-
+  Silencerはサイレンス状態にならない。
+
+DOTA_Tooltip_Facet_silencer_reverberating_silence: |-
+  Reverberating Silence
+
+DOTA_Tooltip_Facet_silencer_reverberating_silence_Description: |-
+  Global Silenceによってのサイレンスは2回発動し、1回目が終わったときに即座に2回目が始まる。
+
+DOTA_Tooltip_Facet_silencer_spread_the_knowledge: |-
+  Synaptic Split
+
+DOTA_Tooltip_Facet_silencer_spread_the_knowledge_Description: |-
+  Glaives of Wisdomの最大レベルを増やす。レベル{s:bonus_max_level_tooltip}のGlaives of Wisdomは範囲{s:bonus_bounce_range_tooltip}以内のランダムな敵に{s:bonus_bounce_count_tooltip}回跳弾する。
+
+DOTA_Tooltip_Facet_silencer_oppressive_silence: |-
+  Suffer In Silence
+
+DOTA_Tooltip_Facet_silencer_oppressive_silence_Description: |-
+  Silencerはサイレンス状態の敵から受けるダメージが減り、与えるダメージも増えるようになる。
+
+DOTA_Tooltip_ability_silencer_oppressive_silence: |-
+  Suffer In Silence
+
+DOTA_Tooltip_ability_silencer_oppressive_silence_Description: |-
+  Silencerはサイレンス状態の敵から受けるダメージが減り、与えるダメージも増えるようになる。
+
+DOTA_Tooltip_ability_silencer_oppressive_silence_damage_pct: |-
+  %ダメージ:
+
+DOTA_Tooltip_ability_silencer_brain_drain: |-
+  Suffer In Silence
+
+DOTA_Tooltip_ability_silencer_brain_drain_Description: |-
+  Silencerはサイレンスしている敵から受けるダメージが減り、与えるダメージは増える。<br><br>敵ヒーローが死んだとき、Silencerの周囲%permanent_int_steal_range%以内であるかSilencerからのデバフを受けていたなら、Silencerはその敵ヒーローから永続的に%permanent_int_steal_amount% Intelligence盗む。  その時、その敵がサイレンスを受けていたなら更に%silenced_bonus_int_steal_amount% Intelligence多く盗む。
+
+DOTA_Tooltip_ability_silencer_brain_drain_Note0: |-
+  ブレイクしてもIntelligenceの奪取は無効にならない。
+
+DOTA_Tooltip_ability_silencer_brain_drain_damage_pct: |-
+  %サイレンスダメージ変動:
+
+DOTA_Tooltip_ability_silencer_brain_drain_shard_Description: |-
+  キルしたときに盗むIntelligenceを増やす。
+
+DOTA_Tooltip_ability_silencer_glaives_of_wisdom: |-
+  Glaives of Wisdom
+
+DOTA_Tooltip_ability_silencer_glaives_of_wisdom_Description: |-
+  Silencerは知恵の魔法をグレイブにかけ、攻撃が命中するたびに対象のIntelligenceを奪い、自身のIntelligenceに応じた追加ダメージも与える。
+
+DOTA_Tooltip_ability_silencer_glaives_of_wisdom_Facet_silencer_spread_the_knowledge: |-
+  Glaives of Wisdomの最大レベルを増やす。レベル%max_level_tooltip%のGlaives of Wisdomは範囲%bounce_range_tooltip%以内のランダムな敵に%bounce_count_tooltip%回跳弾する。跳弾毎に追加のマナを消費し、ヒーローを優先して跳弾する。
+
+DOTA_Tooltip_ability_silencer_glaives_of_wisdom_int_steal: |-
+  INT奪取数:
+
+DOTA_Tooltip_ability_silencer_glaives_of_wisdom_shard_Description: |-
+  Glaives of Wisdomが対象の周囲%bounce_range%以内にいるランダムな敵に%bounce_count%回跳弾するようになり、跳弾先でもIntelligenceを奪う。
+
+DOTA_Tooltip_ability_special_bonus_unique_silencer_glaive_int_steal: |-
+  +{s:bonus_int_steal} Glaives of Wisdom INT奪取量
+
+DOTA_Tooltip_ability_special_bonus_unique_silencer_global_duration: |-
+  +{s:bonus_AbilityDuration}秒Global Silence持続時間
+
+DOTA_Tooltip_ability_silencer_last_word: |-
+  Last Word
+
+DOTA_Tooltip_ability_silencer_last_word_Description: |-
+  対象に魔術をかけ、その視界を得て対象がスペルを発動するか時間切れになったときにダメージとサイレンスを与える。その際、Silencerと対象のIntelligenceの差に応じた追加ダメージも与える。
+
+DOTA_Tooltip_ability_silencer_last_word_Note0: |-
+  チャネリングスキルに対してはチャネリングが終わったときにサイレンスを与える。
+
+DOTA_Tooltip_ability_silencer_last_word_damage: |-
+  基本ダメージ:
+
+DOTA_Tooltip_ability_silencer_last_word_int_multiplier: |-
+  INT差乗数:
+
+DOTA_Tooltip_ability_silencer_last_word_debuff_duration: |-
+  敵時間切れ秒数:
+
+DOTA_Tooltip_ability_silencer_last_word_duration: |-
+  サイレンス効果時間:
+
+DOTA_Tooltip_ability_silencer_last_word_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_silencer_global_silence: |-
+  Global Silence
+
+DOTA_Tooltip_ability_silencer_global_silence_Description: |-
+  Silencerはすべての音を止め、マップ上の敵ヒーローやユニットがスペルを唱えるのを防ぐ。
+
+DOTA_Tooltip_ability_silencer_global_silence_Facet_silencer_reverberating_silence: |-
+  Global Silenceによってのサイレンスは2回発動し、1回目が終わったときに即座に2回目が始まる。
+
 DOTA_Tooltip_ability_silencer_global_silence_Note0: |-
   このスキルは透明状態やデバフ無効ユニットに効果を発揮するが、スペル耐性を発動すればディスペルされる。
+
+DOTA_Tooltip_ability_silencer_global_silence_first_duration: |-
+  1回目効果時間:
+
+DOTA_Tooltip_ability_silencer_global_silence_second_duration: |-
+  2回目効果時間:
+
+DOTA_Tooltip_ability_silencer_global_silence_scepter_Description: |-
+  Global Silenceがヒーローに対してそれと同じ効果時間のArcane Curseも与えるようになる。
+
+DOTA_Tooltip_modifier_silencer_curse_of_the_silent: |-
+  Arcane Curse
+
+DOTA_Tooltip_modifier_silencer_last_word: |-
+  Last Word
+
+DOTA_Tooltip_modifier_silencer_last_word_Description: |-
+  タイマーが切れた場合、またはスキルを唱えた場合、ダメージを受けてサイレンス状態になる。
 
 DOTA_Tooltip_modifier_silencer_last_word_disarm: |-
   サイレンス
 
 DOTA_Tooltip_modifier_silencer_last_word_disarm_Description: |-
   サイレンスを受けてる
+
+DOTA_Tooltip_modifier_silencer_glaives_of_wisdom_buff_counter: |-
+  Glaives of Wisdom
 
 DOTA_Tooltip_modifier_silencer_glaives_of_wisdom_buff_counter_Description: |-
   一時的にIntelligenceを盗んでいる
@@ -13817,17 +14066,152 @@ DOTA_Tooltip_modifier_silencer_glaives_of_wisdom: |-
 DOTA_Tooltip_modifier_silencer_glaives_of_wisdom_PostGame: |-
   Silencerが殺した敵から奪ったIntelligence
 
+DOTA_Tooltip_modifier_silencer_global_silence: |-
+  Global Silence
+
+DOTA_Tooltip_modifier_silencer_glaives_of_wisdom_debuff_counter: |-
+  Glaives of Wisdom
+
+DOTA_Tooltip_modifier_silencer_brain_drain: |-
+  Suffer In Silence
+
+DOTA_Tooltip_modifier_silencer_brain_drain_Description: |-
+  Silencerは自身がキルまたは%dMODIFIER_PROPERTY_TOOLTIP%範囲内でキルされた敵ヒーローから永続的に%dMODIFIER_PROPERTY_TOOLTIP% Intelligenceを盗んでいる。
+
+DOTA_Tooltip_ability_obsidian_destroyer_ominous_discernment: |-
+  Ominous Discernment
+
+DOTA_Tooltip_ability_obsidian_destroyer_ominous_discernment_Description: |-
+  Outworld DestroyerはIntelligence毎に追加で%bonus_max_mana_per_int%最大マナを得る。
+
+DOTA_Tooltip_ability_obsidian_destroyer_ominous_discernment_Variant0: |-
+  Obstreperous Dissimilator
+
+DOTA_Tooltip_ability_obsidian_destroyer_ominous_discernment_Variant1: |-
+  Obnoxious Determinator
+
+DOTA_Tooltip_ability_obsidian_destroyer_ominous_discernment_Variant2: |-
+  Obsequious Deliberator
+
+DOTA_Tooltip_ability_obsidian_destroyer_ominous_discernment_Variant3: |-
+  Ornery Deconstructor
+
+DOTA_Tooltip_ability_obsidian_destroyer_ominous_discernment_Variant4: |-
+  Obnubilated Delineator
+
+DOTA_Tooltip_ability_obsidian_destroyer_ominous_discernment_Variant5: |-
+  Omniscient Desiderator
+
+DOTA_Tooltip_ability_obsidian_destroyer_arcane_orb: |-
+  Arcane Orb
+
+DOTA_Tooltip_ability_obsidian_destroyer_arcane_orb_Description: |-
+  Outworld Destroyerの攻撃に、マナの残量に応じたピュアダメージを追加する。
+
+DOTA_Tooltip_ability_obsidian_destroyer_arcane_orb_Scepter_Description: |-
+  Arcane Orbが追加の対象に%bounce_damage_reduction%%%少ないダメージで跳弾するようになる。
+
 DOTA_Tooltip_ability_obsidian_destroyer_arcane_orb_Note0: |-
   ダメージはマナを消費した後に計算される。
+
+DOTA_Tooltip_ability_obsidian_destroyer_arcane_orb_mana_pool_damage_pct: |-
+  %ダメージ化マナ残量:
+
+DOTA_Tooltip_ability_obsidian_destroyer_arcane_orb_bounce_radius: |-
+  跳弾範囲:
+
+DOTA_Tooltip_ability_obsidian_destroyer_astral_imprisonment: |-
+  Astral Imprisonment
+
+DOTA_Tooltip_ability_obsidian_destroyer_astral_imprisonment_Description: |-
+  対象のユニットから最大マナを盗んで星の牢獄に閉じ込める。隠されたユニットは無敵となるが、何もできなくなる。牢獄が崩壊したとき、ダメージを与える。
+
+DOTA_Tooltip_ability_obsidian_destroyer_astral_imprisonment_Facet_obsidian_destroyer_overwhelming_devourer: |-
+  効果を受けたヒーローはマナアレルギーデバフを%debuff_duration%秒受け、スペルをキャストするたびにOutworld Destroyerを回復する。
+
+DOTA_Tooltip_ability_obsidian_destroyer_astral_imprisonment_shard_description: |-
+  Astral Imprisonmentの与えるダメージが範囲化する。また、Astral Imprisonmentを受けている味方は%allied_movement_speed_pct%%%の移動速度で動くことができるようになる。(見えてはいるが、攻撃対象にならず他の行動はできない。)
+
+DOTA_Tooltip_ability_obsidian_destroyer_astral_imprisonment_Note0: |-
+  投獄されているユニットにSanity's Eclipseを命中させることができる。
 
 DOTA_Tooltip_ability_obsidian_destroyer_astral_imprisonment_Note1: |-
   最大マナスティールによって自身の現在マナが増加したり相手の現在マナが減少したりすることはない。
 
+DOTA_Tooltip_ability_obsidian_destroyer_astral_imprisonment_damage_radius: |-
+  ダメージ範囲:
+
+DOTA_Tooltip_ability_obsidian_Destroyer_astral_imprisonment_mana_cost_pct: |-
+  %マナコスト増加:
+
+DOTA_Tooltip_ability_obsidian_Destroyer_astral_imprisonment_mana_cost_duration: |-
+  マナコスト効果時間:
+
 DOTA_Tooltip_ability_obsidian_destroyer_astral_imprisonment_mana_capacity_steal: |-
   %最大マナスティール:
 
+DOTA_Tooltip_ability_obsidian_destroyer_astral_imprisonment_mana_capacity_duration: |-
+  奪取持続時間:
+
+DOTA_Tooltip_ability_obsidian_destroyer_equilibrium: |-
+  Essence Flux
+
+DOTA_Tooltip_ability_obsidian_destroyer_equilibrium_Description: |-
+  パッシブでアビリティをキャストするたびに、自分のマナを割合で回復する確率を得る。 攻撃に追加効果を与えるスペルによるマナ回復は少ない。
+
+DOTA_Tooltip_ability_obsidian_destroyer_equilibrium_Facet_obsidian_destroyer_obsidian_decimator: |-
+  Essence Fluxでマナを回復すると、一時的に最大マナも増える。
+
+DOTA_Tooltip_ability_obsidian_destroyer_equilibrium_mana_increase: |-
+  %最大マナ増加:
+
+DOTA_Tooltip_ability_obsidian_destroyer_equilibrium_mana_increase_duration: |-
+  マナ増加効果時間:
+
+DOTA_Tooltip_ability_obsidian_destroyer_objurgation: |-
+  Objurgation
+
+DOTA_Tooltip_ability_obsidian_destroyer_objurgation_Description: |-
+  Outworld Destroyerの最大マナを増やす。キャストすることで、Outworld Destroyerを固定値と最大マナの割合からなる全ダメージバリアで保護する。
+
+DOTA_Tooltip_ability_obsidian_destroyer_objurgation_Scepter_Description: |-
+  バリアの最大マナ割合を増やす。Outworld Destroyerがダメージを受けて体力が%automatic_trigger_threshold%%%以下になるとき、その分のダメージは無効となる。これが自動発動したとき、Outworld Destroyerは強化ディスペルを受け、ディスペル不能なObjurgationの効果を得る。これが自動発動するのは%automatic_trigger_cd%秒に1回だけ。
+
+DOTA_Tooltip_ability_obsidian_destroyer_objurgation_bonus_mana: |-
+  ボーナスマナ:
+
+DOTA_Tooltip_ability_obsidian_destroyer_objurgation_barrier_flat: |-
+  バリア:
+
+DOTA_Tooltip_ability_obsidian_destroyer_objurgation_mana_to_barrier: |-
+  %最大マナバリア:
+
+DOTA_Tooltip_ability_obsidian_destroyer_objurgation_barrier_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_obsidian_destroyer_equilibrium_mana_restore_attack: |-
+  %最大マナ回復(攻撃):
+
+DOTA_Tooltip_ability_obsidian_destroyer_sanity_eclipse: |-
+  Sanity's Eclipse
+
+DOTA_Tooltip_ability_obsidian_destroyer_sanity_eclipse_Description: |-
+  自分の最大マナと対象の最大マナの差に応じて敵にダメージを与えるサイキックブラストを放つ。Sanity's EclipseはAstral Imprisonmentで閉じ込められているユニットにも効果がある。
+
+DOTA_Tooltip_ability_obsidian_destroyer_sanity_eclipse_Facet_obsidian_destroyer_overwhelming_devourer: |-
+  効果を受けたヒーローはマナアレルギーデバフを%debuff_duration%秒受け、スペルをキャストするたびにOutworld Destroyerを回復する。
+
 DOTA_Tooltip_ability_obsidian_destroyer_sanity_eclipse_base_damage: |-
   基本ダメージ:
+
+DOTA_Tooltip_ability_obsidian_destroyer_sanity_eclipse_damage_multiplier: |-
+  最大マナの差によるダメージ倍率:
+
+DOTA_Tooltip_ability_obsidian_destroyer_sanity_eclipse_percentage_heal: |-
+  %回復マナ割合:
+
+DOTA_Tooltip_ability_obsidian_destroyer_sanity_eclipse_illusion_bonus_damage: |-
+  %イリュージョンダメージ:
 
 DOTA_Tooltip_modifier_obsidian_destroyer_equilibrium_barrier: |-
   Arcane Fortitude
@@ -13835,8 +14219,14 @@ DOTA_Tooltip_modifier_obsidian_destroyer_equilibrium_barrier: |-
 DOTA_Tooltip_modifier_obsidian_destroyer_equilibrium_barrier_Description: |-
   マナがダメージバリアに変換されている。
 
+DOTA_Tooltip_modifier_obsidian_destroyer_astral_imprisonment_prison: |-
+  Astral Imprisonment
+
 DOTA_Tooltip_modifier_obsidian_destroyer_mana_allergy: |-
   Mana Allergy
+
+DOTA_Tooltip_modifier_obsidian_destroyer_mana_allergy_Description: |-
+  スペルのキャストやアイテムの使用によって、Outworld Destroyerを回復する。
 
 DOTA_Tooltip_modifier_obsidian_destroyer_equilibrium_debuff_counter: |-
   Astral Imprisonment
@@ -13850,8 +14240,101 @@ DOTA_Tooltip_modifier_obsidian_destroyer_equilibrium_buff_counter: |-
 DOTA_Tooltip_modifier_obsidian_destroyer_equilibrium_buff_counter_Description: |-
   最大マナを%dMODIFIER_PROPERTY_TOOLTIP%盗んでいる。
 
+DOTA_Tooltip_Facet_obsidian_destroyer_overwhelming_devourer: |-
+  Overwhelming Devourer
+
+DOTA_Tooltip_Facet_obsidian_destroyer_overwhelming_devourer_Description: |-
+  Astral ImprisonmentかSanity's Eclipseの効果を受けたヒーローは、スペルをキャストするたびにOutworld Destroyerを回復する。
+
+DOTA_Tooltip_Facet_obsidian_destroyer_obsidian_decimator: |-
+  Obsidian Decimator
+
+DOTA_Tooltip_Facet_obsidian_destroyer_obsidian_decimator_Description: |-
+  Essence Fluxでマナを回復すると、一時的に最大マナも増える。
+
+DOTA_Tooltip_modifier_obsidian_destroy_mana_cost: |-
+  Astral Imprisonment
+
+DOTA_Tooltip_modifier_obsidian_destroy_mana_cost_Description: |-
+  スペルのマナコストが増加している。
+
+DOTA_Tooltip_modifier_obsidian_destroyer_overwhelming_devourer_effect: |-
+  Overwhelming Devourer
+
+DOTA_Tooltip_modifier_obsidian_destroyer_overwhelming_devourer_mana: |-
+  Overwhelming Devourer
+
+DOTA_Tooltip_modifier_obsidian_destroyer_overwhelming_devourer_mana_Description: |-
+  最大マナが増加している。
+
+DOTA_Tooltip_modifier_obsidian_destroyer_stackingbonusmana: |-
+  Obsidian Decimator
+
 DOTA_Tooltip_modifier_obsidian_destroyer_stackingbonusmana_Description: |-
   最大マナが%dMODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_modifier_obsidian_destroyer_objurgation_cd: |-
+  Overwhelming Objurgation
+
+DOTA_Tooltip_modifier_obsidian_destroyer_objurgation_cd_Description: |-
+  最近Objurgationが自動発動したので自動発動しない。
+
+DOTA_Tooltip_ability_lycan_summon_wolves_Description: |-
+  Lycanの戦闘をサポートする%wolf_count%匹のWolfを召喚する。レベル3になるとWolfはPermanent Invisibilityスキルを獲得し、レベル4になると攻撃時に20%%の確率で毎秒8ダメージを受け、攻撃速度が60減少するデバフを4秒間与えるCrippleスキルを獲得する。
+
+DOTA_Tooltip_ability_lycan_summon_wolves_Facet_lycan_spirit_wolves: |-
+  召喚されたWolfは無敵かつ操作不能で、攻撃はしないが、Lycanに体力とダメージのボーナスを与える。
+
+DOTA_Tooltip_ability_lycan_summon_wolves_shard_description: |-
+  召喚されるオオカミの数を増やす。召喚されたすべてのオオカミは、発動することですり抜け移動になり、回避、移動速度、攻撃速度が上昇するHightailアビリティを習得するようになる。
+
+DOTA_Tooltip_ability_lycan_summon_wolves_wolf_hp: |-
+  体力:
+
+DOTA_Tooltip_ability_lycan_summon_wolves_wolf_count: |-
+  WOLF数:
+
+DOTA_Tooltip_ability_lycan_summon_wolves_health_per_wolf: |-
+  WOLF毎ボーナス体力:
+
+DOTA_Tooltip_ability_lycan_summon_wolves_damage_per_wolf: |-
+  WOLF毎ベースダメージ増加:
+
+DOTA_Tooltip_ability_lycan_howl_Description: |-
+  恐ろしい遠吠えを上げ、Lycanと召喚したオオカミの周囲%radius%以内の敵ユニットのアーマーとダメージを減少させる。夜間はアーマーとダメージ減少効果の範囲がグローバルとなる。
+
+DOTA_Tooltip_ability_lycan_howl_Facet_lycan_alpha_wolves: |-
+  最大レベルが%max_level%に減少した。
+
+DOTA_Tooltip_ability_lycan_feral_impulse_Description: |-
+  Lycanとその支配下のユニット全ての体力自然回復と通常攻撃ダメージが増加する。
+
+DOTA_Tooltip_ability_lycan_feral_impulse_Note0: |-
+  アイテムからのダメージは増加させない。
+
+DOTA_Tooltip_ability_lycan_feral_impulse_bonus_damage: |-
+  %ボーナスダメージ:
+
+DOTA_Tooltip_ability_lycan_feral_impulse_bonus_hp_regen: |-
+  体力自然回復ボーナス:
+
+DOTA_Tooltip_ability_lycan_pack_hunter: |-
+  Pack Hunter
+
+DOTA_Tooltip_ability_lycan_pack_hunter_Note0: |-
+  それぞれのユニットがマーキングできるのは1スタックのみ。
+
+DOTA_Tooltip_ability_lycan_pack_hunter_Note1: |-
+  マーキングされたユニットは看破され、視界も得る。
+
+DOTA_Tooltip_ability_lycan_pack_hunter_Note2: |-
+  デバフ耐性は貫通しない。
+
+DOTA_Tooltip_ability_lycan_pack_hunter_mark_duration: |-
+  マーキング持続時間:
+
+DOTA_Tooltip_ability_lycan_pack_hunter_mark_range: |-
+  マーキング範囲:
 
 DOTA_Tooltip_ability_lycan_summon_wolves_critical_strike_maim_movement_speed: |-
   %移動速度減少:
