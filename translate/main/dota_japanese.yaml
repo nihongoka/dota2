@@ -11480,6 +11480,9 @@ DOTA_HUD_SelectCourier: |-
 DOTA_HUD_CourierDeliver: |-
   クーリエに配達をさせる ({s:courier_deliver_hotkey})<br/>右クリックでオプションを表示。
 
+DOTA_HUD_AutoCourier: |-
+  クーリエの自動配達 ({s:courier_autocourier_hotkey})
+
 DOTA_HUD_CourierBurst: |-
   クーリエバースト ({s:courier_burst_hotkey})
 
@@ -11549,6 +11552,12 @@ DOTA_Chat_ChatWheelAllChatAudioCooldown: |-
 DOTA_Chat_SprayWheelCooldown: |-
   30秒に1回だけスプレーを使用できます。(後%s1秒)
 
+DOTA_HUD_Largo_Good: |-
+  Good
+
+DOTA_HUD_Largo_Perfect: |-
+  Perfect!
+
 DOTA_RiverVial_Title: |-
   川に流す瓶を選択
 
@@ -11563,6 +11572,9 @@ DOTA_HeroGuide_AbilityLabel: |-
 
 DOTA_HeroGuide_ItemLabel: |-
   アイテム
+
+DOTA_HeroGuide_NeutralItemLabel: |-
+  中立アイテム
 
 DOTA_HeroGuide_Overview: |-
   概要
@@ -11684,6 +11696,15 @@ DOTA_Workshop_UnableToChangeVisibility: |-
 DOTA_HeroGuideViewer_Title: |-
   {g:dota_filtered_string:guide_name} by {g:dota_persona:nl:guide_creator}
 
+DOTA_HeroGuideViewer_SubTitle: |-
+  {t:s:m:updated_date}更新   使われた試合数: {d:num_games}   登録者: {d:subscriber_count}
+
+DOTA_HeroGuideViewer_SubTitleOriginalCreator: |-
+  by {g:dota_persona:nl:guide_original_creator}, {t:s:m:updated_date}更新
+
+DOTA_HeroGuideViewer_SubTitleCloud: |-
+  {t:s:m:updated_date}更新
+
 DOTA_HeroGuideViewer_Rating: |-
   評価: {s:player_rating}
 
@@ -11777,6 +11798,30 @@ DOTA_turbo_WEAKER_TOWERS: |-
 DOTA_turbo_FASTER_RESPAWNS: |-
   • 素早いリスポーン
 
+DOTA_Chat_Ping_Msg_Regular: |-
+  ピン<img class="ChatWheelIcon" src="file://{images}/pings/ping_world.psd" />(%s1)
+
+DOTA_Chat_Ping_Msg_Warning: |-
+  注意<img class="ChatWheelIcon" src="file://{images}/pings/ping_danger.psd" />(%s1)
+
+DOTA_Chat_Ping_Msg_Waypoint: |-
+  向かっている<img class="ChatWheelIcon" src="file://{images}/pings/ping_icon_waypoint.psd" />(%s1)
+
+DOTA_Chat_Ping_Msg_Retreat: |-
+  後退する<img class="ChatWheelIcon" src="file://{images}/pings/ping_icon_retreat.psd" />(%s1)
+
+DOTA_Chat_Ping_Msg_Attack: |-
+  攻撃<img class="ChatWheelIcon" src="file://{images}/pings/ping_icon_attack.psd" />(%s1)
+
+DOTA_Chat_Ping_Msg_Attack_Target: |-
+  攻撃<img class="ChatWheelIcon" src="file://{images}/pings/ping_icon_attack.psd" />(%s1)
+
+DOTA_Chat_Ping_Msg_EnemyWard: |-
+  敵の視界あり<img class="ChatWheelIcon" src="file://{images}/pings/ping_icon_enemyward.psd" />(%s1)
+
+DOTA_Chat_Ping_Msg_FriendlyWard: |-
+  視界が必要<img class="ChatWheelIcon" src="file://{images}/pings/ping_icon_friendlyward.psd" />(%s1)
+
 DOTA_Chat_Ping_Msg_Stack: |-
   クリープをスタックして<img class="ChatWheelIcon" src="file://{images}/pings/ping_world_stack.psd" /> (%s1)
 
@@ -11795,6 +11840,9 @@ DOTA_Chat_Ping_Msg_Invisible: |-
 DOTA_Chat_Ping_Msg_Teehee: |-
   私に気づいて！<img class="ChatWheelIcon" src="file://{images}/pings/ping_world_teehee.psd" />
 
+DOTA_Chat_Ping_Msg_Poop: |-
+  うげぇ！<img class="ChatWheelIcon" src="file://{images}/pings/ping_world_poop.psd" />
+
 DOTA_Chat_Ping_Confirmation_Msg_0: |-
   <img class="ChatWheelIcon" src="file://{images}/hud/reborn/ping_icon_attack.psd"/>%s1 チームメイトが攻撃中 %s3 (%s2 disagree)
 
@@ -11806,6 +11854,9 @@ DOTA_Location_Name_GoodGuys: |-
 
 DOTA_Location_Name_BadGuys: |-
   Dire
+
+DOTA_Location_Name_Neutral: |-
+  中立
 
 DOTA_Location_Name_TopLane: |-
   トップ
@@ -11842,6 +11893,9 @@ DOTA_Location_Name_Roshan: |-
 
 DOTA_Location_Name_BountyRune: |-
   バウンティルーン
+
+DOTA_Location_Name_XPRune: |-
+  ウィズダムの神殿
 
 DOTA_Location_Name_Top_Rune: |-
   トップパワールーン
@@ -11882,6 +11936,15 @@ DOTA_Location_Name_Graveyard: |-
 DOTA_Location_Name_Tormentor: |-
   トーメンター
 
+"DOTA_Location_Name_LotusPool:f": |-
+  <font color='#58C0F1'>ロータスプール</font>{icon}{stacks}個の<font color='#58C0F1'>ロータス</font>があり、次は{delta_time}後。({at_time})
+
+"DOTA_Location_Name_LotusPoolMax:f": |-
+  <font color='#58C0F1'>ロータスプール</font>{icon}{stacks}個の<font color='#58C0F1'>ロータス</font>がある。
+
+"DOTA_Location_Name_LotusPool_Fog:f": |-
+  <font color='#58C0F1'>ロータスプール</font>{icon}次の<font color='#58C0F1'>ロータス</font>まで後{delta_time}。({at_time})
+
 DOTA_Location_Name_TwinGate: |-
   ツインゲート
 
@@ -11905,6 +11968,9 @@ DOTA_Location_Pattern_TwoItems: |-
 
 DOTA_Location_Pattern_ThreeItems: |-
   %s1 %s2 %s3
+
+DOTA_Chat_Tombstone_Pinged: |-
+  ここに倒れた仲間。
 
 DOTA_lobby_type_name_lobby: |-
   ロビー
@@ -12004,6 +12070,9 @@ DOTA_ChatWheelPhraseLocked_GuildLevel: |-
 
 DOTA_ChatWheelPhraseLocked_ItemDefLevel: |-
   {g:dota_item_name:required_itemdef}レベル{d:required_itemdef_level} 必要
+
+DOTA_ChatWheel_HideLocked: |-
+  ロックを隠す
 
 DOTA_ChatWheelPurchase_Tooltip: |-
   一度でもアンロックしたチャットホイールは、Dota Plus会員である限り使用することができます。会員をやめた場合、再び会員になった時に使用することができます。
@@ -12286,6 +12355,9 @@ DOTA_ChallengeDesc_Oracle_Double_Fortunes_End: |-
 
 DOTA_ChallengeDesc_Glimmer_Cape_Allies: |-
   <font color='#ffffff'>Glimmer Cape</font>を味方に合計<font color='#ffffff'>%s1</font>秒使用する。
+
+DOTA_ChallengeDesc_Deal_Damage_With_DD_Rune: |-
+  <font color='#ffffff'>アンプダメージ</font>効果中に敵ヒーローに合計<font color='#ffffff'>%s1</font>ダメージ与える。
 
 DOTA_ChallengeDesc_Deal_Damage_With_Mask_Of_Madness: |-
   <font color='#ffffff'>Mask of Madness</font>効果中、敵ヒーローに合計<font color='#ffffff'>%s1</font>ダメージ与える。
@@ -13193,6 +13265,9 @@ DOTA_ChallengeDesc_Enchantress_DamageDuringHeal: |-
 DOTA_ChallengeDesc_Enchantress_Impetus_Attacks_On_Slowed_Heroes: |-
   <font color='#ffffff'>%s1</font>回、<font color='#ffffff'>Enchant</font>効果中の敵ヒーローに<font color='#ffffff'>Impetus</font>で攻撃する。
 
+DOTA_ChallengeDesc_Bounty_Hunter_AttackHighDamage: |-
+  1回の攻撃で単一の敵ヒーローに<font color='#ffffff'>%s1</font>ダメージ与える。
+
 DOTA_ChallengeDesc_Medusa_MysticSnakeManaStolen: |-
   <font color='#ffffff'>Mystic Snake</font>で<font color='#ffffff'>%s1</font>マナ盗む。
 
@@ -13451,6 +13526,9 @@ DOTA_PlusPostGame_XPReceived_Heroes: |-
 DOTA_PlusPostGame_XPReceived_Roshan: |-
   Roshan
 
+DOTA_PlusPostGame_XPReceived_TomeOfKnowledge: |-
+  ウィズダムの神殿
+
 DOTA_PlusPostGame_XPReceived_Outpost: |-
   アウトポスト
 
@@ -13462,6 +13540,9 @@ OK: |-
 
 Cancel: |-
   取り消す
+
+DOTA_Accept: |-
+  承認
 
 DOTA_Cancel: |-
   戻る
@@ -13604,6 +13685,9 @@ DOTA_View_Details_Arrow: |-
 DOTA_Combine: |-
   合わせる
 
+DOTA_Claim: |-
+  受け取る
+
 DOTA_Claimed: |-
   受け取った
 
@@ -13636,6 +13720,9 @@ DOTA_Playtest: |-
 
 dota_unkown: |-
   不明
+
+DOTA_SortBy: |-
+  並び替え
 
 DOTA_SortOption_Relevance: |-
   関連性
@@ -13889,14 +13976,56 @@ UI_File_Filter_SupportedImageFormats: |-
 UI_FailedToLoadImageFile: |-
   画像ファイルの読み込みに失敗
 
+DOTA_MainMenu_Heroes: |-
+  ヒーロー
+
+DOTA_MainMenu_Store: |-
+  ストア
+
 DOTA_MainMenu_Armory: |-
   保管庫
+
+DOTA_MainMenu_Watch: |-
+  観戦
+
+DOTA_MainMenu_Learn: |-
+  修練
+
+DOTA_MainMenu_Mods: |-
+  アーケード
+
+DOTA_TabName_Heroes: |-
+  ヒーロー一覧
+
+DOTA_TabName_GlobalItems: |-
+  グローバルアイテム
+
+DOTA_TabName_PlusStats: |-
+  トレンド
+
+DOTA_TabName_Armory: |-
+  保管庫
+
+DOTA_TabName_Featured: |-
+  おすすめ
+
+DOTA_TabName_Treasury: |-
+  宝箱
 
 DOTA_TabName_World: |-
   ワールド
 
 DOTA_TabName_Stickers: |-
   ステッカー
+
+DOTA_TabName_Browse: |-
+  ブラウズ
+
+DOTA_TabName_Plus: |-
+  Plusリワード
+
+DOTA_TabName_ShardStore: |-
+  シャードショップ
 
 DOTA_TabName_Filters: |-
   マイフィルター
@@ -13930,6 +14059,9 @@ DOTA_ConfirmQuitDescUnsafe: |-
 
 DOTA_InvalidPersonaName: |-
   [不明]
+
+DOTA_Friends_WindowTitle: |-
+  フレンド
 
 DOTA_Friends_SearchPlaceholder: |-
   フレンドを検索
@@ -13970,6 +14102,12 @@ DOTA_FriendsCategory_Offline: |-
 DOTA_FriendsCategory_Favorites: |-
   お気に入り<font color='#FFFFFF'>({d:friend_count})</font>
 
+DOTA_Friends_Empty: |-
+  現在フレンドリストは空です
+
+DOTA_Friends_Add_Friend_Tooltip: |-
+  フレンドを追加
+
 DOTA_Friends_Add_Friend_Entry_Placeholder: |-
   フレンドIDを入力して検索
 
@@ -13978,6 +14116,9 @@ DOTA_Friends_Add_Friend_Your_ID: |-
 
 DOTA_Friends_ID: |-
   フレンドID:
+
+DOTA_Friends_FriendFilter_Tooltip: |-
+  最近Dotaをプレイしていないフレンドを非表示にする
 
 DOTA_BroadcasterToasts_ItemSearch: |-
   アイテム
@@ -14008,6 +14149,9 @@ DOTA_TeamCreateNewTeam: |-
 
 DOTA_TeamsMyTeams: |-
   自分のチーム
+
+DOTA_OfficialTeamInfo: |-
+  自分の公式情報
 
 DOTA_TeamsManageTeams: |-
   チームを管理する
@@ -14189,6 +14333,9 @@ DOTA_ProfileCard_HeroShowWins: |-
 DOTA_ProfileCard_HeroShowWinsAndLosses: |-
   勝利/敗北
 
+DOTA_ProfileCard_BattlePassLevel_Spring2021: |-
+  Nemestice 2021バトルレベル
+
 DOTA_ProfileCard_BattlePassLevel_Fall2021: |-
   Aghanim's Labyrinth 2021
   バトルレベル
@@ -14235,8 +14382,35 @@ DOTA_HeroTooltip_HeroName: |-
 DOTA_TooltipHeroPatchNotes_Title: |-
   最近の変更
 
+DOTA_PatchNotes_Header: |-
+  ゲームのアップデート
+
+DOTA_PatchNotes_GeneralSection: |-
+  一般的な変更
+
+DOTA_PatchNotes_ItemsSection: |-
+  アイテムの変更
+
+DOTA_PatchNotes_NeutralItemsSection: |-
+  中立アイテムの変更
+
+DOTA_PatchNotes_HeroesSection: |-
+  ヒーローの変更
+
 DOTA_PatchNotes_NeutralCreepsSection: |-
   中立クリープの変更
+
+DOTA_PatchNotes_Info: |-
+  {s:patch_note_info}
+
+DOTA_PatchNotes_HeroPatchNote: |-
+  {s:note} <span class="Version">({g:dota_gameplay_version:version})</span>
+
+DOTA_PatchNotes_HeroPatchNote_WithInfo: |-
+  {s:note} <span class="PatchNoteInfo">({s:patch_note_info})</span> <span class="Version">({g:dota_gameplay_version:version})</span>
+
+DOTA_PatchNotes_ReleaseDate: |-
+  リリース日 {t:s:patch_date}
 
 DOTA_PatchNotes_None: |-
   パッチノートがありません
@@ -15162,6 +15336,9 @@ DOTA_BattleReport_RankedMMRDelta_Flavor: |-
 DOTA_BattleReport_RankedMMRDelta_Tooltip: |-
   キャリブレーション中の試合は含まれません。
 
+DOTA_BattleReport_RoshanAdvantage: |-
+  Roshanを狩った試合数
+
 DOTA_BattleReport_RoshanAdvantage_Flavor: |-
   イージスのために
 
@@ -15563,6 +15740,15 @@ DOTA_Profile_CourierKills: |-
 
 DOTA_Profile_Aegises: |-
   Aegisの奪取
+
+DOTA_Profile_CheeseEaten: |-
+  食べたCheese
+
+DOTA_Profile_CreepStack: |-
+  キャンプスタック
+
+DOTA_Profile_RapiersPurchased: |-
+  Rapier購入
 
 DOTA_Profile_GPMValue: |-
   {s:GPM}
@@ -16090,6 +16276,9 @@ DOTA_GameMode_CaptainsDraft: |-
 DOTA_GameMode_AllRandomDeathMatch: |-
   オールランダムデスマッチ
 
+DOTA_GameMode_Colosseum: |-
+  ジャングルコロッセウム
+
 DOTA_GameMode_Turbo: |-
   ターボ
 
@@ -16195,6 +16384,9 @@ DOTA_ImmediatePurchase_Success_Text: |-
 DOTA_ImmediatePurchase_Cancelled_Title: |-
   キャンセル
 
+DOTA_ImmediatePurchase_FailedCantDetermineSuccess: |-
+  購入手続きの途中でDotaサーバーへの接続が切断されましたが、購入が完了した可能性があります。サーバーへ再度接続するまでお待ちください。その後、購入が完了したかどうか保管庫を見て確認してください。購入できていなかった場合、課金されず、コインや購入に使用したチャージは60分で返金されます。
+
 DOTA_ImmediatePurchase_UnbundleTimeout: |-
   バンドル開封リクエストの応答待ちでタイムアウトしました。時間をおいて再度試してください。
 
@@ -16209,6 +16401,9 @@ DOTA_ConfirmPurchaseTitle: |-
 
 DOTA_ConfirmPurchaseText: |-
   このアイテムを購入しますか？
+
+DOTA_PurchaseAsGift_Tooltip: |-
+  フレンドへのギフトとして購入する。
 
 DOTA_PurchaseEventRewardLevel: |-
   レベル {d:event_reward_level}
@@ -16276,6 +16471,9 @@ DOTA_AbilityTooltip_Name: |-
 DOTA_AbilityTooltip_Level: |-
   レベル {s:level}
 
+DOTA_AbilityTooltip_Dependency: |-
+  レベル追従: {s:dependentability}
+
 DOTA_AbilityTooltip_TargetType: |-
   有効な対象: {s:targettype}
 
@@ -16332,6 +16530,9 @@ DOTA_AbilityTooltip_AbilityCharges: |-
 
 DOTA_AbilityTooltip_AbilityDraftNote_Header: |-
   アビリティドラフトノート
+
+DOTA_AbilityTooltip_Breakable: |-
+  ブレイク可能: はい
 
 DOTA_AbilityTooltip_No_Aghs_Upgrade_Found: |-
   まだAghanimのアップグレードがありません
@@ -16448,6 +16649,9 @@ DOTA_JoinChatChannel_NewPlayer_Description: |-
 
 DOTA_Chat_ChannelMemberCount: |-
   {d:channel_member_count}
+
+DOTA_Chat_Autocomplete_WhisperFriends: |-
+  フレンドにささやく
 
 DOTA_Chat_Autocomplete_InviteFriends: |-
   フレンドを招待
@@ -16956,6 +17160,21 @@ DOTA_ShareLobby_Available_Tooltip: |-
 DOTA_Chat_SuggestHero: |-
   ピックの提案: <a class="SuggestedHero" href="event:DOTASuggestedHeroActivated( {d:hero_id} )">[{g:dota_hero_name:hero_id}]</a>
 
+DOTA_Chat_SuggestHeroBan: |-
+  BANの提案: <a class="SuggestedHero" href="event:DOTASuggestedHeroActivated( {d:hero_id} )">[{g:dota_hero_name:hero_id}]</a>
+
+DOTA_Chat_SuggestPlayerDraftPick: |-
+  は{g:dota_player_name:proname:target_player_id}のピックを提案した。
+
+DOTA_Chat_PlayerDraftPick_Radiant: |-
+  {g:dota_player_name:nh:proname:target_player_id}は<font color='#47C5AE'>Radiant</font>に選出された。
+
+DOTA_Chat_PlayerDraftPick_Dire: |-
+  {g:dota_player_name:nh:proname:target_player_id}は<font color='#FE2142'>Dire</font>に選出された。
+
+DOTA_Chat_Ability_Draft_Start: |-
+  <font color='#8FA7BB'><font color='#C5D1DC'><b>Ctrl</b></font>キーと<font color='#C5D1DC'><b>Alt</b></font>キーを同時に押すことでAghanimアップグレードを確認することができます。</font><br><font color='#8FA7BB'><font color='#C5D1DC'><b>Alt</b></font>キーを押しながらアビリティをクリックすることで、自分の選択を味方チームに知らせることが出来ます。<br><font color='#C5D1DC'><b>Ctrl</b></font>キーを押しながらアビリティをクリックすることで、ドラフトの提案をすることができます。</font>
+
 DOTA_Chat_Ability_Draft_Randomed: |-
   %s1はランダムにピック: <font color='#FAEAC9'><b>[%s2]</b></font>.
 
@@ -17361,6 +17580,9 @@ DOTA_Lobby_Settings_Bots_Browse: |-
 DOTA_Bot_Mode_26: |-
   アウトポスト
 
+DOTA_Bot_Mode_30: |-
+  ロータスプール
+
 DOTA_Lobby_Settings_Version: |-
   バージョン
 
@@ -17708,6 +17930,9 @@ DOTA_Frontpage_FriendCustom_Title: |-
 
 DOTA_Frontpage_FriendCustom_IsPlaying: |-
   プレイ中
+
+DOTA_Frontpage_ProPlaying_Title: |-
+  プロプレイヤーがプレイ中
 
 DOTA_Frontpage_ProPlaying_PlayingAsHero: |-
   <span class='HeroName'>{s:hero_name}</span>をプレイ中
@@ -18285,6 +18510,21 @@ DOTA_Custom_Leave_Chat: |-
 DOTA_Page_Number: |-
   ページ: {d:current_page} / {d:num_pages}
 
+DOTA_TabName_ModsOverview: |-
+  概要
+
+DOTA_TabName_ModsSubscribed: |-
+  ライブラリ
+
+DOTA_TabName_ModsLobbyList: |-
+  ロビーリスト
+
+DOTA_TabName_ModsWorkshop: |-
+  ワークショップ
+
+DOTA_TabName_ModsBrowse: |-
+  ブラウズ
+
 DOTA_TournamentBracket_GrandFinals: |-
   決勝
 
@@ -18347,6 +18587,9 @@ DOTA_MatchDetailsGame_DecompressProgress: |-
 
 DOTA_MatchDetailsGame_PoorNetwork: |-
   スコアなし - 回線状態が悪かった
+
+DOTA_MatchDetailsGame_Leaver: |-
+  スコアなし - 退出者を検出
 
 DOTA_MatchDetailsGame_ServerCrash: |-
   スコアなし - サーバークラッシュ
@@ -18657,6 +18900,18 @@ DOTA_Bracket_Blocker_Text3: |-
 DOTA_WatchTabName_Live: |-
   ライブ
 
+DOTA_WatchTabName_Featured: |-
+  おすすめ
+
+DOTA_WatchTabName_Replays: |-
+  リプレイ
+
+DOTA_WatchTabName_Tournaments: |-
+  トーナメント
+
+DOTA_WatchTabName_Downloads: |-
+  ダウンロード
+
 DOTA_WatchTabName_DPC: |-
   ホーム
 
@@ -18692,6 +18947,9 @@ DOTA_DPCFanContent_SupportClubsTitle: |-
 
 DOTA_DPCFanContent_SupportClubs: |-
   好きなチームを応援しよう
+
+DOTA_DPCFanContent_SupportClubsDesc: |-
+  絵文字、スプレー、チャットホイール、ロード画面など、お気に入りのチームの永久的にアイテムを手に入れることができます。<br><br>収益の50%がサポートしているチームに支払われます。  サポータークラブのコンテンツは{t:s:t:tour_end_time}まで購入可能です。
 
 DOTA_DPCFanContent_FeaturedTeamDesc: |-
   チームを選んでバッジを装備 
@@ -19002,6 +19260,9 @@ dota_matchmaking_region_title_confirm: |-
 dota_matchmaking_region_auto: |-
   自分の位置情報をもとに最適な地域を自動で選択する。
 
+dota_matchmaking_region_select: |-
+  マッチメイキングの地域を3つまで選択できます。近くの地域をすることで快適にプレイすることができます。
+
 limited_heroes_abandon_header: |-
   新規プレイヤープール
 
@@ -19055,6 +19316,9 @@ dota_accept_match_subtitle: |-
 
 dota_accept_match_decline_info: |-
   マッチングを辞退すると、一定期間このアカウントでのマッチングが制限されます。
+
+dota_finding_match_players: |-
+  ( <b>{s:searching_player_count}</b> 検索中 )
 
 dota_finding_match_time: |-
   試合の検索時間: {s:find_match_time}
@@ -19595,6 +19859,9 @@ dota_settings_enable_item_quickcast_tooltip: |-
 dota_settings_abilities: |-
   アビリティ
 
+dota_settings_abilities_and_items: |-
+  アビリティとアイテム
+
 dota_settings_abilities_hero: |-
   ヒーロー
 
@@ -19667,6 +19934,9 @@ dota_settings_quickcast_down: |-
 dota_settings_quickcast_up: |-
   クイックキャスト アップ
 
+dota_settings_mirror: |-
+  ホットキーセクションから観戦者ホットキーをミラーリング
+
 dota_settings_abilitylearn: |-
   アビリティを習得
 
@@ -19676,6 +19946,12 @@ dota_settings_upgradestats: |-
 dota_settings_upgradetalents: |-
   タレントをアップグレード
 
+dota_settings_unitactions: |-
+  ユニット
+
+dota_settings_shopactions: |-
+  ショップ
+
 dota_settings_hotkeysoptions: |-
   ホットキーのオプション
 
@@ -19684,6 +19960,15 @@ dota_settings_talentoptions: |-
 
 dota_settings_account_phone: |-
   ランク戦電話協会
+
+dota_settings_pingwheel: |-
+  ピンホイール
+
+dota_settings_pingwheel_new_settings_description: |-
+  ピンホイールが最大10個のピンに対応
+
+dota_settings_pingwheeloptions: |-
+  ピンホイールオプション
 
 dota_settings_advancedoptions_title: |-
   高度なオプション
@@ -19766,6 +20051,12 @@ dota_settings_interface: |-
 dota_settings_camera: |-
   カメラ
 
+dota_settings_camera_movement: |-
+  カメラ移動
+
+dota_settings_cameraactions: |-
+  カメラ
+
 dota_settings_cameraup: |-
   カメラ操作: 上
 
@@ -19820,6 +20111,9 @@ dota_settings_camera_saved_position_9: |-
 dota_settings_camera_saved_position_10: |-
   ポジション10
 
+dota_settings_camera_saved: |-
+  カメラの位置
+
 dota_settings_spectator_camera_saved: |-
   保存された観戦カメラの位置
 
@@ -19868,6 +20162,9 @@ dota_settings_select_ally_4: |-
 dota_settings_select_ally_5: |-
   味方5
 
+dota_settings_select_ally: |-
+  味方
+
 dota_settings_inspectheroinworld: |-
   ショーケースビュー
 
@@ -19885,6 +20182,9 @@ dota_settings_pingwheel_page: |-
 
 dota_settings_itemspecificbinds_page: |-
   アイテムのクイックキャストの管理
+
+dota_settings_itemspecificbinds_button_tooltip: |-
+  特定のアイテムにクイックキャストを設定:
 
 dota_settings_itemspecificbinds_button_label: |-
   プレアイテムオーバーライド
@@ -19967,11 +20267,17 @@ dota_settings_show_overlay_map: |-
 dota_settings_overlay_map_opacity: |-
   オーバーレイマップ不透明度
 
+dota_settings_overlay_map_key_behavior: |-
+  オーバーレイマップキーの振る舞い:
+
 dota_settings_overlay_map_key_behavior_whenheld: |-
   押している間表示
 
 dota_settings_overlay_map_key_behavior_toggle: |-
   表示をトグルする
+
+dota_settings_overlay_map_inputmode: |-
+  オーバーレイマップへの入力:
 
 dota_settings_overlay_map_inputmode_never: |-
   全く行わない
@@ -19990,6 +20296,12 @@ dota_settings_modifier_keys: |-
 
 dota_settings_healthbars: |-
   体力バー
+
+dota_settings_notifications: |-
+  ゲーム内通知
+
+dota_settings_notifications_new_settings_description: |-
+  ゲーム中に表示される通知が選択可能に
 
 dota_settings_console: |-
   コンソール
@@ -20237,8 +20549,23 @@ dota_settings_smart_doubletap: |-
 dota_settings_unifiedorders: |-
   Ctrlキーで一斉に操作する
 
+dota_settings_teleportrequireshalt: |-
+  位置の保持/行動キャンセルでテレポートを中断
+
+dota_settings_channelrequireshalt: |-
+  位置の保持/行動キャンセルでチャネリングを中断
+
+dota_settings_interactionrequireshalt: |-
+  建造物のキャプチャのキャンセルを ホールド/キャンセル キーが必要に
+
+dota_settings_interactionrequireshalt_new_setting_title: |-
+  建造物のキャプチャのキャンセルを ホールド/キャンセル キーが必要に
+
 dota_settings_showqueuedorders: |-
   シフト予約を画面上に表示する
+
+dota_settings_force_right_click_attack: |-
+  味方への右クリック:
 
 dota_settings_force_right_click_attack_0: |-
   追従する
@@ -20269,6 +20596,9 @@ dota_preview_teleport_channel_time: |-
 
 dota_settings_rangefinder: |-
   アビリティをキャストするときに範囲を表示する
+
+dota_settings_name_over_healthbar: |-
+  体力バーの上に表示する名前:
 
 dota_settings_differentiate_your_healthbar: |-
   視認性の高い体力バーを有効にする
@@ -20318,14 +20648,26 @@ dota_settings_hud_color_selffocus: |-
 dota_settings_hud_simple_shop: |-
   シンプルショップを使用する
 
+dota_settings_mark_for_buy_description: |-
+  クイックバイのアイテムを購入可能になったときに自動で購入する。
+
 dota_settings_hud_contextual_tips_disable: |-
   ゲーム中のヒントを表示しない
+
+dota_settings_hud_healthbar_disable_status_display: |-
+  ステータスの表示を無効化する
 
 dota_settings_hud_disable_damage_numbers: |-
   ダメージを非表示にする
 
 dota_settings_reducedflash: |-
   フラッシュを減らす
+
+dota_settings_auto_deliver: |-
+  クーリエの自動配達
+
+dota_settings_windowfocus: |-
+  ウィンドウフォーカス
 
 dota_settings_minimap: |-
   ミニマップ
@@ -20453,6 +20795,12 @@ dota_settings_open_party_manual_accept_invites: |-
 dota_settings_allowtradeinvitesheader: |-
   トレードの許可:
 
+dota_settings_trade_guildandfriends: |-
+  ギルドメンバーとフレンド
+
+dota_settings_trade_friends: |-
+  フレンドのみ
+
 dota_settings_trade_anyone: |-
   だれでも
 
@@ -20482,6 +20830,9 @@ dota_settings_resolution: |-
 
 dota_settings_rendering: |-
   レンダリング
+
+dota_settings_aspectratio: |-
+  アスペクト比:
 
 dota_settings_aspectratio43: |-
   4:3
@@ -20578,6 +20929,30 @@ dota_settings_exp_lag_limiter: |-
 
 dota_settings_renderquality: |-
   ゲーム画面のレンダリング品質
+
+dota_settings_shadowquality: |-
+  影のクオリティ
+
+dota_settings_shadowquality_off: |-
+  無
+
+dota_settings_shadowquality_ultra: |-
+  超
+
+dota_settings_texturequality: |-
+  テクスチャのクオリティ
+
+dota_settings_texturequality_low: |-
+  低
+
+dota_settings_texturequality_med: |-
+  中
+
+dota_settings_texturequality_high: |-
+  高
+
+dota_settings_particlequality: |-
+  エフェクトのクオリティ
 
 dota_settings_particlequality_low: |-
   低
@@ -20773,6 +21148,11 @@ dota_settings_render_system_reset: |-
 dota_settings_cur_render_system_tooltip: |-
   選択されたレンダラーがサポートされていない、初期化に失敗する、起動オプションによってオーバーライドされた、オプションのDLCが要求される場合、使用中のレンダリングAPIは要求されたものと異なる可能性があります。
 
+dota_settings_render_system_tooltip: |-
+  この設定への変更は、次回の起動まで有効になりません。
+  -dx11、-vulkanなどの起動オプションを使用している場合、この設定はロックされます。
+  ツールモードでも同様にこの設定はロックされます。
+
 dota_settings_render_system_recommended: |-
   推奨
 
@@ -20896,14 +21276,29 @@ dota_settings_help_tips_reset_success_text: |-
 dota_settings_plus_use_assistant: |-
   プラスアシスタントを使用する
 
+dota_settings_auto_courier_autodeliver_new_setting_description: |-
+  自動でアイテムをヒーローに届けたりシークレットショップに向かわせたりする
+
+dota_settings_turbo_courier_default_auto_deliver: |-
+  ターボモードにおける自動配達を有効
+
 dota_settings_experimental_controller_support: |-
   実験的なコントローラーサポートを有効にする
+
+dota_settings_chat_filter_onlyfriends: |-
+  フレンド、パーティー、ギルドからのチャットのみ表示する
 
 dota_settings_text_filter_filtered: |-
   テキストのフィルターを有効にする
 
+dota_settings_chat_filter: |-
+  チャットの許可:
+
 dota_settings_chat_filter_allow_none: |-
   全く受け付けない
+
+dota_settings_chat_filter_allow_friendly: |-
+  友好的なプレイヤー(フレンド, パーティーメンバー, ギルドメンバー)のみ
 
 dota_settings_chat_filter_allow_teams: |-
   友好的なプレイヤーとチームメイトのみ
@@ -20945,6 +21340,9 @@ dota_settings_low_latency_tooltip_on: |-
 dota_settings_low_latency_tooltip_boost: |-
   低遅延モードが有効になり、システムの遅延を最適化します。さらにGPUをブーストすることで、消費電力が増える代わりに可能な限り遅延を減らすことが出来ます。また、FPSに影響が出る場合があります。
 
+dota_settings_labs_description: |-
+  Dota Labs にはテストプレイで様々なデータや曖昧な結果が出た機能が実装されています。実際のDotaプレイヤーの意見を聞かないことには、その機能が優れているのかどうすればより良いものになるのかが分からないため、あえて初期段階の状態で実装しています。これらの機能（または将来のDota Labsでテストした機能）には、成熟して卒業するものもいれば、引退するものもあります。どちらになるかはあなた次第です。
+
 dota_labs_logo_label_stacked: |-
   Dota<br><b>Labs</b>
 
@@ -20974,6 +21372,18 @@ dota_settings_alt_right_range_hint: |-
 
 dota_tooltip_settings_alt_right_range_hint: |-
   Altキーを押しながらHUDを右クリックすると、ヒーローの範囲に関する項目（例: アビリティ、アイテム、経験値、攻撃範囲）が表示され、選択した場合、その範囲をリアルタイムで可視化するリングが表示します。 範囲はヒーローのバフやアイテム効果を反映して自動的に更新されます。
+
+dota_settings_pingwheel_defaults: |-
+  デフォルトに戻す
+
+dota_settings_smart_multiunit_cast: |-
+  スマートマルチユニットキャスト
+
+dota_settings_smart_multiunit_cast_new_setting_title: |-
+  スマートマルチユニットキャスト
+
+dota_settings_smart_multiunit_cast_new_setting_description: |-
+  同じキャラクターで複数選択されたユニット(例えばMeepoのクローン)が同じスペルをより簡単にキャストできるモード。
 
 DOTA_Tooltip_Settings_HoverAlwaysOnTop: |-
   有効にすると、カーソルを合わせているユニットの体力バーが常に他のヘルスバーより上に表示されます。
@@ -21026,6 +21436,12 @@ DOTA_Hotkeys_Tooltip_HeroHold: |-
 DOTA_Hotkeys_Tooltip_HeroSelect: |-
   自分のヒーローを選択する。
 
+DOTA_Hotkeys_Tooltip_SelectAll: |-
+  自分の支配下にあるすべてのユニットを選択する。
+
+DOTA_Hotkeys_Tooltip_SelectAllOthers: |-
+  自分の支配下にある他のユニットすべてを選択する。(自分のヒーローは選択されない。)
+
 DOTA_Hotkeys_Tooltip_CourierSelect: |-
   クーリエを選択する。
 
@@ -21058,6 +21474,9 @@ DOTA_Hotkeys_Tooltip_PurchaseSticky: |-
 
 DOTA_Hotkeys_Tooltip_GrabStashItems: |-
   スタッシュにあるすべてのアイテムを自分のヒーローに移す。
+
+DOTA_Hotkeys_Tooltip_ToggleBuybackProtection: |-
+  バイバック保護のオン/オフ切り替え。
 
 DOTA_Hotkeys_Tooltip_RecentEvent: |-
   最近イベントがあった地点にカメラを移動する。
@@ -21119,6 +21538,9 @@ DOTA_Hotkeys_Tooltip_DotaAlternativeCastSwitch: |-
 DOTA_Hotkeys_Tooltip_Group: |-
   設定したユニットグループを選択する。グループの設定するには、対象ユニットを選択して、Ctrlキー＋グループのホットキーを押してください。
 
+DOTA_Hotkeys_Tooltip_Legacy: |-
+  Dota1のホットキーを使用します。アビリティーのホットキー設定はヒーローによって異なります。追記: レガシーキーが有効な場合、クイックキャストは動作しません。
+
 DOTA_Hotkeys_Tooltip_PerUnitHotkeys: |-
   ユニットによって異なるホットキーを使用する。
 
@@ -21127,6 +21549,9 @@ DOTA_Hotkeys_Tooltip_Quickcast: |-
 
 DOTA_Hotkeys_Tooltip_Quickcast_Items: |-
   ホットキー押したときのマウスカーソルの位置にアイテムをキャストすることができます。<br><br>「高度なクイックキャスト/ホットキー」を有効にするとアビリティごとにキー設定できるようになります。
+
+DOTA_Hotkeys_Tooltip_Autocast: |-
+  いくつかの特定のアビリティでオートキャストを有効にする。オートキャストが有効の場合、特定の状況でアビリティを自動発動する(例えばViperのPoison Attackなど)か、自身に発動する(例えばBloodseekerのBloodrageは彼自身に発動される)。
 
 DOTA_Hotkeys_Tooltip_Cast: |-
   アビリティをキャストするためのホットキー。
@@ -21160,6 +21585,18 @@ DOTA_Hotkeys_Tooltip_QuickcastToggle_OnKeyUp: |-
 
 DOTA_Hotkeys_Tooltip_QuickcastToggle_Normal: |-
   クイックキャスト無効
+
+DOTA_Settings_ChannelCancel_RequiresHoldCancel_Default: |-
+  このアビリティの中断には待機/中断コマンドを出す必要がある。(デフォルト設定) 
+
+DOTA_Settings_ChannelCancel_AnyAction_Default: |-
+  何か別の行動をするとチャネリングが中断される。 (デフォルト設定)
+
+DOTA_Settings_ChannelCancel_RequiresHoldCancel: |-
+  このアビリティの中断には待機/中断コマンドを出す必要がある。
+
+DOTA_Settings_ChannelCancel_AnyAction: |-
+  何か別の行動をするとチャネリングが中断される。
 
 DOTA_Settings_Tooltip_Autoattack: |-
   近くにいる敵に自動的に移動して攻撃します。
@@ -21200,6 +21637,9 @@ DOTA_Settings_Tooltip_Smart_Doubletap: |-
 DOTA_Settings_Tooltip_UnifiedOrders: |-
   Ctrlキーを押しながら指示を出した場合、コントロールしている全てのユニットに指示が出されます。
 
+DOTA_Settings_Tooltip_TeleportStop: |-
+  移動やスペルを発動を指示してもテレポートのチャネリングがキャンセルされないようにする。Town Portal Scroll、Boots of Travel、ツインゲート、そしてUnderlordのFiend's Gateで有効。 
+
 DOTA_Settings_Tooltip_ChannelStop: |-
   TPスクロールやBoots of Trabelを除くアイテムやアビリティをチャネリングしている最中に、移動や別のアビリティの指示を出しても、チャネリングは中断されません。
 
@@ -21232,6 +21672,9 @@ DOTA_Settings_Tooltip_FreeCamOverride: |-
 
 DOTA_Settings_Tooltip_HideProfile: |-
   Dota2のプロフィールを見られないようにします。また、SteamのプロフィールをDota2から見られないようにします。
+
+DOTA_Settings_Tooltip_ShareMatchData: |-
+  パブリックゲームのデータをサードパーティーに公開します。
 
 DOTA_Settings_Tooltip_NetworkQuality: |-
   低速回線を使用している場合、設定を「低速回線を利用している」に合わせると、ネットワークのパフォーマンスが向上する場合があります。
@@ -21689,8 +22132,50 @@ DOTA_HeroRole_Description_Initiator: |-
 DOTA_HeroTags: |-
   タグ
 
+DOTA_HeroGrid_Sort_By: |-
+  並び替え:
+
+DOTA_HeroGrid_Loading: |-
+  ヒーロー一覧をロード中...
+
+DOTA_HeroGrid_FailedToLoad: |-
+  ヒーロー一覧をロードできません。後でもう一度試してみてください。<br><a href="event:DOTAHeroGridSelectDefaultConfig()">ここをクリックしてデフォルトグリッドに切り替える</a>
+
+DOTA_HeroGrid_PlusRestricted_Title: |-
+  Dota Plusが必要
+
+DOTA_HeroGrid_PlusRestricted_Description: |-
+  このヒーロー一覧はDota Plus加入者のみ使うことができます。
+
+DOTA_HeroGrid_OptionCategory_Role: |-
+  ロール:
+
+DOTA_HeroGrid_OptionCategory_Attributes: |-
+  属性:
+
+DOTA_HeroGrid_OptionCategory_AttackType: |-
+  攻撃タイプ:
+
 DOTA_HeroGrid_OptionCategory_Tags: |-
   タグ:
+
+DOTA_HeroGrid_CustomLayoutDefaultName: |-
+  カスタムレイアウト
+
+DOTA_HeroGrid_DeleteCustomLayout_Btn: |-
+  レイアウトを削除
+
+DOTA_HeroGrid_DeleteCustomLayout_Title: |-
+  カスタムレイアウトを削除
+
+DOTA_HeroGrid_SaveLayout: |-
+  変更を保存
+
+DOTA_HeroGrid_DeleteCustomLayout_Message: |-
+  カスタムレイアウト「{s:config_name}」を削除してよろしいですか?
+
+DOTA_HeroGrid_NewCategoryName: |-
+  新規カテゴリ
 
 DOTA_HeroGrid_JungleExpedition_Description: |-
   バトルパスの{g:dota_cavern_name:cavern_event_id}のプログレスを進めるためのヒーローをハイライトする
