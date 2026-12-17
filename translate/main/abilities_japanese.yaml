@@ -10174,6 +10174,9 @@ DOTA_Tooltip_modifier_tinker_laser_blind: |-
 DOTA_Tooltip_modifier_tinker_laser_blind_Description: |-
   攻撃が%dMODIFIER_PROPERTY_MISS_PERCENTAGE%%%の確率でミスしている。
 
+DOTA_Tooltip_modifier_tinker_rearm: |-
+  Rearm
+
 DOTA_Tooltip_modifier_tinker_rearm_Description: |-
   クールダウンをリセットする。
 
@@ -10266,6 +10269,9 @@ DOTA_Tooltip_ability_tinker_deploy_turrets_radius_explosion: |-
 
 DOTA_Tooltip_ability_tinker_deploy_turrets_missile_target_range: |-
   タレット射程:
+
+DOTA_Tooltip_ability_sniper_shrapnel: |-
+  Shrapnel
 
 DOTA_Tooltip_ability_sniper_shrapnel_Description: |-
   チャージを消費し、指定エリアに爆発性の小弾を浴びせるShrapnelの弾を発射する。敵はダメージと移動速度減少を受ける。指定エリアの視界を得る。Shrapnelのチャージは%abilitychargerestoretime%秒ごとに回復する。
@@ -21527,6 +21533,9 @@ DOTA_Tooltip_ability_wisp_essence_conduction_Note0: |
 DOTA_Tooltip_ability_wisp_essence_conduction_Note1: |-
   Healing Salve、Tango、Clarity、Bottle、Urn of Shadows、Spirit Vessel、Mana Draught、Pollywog Charmの効果に適用される。
 
+DOTA_Tooltip_ability_wisp_tether: |-
+  Tether
+
 DOTA_Tooltip_ability_wisp_tether_Description: |-
   Ioと味方のユニットをつなぎ、両者に移動速度ボーナスを与える。Ioの体力やマナが回復した時に、繋がれているユニットも増幅量に合わせて回復する。Tetherはユニット間の距離が離れすぎた時とIoがTetherをキャンセルした時に切れる。また、Tetherに触れている敵に移動速度減少を与え続ける。
 
@@ -21620,6 +21629,9 @@ DOTA_Tooltip_ability_wisp_spirits_out: |-
 DOTA_Tooltip_ability_wisp_spirits_out_Description: |-
   Spritsを自身から遠ざける。トグルでオンオフの切り替えができる。
 
+DOTA_Tooltip_ability_wisp_overcharge: |-
+  Overcharge
+
 DOTA_Tooltip_ability_wisp_overcharge_Description: |-
   Ioは最大体力に応じた攻撃速度、スペル増幅、そして体力自然回復を得る。Ioが味方とTetherで繋がっている場合、そのユニットもOverchargeによるボーナスを得る。
 
@@ -21641,8 +21653,14 @@ DOTA_Tooltip_ability_wisp_overcharge_bonus_attack_speed: |-
 DOTA_Tooltip_ability_wisp_overcharge_hp_regen: |-
   %最大体力自然回復:
 
+DOTA_Tooltip_ability_wisp_overcharge_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_wisp_overcharge_bonus_spell_amp: |-
   %ボーナススペル増幅:
+
+DOTA_Tooltip_ability_wisp_relocate: |-
+  Relocate
 
 DOTA_Tooltip_ability_wisp_relocate_Description: |-
   Ioは繋がっている味方と一緒に任意の場所にテレポートする。スペルの効果時間が切れると、Ioと繋がっている味方は元の場所に戻る。ダブルクリックでチームのベースとなる泉にテレポートする。
@@ -21658,6 +21676,12 @@ DOTA_Tooltip_ability_wisp_relocate_Note2: |-
 
 DOTA_Tooltip_ability_wisp_relocate_Note3: |-
   ヒーロー、クリープヒーロー、イリュージョンのみRelocate可能。
+
+DOTA_Tooltip_ability_wisp_relocate_cast_delay: |-
+  キャスト時間:
+
+DOTA_Tooltip_ability_wisp_relocate_return_time: |-
+  戻ってくるまでの時間:
 
 DOTA_Tooltip_modifier_wisp_tether: |-
   Tetherで繋がれている
@@ -25172,20 +25196,38 @@ DOTA_Tooltip_Facet_phoenix_hotspot: |-
 DOTA_Tooltip_Facet_phoenix_hotspot_Description: |-
   Sun Rayが先端ほどより高いダメージを与え、より多くのBlinding Sunスタックも与える。
 
+DOTA_Tooltip_ability_terrorblade_reflection: |-
+  Reflection
+
 DOTA_Tooltip_ability_terrorblade_reflection_Description: |-
   Terrorbladeは効果範囲内の全ての敵ヒーローに無敵の鏡像を召喚する。影響を受けた敵ヒーローは移動速度と攻撃速度が減少し、鏡像に攻撃される。
+
+DOTA_Tooltip_ability_terrorblade_reflection_illusion_duration: |-
+  REFLECTIONの持続時間:
+
+DOTA_Tooltip_ability_terrorblade_reflection_illusion_outgoing_tooltip: |-
+  %REFLECTIONのダメージ:
 
 DOTA_Tooltip_ability_terrorblade_reflection_illusion_effectiveness: |-
   %イリュージョンアイテム効力:
 
+DOTA_Tooltip_ability_terrorblade_reflection_move_slow: |-
+  %移動速度減少:
+
 DOTA_Tooltip_ability_terrorblade_reflection_attack_slow: |-
   攻撃速度減少:
+
+DOTA_Tooltip_ability_terrorblade_reflection_range: |-
+  範囲:
 
 DOTA_Tooltip_ability_terrorblade_reflection_Note0: |-
   Reflectionは対象にならない無敵のイリュージョンであり、スローデバフが解除されれば破壊される。
 
 DOTA_Tooltip_ability_terrorblade_reflection_Note1: |-
   Reflectionは対象を攻撃することしかできない。
+
+DOTA_Tooltip_ability_terrorblade_conjure_image: |-
+  Conjure Image
 
 DOTA_Tooltip_ability_terrorblade_conjure_image_Description: |-
   Terrorbladeのイリュージョンを作成する。
@@ -25199,17 +25241,44 @@ DOTA_Tooltip_ability_terrorblade_conjure_image_Note0: |-
 DOTA_Tooltip_ability_terrorblade_conjure_image_illusion_duration: |-
   イリュージョンの効果時間:
 
+DOTA_Tooltip_ability_terrorblade_conjure_image_illusion_outgoing_tooltip: |-
+  %イリュージョンダメージ:
+
+DOTA_Tooltip_ability_terrorblade_conjure_image_illusion_incoming_damage_total_tooltip: |-
+  %イリュージョンが受けるダメージ:
+
 DOTA_Tooltip_ability_terrorblade_conjure_image_hp_cost_perc: |-
   %消費現在体力:
+
+DOTA_Tooltip_ability_terrorblade_metamorphosis: |-
+  Metamorphosis
 
 DOTA_Tooltip_ability_terrorblade_metamorphosis_Description: |-
   Terrorbladeはレンジ攻撃の強力な悪魔に変身する。%metamorph_aura_tooltip%の範囲内にいるTerrorbladeのイリュージョンもMetamorphosisによって変身する。
 
+DOTA_Tooltip_ability_terrorblade_metamorphosis_duration: |-
+  持続時間:
+
+DOTA_Tooltip_ability_terrorblade_metamorphosis_transformation_time: |-
+  変身時間:
+
 DOTA_Tooltip_ability_terrorblade_metamorphosis_base_attack_time: |-
   基本攻撃速度:
 
+DOTA_Tooltip_ability_terrorblade_metamorphosis_tooltip_attack_range: |-
+  攻撃範囲:
+
+DOTA_Tooltip_ability_terrorblade_metamorphosis_bonus_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_terrorblade_metamorphosis_metamorph_aura_tooltip: |-
+  イリュージョンオーラの範囲:
+
 DOTA_Tooltip_ability_terrorblade_metamorphosis_Note0: |-
   レンジ攻撃とメレー攻撃で異なるアイテムのクールダウンは、Terrorbladeが使用した時の状態に基づいて設定される。
+
+DOTA_Tooltip_ability_terrorblade_sunder: |-
+  Sunder
 
 DOTA_Tooltip_ability_terrorblade_sunder_Description: |-
   Terrorbladeと対象のヒーローの両方から生命を奪い、両ユニットの現在の体力の割合を交換する。一部の体力は残る。
@@ -25301,6 +25370,9 @@ DOTA_Tooltip_modifier_terrorblade_reflection_slow: |-
 DOTA_Tooltip_modifier_terrorblade_reflection_slow_Description: |-
   TerrorbladeのReflectionによって移動速度と攻撃速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_modifier_terrorblade_metamorphosis: |-
+  Metamorphosis
+
 DOTA_Tooltip_modifier_terrorblade_metamorphosis_Description: |-
   レンジ攻撃を持つ強力な悪魔。
 
@@ -25315,6 +25387,12 @@ DOTA_Tooltip_modifier_terrorblade_metamorphosis_transform_aura_applier: |-
 
 DOTA_Tooltip_modifier_terrorblade_metamorphosis_transform_aura_applier_Description: |-
   Terrorbladeの近くのイリュージョンは、彼の現在のフォームと一致する。
+
+DOTA_Tooltip_modifier_terrorblade_fear: |-
+  恐怖
+
+DOTA_Tooltip_modifier_terrorblade_fear_Description: |-
+  TerrobladeのMetamorphosisによって恐怖している。
 
 DOTA_Tooltip_modifier_terrorblade_demon_zeal: |-
   Demon Zeal
