@@ -2978,6 +2978,9 @@ DOTA_Tooltip_ability_life_stealer_open_wounds_slow_tooltip: |-
 DOTA_Tooltip_ability_life_stealer_open_wounds_duration: |-
   持続時間:
 
+DOTA_Tooltip_ability_life_stealer_infest: |-
+  Infest
+
 DOTA_Tooltip_ability_life_stealer_infest_Lore: |-
   侵入したN'aixは、宿主の生命の血を消費して、邪悪な力を完全に取り戻す。
 
@@ -3064,6 +3067,9 @@ DOTA_Tooltip_modifier_life_stealer_infest_dot: |-
 DOTA_Tooltip_modifier_life_stealer_infest_dot_Description: |-
   血に染まっている。毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージを受けている。
 
+DOTA_Tooltip_modifier_life_stealer_rage: |-
+  Rage
+
 DOTA_Tooltip_modifier_life_stealer_rage_Description: |-
   デバフ無効を得ている。
 
@@ -3072,6 +3078,9 @@ DOTA_Tooltip_modifier_life_stealer_unfettered: |-
 
 DOTA_Tooltip_modifier_life_stealer_unfettered_Description: |-
   %dMODIFIER_PROPERTY_STATUS_RESISTANCE_STACKING%%%異常耐性、%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%魔法耐性を得ている。
+
+DOTA_Tooltip_modifier_life_stealer_open_wounds: |-
+  Open Wounds
 
 DOTA_Tooltip_modifier_life_stealer_open_wounds_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
@@ -3570,6 +3579,9 @@ DOTA_Tooltip_ability_lion_impale_Lore: |-
 DOTA_Tooltip_ability_lion_impale_Note1: |-
   スペルブロックとスペル反射を誘発させない。
 
+DOTA_Tooltip_ability_lion_impale_duration: |-
+  スタン効果時間:
+
 DOTA_Tooltip_ability_lion_impale_damage: |-
   ダメージ:
 
@@ -3605,6 +3617,9 @@ DOTA_Tooltip_ability_lion_mana_drain_Note0: |-
 
 DOTA_Tooltip_ability_lion_mana_drain_duration: |-
   詠唱時間:
+
+DOTA_Tooltip_ability_lion_mana_drain_mana_per_second: |-
+  毎秒マナ吸収:
 
 DOTA_Tooltip_ability_lion_mana_drain_break_distance: |-
   キャンセル距離:
@@ -3731,6 +3746,9 @@ DOTA_Tooltip_modifier_lion_to_hell_and_back_respawn_buff_Description: |-
 
 DOTA_Tooltip_ability_vengefulspirit_magic_missile: |-
   Magic Missile
+
+DOTA_Tooltip_ability_vengefulspirit_magic_missile_Description: |-
+  魔法弾を敵ユニットに放ち、スタンとダメージを与える。
 
 DOTA_Tooltip_ability_vengefulspirit_magic_missile_Facet_vengefulspirit_avenging_missile: |-
   Magic Missileが、敵がキルしたクリープ数毎に%damage_per_lasthit%ボーナスダメージ与える。
@@ -3885,6 +3903,9 @@ DOTA_Tooltip_modifier_vengefulspirit_retribution: |-
 DOTA_Tooltip_modifier_vengefulspirit_retribution_Description: |-
   宿敵である%s1により多くダメージを与えられる!
 
+DOTA_Tooltip_ability_witch_doctor_paralyzing_cask: |-
+  Paralyzing Cask
+
 DOTA_Tooltip_ability_witch_doctor_paralyzing_cask_Description: |-
   痺れ粉入りの壺を投げつける。敵ユニット間を跳ね回り、命中したユニットにダメージとスタンを与える。跳ねるたびにダメージが増加する。
 
@@ -3893,6 +3914,9 @@ DOTA_Tooltip_ability_witch_doctor_paralyzing_cask_Facet_witch_doctor_headhunter:
 
 DOTA_Tooltip_ability_witch_doctor_paralyzing_cask_Lore: |-
   Witch Doctorは、死んだ友人や敵の骨を再利用して、その粉を魅力的な錬金術の武器として使っている。
+
+DOTA_Tooltip_ability_witch_doctor_paralyzing_cask_Note0: |-
+  跳ね返る対象がいる場合、同じ対象に複数回当たることがある。
 
 DOTA_Tooltip_ability_witch_doctor_paralyzing_cask_bounces: |-
   跳ねる回数:
@@ -3905,6 +3929,9 @@ DOTA_Tooltip_ability_witch_doctor_paralyzing_cask_base_damage: |-
 
 DOTA_Tooltip_ability_witch_doctor_paralyzing_cask_bounce_bonus_damage: |-
   跳ね返りごとの増加ダメージ:
+
+DOTA_Tooltip_ability_witch_doctor_voodoo_restoration: |-
+  Voodoo Restoration
 
 DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_Description: |-
   Witch Doctorは魔力を集中させ、Voodoo Restorationが有効な間マナを消費し続けることで近くの味方ユニットを回復する。
@@ -3921,11 +3948,20 @@ DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_Note0: |-
 DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_Note1: |-
   スペル耐性を持つユニットも回復できる。
 
+DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_mana_per_second: |-
+  マナ/秒:
+
 DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_heal: |-
   回復:
 
+DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_radius: |-
+  範囲:
+
 DOTA_Tooltip_ability_witch_doctor_voodoo_restoration_self_only_heal_percentage: |-
   %自己回復:
+
+DOTA_Tooltip_ability_witch_doctor_maledict: |-
+  Maledict
 
 DOTA_Tooltip_ability_witch_doctor_maledict_Description: |-
   小さな範囲内の敵ヒーローや操作下のユニット全てに呪いをかけ、1秒毎に一定ダメージと4秒毎にバーストダメージを与える。バーストダメージは呪いがかかった時と比べて失っていた体力に応じて増加する。
@@ -3939,8 +3975,14 @@ DOTA_Tooltip_ability_witch_doctor_maledict_Lore: |-
 DOTA_Tooltip_ability_witch_doctor_maledict_Note0: |-
   影響を受けたヒーローの体力がMaledictがキャストされた時以上の値に回復している場合、バーストダメージは0になる。
 
+DOTA_Tooltip_ability_witch_doctor_maledict_radius: |-
+  範囲:
+
 DOTA_Tooltip_ability_witch_doctor_maledict_bonus_damage: |-
   %バーストダメージ割合:
+
+DOTA_Tooltip_ability_witch_doctor_death_ward: |-
+  Death Ward
 
 DOTA_Tooltip_ability_witch_doctor_death_ward_Description: |-
   チャネリング - 死のワードを召喚し、攻撃範囲内にいる敵ヒーローに攻撃する。最大%abilitychanneltime%秒継続する。ワードは%bonus_accuracy%%%のボーナス命中率を持つ。
@@ -3953,6 +3995,21 @@ DOTA_Tooltip_ability_witch_doctor_death_ward_scepter_description: |-
 
 DOTA_Tooltip_ability_witch_doctor_death_ward_Lore: |-
   Witch Doctorは儀式の踊りを披露し、それを語るために生きている人々の夢に出没する。
+
+DOTA_Tooltip_ability_witch_doctor_death_ward_Note0: |-
+  Death Wardは無敵で、Witch Doctorが中断した時か効果時間が終了した時のみ破壊される。
+
+DOTA_Tooltip_ability_witch_doctor_death_ward_Note1: |-
+  Death Wardはコントロールでき、特定の対象に攻撃させることができる。
+
+DOTA_Tooltip_ability_witch_doctor_death_ward_Note2: |-
+  Death Wardは0.22秒ごとに一度攻撃する。
+
+DOTA_Tooltip_ability_witch_doctor_death_ward_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_witch_doctor_death_ward_attack_range_tooltip: |-
+  攻撃範囲:
 
 DOTA_Tooltip_ability_witch_doctor_death_ward_bounce_radius: |-
   バウンド範囲:
@@ -4017,8 +4074,17 @@ DOTA_Tooltip_modifier_voodoo_restoration_heal_Description: |-
 DOTA_Tooltip_modifier_voodoo_restoration_heal_Description_facet_witch_doctor_voodoo_festeration: |-
   Witch Doctorにいじめられている！
 
+DOTA_Tooltip_modifier_maledict: |-
+  Maledict
+
 DOTA_Tooltip_modifier_maledict_Description: |-
   呪われている。徐々にダメージを受け、開始時点の体力に基づいて4秒ごとに追加ダメージを受ける。
+
+DOTA_Tooltip_ability_leshrac_split_earth: |-
+  Split Earth
+
+DOTA_Tooltip_ability_leshrac_split_earth_Description: |-
+  敵の足元の地面を割く。ダメージと短時間のスタンを与える。
 
 DOTA_Tooltip_ability_leshrac_split_earth_shard_description: |-
   指定した場所に追加で%shard_max_count%回、%shard_secondary_delay%秒ごとに範囲が%shard_radius_increase%増加した追加のSplit Earthを発動する。再発動する範囲の予告線は両チームともに確認できる。
@@ -4026,11 +4092,23 @@ DOTA_Tooltip_ability_leshrac_split_earth_shard_description: |-
 DOTA_Tooltip_ability_leshrac_split_earth_Lore: |-
   彼の邪悪な意志によってねじ曲げられ、変化する大地は、不幸にもLeshracの道を通った人々を食い潰していく。
 
+DOTA_Tooltip_ability_leshrac_split_earth_Note0: |-
+  Split Earthは効果範囲内の木を破壊する。
+
 DOTA_Tooltip_ability_leshrac_split_earth_Note1: |-
   効果が発生するまでに%delay%秒の遅延がある。
 
+DOTA_Tooltip_ability_leshrac_split_earth_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_leshrac_split_earth_duration: |-
+  スタン時間:
+
 DOTA_Tooltip_ability_leshrac_split_earth_delay: |-
   スタン遅延:
+
+DOTA_Tooltip_ability_leshrac_diabolic_edict: |-
+  Diabolic Edict
 
 DOTA_Tooltip_ability_leshrac_diabolic_edict_Description: |-
   Leshracの周囲を魔力の爆発で満たし、敵ユニットと建造物にピュアダメージを与える。範囲内の攻撃可能ユニット数が少なくなるほど、ダメージは大きくなる。
@@ -4044,6 +4122,12 @@ DOTA_Tooltip_ability_leshrac_diabolic_edict_Lore: |-
 DOTA_Tooltip_ability_leshrac_diabolic_edict_Note0: |-
   Leshracが死亡しても爆発は継続する。
 
+DOTA_Tooltip_ability_leshrac_diabolic_edict_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_leshrac_diabolic_edict_num_explosions: |-
+  爆発ダメージ:
+
 DOTA_Tooltip_ability_leshrac_diabolic_edict_damage: |-
   爆発毎ダメージ:
 
@@ -4053,14 +4137,29 @@ DOTA_Tooltip_ability_leshrac_diabolic_edict_targets: |-
 DOTA_Tooltip_ability_leshrac_diabolic_edict_AbilityDuration: |-
   効果時間:
 
+DOTA_Tooltip_ability_leshrac_lightning_storm: |-
+  Lightning Storm
+
 DOTA_Tooltip_ability_leshrac_lightning_storm_Description: |-
   対象の敵ユニットに雷を落とし、その後近くの敵ユニットにも命中する。攻撃を受けた敵は移動速度が減少する。
 
 DOTA_Tooltip_ability_leshrac_lightning_storm_Lore: |-
   苦しめる魂がこの元素を巧みに操っていることは、目の前の軍隊を襲う巨大な嵐からも明らかだ。
 
+DOTA_Tooltip_ability_leshrac_lightning_storm_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_leshrac_lightning_storm_jump_count: |-
+  最大命中数:
+
 DOTA_Tooltip_ability_leshrac_lightning_storm_movespeed_slow: |-
   %移動速度減少:
+
+DOTA_Tooltip_ability_leshrac_lightning_storm_slow_duration: |-
+  速度減少効果時間:
+
+DOTA_Tooltip_ability_leshrac_lightning_storm_radius: |-
+  雷の跳弾距離:
 
 DOTA_Tooltip_ability_leshrac_greater_lightning_storm: |-
   Nihilism
@@ -4077,8 +4176,23 @@ DOTA_Tooltip_ability_leshrac_greater_lightning_storm_radius: |-
 DOTA_Tooltip_ability_leshrac_greater_lightning_storm_duration: |-
   効果時間:
 
+DOTA_Tooltip_ability_leshrac_pulse_nova: |-
+  Pulse Nova
+
+DOTA_Tooltip_ability_leshrac_pulse_nova_Description: |-
+  Leshracの周囲にダメージが発生する波を作り出し、近くの敵ユニットに毎秒ダメージを与える。起動中はLeshracのマナを消費し続ける。
+
 DOTA_Tooltip_ability_leshrac_pulse_nova_Lore: |-
   必要であれば、時空そのものを操り、より劣った存在を蹂躙することも可能である。
+
+DOTA_Tooltip_ability_leshrac_pulse_nova_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_leshrac_pulse_nova_mana_cost_per_second: |-
+  マナ/秒:
+
+DOTA_Tooltip_ability_leshrac_pulse_nova_damage: |-
+  ダメージ:
 
 DOTA_Tooltip_ability_leshrac_defilement: |-
   Defilement
@@ -4089,8 +4203,17 @@ DOTA_Tooltip_ability_leshrac_defilement_description: |-
 DOTA_Tooltip_ability_leshrac_defilement_current_aoe_bonus: |-
   ボーナス効果範囲:
 
+DOTA_Tooltip_modifier_leshrac_lightning_storm_slow: |-
+  Lightning Stormによる移動速度減少
+
 DOTA_Tooltip_modifier_leshrac_lightning_storm_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_modifier_leshrac_pulse_nova_Description: |-
+  近くの敵ユニットにダメージを与える
+
+DOTA_Tooltip_modifier_leshrac_diabolic_edict: |-
+  Diabolic Edict
 
 DOTA_Tooltip_modifier_leshrac_diabolic_edict_Description: |-
   近くの敵ユニットにダメージを与える
