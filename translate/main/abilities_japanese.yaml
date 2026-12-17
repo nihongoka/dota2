@@ -32402,11 +32402,73 @@ DOTA_Tooltip_modifier_item_bloodstone_active_Description: |-
 DOTA_Tooltip_ability_item_boots_bonus_movement_speed: |-
   +$move_speed
 
+DOTA_Tooltip_ability_item_boots_of_elves_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_bottle_Description: |-
+  <h1>アクティブ: Regenerate</h1>チャージを消費して体力%health_restore%とマナ%mana_restore%を%restore_time%秒かけて回復する。使用ヒーローが敵ヒーローまたはRoshanに攻撃された場合、効果は失われる。<br><br>Bottleのチャージは泉で自動で補充される。<br><br>Ctrlキーを押しながら味方ヒーローを選択することで味方ヒーローに使用できる。
+
+  <h1>パッシブ: Store Rune</h1>ルーンを右クリックすることでルーンを後で使うためにBottle内に保存することができる。ルーンを使わないでいると、90秒後に自動的に使用される。<br><br>ルーンを保存した時、Bottleのチャージを補充することができる。
+
 DOTA_Tooltip_ability_item_bottle_Note1: |-
   保存されているバウンティ、ウォータールーンを使用すると、ルーンを保存した時点でボトルがフルチャージであれば完全に補充され、そうでなければ2チャージ補充されます。
 
+DOTA_Tooltip_modifier_bottle_regeneration: |-
+  Bottleリジェネレーション
+
+DOTA_Tooltip_modifier_bottle_regeneration_Description: |-
+  一秒ごとにHP%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%とマナ%dMODIFIER_PROPERTY_MANA_REGEN_CONSTANT%を回復している。
+
+DOTA_Tooltip_ability_item_bracer_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_bracer_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_bracer_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_bracer_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_bracer_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_bracer_bonus_slow_resistance: |-
+  %+$slow_resistance
+
+DOTA_Tooltip_ability_item_branches_Description: |-
+  <h1>使用: Plant Tree</h1> 地点を指定して、幸せの木を%tree_duration%秒間植える。
+
+DOTA_Tooltip_ability_item_branches_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_ability_item_broadsword_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_buckler_Description: |-
+  <h1>パッシブ: Buckler Aura</h1> 近くのプレイヤーユニットに%bonus_aoe_armor%アーマーを付与する。<br><br>範囲: %bonus_aoe_radius%
+
+DOTA_Tooltip_ability_item_butterfly_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_butterfly_bonus_evasion: |-
+  %+$evasion
+
+DOTA_Tooltip_ability_item_butterfly_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_butterfly_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_chainmail_bonus_armor: |-
+  +$armor
+
 DOTA_Tooltip_ability_item_cheese_Description: |-
   <h1>使用: Fondue</h1>%health_restore%HPと%mana_restore%マナを瞬時に回復する。
+
+DOTA_Tooltip_Ability_item_refresher_shard_Description: |-
+  <h1>使用: Reset Cooldowns</h1>自身の全てのアビリティのクールダウンをリセットする。Refresher Orbとクールダウンを共有する。このアイテムのクールダウンはヒーローのメインインベントリ内でのみ進行する。
 
 DOTA_Tooltip_ability_item_refresher_shard_bonus_health_regen: |-
   +$hp_regen
@@ -32417,11 +32479,20 @@ DOTA_Tooltip_ability_item_refresher_shard_bonus_mana_regen: |-
 DOTA_Tooltip_ability_item_refresher_shard_bonus_damage: |-
   +$damage
 
+DOTA_Tooltip_ability_item_circlet_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_ability_item_wizard_hat_bonus_mana: |-
+  +$mana
+
 DOTA_Tooltip_ability_item_falcon_blade_bonus_mana_regen: |-
   +$mana_regen
 
 DOTA_Tooltip_ability_item_falcon_blade_bonus_damage: |-
   +$damage
+
+DOTA_Tooltip_ability_item_mage_slayer_Description: |-
+  <h1>パッシブ: Mage Slayer</h1>敵を攻撃したとき、毎秒%dps%の物理ダメージと%duration%秒間対象のスペルダメージを%spell_amp_debuff%%% 減少させるデバフを与える。
 
 DOTA_Tooltip_ability_item_mage_slayer_bonus_magical_armor: |-
   %+$spell_resist
@@ -32429,20 +32500,53 @@ DOTA_Tooltip_ability_item_mage_slayer_bonus_magical_armor: |-
 DOTA_Tooltip_ability_item_mage_slayer_bonus_damage: |-
   +$damage
 
+DOTA_Tooltip_ability_item_mage_slayer_bonus_health_regen: |-
+  +$hp_regen
+
 DOTA_Tooltip_ability_item_mage_slayer_bonus_mana_regen: |-
   +$mana_regen
 
 DOTA_Tooltip_modifier_item_mage_slayer_debuff: |-
   Mage Slayer
 
+DOTA_Tooltip_modifier_item_mage_slayer_debuff_Description: |-
+  与えるスペルダメージが%dMODIFIER_PROPERTY_TOOLTIP%%%減少し、持続物理ダメージを受けている。
+
+DOTA_Tooltip_ability_item_crown_bonus_all_stats: |-
+  +$all
+
 DOTA_Tooltip_ability_item_diadem_bonus_all_stats: |-
   +$all
+
+DOTA_Tooltip_ability_item_clarity_Description: |-
+  <h1>使用: Replenish</h1> 対象に毎秒 %mana_regen% マナ回復のバフを %buff_duration% 秒間与える。<br><br>対象ユニットが敵ヒーローまたはRoshanに攻撃された場合、効果は失われる。
 
 DOTA_Tooltip_ability_item_faerie_fire_Description: |-
   <h1>使用: Imbue</h1> 即座に体力%hp_restore%を回復する。
 
+DOTA_Tooltip_ability_item_infused_raindrop_Description: |-
+  <h1>パッシブ: Magical Damage Block</h1> %min_damage%以上の魔法ダメージを1度に受けたとき、チャージを消費して%magic_damage_block%ダメージをブロックする。<br><br>購入時には%initial_charges%チャージある。すべてのチャージを消費した時、このアイテムは消える。
+
 DOTA_Tooltip_ability_item_infused_raindrop_Note0: |-
   チャージは1度に1つずつしか消費されない。
+
+DOTA_Tooltip_ability_item_infused_raindrop_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_bloodthorn_Description: |-
+  <h1>アクティブ: Soul Rend</h1>対象ユニットに%silence_duration%秒間サイレンスをかける。サイレンスが切れる時、サイレンス中に受けていたダメージの%silence_damage_percent%%%を追加魔法ダメージとして与える。<br><br>サイレンスをかけた対象に対しての攻撃は、ヒーローは%proc_damage_heroes%、クリープは%proc_damage_creeps%の追加ダメージを与える。サイレンスを与えたユニットを自分と自分の支配下のユニットが攻撃する場合、トゥルーストライクも付与される。
+
+DOTA_Tooltip_ability_item_bloodthorn_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_bloodthorn_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_bloodthorn_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_bloodthorn_bonus_mana_regen: |-
+  +$mana_regen
 
 DOTA_Tooltip_ability_item_bloodthorn_bonus_magic_resist: |-
   %+$spell_resist
@@ -32459,20 +32563,72 @@ DOTA_Tooltip_ability_item_bloodthorn_upgrade_description: |-
 DOTA_Tooltip_modifier_bloodthorn_debuff: |-
   Bloodthorn
 
+DOTA_Tooltip_modifier_bloodthorn_debuff_Description: |-
+  サイレンスを受けている。サイレンスが切れた時、サイレンス中に受けたダメージの60%%を魔法ダメージで受ける。
+  受ける攻撃はすべてクリティカルとなり、追加ダメージとトゥルーストライクも付与される。
+
+DOTA_Tooltip_Ability_item_echo_sabre_Description: |-
+  <h1>パッシブ: Echo Strike</h1>メレー攻撃が高速に2連続攻撃することができる。2連続攻撃のとき、最初の攻撃は%movement_slow%%%の移動速度減少を%slow_duration%秒間与える。
+
+DOTA_Tooltip_Ability_item_echo_sabre_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_Ability_item_echo_sabre_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_Ability_item_echo_sabre_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_Ability_item_echo_sabre_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_Ability_item_echo_sabre_bonus_mana_regen: |-
+  +$mana_regen
+
 DOTA_Tooltip_modifier_echo_sabre_debuff: |-
   Echo Sabre Slow
 
 DOTA_Tooltip_modifier_echo_sabre_debuff_Description: |-
   移動速度が100%%減少している。
 
+DOTA_Tooltip_Ability_item_blight_stone_Description: |-
+  <h1>パッシブ: Lesser Corruption</h1>所持者の攻撃は攻撃対象のアーマーを%corruption_duration%秒の間%corruption_armor%減少させる。
+
+DOTA_Tooltip_Ability_item_blight_stone_Note0: |-
+  DesolatorとStygian Desolatorである派生アイテムと重複しない。
+
+DOTA_Tooltip_modifier_blight_stone_buff: |-
+  Orb of Blight
+
+DOTA_Tooltip_modifier_blight_stone_buff_Description: |-
+  アーマーが%fMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
+
 DOTA_Tooltip_Ability_item_wind_lace_Description: |-
   複数のWind Laceによってボーナスは重複しない。
+
+DOTA_Tooltip_Ability_item_wind_lace_movement_speed: |-
+  +$move_speed
 
 DOTA_Tooltip_Ability_item_tome_of_knowledge_Description: |-
   <h1>使用: Enlighten</h1>%xp_bonus%とそれまでに消費された冊数ごとに%xp_per_use% の経験値を得る。<br><br>消費された冊数: %customval_team_tomes_used%
 
+DOTA_Tooltip_modifier_item_tome_of_knowledge_consumed_Description: |-
+  即座に700の経験値を与える。この経験値は今までに消費したTome of Knowledge1つごとに135増加する。
+
+DOTA_Tooltip_ability_item_dragon_lance_Note0: |-
+  攻撃射程ボーナスはDragon Lanceやそれらの派生アイテムとスタックしない。
+
+DOTA_Tooltip_ability_item_dragon_lance_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_dragon_lance_bonus_strength: |-
+  +$str
+
 DOTA_Tooltip_ability_item_dragon_lance_base_attack_range: |-
   +$attack_range
+
+DOTA_Tooltip_ability_item_dragon_lance_base_attack_range_melee: |-
+  +$attack_range_melee
 
 DOTA_Tooltip_Ability_item_hurricane_pike_Note0: |-
   セルフキャストで自分自身にHurricane Pikeを使用します。
@@ -32482,6 +32638,18 @@ DOTA_Tooltip_Ability_item_hurricane_pike_Note1: |-
 
 DOTA_Tooltip_Ability_item_hurricane_pike_Note2: |-
   Chronosphere、Duel、Black Holeの中にいるユニットに対しては機能しない。
+
+DOTA_Tooltip_ability_item_hurricane_pike_Note3: |-
+  攻撃射程ボーナスはDragon Lanceやそれらの派生アイテムとスタックしない。
+
+DOTA_Tooltip_Ability_item_hurricane_pike_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_Ability_item_hurricane_pike_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_Ability_item_hurricane_pike_bonus_strength: |-
+  +$str
 
 DOTA_Tooltip_Ability_item_hurricane_pike_bonus_health: |-
   +$health
@@ -32507,8 +32675,35 @@ DOTA_Tooltip_modifier_item_hurricane_pike_range: |-
 DOTA_Tooltip_modifier_item_hurricane_pike_range_Description: |-
   攻撃範囲制限を無視して対象に攻撃できる。
 
+DOTA_Tooltip_ability_item_aether_lens_Note0: |-
+  キャスト範囲ボーナスはAether LensやDagonとスタックしない。
+
+DOTA_Tooltip_ability_item_aether_lens_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_aether_lens_bonus_mana_regen: |-
+  +$mana_regen
+
 DOTA_Tooltip_ability_item_aether_lens_cast_range_bonus: |-
   +$cast_range
+
+DOTA_Tooltip_ability_item_claymore_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_cloak_Note0: |-
+  他の魔法耐性と乗算された値がスタックする。
+
+DOTA_Tooltip_ability_item_cloak_tooltip_resist: |-
+  %+$spell_resist
+
+DOTA_Tooltip_ability_item_shawl_Note0: |-
+  他の魔法耐性と乗算された値がスタックする。
+
+DOTA_Tooltip_ability_item_shawl_tooltip_resist: |-
+  %+$spell_resist
+
+DOTA_Tooltip_ability_item_cyclone_Description: |-
+  <h1>アクティブ: Cyclone</h1> 指定したユニットを竜巻で打ち上げ、%cyclone_duration%秒間無敵にする。Cycloneは敵か自分自身のみにキャストできる。<br><br>敵ユニットは着地した時に%tooltip_drop_damage%魔法ダメージを受ける。<br>ディスペルタイプ: <span class="GameplayValues GameplayVariable">基本ディスペル</span>
 
 DOTA_Tooltip_ability_item_cyclone_Note0: |-
   味方には使用できない。
@@ -32521,6 +32716,18 @@ DOTA_Tooltip_ability_item_cyclone_Note2: |-
 
 DOTA_Tooltip_ability_item_cyclone_Note3: |-
   竜巻の効果時間は状態異常に依らない。
+
+DOTA_Tooltip_ability_item_cyclone_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_cyclone_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_ability_item_cyclone_bonus_movement_speed: |-
+  +$move_speed
+
+DOTA_Tooltip_ability_item_wind_waker_Description: |-
+  <h1>アクティブ: Cyclone</h1> 指定したユニットを竜巻で打ち上げ、%cyclone_duration%秒間無敵にする。このCycloneは自分自身、敵、もしくは味方にキャストできる。自分自身にキャストした場合、速度%tornado_speed%で移動することができる。<br><br>敵ユニットは着地した時に%tooltip_drop_damage%魔法ダメージを受ける。<br>ディスペルタイプ: <span class="GameplayValues GameplayVariable">基本ディスペル</span>
 
 DOTA_Tooltip_ability_item_wind_waker_Note0: |-
   Cycloneはいくつかのバフやデバフをディスペルする。
@@ -32555,20 +32762,113 @@ DOTA_Tooltip_modifier_eul_cyclone: |-
 DOTA_Tooltip_modifier_eul_cyclone_Description: |-
   竜巻で打ち上げられている。無敵になり、行動することができない。
 
+DOTA_Tooltip_ability_item_dagon_Description: |-
+  <h1>アクティブ: Energy Burst</h1> 指定した敵ユニットに強力な爆裂魔法を放出し魔法ダメージを与える。アップグレードが可能。<br><br>ダメージ: %damage%<br>マナコスト: %mana_cost_tooltip%
+
 DOTA_Tooltip_ability_item_dagon_Note0: |-
   イリュージョンを瞬時に殺す。
+
+DOTA_Tooltip_ability_item_dagon_Note1: |-
+  キャスト範囲ボーナスはAether LensやDagonとスタックしない。
+
+DOTA_Tooltip_ability_item_dagon_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_ability_item_dagon_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_dagon_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_dagon_cast_range_bonus: |-
+  +$cast_range
+
+DOTA_Tooltip_ability_item_dagon_2_Description: |-
+  <h1>アクティブ: Energy Burst</h1> 指定した敵ユニットに強力な爆裂魔法を放出し魔法ダメージを与える。アップグレードが可能。<br><br>ダメージ: %damage%<br>マナコスト: %mana_cost_tooltip%
 
 DOTA_Tooltip_ability_item_dagon_2_Note0: |-
   イリュージョンを瞬時に殺す。
 
+DOTA_Tooltip_ability_item_dagon_2_Note1: |-
+  キャスト範囲ボーナスはAether LensやDagonとスタックしない。
+
+DOTA_Tooltip_ability_item_dagon_2_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_ability_item_dagon_2_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_dagon_2_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_dagon_2_cast_range_bonus: |-
+  +$cast_range
+
+DOTA_Tooltip_ability_item_dagon_3_Description: |-
+  <h1>アクティブ: Energy Burst</h1> 指定した敵ユニットに強力な爆裂魔法を放出し魔法ダメージを与える。アップグレードが可能。<br><br>ダメージ: %damage%<br>マナコスト: %mana_cost_tooltip%
+
 DOTA_Tooltip_ability_item_dagon_3_Note0: |-
   イリュージョンを瞬時に殺す。
+
+DOTA_Tooltip_ability_item_dagon_3_Note1: |-
+  キャスト範囲ボーナスはAether LensやDagonとスタックしない。
+
+DOTA_Tooltip_ability_item_dagon_3_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_ability_item_dagon_3_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_dagon_3_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_dagon_3_cast_range_bonus: |-
+  +$cast_range
+
+DOTA_Tooltip_ability_item_dagon_4_Description: |-
+  <h1>アクティブ: Energy Burst</h1> 指定した敵ユニットに強力な爆裂魔法を放出し魔法ダメージを与える。アップグレードが可能。<br><br>ダメージ: %damage%<br>マナコスト: %mana_cost_tooltip%
 
 DOTA_Tooltip_ability_item_dagon_4_Note0: |-
   イリュージョンを瞬時に殺す。
 
+DOTA_Tooltip_ability_item_dagon_4_Note1: |-
+  キャスト範囲ボーナスはAether LensやDagonとスタックしない。
+
+DOTA_Tooltip_ability_item_dagon_4_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_ability_item_dagon_4_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_dagon_4_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_dagon_4_cast_range_bonus: |-
+  +$cast_range
+
+DOTA_Tooltip_ability_item_dagon_5_Description: |-
+  <h1>アクティブ: Energy Burst</h1> 指定した敵ユニットに強力な爆裂魔法を放出し魔法ダメージを与える。アップグレードが可能。<br><br>ダメージ: %damage%<br>マナコスト: %mana_cost_tooltip%
+
 DOTA_Tooltip_ability_item_dagon_5_Note0: |-
   イリュージョンを瞬時に殺す。
+
+DOTA_Tooltip_ability_item_dagon_5_Note1: |-
+  キャスト範囲ボーナスはAether LensやDagonとスタックしない。
+
+DOTA_Tooltip_ability_item_dagon_5_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_ability_item_dagon_5_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_dagon_5_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_dagon_5_cast_range_bonus: |-
+  +$cast_range
+
+DOTA_Tooltip_ability_item_demon_edge_bonus_damage: |-
+  +$damage
 
 DOTA_Tooltip_ability_item_desolator_Description: |-
   <h1>パッシブ: Corruption</h1> 攻撃により %corruption_duration% 秒間、対象のアーマーを %corruption_armor% 減少させる。
@@ -32578,14 +32878,36 @@ DOTA_Tooltip_ability_item_desolator_Description: |-
 DOTA_Tooltip_ability_item_desolator_Note0: |-
   アーマー減少は建造物にも機能する。
 
+DOTA_Tooltip_ability_item_desolator_bonus_damage: |-
+  +$damage
+
 DOTA_Tooltip_modifier_desolator_buff: |-
   Desolator
+
+DOTA_Tooltip_modifier_desolator_buff_Description: |-
+  Desolatorの攻撃によりアーマーが%fMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS% 減少している。
+
+DOTA_Tooltip_ability_item_diffusal_blade_Description: |-
+  <h1>アクティブ: Inhibit</h1> 指定した敵の移動速度を %purge_slow_duration% 秒間減少させる。
+
+  <h1>パッシブ: Manabreak</h1>攻撃の度に対象のマナを %feedback_mana_burn% 燃焼し、燃焼したマナにつき %damage_per_burn% 物理ダメージを与える。
 
 DOTA_Tooltip_ability_item_diffusal_blade_Note0: |-
   他のDiffusal Bladeと重複しない。
 
+DOTA_Tooltip_ability_item_diffusal_blade_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_diffusal_blade_bonus_intellect: |-
+  +$int
+
 DOTA_Tooltip_modifier_item_diffusal_blade_slow: |-
   Diffusal Blade Inhibit
+
+DOTA_Tooltip_ability_item_disperser_Description: |-
+  <h1>アクティブ: Suppress</h1>対象と自分の双方をディスペルする。対象が敵であれば%enemy_effect_duration%秒間のスロー与える。対象が味方であれば%ally_effect_duration%秒間、移動速度増加と%slow_resist%%%のスロー耐性を与える。発動者は常に味方に対する効果を得られる。<br><br>移動速度の減少および増加効果は%phase_movement_speed%%%から0%%にかけて時間経過とともに徐々に減少していく。<br>ディスペルタイプ: <span class="GameplayValues GameplayVariable">基本ディスペル</span>
+
+  <h1>パッシブ: Manabreak</h1>攻撃の度に対象のマナを%feedback_mana_burn%燃焼し、燃焼したマナにつき、%damage_per_burn%物理ダメージ与える。
 
 DOTA_Tooltip_ability_item_disperser_bonus_agility: |-
   +$agi
@@ -32599,11 +32921,25 @@ DOTA_Tooltip_ability_item_disperser_bonus_damage: |-
 DOTA_Tooltip_modifier_disperser_movespeed_buff: |-
   Dispersed
 
+DOTA_Tooltip_modifier_disperser_movespeed_buff_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_Ability_item_harpoon_Description: |-
+  <h1>アクティブ: Draw Forth</h1> 指定した敵にHarpoonを飛ばし、最大距離%pull_distance_pct%%%だけお互いを引き付け合う。使用した者がメレーだった場合、自身と対象が攻撃範囲内に来るように引き付け合う。木を対象にすることで自身を木から引き寄せることができる。
+
+  <h1>パッシブ: Echo Strike</h1>メレー攻撃が高速に2連続攻撃することができる。最初の攻撃に%movement_slow%%%の移動速度減少を%slow_duration%秒間与える。Echo Strikeクールダウン: %passive_cooldown%秒
+
+DOTA_Tooltip_ability_item_harpoon_Note0: |-
+  攻撃射程ボーナスはDragon Lanceやその派生アイテムとスタックしない。
+
 DOTA_Tooltip_Ability_item_harpoon_bonus_health: |-
   +$health
 
 DOTA_Tooltip_Ability_item_harpoon_bonus_agility: |-
   +$agi
+
+DOTA_Tooltip_Ability_item_harpoon_base_attack_range_melee: |-
+  +$attack_range_melee
 
 DOTA_Tooltip_Ability_item_harpoon_bonus_attack_speed: |-
   +$attack
@@ -32635,8 +32971,14 @@ DOTA_Tooltip_modifier_item_harpoon_internal_cd: |-
 DOTA_Tooltip_modifier_item_harpoon_internal_cd_Description: |-
   Echo Strikeがクールダウン中
 
+DOTA_Tooltip_Ability_item_phylactery_Description: |-
+  <h1>パッシブ: Empower Spell</h1>次に敵にキャストする対象指定アビリティは、 対象に追加で%bonus_spell_damage%ボーナスダメージを与え、%slow_duration%秒間%slow%%%移動速度減少を与える。
+
 DOTA_Tooltip_ability_item_phylactery_bonus_all_stats: |-
   +$all
+
+DOTA_Tooltip_ability_item_phylactery_bonus_health_regen: |-
+  +$hp_regen
 
 DOTA_Tooltip_ability_item_phylactery_bonus_mana_regen: |-
   +$mana_regen
@@ -32647,17 +32989,173 @@ DOTA_Tooltip_modifier_item_phylactery_slow: |-
 DOTA_Tooltip_modifier_item_phylactery_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
 
+DOTA_Tooltip_Ability_item_angels_demise_Description: |-
+  <h1>パッシブ: Empower Spell</h1> 次に敵にキャストする対象指定アビリティは、 対象に追加で%bonus_spell_damage%の魔法ダメージと、パッシブ無効、そして%slow%%%の移動速度スローを%slow_duration%秒間与える。
+
+DOTA_Tooltip_Ability_item_angels_demise_Note0: |-
+  スローのデバフはディスペル出来ない。
+
+DOTA_Tooltip_Ability_item_angels_demise_Note1: |-
+  ブレイクのデバフはディスペル出来ない。
+
+DOTA_Tooltip_ability_item_angels_demise_bonus_all_stats: |-
+  +$all
+
+DOTA_Tooltip_Ability_item_angels_demise_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_angels_demise_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_Ability_item_angels_demise_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_angels_demise_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_modifier_item_angels_demise_slow: |-
+  Khanda
+
+DOTA_Tooltip_modifier_item_angels_demise_slow_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度が減少している。
+
+DOTA_Tooltip_modifier_item_angels_demise_break: |-
+  Khanda
+
+DOTA_Tooltip_modifier_item_angels_demise_break_Description: |-
+  パッシブが無効になっている。
+
+DOTA_Tooltip_Ability_item_caduceus_Description: |-
+  <h1>アクティブ: Force</h1>指定したユニットを向いている方向に%push_length%だけ押し出し、Empower Spellの効果も付与する。
+  <h1>パッシブ: Empower Spell</h1> 次に敵にキャストする対象指定アビリティは、 対象に追加で%bonus_spell_damage%ボーナスダメージを与え、%slow_duration%秒間%slow%%%移動速度減少を与える。<br><br>次に味方にキャストする対象指定アビリティは、%bonus_heal%回復し、%haste_duration%秒間%haste%%%移動速度上昇を与える。
+
+DOTA_Tooltip_Ability_item_caduceus_Note0: |-
+  Empower Spellの敵と味方それぞれを対象としたときの効果は別々のクールダウンを持っており、敵が%enemy_proc_cooldown%秒で味方が%ally_proc_cooldown%秒。
+
+DOTA_Tooltip_Ability_item_caduceus_Note1: |-
+  ForceによるEmpower Spellはそれがクールダウンになっているかどうかにかかわらず発動し、クールダウンも発生させない。
+
+DOTA_Tooltip_Ability_item_caduceus_Note2: |-
+  Forceは対象の行動を中断させることはできない。
+
+DOTA_Tooltip_Ability_item_caduceus_Note3: |-
+  Forceは敵に対して発動する場合、%enemy_cast_range%のキャスト範囲となる。
+
+DOTA_Tooltip_ability_item_caduceus_bonus_strength: |-
+  +$str
+
+DOTA_Tooltip_ability_item_caduceus_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_caduceus_bonus_intellect: |-
+  +$int
+
+DOTA_Tooltip_ability_item_caduceus_bonus_health: |-
+  +$health
+
+DOTA_Tooltip_ability_item_caduceus_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_ability_item_caduceus_bonus_mana_regen: |-
+  +$mana_regen
+
+DOTA_Tooltip_modifier_item_caduceus_slow: |-
+  Caduceus
+
+DOTA_Tooltip_modifier_item_caduceus_slow_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度が減少している。
+
+DOTA_Tooltip_modifier_item_caduceus_haste: |-
+  Caduceus
+
+DOTA_Tooltip_modifier_item_caduceus_haste_Description: |-
+  移動速度が %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_modifier_item_caduceus_enemy_cooldown: |-
+  Caduceusクールダウン(敵)
+
+DOTA_Tooltip_modifier_item_caduceus_enemy_cooldown_Description: |-
+  これがなくならないとEmpower Spellの敵に対する効果が発動しない。
+
+DOTA_Tooltip_modifier_item_caduceus_ally_cooldown: |-
+  Caduceusクールダウン(味方)
+
+DOTA_Tooltip_modifier_item_caduceus_ally_cooldown_Description: |-
+  これがなくならないとEmpower Spellの味方に対する効果が発動しない。
+
+DOTA_Tooltip_ability_item_berserkers_sabatons_bonus_movement_speed_melee: |-
+  +移動速度 (メレー)
+
+DOTA_Tooltip_ability_item_berserkers_sabatons_bonus_movement_speed_ranged: |-
+  +移動速度 (レンジ)
+
+DOTA_Tooltip_ability_item_berserkers_sabatons_bonus_damage: |-
+  +$damage
+
+DOTA_Tooltip_ability_item_berserkers_sabatons_bonus_attack_speed: |-
+  +$attack
+
+DOTA_Tooltip_ability_item_berserkers_sabatons_bonus_armor: |-
+  +$armor
+
+DOTA_Tooltip_ability_item_berserkers_sabatons_bonus_health_regen: |-
+  +$hp_regen
+
+DOTA_Tooltip_modifier_item_berserkers_sabatons_active: |-
+  Mordiggian's Oath
+
+DOTA_Tooltip_modifier_item_berserkers_sabatons_active_Description: |-
+  ダメージが%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%増加している。
+  Strengthが%dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%増加している。
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%増加している。
+  スロー耐性が%dMODIFIER_PROPERTY_SLOW_RESISTANCE_STACKING%%%付与されている。
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加し、ユニットをすり抜けて移動できる。
+  毎秒%dMODIFIER_PROPERTY_TOOLTIP%体力を失っている。
+
 DOTA_Tooltip_ability_item_dust_Description: |-
   <h1>使用: Reveal</h1>%duration%秒間、使用者の周囲%radius%内にいる透明なヒーローを看破し、%movespeed%%%スローを与える領域を作る。看破された透明ユニットは%damage%ダメージ受ける。<br><br> 敵柄のデバフ効果は、範囲から離れた後も%linger_duration%秒間持続する。
 
 DOTA_Tooltip_ability_item_dust_Note0: |-
   範囲内の敵ユニットにデバフを付与し、透明なら看破する。
 
+DOTA_Tooltip_ability_item_eagle_bonus_agility: |-
+  +$agi
+
+DOTA_Tooltip_ability_item_energy_booster_bonus_mana: |-
+  +$mana
+
+DOTA_Tooltip_ability_item_ethereal_blade_Description: |-
+  <h1>アクティブ: Ether Blast</h1>指定したユニットをエーテル状態にする。エーテル状態では通常攻撃をされることもすることもできず、受けるスペルダメージは%ethereal_damage_bonus%%%増幅する。敵を指定した場合、 %blast_movement_slow%%%スローと(%blast_stat_multiplier% x 自身の全属性の合計 + %blast_damage_base%)の魔法ダメージを与える。<br>効果時間: %duration%秒
+
+DOTA_Tooltip_ability_item_ethereal_blade_Note0: |-
+  Ghost Scepterやその派生アイテムとクールダウンを共有する。
+
 DOTA_Tooltip_ability_item_ethereal_blade_Note1: |-
   エーテル状態のユニットは受ける魔法ダメージが%ethereal_damage_bonus%%%増幅する。
 
+DOTA_Tooltip_ability_item_ethereal_blade_bonus_agility: |-
+  +$all
+
 DOTA_Tooltip_ability_item_ethereal_blade_mana_regen_multiplier: |-
   %+マナ自然回復増幅
+
+DOTA_Tooltip_ability_item_flask_Description: |-
+  <h1>使用: Salve</h1> 対象は%buff_duration%秒間%health_regen%体力自然回復を得る。<br><br>もし敵ヒーロ―またはRoshanに攻撃された場合、効果は切れる。<br><br>味方に対して使用すると毎秒の回復量が半分になる。
+
+DOTA_Tooltip_modifier_flask_healing_Description: |-
+  毎秒%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%体力を回復している。
+
+DOTA_Tooltip_ability_item_force_staff_Note0: |-
+  Force Staffは対象の行動を中断させない。
+
+DOTA_Tooltip_ability_item_force_staff_Note1: |-
+  Chronosphere, Duel, Black Holeの効果を受けているユニットを動かすことはできない。
+
+DOTA_Tooltip_ability_item_force_staff_Note2: |-
+  Force Staffは敵に対して発動する場合、%enemy_cast_range%のキャスト範囲となる。
+
+DOTA_Tooltip_ability_item_force_staff_bonus_intellect: |-
+  +$int
 
 DOTA_Tooltip_ability_item_force_staff_bonus_health: |-
   +$health
