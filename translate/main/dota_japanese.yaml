@@ -1164,6 +1164,21 @@ dota_chatwheel_header_misc: |-
 dota_chatwheel_header_flavor: |-
   フレーバー
 
+dota_chatwheel_header_international2017: |-
+  The International 2017
+
+dota_chatwheel_header_international2017_desc: |-
+  これらのメッセージはThe International 2017 Battle Passの所有者のみ読むことが出来ます。
+
+dota_chatwheel_header_international2018_sounds: |-
+  The International 2018 - Sounds
+
+dota_chatwheel_header_international2018_sounds_desc: |-
+  これらのメッセージはThe International 2018 Battle Passの所有者のみ読むことが出来ます。
+
+dota_chatwheel_header_international2018_casters: |-
+  The International 2018 - キャスター
+
 dota_chatwheel_header_plus_sounds: |-
   Dota Plus
 
@@ -40988,6 +41003,9 @@ DOTA_Tooltip_modifier_aghsfort_lich_frost_shield_magic_resist_debuff: |-
 
 DOTA_Tooltip_modifier_aghsfort_lich_frost_shield_magic_resist_debuff_Description: |-
   魔法耐性が %dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%% で低下する。
+
+DOTA_Tooltip_modifier_aghsfort_lich_frost_giant: |-
+  Frost Giant
 
 DOTA_Tooltip_modifier_aghsfort_lich_frost_giant_Description: |-
   %dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT% 移動速度を得て、あらゆる地形を撫で、足下のユニットに秒間%dMODIFIER_PROPERTY_TOOLTIP% ダメージを与える。

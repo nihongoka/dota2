@@ -7,6 +7,9 @@ dota_ability_variable_mana: |-
 dota_ability_variable_armor: |-
   アーマー
 
+dota_ability_variable_damage: |-
+  ダメージ
+
 dota_ability_variable_str: |-
   STR
 
@@ -2886,6 +2889,9 @@ DOTA_Tooltip_ability_life_stealer_rage_Description: |-
 DOTA_Tooltip_ability_life_stealer_rage_Lore: |-
   N'aixの狂気と残忍さは、戦闘において凶悪で容赦のない敵となる。
 
+DOTA_Tooltip_ability_life_stealer_rage_duration: |-
+  持続時間:
+
 DOTA_Tooltip_ability_life_stealer_rage_magic_resist: |-
   %魔法耐性:
 
@@ -3593,6 +3599,9 @@ DOTA_Tooltip_ability_lion_voodoo_Description: |-
 
 DOTA_Tooltip_ability_lion_voodoo_Lore: |-
   Lionは、彼に反対する人々の本質をねじ曲げながら、自分の変身を共有することを余儀なくされる。
+
+DOTA_Tooltip_ability_lion_voodoo_Note0: |-
+  対象がイリュージョンだった場合、即座に破壊する。
 
 DOTA_Tooltip_ability_lion_voodoo_Note1: |-
   対象は基本移動速度%movespeed%を持つが、最大移動速度を付与するバフは無効化されない。
@@ -8917,8 +8926,14 @@ DOTA_Tooltip_ability_lich_frost_nova: |-
 DOTA_Tooltip_ability_lich_frost_nova_Description: |-
   指定した敵ユニットにダメージを与える霜を吹き付け、範囲ダメージを与える。移動速度と攻撃速度を%abilityduration%秒の間減少させる。 指定した対象は基本ダメージと範囲ダメージの両方を受ける。
 
+DOTA_Tooltip_ability_lich_frost_nova_aoe_damage: |-
+  範囲ダメージ:
+
 DOTA_Tooltip_ability_lich_frost_nova_damage: |-
   基本ダメージ:
+
+DOTA_Tooltip_ability_lich_frost_nova_radius: |-
+  距離:
 
 DOTA_Tooltip_ability_lich_frost_nova_slow_movement_speed: |-
   %移動速度減少:
@@ -14310,6 +14325,9 @@ DOTA_Tooltip_modifier_weaver_threads_of_fate_established: |-
 DOTA_Tooltip_modifier_weaver_threads_of_fate_established_Description: |-
   Weaverと繋がっているのでボーナスダメージを与えている。
 
+DOTA_Tooltip_ability_jakiro_dual_breath: |-
+  Dual Breath
+
 DOTA_Tooltip_ability_jakiro_dual_breath_Description: |-
   Jakiroの前方に氷の爆風と炎の波を引き起こす。氷は敵の動きを鈍らせ、炎は時間ごとにダメージを与える。
 
@@ -14331,6 +14349,21 @@ DOTA_Tooltip_ability_jakiro_dual_breath_slow_movement_speed_pct: |-
 DOTA_Tooltip_ability_jakiro_dual_breath_slow_attack_speed_pct: |-
   攻撃速度減少:
 
+DOTA_Tooltip_ability_jakiro_dual_breath_abilityduration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_jakiro_dual_breath_start_radius: |-
+  開始距離:
+
+DOTA_Tooltip_ability_jakiro_dual_breath_end_radius: |-
+  終了距離:
+
+DOTA_Tooltip_ability_jakiro_ice_path: |-
+  Ice Path
+
+DOTA_Tooltip_ability_jakiro_ice_path_Description: |-
+  当たった敵をスタンさせ、ダメージを与える氷の道を作る。
+
 DOTA_Tooltip_ability_jakiro_ice_path_facet_jakiro_ice: |-
   Jakiroは任意のタイミングでIce Pathを破壊することができ、敵をスタンさせて再びダメージを与えることができる。
 
@@ -14349,6 +14382,12 @@ DOTA_Tooltip_ability_jakiro_ice_path_stun_duration: |-
 DOTA_Tooltip_ability_jakiro_ice_path_path_duration: |-
   崩壊時間:
 
+DOTA_Tooltip_ability_jakiro_ice_path_path_delay: |-
+  設置時間:
+
+DOTA_Tooltip_ability_jakiro_ice_path_path_radius: |-
+  半径:
+
 DOTA_Tooltip_ability_jakiro_ice_path_damage: |-
   ダメージ:
 
@@ -14364,11 +14403,29 @@ DOTA_Tooltip_ability_jakiro_ice_path_detonate: |-
 DOTA_Tooltip_ability_jakiro_ice_path_detonate_Description: |-
   Ice Pathを破壊し、敵にダメージとスタンを与える。
 
+DOTA_Tooltip_ability_jakiro_liquid_fire: |-
+  Liquid Fire
+
 DOTA_Tooltip_ability_jakiro_liquid_fire_Description: |-
   Jakiroの攻撃に効果範囲内の敵を燃やす効果を追加し、その敵に攻撃速度減少を与える。Liquid Frostとクールダウンを共有する。
 
 DOTA_Tooltip_ability_jakiro_liquid_fire_shard_Description: |-
   JakiroのLiquid Fireのマナコストがなくなり、Liquid Frostとクールダウンを共有しなくなる。
+
+DOTA_Tooltip_ability_jakiro_liquid_fire_Note0: |-
+  敵ユニットも建造物も燃やすことが可能。
+
+DOTA_Tooltip_ability_jakiro_liquid_fire_slow_attack_speed_pct: |-
+  攻撃速度減少:
+
+DOTA_Tooltip_ability_jakiro_liquid_fire_damage: |-
+  燃焼ダメージ:
+
+DOTA_Tooltip_ability_jakiro_liquid_fire_abilityduration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_jakiro_liquid_fire_radius: |-
+  範囲:
 
 DOTA_Tooltip_ability_jakiro_liquid_fire_building_dmg_pct: |-
   %建造物へのダメージ:
@@ -14397,6 +14454,12 @@ DOTA_Tooltip_ability_jakiro_liquid_ice_damage: |-
 DOTA_Tooltip_ability_jakiro_liquid_ice_bonus_instance_damage_from_other_abilities: |-
   ボーナスダメージ:
 
+DOTA_Tooltip_ability_jakiro_macropyre: |-
+  Macropyre
+
+DOTA_Tooltip_ability_jakiro_macropyre_Description: |-
+  広範囲の持続する炎を吐き出し、その炎に巻き込まれた敵ユニットに毎秒ダメージを与える。
+
 DOTA_Tooltip_ability_jakiro_macropyre_scepter_description: |-
   Macropyreの射程が伸び、与えるダメージがピュアダメージとなる。また、Macropyreの両側に氷の壁を生成し、触れている敵の移動速度を%ice_edge_movement_slow%%%減少させる。
 
@@ -14412,17 +14475,38 @@ DOTA_Tooltip_ability_jakiro_macropyre_path_width: |-
 DOTA_Tooltip_ability_jakiro_macropyre_duration: |-
   効果時間:
 
+DOTA_Tooltip_modifier_jakiro_ice_path_stun: |-
+  Ice Path
+
+DOTA_Tooltip_modifier_jakiro_ice_path_stun_Description: |-
+  JakiroのIce Pathにより凍え死ぬ
+
+DOTA_Tooltip_modifier_jakiro_liquid_fire_burn: |-
+  Liquid Fire
+
+DOTA_Tooltip_modifier_jakiro_liquid_fire_burn_Description: |-
+  JakiroのLiquid Fireによりダメージと攻撃速度減少を受ける
+
 DOTA_Tooltip_modifier_jakiro_liquid_ice_debuff: |-
   Liquid Frost
 
 DOTA_Tooltip_modifier_jakiro_liquid_ice_debuff_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し、Jakiroの攻撃やアビリティから追加で%fMODIFIER_PROPERTY_TOOLTIP%のダメージを受ける。
 
+DOTA_Tooltip_modifier_jakiro_dual_breath_slow: |-
+  Dual Breath
+
 DOTA_Tooltip_modifier_jakiro_dual_breath_slow_Description: |-
   JakiroのDual Breathの影響を受けている。移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%遅くなり、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%遅くなっている。
 
+DOTA_Tooltip_modifier_jakiro_dual_breath_burn: |-
+  Dual Breath
+
 DOTA_Tooltip_modifier_jakiro_dual_breath_burn_Description: |-
   JakiroのDual Breathのダメージを受けている
+
+DOTA_Tooltip_modifier_jakiro_macropyre_burn: |-
+  Macropyre
 
 DOTA_Tooltip_modifier_jakiro_macropyre_burn_Description: |-
   JakiroのMacropyreにより、毎秒ダメージを受けている。
@@ -21034,6 +21118,9 @@ DOTA_Tooltip_ability_keeper_of_the_light_chakra_magic: |-
 
 DOTA_Tooltip_ability_keeper_of_the_light_chakra_magic_Description: |-
   対象のユニットのマナを回復し、現在クールダウン中の全ての基本アビリティのクールダウンを一定量減少させる。自身に使用すると効果が%self_bonus%%%増加する。
+
+DOTA_Tooltip_ability_keeper_of_the_light_chakra_magic_mana_restore: |-
+  マナ回復:
 
 DOTA_Tooltip_ability_keeper_of_the_light_chakra_magic_cooldown_reduction: |-
   クールダウン減少:
