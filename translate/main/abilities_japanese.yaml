@@ -13272,14 +13272,29 @@ DOTA_Tooltip_ability_invoker_invoke_Description: |-
 DOTA_Tooltip_ability_invoker_invoke_Note2: |-
   Invokeは透明化を解除せず、チャネリングも妨害しない。
 
+DOTA_Tooltip_ability_invoker_cold_snap: |-
+  Cold Snap
+
+DOTA_Tooltip_ability_invoker_cold_snap_Description: |-
+  Invokerは敵から熱を放出させ、<font color='#7998b5'>Quas</font>のレベルに基づいた持続時間の間、敵を芯まで冷やす。敵はダメージを受け、一時的に凍結状態になる。この状態でさらにダメージを受けると、敵は再び凍結し、ボーナスダメージを与える。敵は一定の頻繁でしか凍結できないが、凍結のクールダウンは<font color='#7998b5'>Quas</font>のレベルに応じて減少する。
+
 DOTA_Tooltip_ability_invoker_cold_snap_freeze_damage: |-
   凍結によるダメージ (<font color='#7998b5'>QUAS</font>):
 
 DOTA_Tooltip_ability_invoker_cold_snap_freeze_cooldown: |-
   凍結のクールダウン (<font color='#7998b5'>QUAS</font>):
 
+DOTA_Tooltip_ability_invoker_ghost_walk: |-
+  Ghost Walk
+
 DOTA_Tooltip_ability_invoker_ghost_walk_Description: |-
   Invokerは周りの氷と電気のエネルギーを操作して、透明になり、体力とマナの自然回復を増加させる。その結果として作成されたエレメントの不均衡は、<font color='#7998b5'>Quas</font>のレベルに基づいて近くの敵を遅くし、<font color='#d671a9'>Wex</font>のレベルに基づいて同様にInvokerを遅くする。
+
+DOTA_Tooltip_ability_invoker_ghost_walk_area_of_effect: |-
+  スロー半径:
+
+DOTA_Tooltip_ability_invoker_ghost_walk_health_regen: |-
+  体力自然回復 (<font color='#7998b5'>QUAS</font>):
 
 DOTA_Tooltip_ability_invoker_ghost_walk_mana_regen: |
   マナ自然回復 (<font color='#d671a9'>WEX</font>):
@@ -13287,23 +13302,493 @@ DOTA_Tooltip_ability_invoker_ghost_walk_mana_regen: |
 DOTA_Tooltip_ability_invoker_ghost_walk_enemy_slow: |
   %敵へのスロー (<font color='#7998b5'>QUAS</font>):
 
+DOTA_Tooltip_ability_invoker_ghost_walk_ally_cast_area_of_effect: |-
+  味方半径:
+
+DOTA_Tooltip_ability_invoker_ghost_walk_shard_description: |-
+  Ghost Walkの範囲内の敵ヒーローにIce Wallの%ice_wall_damage_multiplier%倍の毎秒ダメージも与えるようになる。
+
+DOTA_Tooltip_ability_invoker_tornado: |-
+  Tornado
+
+DOTA_Tooltip_ability_invoker_tornado_Note0: |-
+  Tornadoの影響を受けているユニットは無敵であり、着地と同時にダメージを受ける。
+
+DOTA_Tooltip_ability_invoker_tornado_travel_distance: |
+  距離 (<font color='#d671a9'>WEX</font>):
+
+DOTA_Tooltip_ability_invoker_tornado_area_of_effect: |-
+  大きさ:
+
+DOTA_Tooltip_ability_invoker_tornado_lift_duration: |
+  滞空時間 (<font color='#7998b5'>QUAS</font>):
+
 DOTA_Tooltip_ability_invoker_tornado_base_damage: |-
   基本ダメージ:
+
+DOTA_Tooltip_ability_invoker_tornado_wex_damage: |-
+  追加ダメージ (<font color='#d671a9'>WEX</font>):
+
+DOTA_Tooltip_ability_invoker_tornado_scepter_description: |-
+  Tornadoが進路上につむじ風を発生させるようになる。つむじ風はTornadoの持続時間に加えて、<font color='#7998b5'>Quas</font>のレベルに応じた追加の時間残存し、<font color='#d671a9'>Wex</font>のレベルに応じたダメージを範囲%twister_radius%内の敵に%twister_tick_rate%秒ごとに与える。(クリープには半分のダメージ。)
+
+DOTA_Tooltip_ability_invoker_tornado_twister_duration: |-
+  つむじ風効果時間(<font color='#7998b5'>QUAS</font>):
+
+DOTA_Tooltip_ability_invoker_tornado_twister_damage: |-
+  つむじ風持続ダメージ(<font color='#d671a9'>WEX</font>):
+
+DOTA_Tooltip_ability_invoker_emp: |-
+  E.M.P.
 
 DOTA_Tooltip_ability_invoker_emp_Description: |-
   Invokerは指定地点に%delay%秒後に自動で炸裂する電磁的エネルギーの磁場を作り出す。 炸裂は範囲内を覆い、<font color='#d671a9'>Wex</font>のレベルに応じた量のマナを流出させる。流出したマナの量に応じてダメージを与える。  もしE.M.P.が敵ヒーローのマナを流出させた場合、Invokerのマナが%self_mana_restore_pct%%%分増える。
 
+DOTA_Tooltip_ability_invoker_emp_shard_description: |-
+  EMPが吸い上げたマナの量だけダメージが増え、敵を毎秒%drag_speed%の速度でEMPの中心に吸い寄せるようになる。
+
+DOTA_Tooltip_ability_invoker_emp_Note0: |-
+  竜巻の影響を受けているユニットには効果がない(TornadoやEul's Scepter of Divinity)。
+
+DOTA_Tooltip_ability_invoker_emp_delay: |-
+  チャージ時間:
+
+DOTA_Tooltip_ability_invoker_emp_area_of_effect: |-
+  範囲:
+
+DOTA_Tooltip_ability_invoker_emp_mana_burned: |
+  最大マナ燃焼 (<font color='#d671a9'>WEX</font>):
+
+DOTA_Tooltip_ability_invoker_emp_damage_per_mana_pct: |-
+  %燃焼ダメージ:
+
+DOTA_Tooltip_ability_invoker_emp_drag_speed: |-
+  引きずり込み速度:
+
+DOTA_Tooltip_ability_invoker_alacrity: |-
+  Alacrity
+
+DOTA_Tooltip_ability_invoker_alacrity_Description: |-
+  Invokerは味方に凄まじいエネルギーの波を吹き込み、<font color='#d671a9'>Wex</font>のレベルに応じた攻撃速度と<font color='#cabe68'>Exort</font>のレベルに応じたダメージを増加させる。
+
+DOTA_Tooltip_ability_invoker_alacrity_bonus_attack_speed: |
+  ボーナス攻撃速度 (<font color='#d671a9'>WEX</font>):
+
+DOTA_Tooltip_ability_invoker_alacrity_bonus_damage: |
+  ボーナスダメージ (<font color='#cabe68'>EXORT</font>):
+
+DOTA_Tooltip_ability_invoker_alacrity_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_invoker_alacrity_bonus_attack_range: |-
+  ボーナス攻撃範囲 (<font color='#d671a9'>WEX</font>):
+
+DOTA_Tooltip_ability_invoker_chaos_meteor: |-
+  Chaos Meteor
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_Description: |-
+  Invokerは宇宙から燃え盛る流星を指定地点に引き寄せる。着地した後、流星は前方に転がり、<font color='#cabe68'>Exort</font>のレベルに応じたダメージを与え、<font color='#d671a9'>Wex</font>のレベルに応じた時間転がり続ける。ユニットが流星に触れると短い時間炎上し、<font color='#cabe68'>Exort</font>のレベルに応じた追加ダメージを受ける。
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_Note0: |-
+  流星の下にいる敵ユニットに%damage_interval%秒ごとにメインダメージを与え、%burn_duration%秒間、小さなダメージを与える。
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_Note1: |-
+  流星は%travel_speed%のスピードで移動する。
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_land_time: |-
+  着地遅延:
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_area_of_effect: |-
+  大きさ:
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_travel_distance: |
+  転がる距離 (<font color='#d671a9'>WEX</font>):
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_main_damage: |
+  接触ダメージ (<font color='#cabe68'>EXORT</font>):
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_damage_interval: |-
+  接触ダメージ間隔:
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_burn_duration: |-
+  燃焼時間:
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_burn_dps: |
+  秒間燃焼ダメージ (<font color='#cabe68'>EXORT</font>):
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_stun_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_invoker_sun_strike: |-
+  Sun Strike
+
+DOTA_Tooltip_ability_invoker_sun_strike_Description: |-
+  太陽からの激しい壊滅的なエネルギー光線を任意の目標地点に発射し、地球に到達した瞬間にその下に立っている全ての敵を焼却する。<font color='#cabe68'>Exort</font>のレベルに応じたダメージを与えるが、このダメージは命中した全ての敵に均等に分散されてしまう。
+
+DOTA_Tooltip_ability_invoker_sun_strike_scepter_description: |-
+  Sun Strikeをダブルタップすると、Cataclysmを発動するようになる。その場合、%cataclysm_cooldown%秒のクールダウンとなる。Cataclysmは敵からも見えるSun Strikeをすべての敵ヒーローに対して%cataclysm_min_range%から%cataclysm_max_range%離れたところに%cataclysm_count%発、発動する。
+
+DOTA_Tooltip_ability_invoker_sun_strike_shard_description: |-
+  Sun Strikeが敵ヒーローにダメージを与えたとき、その地点に現在のレベルのForge Spiritを1体召喚するようになる。
+
+DOTA_Tooltip_ability_invoker_sun_strike_Note0: |-
+  光線が到達する前に目標地点の視界を得る事ができる。
+
+DOTA_Tooltip_ability_invoker_sun_strike_Note1: |-
+  InvokerはSun Strikeでキルした時、その敵が通常経験値を得られる範囲外であっても経験値を得ることができる。
+
+DOTA_Tooltip_ability_invoker_sun_strike_area_of_effect: |-
+  大きさ:
+
+DOTA_Tooltip_ability_invoker_sun_strike_delay: |-
+  遅延:
+
+DOTA_Tooltip_ability_invoker_sun_strike_damage: |
+  ダメージ (<font color='#cabe68'>EXORT</font>):
+
+DOTA_Tooltip_ability_invoker_forge_spirit: |-
+  Forge Spirit
+
+DOTA_Tooltip_ability_invoker_forge_spirit_Description: |-
+  Invokerは炎の力強さと氷の忍耐強さを持つ精霊を鍛造し、具現化する。<font color='#cabe68'>Exort</font>に応じたダメージとアーマーを持ち、<font color='#7998b5'>Quas</font>のレベルに応じた攻撃射程、体力、生存期間を持つ。召喚されるForge Spiritの数は、<font color='#7998b5'>Quas</font>か<font color='#cabe68'>Exort</font>のレベルの少ないほうによって決まる。
+
+DOTA_Tooltip_ability_invoker_forge_spirit_Note0: |-
+  キャストすると元いたForged Spiritと置き換えられる。
+
+DOTA_Tooltip_ability_invoker_forge_spirit_spirit_damage: |
+  ダメージ (<font color='#cabe68'>EXORT</font>):
+
+DOTA_Tooltip_ability_invoker_forge_spirit_spirit_armor: |
+  アーマー (<font color='#cabe68'>EXORT</font>):
+
+DOTA_Tooltip_ability_invoker_forge_spirit_spirit_attack_range: |
+  攻撃射程 (<font color='#7998b5'>QUAS</font>):
+
+DOTA_Tooltip_ability_invoker_forge_spirit_spirit_hp: |
+  体力 (<font color='#7998b5'>QUAS</font>):
+
+DOTA_Tooltip_ability_invoker_forge_spirit_spirit_duration: |
+  生存期間 (<font color='#7998b5'>QUAS</font>):
+
+DOTA_Tooltip_ability_invoker_forge_spirit_extra_spirit_count_quas: |
+  SPIRIT数(<font color='#7998b5'>QUAS</font>):
+
+DOTA_Tooltip_ability_invoker_forge_spirit_extra_spirit_count_exort: |
+  SPIRIT数(<font color='#cabe68'>EXORT</font>):
+
+DOTA_Tooltip_ability_forged_spirit_melting_strike: |-
+  Melting Strike
+
+DOTA_Tooltip_ability_forged_spirit_melting_strike_Description: |-
+  精霊の攻撃を受けたヒーローのアーマーを溶かす。連続してヒットするたびに、追加でアーマーが溶ける。
+
+DOTA_Tooltip_ability_forged_spirit_melting_strike_armor_removed: |-
+  命中するたびに減らすアーマー:
+
 DOTA_Tooltip_ability_forged_spirit_melting_strike_max_armor_removed: |-
   最大スタック数:
+
+DOTA_Tooltip_ability_forged_spirit_melting_strike_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_invoker_ice_wall: |-
+  Ice Wall
+
+DOTA_Tooltip_ability_invoker_ice_wall_Description: |-
+  Invokerの前方に<font color='#7998b5'>Quas</font>のレベルに応じた時間保つ氷の壁を生成する。それから発せられる寒波により、近くの敵に<font color='#7998b5'>Quas</font>のレベルに応じたスローを与え、<font color='#cabe68'>Exort</font>のレベルに応じた毎秒ダメージを与える。
+
+DOTA_Tooltip_ability_invoker_ice_wall_duration: |
+  壁の時間 (<font color='#7998b5'>QUAS</font>):
+
+DOTA_Tooltip_ability_invoker_ice_wall_slow: |
+  %移動速度減少 (<font color='#7998b5'>QUAS</font>):
+
+DOTA_Tooltip_ability_invoker_ice_wall_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_invoker_ice_wall_damage_per_second: |
+  秒間ダメージ (<font color='#cabe68'>EXORT</font>):
+
+DOTA_Tooltip_ability_invoker_ice_wall_ally_healing: |-
+  味方体力自然回復:
+
+DOTA_Tooltip_ability_invoker_ice_wall_ally_buff_duration: |-
+  味方バフ効果時間:
+
+DOTA_Tooltip_ability_invoker_ice_wall_wall_total_length: |-
+  WALL長さ:
+
+DOTA_Tooltip_ability_invoker_ice_wall_wall_width: |-
+  WALL太さ:
+
+DOTA_Tooltip_ability_invoker_ice_wall_scepter_description: |-
+  Ice Wallがベクトル指定のIce Floeスキルになる。短い遅延のあと、%wall_width%の太さのIce Wallとして現れる。敵ヒーローがその中に%root_delay%秒間留まるとルートを受け、<font color='#7998b5'>Quas</font>のレベルに応じた魔法ダメージを与える。
+
+DOTA_Tooltip_ability_invoker_ice_wall_root_duration: |-
+  ルート効果時間(<font color='#7998b5'>QUAS</font>):
+
+DOTA_Tooltip_ability_invoker_ice_wall_root_damage: |-
+  ルートダメージ(<font color='#7998b5'>QUAS</font>):
+
+DOTA_Tooltip_ability_invoker_deafening_blast: |-
+  Deafening Blast
+
+DOTA_Tooltip_ability_invoker_deafening_blast_Description: |-
+  Invokerは彼の前方に強力な音波を発射し、<font color='#cabe68'>Exort</font>のレベルに応じたダメージを命中した全ての敵ユニットに与える。その衝撃は<font color='#7998b5'>Quas</font>のレベルに応じた距離と時間分敵をノックバックさせ、<font color='#d671a9'>Wex</font>のレベルに応じた時間敵をディスアームにする。
+
+DOTA_Tooltip_ability_invoker_deafening_blast_Note0: |-
+  ノックバック効果はディスペルできない。
+
+DOTA_Tooltip_ability_invoker_deafening_blast_travel_distance: |-
+  距離:
+
+DOTA_Tooltip_ability_invoker_deafening_blast_damage: |
+  ダメージ (<font color='#cabe68'>EXORT</font>):
+
+DOTA_Tooltip_ability_invoker_deafening_blast_knockback_duration: |
+  ノックバック時間 (<font color='#7998b5'>QUAS</font>):
+
+DOTA_Tooltip_ability_invoker_deafening_blast_disarm_duration: |
+  ディスアーム時間 (<font color='#d671a9'>WEX</font>):
+
+DOTA_Tooltip_modifier_invoker_quas_instance: |-
+  Quas
+
+DOTA_Tooltip_modifier_invoker_quas_instance_Description: |-
+  %dMODIFIER_PROPERTY_TOOLTIP%の体力自然回復を得ている。
+
+DOTA_Tooltip_modifier_invoker_quas_instance_Description_facet_invoker_agnostic: |-
+  氷のエレメントの操作が可能になる。
+
+DOTA_Tooltip_modifier_invoker_wex_instance: |-
+  Wex
+
+DOTA_Tooltip_modifier_invoker_wex_instance_Description: |-
+  移動速度が%fMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加している。
+
+DOTA_Tooltip_modifier_invoker_wex_instance_Description_facet_invoker_agnostic: |-
+  雷のエレメントの操作が可能になる。
+
+DOTA_Tooltip_modifier_invoker_exort_instance: |-
+  Exort
+
+DOTA_Tooltip_modifier_invoker_exort_instance_Description: |-
+  %dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%ボーナスダメージを得ている。
+
+DOTA_Tooltip_modifier_invoker_exort_instance_Description_facet_invoker_agnostic: |-
+  炎のエレメントの操作が可能になる。
+
+DOTA_Tooltip_modifier_invoker_cold_snap: |-
+  Cold Snap
+
+DOTA_Tooltip_modifier_invoker_cold_snap_Description: |-
+  ダメージを受けると、追加ダメージを受け短時間凍結する。
+
+DOTA_Tooltip_modifier_invoker_ghost_walk_self: |-
+  Ghost Walk
+
+DOTA_Tooltip_modifier_invoker_ghost_walk_self_Description: |-
+  透明で移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%変化し、周囲の敵にスローを与えている。%fMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%体力自然回復、%fMODIFIER_PROPERTY_MANA_REGEN_CONSTANT%マナ自然回復を得ている。
+
+DOTA_Tooltip_modifier_invoker_ghost_walk_enemy: |-
+  Ghost Walk
+
+DOTA_Tooltip_modifier_invoker_ghost_walk_enemy_Description: |-
+  幽霊が近くにいる! %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%スローしている。
+
+DOTA_Tooltip_modifier_invoker_tornado: |-
+  Tornado
+
+DOTA_Tooltip_modifier_invoker_tornado_Description: |-
+  竜巻に打ち上げられている。無敵だが何もできない。着地するとダメージを受ける。
+
+DOTA_Tooltip_modifier_invoker_alacrity: |-
+  Alacrity
 
 DOTA_Tooltip_modifier_invoker_alacrity_Description: |-
   攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加し、ダメージが%dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%増加している。
 
+DOTA_Tooltip_modifier_invoker_chaos_meteor_burn: |-
+  Chaos Meteor燃焼
+
+DOTA_Tooltip_modifier_invoker_chaos_meteor_burn_Description: |-
+  毎秒ダメージを受けている。
+
+DOTA_Tooltip_modifier_invoker_ice_wall_slow_debuff: |-
+  Ice Wall
+
+DOTA_Tooltip_modifier_invoker_ice_wall_slow_debuff_Description: |-
+  氷の壁によってスローとダメージを受けている。
+
+DOTA_Tooltip_modifier_invoker_deafening_blast_knockback: |-
+  Deafening Blastノックバック
+
+DOTA_Tooltip_modifier_invoker_deafening_blast_knockback_Description: |-
+  Deafening Blastでよろめいている。
+
+DOTA_Tooltip_modifier_invoker_deafening_blast_disarm: |-
+  Deafening Blastディスアーム
+
+DOTA_Tooltip_modifier_invoker_deafening_blast_disarm_Description: |-
+  攻撃できない。
+
+DOTA_Tooltip_modifier_forged_spirit_melting_strike_debuff: |-
+  Melting Strike
+
+DOTA_Tooltip_modifier_forged_spirit_melting_strike_debuff_Description: |-
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
+
+DOTA_Tooltip_modifier_invoker_emp_pull: |-
+  E.M.P.
+
 DOTA_Tooltip_modifier_invoker_emp_pull_Description: |-
   E.M.P.の中心に引き寄せられている。
 
+DOTA_Tooltip_modifier_invoker_magic_amp_debuff: |-
+  Exort
+
+DOTA_Tooltip_modifier_invoker_magic_amp_debuff_Description: |-
+  多くの魔法ダメージを受けている。
+
+DOTA_Tooltip_modifier_invoker_ice_wall_ally_buff: |-
+  Ice Wall
+
+DOTA_Tooltip_modifier_invoker_ice_wall_ally_buff_Description: |-
+  時間経過で回復している。
+
+DOTA_Tooltip_ability_special_bonus_unique_invoker_chaos_meteor_size: |-
+  +{s:bonus_area_of_effect} Chaos Meteor大きさ
+
+DOTA_Tooltip_ability_special_bonus_unique_invoker_cold_snap_heal: |-
+  Cold Snapで回復する
+
+DOTA_Tooltip_ability_special_bonus_unique_invoker_orb_levels: |-
+  +1オーブレベル
+
+DOTA_Tooltip_ability_special_bonus_unique_invoker_ice_floe: |-
+  Ice Floe
+
+DOTA_Tooltip_ability_special_bonus_unique_invoker_ice_floe_Description: |-
+  Ice WallはIce Floeも生成するベクトル指定のスペルになる。   短い遅延の後、Ice Floeが現れてから、太さが%wall_width%のIce Wallが出現する。  敵ヒーローがIce Floeの上に%root_delay%秒以上とどまると凍り付き、ルートと<font color='#7998b5'>Quas</font>のレベルに応じた魔法ダメージを受ける。
+
+DOTA_Tooltip_ability_invoker_cold_snap_ad: |-
+  Cold Snap (AD)
+
+DOTA_Tooltip_ability_invoker_cold_snap_ad_Description: |-
+  Invokerは敵から熱を奪い、効果時間の間敵の体の芯まで凍らせる。敵にダメージを与えて一瞬凍らせる。効果時間中にさらにダメージを受けると、再び凍り付いてボーナスダメージを受ける。凍らせられる回数は限られているが、レベルが上昇するとその回数も増え、それぞれの凍らせられる間隔も短くなる。
+
+DOTA_Tooltip_ability_invoker_cold_snap_ad_Note0: |-
+  凍結によるスタンは軽減後のダメージが%damage_trigger%以上だった場合発動する。
+
+DOTA_Tooltip_ability_invoker_cold_snap_ad_duration: |
+  COLD SNAP効果時間:
+
+DOTA_Tooltip_ability_invoker_cold_snap_ad_freeze_duration: |-
+  凍結時間:
+
+DOTA_Tooltip_ability_invoker_cold_snap_ad_freeze_damage: |-
+  凍結ダメージ:
+
+DOTA_Tooltip_ability_invoker_cold_snap_ad_freeze_cooldown: |-
+  凍結間隔:
+
+DOTA_Tooltip_ability_invoker_ghost_walk_ad: |-
+  Ghost Walk (AD)
+
+DOTA_Tooltip_ability_invoker_ghost_walk_ad_Description: |-
+  Invokerは氷と電気のエネルギーを操り、体を透明にする。エネルギーはバランスを崩壊させて周囲の敵にスローを与えるが、Invoker自身にもレベルに応じたスローを受ける。
+
+DOTA_Tooltip_ability_invoker_ghost_walk_ad_Note0: |-
+  デバフ無効の敵にスロー効果は発生しない。
+
+DOTA_Tooltip_ability_invoker_ghost_walk_ad_self_slow: |
+  %自身スピード:
+
+DOTA_Tooltip_ability_invoker_ghost_walk_ad_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_invoker_ghost_walk_ad_area_of_effect: |-
+  範囲:
+
+DOTA_Tooltip_ability_invoker_ghost_walk_ad_enemy_slow: |
+  %移動速度減少:
+
+DOTA_Tooltip_ability_invoker_tornado_ad: |-
+  Tornado (AD)
+
+DOTA_Tooltip_ability_invoker_tornado_ad_Description: |-
+  高速で移動する竜巻を放ち、通り道の敵ユニットを拾い上げ、無力にも空中に吊るしてから間もなく運命に急落させる。レベルに応じて遠くまで移動し、敵を空中に保持する。
+
+  ディスペルタイプ: 基本ディスペル
+
+DOTA_Tooltip_ability_invoker_tornado_ad_Note0: |-
+  Tornadoの効果を受けているユニットは無敵になり、着地と同時にダメージを受ける。
+
+DOTA_Tooltip_ability_invoker_tornado_ad_travel_distance: |
+  距離:
+
+DOTA_Tooltip_ability_invoker_tornado_ad_area_of_effect: |-
+  大きさ:
+
+DOTA_Tooltip_ability_invoker_tornado_ad_lift_duration: |
+  滞空時間:
+
+DOTA_Tooltip_ability_invoker_tornado_ad_base_damage: |-
+  基本ダメージ:
+
+DOTA_Tooltip_ability_invoker_tornado_ad_wex_damage: |-
+  追加ダメージ:
+
+DOTA_Tooltip_ability_invoker_emp_ad: |-
+  E.M.P. (AD)
+
+DOTA_Tooltip_ability_invoker_emp_ad_Description: |-
+  Invokerは指定地点に%delay%秒後に自動で炸裂する電磁的エネルギーの磁場を作り出す。 炸裂は範囲内を覆い、マナを流出させる。流出したマナの量に応じてダメージを与える。  もしE.M.P.が敵ヒーローのマナを流出させた場合、Invokerのマナが50%分増える。
+
+DOTA_Tooltip_ability_invoker_emp_ad_Note0: |-
+  サイクロンの効果を受けているユニットには効果がない(TornadoやEul's Scepter of Divinity)。
+
+DOTA_Tooltip_ability_invoker_emp_ad_delay: |-
+  チャージ時間:
+
+DOTA_Tooltip_ability_invoker_emp_ad_area_of_effect: |-
+  範囲:
+
+DOTA_Tooltip_ability_invoker_emp_ad_mana_burned: |
+  最大マナ燃焼:
+
+DOTA_Tooltip_ability_invoker_emp_ad_damage_per_mana_pct: |-
+  %燃焼ダメージ:
+
 DOTA_Tooltip_ability_invoker_emp_ad_shard_description: |-
   EMPで流出されたマナに応じてダメージを与え、敵ユニットを秒間%shard_drag_speed%ユニット中心に引き寄せるようになる。
+
+DOTA_Tooltip_ability_invoker_alacrity_ad: |-
+  Alacrity (AD)
+
+DOTA_Tooltip_ability_invoker_alacrity_ad_Description: |-
+  Invokerは味方に凄まじいエネルギーの波を吹き込み、攻撃速度とダメージを増加させる。
+
+DOTA_Tooltip_ability_invoker_alacrity_ad_bonus_attack_speed: |
+  ボーナス攻撃速度:
+
+DOTA_Tooltip_ability_invoker_alacrity_ad_bonus_damage: |
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_invoker_alacrity_ad_duration: |-
+  持続時間:
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_ad: |-
+  Chaos Meteor (AD)
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_ad_Description: |-
+  Invokerは宇宙から燃え盛る流星を指定地点に引き寄せる。着地した後、流星は前方に転がり、ダメージを与え、転がり続ける。ユニットが流星に触れると短い時間炎上し、追加ダメージを受ける。
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_ad_Note0: |-
+  流星の下にいる敵ユニットに%damage_interval%秒ごとにメインダメージを与え、%burn_duration%秒間、小さなダメージを与える。
+
+DOTA_Tooltip_ability_invoker_chaos_meteor_ad_Note1: |-
+  流星は%travel_speed%のスピードで移動する。
 
 DOTA_Tooltip_ability_invoker_sun_strike_ad_scepter_description: |-
   Cataclysmを習得する。Sun Strikeを自身にキャストすることで敵の全ヒーローにSun Strikeをキャストする。このSun Strikeはヒーロー1人につき周囲%cataclysm_min_range%-%cataclysm_max_range%以内に%cataclysm_count% 発落ちる。クールダウン:%cataclysm_cooldown%
