@@ -30026,6 +30026,489 @@ DOTA_Tooltip_Ability_item_enhancement_wise: |-
 "DOTA_Tooltip_Ability_item_serrated_shiv:n": |-
   Serrated Shiv
 
+"DOTA_Tooltip_Ability_item_polliwog_charm:n": |-
+  Pollywog Charm
+
+"DOTA_Tooltip_ability_item_unrelenting_eye:n": |-
+  Unrelenting Eye
+
+"DOTA_Tooltip_ability_item_magnifying_monocle:n": |-
+  Magnifying Monocle
+
+"DOTA_Tooltip_ability_item_pyrrhic_cloak:n": |-
+  Pyrrhic Cloak
+
+"DOTA_Tooltip_ability_item_red_ledger:n": |-
+  Red Ledger
+
+"DOTA_Tooltip_ability_item_berserkers_hood:n": |-
+  Berserker's Hood
+
+"DOTA_Tooltip_ability_item_vile_phial:n": |-
+  Vile Phial
+
+"DOTA_Tooltip_ability_item_revenants_brooch:n": |-
+  Revenant's Brooch
+
+"DOTA_Tooltip_ability_item_claszian_timepiece:n": |-
+  Claszian Timepiece
+
+"DOTA_Tooltip_ability_item_brick:n": |-
+  Brick
+
+"DOTA_Tooltip_ability_item_balmhook:n": |-
+  Balmhook
+
+"DOTA_Tooltip_ability_item_nothl_sigil:n": |-
+  Nothl Sigil
+
+"DOTA_Tooltip_ability_item_damathryx_war_scrolls:n": |-
+  Damathryx's War Scrolls
+
+"DOTA_Tooltip_Ability_item_kobold_cup:n": |-
+  Kobold Cup
+
+"DOTA_Tooltip_Ability_item_dormant_curio:n": |-
+  Dormant Curio
+
+"DOTA_Tooltip_Ability_item_jidi_pollen_bag:n": |-
+  Jidi Pollen Bag
+
+"DOTA_Tooltip_Ability_item_outworld_staff:n": |-
+  Outworld Staff
+
+"DOTA_Tooltip_Ability_item_dezun_bloodrite:n": |-
+  Dezun Bloodrite
+
+"DOTA_Tooltip_Ability_item_giant_maul:n": |-
+  Giant's Maul
+
+"DOTA_Tooltip_Ability_item_divine_regalia:n": |-
+  Divine Regalia
+
+"DOTA_Tooltip_Ability_item_divine_regalia_broken:n": |-
+  Disgraced Regalia
+
+"DOTA_Tooltip_Ability_item_sisters_shroud:n": |-
+  Sister's Shroud
+
+DOTA_Tooltip_Ability_item_eldwurms_edda: |-
+  Eldwurm's Edda
+
+"DOTA_Tooltip_Ability_item_spellslinger:n": |-
+  Spellslinger
+
+"DOTA_Tooltip_Ability_item_weighted_dice:n": |-
+  Weighted Dice
+
+"DOTA_Tooltip_Ability_item_ash_legion_shield:n": |-
+  Ash Legion Shield
+
+"DOTA_Tooltip_Ability_item_prophets_pendulum:n": |-
+  Prophet's Pendulum
+
+"DOTA_Tooltip_Ability_item_riftshadow_prism:n": |-
+  Riftshadow Prism
+
+"DOTA_Tooltip_ability_item_stonefeather_satchel:n": |-
+  Stonefeather Satchel
+
+DOTA_Tooltip_ability_item_stonefeather_satchel_feathers: |-
+  羽の重み
+
+DOTA_Tooltip_ability_item_stonefeather_satchel_rocks: |-
+  石の重み
+
+"DOTA_Tooltip_Ability_item_metamorphic_mandible:n": |-
+  Metamorphic Mandible
+
+"DOTA_Tooltip_Ability_item_falconers_glove:n": |-
+  Falconer's Glove
+
+"DOTA_Tooltip_Ability_item_enchanters_bauble:n": |-
+  Enchanter's Bauble
+
+"DOTA_Tooltip_Ability_item_idol_of_screeauk:n": |-
+  Idol of Scree'auk
+
+"DOTA_Tooltip_ability_item_flayers_bota:n": |-
+  Flayer's Bota
+
+"DOTA_Tooltip_ability_item_harmonizer:n": |-
+  Harmonizer
+
+"DOTA_Tooltip_Ability_item_helm_of_the_hivemind:n": |-
+  Helm of the Hivemind
+
+DOTA_Tooltip_Ability_item_hydras_breath: |-
+  Hydra's Breath
+
+"DOTA_Tooltip_Ability_item_conjurers_catalyst:n": |-
+  Conjurer's Catalyst
+
+DOTA_Tooltip_Ability_item_enhancement_fierce: |-
+  Fierce
+
+DOTA_Tooltip_Ability_item_enhancement_dominant: |-
+  Dominant
+
+DOTA_Tooltip_Ability_item_enhancement_restorative: |-
+  Restorative
+
+DOTA_Tooltip_Ability_item_enhancement_thick: |-
+  Thick
+
+DOTA_Tooltip_Ability_item_enhancement_curious: |-
+  Unleashed
+
+"DOTA_Tooltip_Ability_item_foragers_kit:n": |-
+  Forager's Kit
+
+"DOTA_Tooltip_Ability_item_partisans_brand:n": |-
+  Partisan's Brand
+
+DOTA_Tooltip_Ability_item_enhancement_nimble: |-
+  Nimble
+
+DOTA_Tooltip_ability_item_berserkers_sabatons: |-
+  Sabatons of Mordiggian
+
+"DOTA_Tooltip_Ability_item_enhancement_fierce_Bound:f": |-
+  {noun, gender, other{Fierce}}
+
+"DOTA_Tooltip_Ability_item_enhancement_dominant_Bound:f": |-
+  {noun, gender, other{Dominant}}
+
+"DOTA_Tooltip_Ability_item_enhancement_restorative_Bound:f": |-
+  {noun, gender, other{Restorative}}
+
+"DOTA_Tooltip_Ability_item_enhancement_thick_Bound:f": |-
+  {noun, gender, other{Thick}}
+
+"DOTA_Tooltip_Ability_item_enhancement_curious_Bound:f": |-
+  {noun, gender, other{Unleashed}}
+
+"DOTA_Tooltip_Ability_item_enhancement_nimble_Bound:f": |-
+  {noun, gender, other{Nimble}}
+
+DOTA_Tooltip_ability_item_enhancement_vital: |-
+  Vital
+
+DOTA_Tooltip_ability_item_enhancement_hulking: |-
+  Hulking
+
+DOTA_Tooltip_ability_item_enhancement_manic: |-
+  Manic
+
+"DOTA_Tooltip_ability_item_enhancement_vital_Bound:f": |-
+  {noun, gender, other{Vital}}
+
+"DOTA_Tooltip_ability_item_enhancement_hulking_Bound:f": |-
+  {noun, gender, other{Hulking}}
+
+"DOTA_Tooltip_ability_item_enhancement_manic_Bound:f": |-
+  {noun, gender, other{Manic}}
+
+"DOTA_Tooltip_ability_item_thorn_armor:n": |-
+  Thorn Armor
+
+"DOTA_Tooltip_ability_item_chasm_stone:n": |-
+  Chasm Stone
+
+DOTA_Tooltip_Ability_item_furion_gold_bag: |-
+  Bag of Gold
+
+DOTA_Tooltip_Ability_item_furion_gold_bag_Description: |-
+  ゴールドが入っている
+
+DOTA_Tooltip_Ability_item_tidehunter_fish: |-
+  Leviathan's Fish
+
+DOTA_Tooltip_Ability_item_tidehunter_fish_Description: |-
+  Yummy Fish
+
+DOTA_SearchAlias_Ability_item_blink: |-
+  blink dagger
+
+DOTA_SearchAlias_Ability_item_overwhelming_blink: |-
+  blink dagger
+
+DOTA_SearchAlias_Ability_item_swift_blink: |-
+  blink dagger
+
+DOTA_SearchAlias_Ability_item_arcane_blink: |-
+  blink dagger
+
+DOTA_SearchAlias_Ability_item_blades_of_attack: |-
+  blades of attack
+
+DOTA_SearchAlias_Ability_item_broadsword: |-
+  broadsword
+
+DOTA_SearchAlias_Ability_item_chainmail: |-
+  chainmail
+
+DOTA_SearchAlias_Ability_item_claymore: |-
+  claymore
+
+DOTA_SearchAlias_Ability_item_helm_of_iron_will: |-
+  helm of iron will
+
+DOTA_SearchAlias_Ability_item_javelin: |-
+  javelin
+
+DOTA_SearchAlias_Ability_item_mithril_hammer: |-
+  mithril hammer
+
+DOTA_SearchAlias_Ability_item_platemail: |-
+  platemail
+
+DOTA_SearchAlias_Ability_item_splintmail: |-
+  splintmail
+
+DOTA_SearchAlias_Ability_item_quelling_blade: |-
+  qb;quelling blade
+
+DOTA_SearchAlias_Ability_item_faerie_fire: |-
+  faerie fire
+
+DOTA_SearchAlias_Ability_item_infused_raindrop: |-
+  raindrop
+
+DOTA_SearchAlias_Ability_item_wind_lace: |-
+  wind lace
+
+DOTA_SearchAlias_Ability_item_ring_of_protection: |-
+  rop;ring of protection
+
+DOTA_SearchAlias_Ability_item_moon_shard: |-
+  moon shard
+
+DOTA_SearchAlias_Ability_item_gauntlets: |-
+  gauntlets of strength
+
+DOTA_SearchAlias_Ability_item_slippers: |-
+  slippers of agility
+
+DOTA_SearchAlias_Ability_item_mantle: |-
+  mantle of intelligence
+
+DOTA_SearchAlias_Ability_item_branches: |-
+  gg branch;iron branch
+
+DOTA_SearchAlias_Ability_item_belt_of_strength: |-
+  belt of strength
+
+DOTA_SearchAlias_Ability_item_boots_of_elves: |-
+  band of elvenskin
+
+DOTA_SearchAlias_Ability_item_robe: |-
+  robe of the magi
+
+DOTA_SearchAlias_Ability_item_circlet: |-
+  circlet
+
+DOTA_SearchAlias_Ability_item_crown: |-
+  crown
+
+DOTA_SearchAlias_Ability_item_diadem: |-
+  diadem
+
+DOTA_SearchAlias_Ability_item_ogre_axe: |-
+  ogre club
+
+DOTA_SearchAlias_Ability_item_blade_of_alacrity: |-
+  blade of alacrity
+
+DOTA_SearchAlias_Ability_item_staff_of_wizardry: |-
+  staff of wizardry
+
+DOTA_SearchAlias_Ability_item_ultimate_orb: |-
+  ultimate orb
+
+DOTA_SearchAlias_Ability_item_gloves: |-
+  gloves of haste
+
+DOTA_SearchAlias_Ability_item_blitz_knuckles: |-
+  blitz knuckles
+
+DOTA_SearchAlias_Ability_item_lifesteal: |-
+  morbid mask
+
+DOTA_SearchAlias_Ability_item_voodoo_mask: |-
+  voodoo mask;voom;vodo;vm
+
+DOTA_SearchAlias_Ability_item_ring_of_regen: |-
+  ror
+
+DOTA_SearchAlias_Ability_item_sobi_mask: |-
+  sage\'s mask
+
+DOTA_SearchAlias_Ability_item_boots: |-
+  boots of speed
+
+DOTA_SearchAlias_Ability_item_gem: |-
+  gem of true sight
+
+DOTA_SearchAlias_Ability_item_cloak: |-
+  cloak
+
+DOTA_SearchAlias_Ability_item_shawl: |-
+  shawl
+
+DOTA_SearchAlias_Ability_item_talisman_of_evasion: |-
+  talisman of evasion
+
+DOTA_SearchAlias_Ability_item_magic_stick: |-
+  magic stick
+
+DOTA_SearchAlias_Ability_item_magic_wand: |-
+  magic wand
+
+DOTA_SearchAlias_Ability_item_ghost: |-
+  ghost scepter
+
+DOTA_SearchAlias_Ability_item_clarity: |-
+  clarity
+
+DOTA_SearchAlias_Ability_item_enchanted_mango: |-
+  enchanted mango
+
+DOTA_SearchAlias_Ability_item_blood_grenade: |-
+  grenade
+
+DOTA_SearchAlias_Ability_item_flask: |-
+  healing salve
+
+DOTA_SearchAlias_Ability_item_dust: |-
+  dust of appearance
+
+DOTA_SearchAlias_Ability_item_bottle: |-
+  bottle
+
+DOTA_SearchAlias_Ability_item_ward_observer: |-
+  observer ward
+
+DOTA_SearchAlias_Ability_item_ward_sentry: |-
+  sentry ward
+
+DOTA_SearchAlias_Ability_item_tango: |-
+  tango
+
+DOTA_SearchAlias_Ability_item_tpscroll: |-
+  tp;town portal scroll;teleport
+
+DOTA_SearchAlias_Ability_item_travel_boots: |-
+  bot;boots of travel;tp
+
+DOTA_SearchAlias_Ability_item_travel_boots_2: |-
+  bot;boots of travel;tp
+
+DOTA_SearchAlias_Ability_item_phase_boots: |-
+  phase boots
+
+DOTA_SearchAlias_Ability_item_demon_edge: |-
+  demon edge
+
+DOTA_SearchAlias_Ability_item_eagle: |-
+  eaglesong
+
+DOTA_SearchAlias_Ability_item_reaver: |-
+  reaver
+
+DOTA_SearchAlias_Ability_item_relic: |-
+  sacred relic
+
+DOTA_SearchAlias_Ability_item_hyperstone: |-
+  hyperstone
+
+DOTA_SearchAlias_Ability_item_ring_of_health: |-
+  roh;ring of health
+
+DOTA_SearchAlias_Ability_item_ring_of_tarrasque: |-
+  rot;ring of tarrasque
+
+DOTA_SearchAlias_Ability_item_void_stone: |-
+  void stone
+
+DOTA_SearchAlias_Ability_item_tiara_of_selemene: |-
+  tiara of selemene
+
+DOTA_SearchAlias_Ability_item_mystic_staff: |-
+  mystic staff
+
+DOTA_SearchAlias_Ability_item_energy_booster: |-
+  energy booster
+
+DOTA_SearchAlias_Ability_item_point_booster: |-
+  point booster
+
+DOTA_SearchAlias_Ability_item_vitality_booster: |-
+  vitality booster
+
+DOTA_SearchAlias_Ability_item_wizard_hat: |-
+  wizard hat;wh
+
+DOTA_SearchAlias_Ability_item_fluffy_hat: |-
+  flf;fluffy hat;hat;fh
+
+DOTA_SearchAlias_Ability_item_power_treads: |-
+  power treads
+
+DOTA_SearchAlias_Ability_item_phylactery: |-
+  phylactery
+
+DOTA_SearchAlias_Ability_item_angels_demise: |-
+  angel;demise;khanda
+
+DOTA_SearchAlias_Ability_item_berserkers_sabatons: |-
+  sabatons;old ones;mordiggian
+
+DOTA_SearchAlias_Ability_item_hand_of_midas: |-
+  hand of midas
+
+DOTA_SearchAlias_Ability_item_oblivion_staff: |-
+  oblivion staff
+
+DOTA_SearchAlias_Ability_item_witch_blade: |-
+  witch blade;wb
+
+DOTA_SearchAlias_Ability_item_pers: |-
+  perseverance
+
+DOTA_SearchAlias_Ability_item_cornucopia: |-
+  cornucopia
+
+DOTA_SearchAlias_Ability_item_bracer: |-
+  bracer
+
+DOTA_SearchAlias_Ability_item_wraith_band: |-
+  wraith band
+
+DOTA_SearchAlias_Ability_item_null_talisman: |-
+  null talisman
+
+DOTA_SearchAlias_Ability_item_mekansm: |-
+  mechanism;mekansm
+
+DOTA_SearchAlias_Ability_item_vladmir: |-
+  vladmir\'s offering;vlads
+
+DOTA_SearchAlias_Ability_item_ristuls_offering: |-
+  ristul\'s devotion;ristuls
+
+DOTA_SearchAlias_Ability_item_buckler: |-
+  buckler
+
+DOTA_SearchAlias_Ability_item_ring_of_basilius: |-
+  rob;ring of basilius
+
+DOTA_SearchAlias_Ability_item_holy_locket: |-
+  hl;holy locket
+
+DOTA_SearchAlias_Ability_item_pipe: |-
+  pipe of insight
+
 DOTA_Tooltip_Ability_item_recipe_solar_crest: |-
   Solar Crest Recipe
 
