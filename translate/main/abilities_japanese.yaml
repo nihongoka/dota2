@@ -5444,17 +5444,41 @@ DOTA_Tooltip_Facet_bloodseeker_bloodrush: |-
 DOTA_Tooltip_Facet_bloodseeker_bloodrush_Description: |-
   Thrirstで一時的に移動速度をスーパーチャージできる。
 
+DOTA_Tooltip_Facet_bloodseeker_old_blood: |-
+  Old Blood
+
+DOTA_Tooltip_Facet_bloodseeker_old_blood_Description: |-
+  Bloodrageが敵にも発動可能になり、サイレンスを与えるようになる。更にBloodrageはスペルダメージの代わりに基本攻撃ダメージを増加させるようになる。
+
 dota_hud_error_no_thirst_stacks: |-
   敵ヒーロー全員体力があるときはキャストできない！
 
 dota_hud_error_unit_has_no_mana: |-
   対象ユニットのマナがない
 
+DOTA_Tooltip_ability_bloodseeker_rupture: |-
+  Rupture
+
+DOTA_Tooltip_ability_bloodseeker_rupture_Description: |-
+  敵ユニットの皮膚を裂く。現在の体力に応じた初期ダメージを与え、そのユニットが移動すると、移動した距離に応じてダメージを受ける。
+
+DOTA_Tooltip_ability_bloodseeker_rupture_scepter_Description: |-
+  初期ダメージを増加させ、Ruptureのチャージ数を%AbilityCharges%にする。さらにクールダウンを%bonus_AbilityCooldown%秒に減らす。
+
+DOTA_Tooltip_ability_bloodseeker_rupture_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_bloodseeker_rupture_movement_damage_pct: |-
+  %移動によるダメージ割合:
+
 DOTA_Tooltip_ability_bloodseeker_rupture_knockback: |-
   押し出す距離:
 
 DOTA_Tooltip_ability_bloodseeker_blood_mist: |-
   Blood Mist
+
+DOTA_Tooltip_ability_bloodseeker_blood_mist_Description: |-
+  Bloodseekerは持続的に周囲に自身の血を撒き散らしダメージを受ける代わりに、範囲内の敵にダメージとスローを与える。効果中、Sanguivoreの回復量が増加する。クールダウン中は使用をやめることができない。<br><br>さらに、自身のアビリティによる回復の超過分を最大体力の50%まで全ダメージを防ぐバリアに変化させるようになる。バリアは1秒間に%barrier_decay_pct%%%減少していく。
 
 DOTA_Tooltip_ability_bloodseeker_blood_mist_Note0: |-
   自身はBloodmistのダメージによって死ぬことはない。
@@ -5489,26 +5513,127 @@ DOTA_Tooltip_modifier_bloodseeker_blood_mist_slow: |-
 DOTA_Tooltip_modifier_bloodseeker_blood_mist_slow_Description: |-
   Bloodseekerの血によって%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%スローを受けている。
 
+DOTA_Tooltip_modifier_bloodseeker_bloodrage: |-
+  Bloodrage
+
+DOTA_Tooltip_modifier_bloodseeker_bloodrage_Description: |-
+  持続ダメージを受ける代わりに攻撃速度と基本攻撃ダメージが増加している。
+
 DOTA_Tooltip_modifier_bloodseeker_thirst_speed_Description: |-
   傷を負った敵を感知している。移動速度が増加している。
+
+DOTA_Tooltip_modifier_bloodseeker_thirst_vision: |-
+  Thirst
+
+DOTA_Tooltip_modifier_bloodseeker_thirst_vision_Description: |-
+  Bloodseekerはあなたの怪我を感知し、現在位置を正確に割り出している。
 
 DOTA_Tooltip_modifier_bloodseeker_thirst_active: |-
   Bloodrush
 
+DOTA_Tooltip_modifier_bloodseeker_thirst_active_Description: |-
+  移動速度とSanguivoreによる回復が増加している。
+
+DOTA_Tooltip_modifier_bloodseeker_rupture: |-
+  Rupture
+
+DOTA_Tooltip_modifier_bloodseeker_rupture_Description: |-
+  移動すると距離に応じてダメージを受ける
+
+DOTA_Tooltip_ability_axe_berserkers_call: |-
+  Berserker's Call
+
 DOTA_Tooltip_ability_axe_berserkers_call_Description: |-
   Axeが周囲の敵ユニットを挑発し、自身を強制的に攻撃させ、その期間中ボーナスアーマーを得る。
+
+DOTA_Tooltip_ability_axe_berserkers_call_shard_description: |-
+  Berserker's Callは効果を受けたユニットにBattle Hungerも与える。
+
+DOTA_Tooltip_ability_axe_berserkers_call_facet_axe_call_out: |-
+  Berserker's CallはAxeにボーナスアーマーを与え、効果を受けたユニットの攻撃速度を上げる。
 
 DOTA_Tooltip_ability_axe_berserkers_call_abilitydraft_note: |-
   <span class="ADWarning">セプター効果を機能させるには<b>Battle Hunger</b>をドラフトする必要がある。</span>
 
+DOTA_Tooltip_ability_axe_berserkers_call_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_axe_berserkers_call_bonus_armor: |-
+  ボーナスアーマー:
+
+DOTA_Tooltip_ability_axe_berserkers_call_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_axe_berserkers_call_bonus_attack_speed: |-
+  敵の攻撃速度ボーナス:
+
+DOTA_Tooltip_ability_axe_battle_hunger: |-
+  Battle Hunger
+
+DOTA_Tooltip_ability_axe_battle_hunger_Description: |-
+  敵ユニットを激怒させ、他のユニットを倒すか効果終了するまで継続ダメージを与える。敵はAxeに対面していない場合スローを受ける。
+
+DOTA_Tooltip_ability_axe_battle_hunger_shard_Description: |-
+  Battle Hungerは1体の敵に対してスタックすることができる。
+
+DOTA_Tooltip_ability_axe_battle_hunger_Note0: |-
+  建造物を破壊した場合でもこのデバフは解除される。
+
+DOTA_Tooltip_ability_axe_battle_hunger_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_axe_battle_hunger_slow: |-
+  移動速度減少:
+
+DOTA_Tooltip_ability_axe_battle_hunger_damage_per_second: |-
+  秒間ダメージ:
+
+DOTA_Tooltip_ability_axe_counter_helix: |-
+  Counter Helix
+
 DOTA_Tooltip_ability_axe_counter_helix_Description: |-
   攻撃を一定回数受けるごとに、Axeは回転攻撃で反撃し、周囲の全ての敵ユニットにピュアダメージを与える。
+
+DOTA_Tooltip_ability_axe_counter_helix_scepter_description: |-
+  Counter HelixがAxeに与えるダメージを減少させるスタック可能なデバフを与えるようになる。Counter Helixのクールダウンを減らしAxeが攻撃した時にもカウンターがカウントされるようになる。
+
+DOTA_Tooltip_ability_axe_counter_helix_Note0: |-
+  セプターを所有してもイリュージョンからの攻撃では発動しない。
+
+DOTA_Tooltip_ability_axe_counter_helix_debuff_duration: |-
+  デバフ効果時間:
+
+DOTA_Tooltip_ability_axe_counter_helix_damage_reduction: |-
+  攻撃ダメージ減少:
+
+DOTA_Tooltip_ability_axe_counter_helix_max_stacks: |-
+  最大スタック数:
+
+DOTA_Tooltip_ability_axe_counter_helix_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_axe_counter_helix_radius: |-
+  範囲:
 
 DOTA_Tooltip_ability_axe_counter_helix_trigger_attacks: |-
   反撃までの被攻撃回数:
 
+DOTA_Tooltip_ability_axe_culling_blade: |-
+  Culling Blade
+
+DOTA_Tooltip_ability_axe_culling_blade_Description: |-
+  Axeは弱点を見つけて攻撃し、ピュアダメージを与える。敵ヒーローがCulling Bladeで死亡するとこのスキルのクールダウンがリセットされ、近くの味方ユニットはボーナス移動速度とアーマーを得る。
+
+  AxeはCulling Bladeで敵ヒーローを倒すたびに武器を血で染め上げ、永続的にスタックするボーナスアーマーを獲得する。
+
 DOTA_Tooltip_ability_axe_culling_blade_Note0: |-
   Culling Bladeによる死はShallow Graveなどの他のアビリティでは防げない。
+
+DOTA_Tooltip_ability_axe_culling_blade_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_axe_culling_blade_speed_bonus: |-
+  キル時移動速度ボーナス:
 
 DOTA_Tooltip_ability_axe_culling_blade_armor_bonus: |-
   キルアーマーボーナス:
@@ -5519,6 +5644,27 @@ DOTA_Tooltip_ability_axe_culling_blade_speed_aoe: |-
 DOTA_Tooltip_ability_axe_culling_blade_speed_duration: |-
   キルバフ効果時間:
 
+DOTA_Tooltip_ability_axe_culling_blade_armor_per_stack: |-
+  スタックごとアーマー:
+
+DOTA_Tooltip_modifier_axe_berserkers_call: |-
+  Berserker's Call
+
+DOTA_Tooltip_modifier_axe_berserkers_call_Description: |-
+  Axeを強制攻撃中
+
+DOTA_Tooltip_modifier_axe_berserkers_call_armor: |-
+  Berserker's Callアーマー
+
+DOTA_Tooltip_modifier_axe_berserkers_call_armor_Description: |-
+  %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%ボーナスアーマー
+
+DOTA_Tooltip_modifier_axe_battle_hunger: |-
+  Battle Hunger
+
+DOTA_Tooltip_modifier_axe_battle_hunger_Description: |-
+  ユニットをキルするまで毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージ、%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度減少を受けている。
+
 DOTA_Tooltip_modifier_axe_battle_hunger_self_movespeed: |-
   Battle Hunger
 
@@ -5527,6 +5673,9 @@ DOTA_Tooltip_modifier_axe_battle_hunger_self_movespeed_Description: |-
 
 DOTA_Tooltip_modifier_axe_counter_helix_Description: |-
   表示された回数攻撃された時、カウンターを繰り出す
+
+DOTA_Tooltip_modifier_axe_culling_blade_boost: |-
+  Culling Blade
 
 DOTA_Tooltip_modifier_axe_culling_blade_boost_Description: |-
   Axeは鬨の声を上げ、周囲のすべての味方に%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度ボーナスと%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%ボーナスアーマーを与えている
@@ -5537,11 +5686,71 @@ DOTA_Tooltip_modifier_axe_counter_helix_damage_reduction: |-
 DOTA_Tooltip_modifier_axe_counter_helix_damage_reduction_Description: |-
   Axeに与えるダメージが%dMODIFIER_PROPERTY_TOOLTIP%%%減少している。
 
+DOTA_Tooltip_Facet_axe_call_out: |-
+  Call Out
+
+DOTA_Tooltip_Facet_axe_call_out_Description: |-
+  Berserker's Callはさらに多くの敵への攻撃速度とAxeへのアーマーをもたらす。
+
+DOTA_Tooltip_ability_axe_one_man_army: |-
+  One Man Army
+
+DOTA_Tooltip_ability_axe_one_man_army_Description: |-
+  Axeは周囲%radius%以内に味方ヒーローがいないとき、アーマーの%armor_pct_as_strength%%%分のStrengthを得る。  味方に近づくとこの効果は%bonus_linger_duration%秒かけて徐々に失われる。
+
+DOTA_Tooltip_ability_axe_one_man_army_current_max_str_bonus: |-
+  最大ボーナスSTR:
+
+DOTA_Tooltip_modifier_axe_one_man_army: |-
+  One Man Army
+
+DOTA_Tooltip_modifier_axe_one_man_army_Description: |-
+  Axeは単独で行動しているので彼のアーマーから割合で%dMODIFIER_PROPERTY_STATS_STRENGTH_BONUS%Strengthを得ている。
+
+DOTA_Tooltip_ability_axe_coat_of_blood: |-
+  Coat of Blood
+
+DOTA_Tooltip_ability_axe_coat_of_blood_Description: |-
+  Axeが敵ヒーローを倒すたびに血で塗り固め、スタック毎に%armor_per_kill%ボーナスアーマーを得る。ulling Bladeで倒した場合%culling_blade_multiplier%倍のスタックを得る。
+
+DOTA_Tooltip_modifier_axe_culling_blade_permanent: |-
+  Culling Blade
+
+DOTA_Tooltip_modifier_axe_culling_blade_permanent_Description: |-
+  AxeはAxeで%fMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%アーマーを刈り取った。
+
+DOTA_Tooltip_modifier_axe_culling_blade_permanent_PostGame: |-
+  Axeが敵のキルによって手に入れたアーマー。
+
 DOTA_Tooltip_ability_phantom_lancer_spirit_lance_Description: |-
   対象にした敵ユニットに魔法の槍を繰り出し、ダメージと移動速度減少を与える。着弾と同時に敵ユニットを攻撃するイリュージョンを生み出す。
 
+DOTA_Tooltip_ability_phantom_lancer_spirit_lance_facet_phantom_lancer_lancelot: |-
+  Phantom Lancerのイリュージョンが与えるSpirit Lanceのダメージは%illusion_lance_damage_pct%%%になる。
+
+DOTA_Tooltip_ability_phantom_lancer_spirit_lance_scepter_description: |-
+  Spirit Lanceはヒーロを優先して、1回跳ねるようになる。また、Spirit Lanceで生成されたイリュージョンのダメージが増加する。
+
+DOTA_Tooltip_ability_phantom_lancer_spirit_lance_Note0: |-
+  Phantom Lancerの周囲%fake_lance_distance%以内にいるイリュージョンは、スペル発動時に本体の動きを模倣しスペルをキャストしているように見せる。
+
+DOTA_Tooltip_ability_phantom_lancer_spirit_lance_duration: |-
+  速度減少効果時間:
+
 DOTA_Tooltip_ability_phantom_lancer_spirit_lance_movement_speed_pct: |-
   %移動速度減少:
+
+DOTA_Tooltip_ability_phantom_lancer_spirit_lance_lance_damage: |-
+  槍ダメージ:
+
+DOTA_Tooltip_ability_phantom_lancer_spirit_lance_illusion_duration: |-
+  イリュージョン持続時間:
+
+DOTA_Tooltip_ability_phantom_lancer_spirit_lance_tooltip_illusion_damage: |-
+  %イリュージョンダメージ:
+
+DOTA_Tooltip_ability_phantom_lancer_spirit_lance_tooltip_illusion_total_damage_in_pct: |-
+  %イリュージョン被ダメージ:
 
 DOTA_Tooltip_ability_phantom_lancer_spirit_lance_scepter_bounce_radius: |-
   ボーナス範囲:
@@ -5549,17 +5758,125 @@ DOTA_Tooltip_ability_phantom_lancer_spirit_lance_scepter_bounce_radius: |-
 DOTA_Tooltip_ability_phantom_lancer_spirit_lance_scepter_bonus_illusion_damage: |-
   %ボーナスイリュージョン攻撃力:
 
+DOTA_Tooltip_ability_phantom_lancer_doppelwalk_facet_phantom_lancer_convergence: |-
+  Phantom Lancerが失った体力%hp_missing_per_extra_illusion_pct%%%毎に1体多くイリュージョンをスポーンする。
+
+DOTA_Tooltip_ability_phantom_lancer_doppelwalk_search_radius: |-
+  イリュージョン招集範囲:
+
+DOTA_Tooltip_ability_phantom_lancer_doppelwalk_delay: |-
+  再出現遅延:
+
+DOTA_Tooltip_ability_phantom_lancer_doppelwalk_illusion_duration: |-
+  DOPPELGANGER持続時間:
+
+DOTA_Tooltip_ability_phantom_lancer_doppelwalk_illusion_extended_duration: |-
+  イリュージョン持続時間延長:
+
+DOTA_Tooltip_ability_phantom_lancer_doppelwalk_Note0: |-
+  このスペルにより飛んできた攻撃を避けることができる。またディスペルもする。
+
+DOTA_Tooltip_ability_phantom_lancer_doppelwalk_Note2: |-
+  Phantom Lancerとその味方は、どれが追加ダメージを受けないイリュージョンか判別することができる。
+
+DOTA_Tooltip_ability_phantom_lancer_phantom_edge_Description: |-
+  敵を攻撃する際、Phantom Lancerは一時的に移動速度と回避が上昇し、素早く範囲内の対象に突撃する。
+
+DOTA_Tooltip_ability_phantom_lancer_phantom_edge_scepter_Description: |-
+  射程を伸ばす。Phantom LancerがPhantom Rushを使って攻撃するたびにJuxtaposeのイリュージョンが発生し、攻撃するようになる。更に、距離%illusion_spawn_travel_distance%をPhantom Rushの効果で突進するたびにJuxtaposeのイリュージョンを発生させ、Phantom Lancerと一緒に対象を攻撃する。
+
+DOTA_Tooltip_ability_phantom_lancer_phantom_edge_min_distance: |-
+  最低RUSH距離:
+
+DOTA_Tooltip_ability_phantom_lancer_phantom_edge_max_distance: |-
+  最大RUSH距離:
+
+DOTA_Tooltip_ability_phantom_lancer_phantom_edge_illusion_spawn_radius: |-
+  衝突半径:
+
+DOTA_Tooltip_ability_phantom_lancer_phantom_edge_bonus_agility: |-
+  ボーナスAGI:
+
+DOTA_Tooltip_ability_phantom_lancer_phantom_edge_agility_duration: |-
+  ボーナスAGI効果時間:
+
+DOTA_Tooltip_ability_phantom_lancer_phantom_edge_evasion: |-
+  %回避:
+
+DOTA_Tooltip_ability_phantom_lancer_phantom_edge_Note0: |-
+  攻撃コマンドがキャンセルされた場合、移動速度ボーナスは失われる。
+
+DOTA_Tooltip_ability_phantom_lancer_phantom_edge_Note1: |-
+  Rush中の移動速度は%bonus_speed%。
+
 DOTA_Tooltip_ability_phantom_lancer_juxtapose_Description: |-
   攻撃時、一定の確率で自身のイリュージョンを配置する。イリュージョンもまた一定の確率で分身する。自分から直接分身したイリュージョンの持続時間は%illusion_duration%秒で、イリュージョンから分身したイリュージョンの持続時間は%illusion_from_illusion_duration% 秒。
+
+DOTA_Tooltip_ability_phantom_lancer_juxtapose_facet_phantom_lancer_divergence: |-
+  Juxtaposeのイリュージョンは周囲のユニットの近くにスポーンし、多くダメージを与えるが、操作はできなくなる。
 
 DOTA_Tooltip_ability_phantom_lancer_juxtapose_shard_description: |-
   Juxtaposeにアクティブ効果を追加する。使用すると最大%invis_duration%秒間透明になり、同時に敵を惑わすイリュージョンを生成する。透明化中は移動速度が%invis_movespeed%%%増加する。
 
+DOTA_Tooltip_ability_phantom_lancer_juxtapose_max_illusions: |-
+  イリュージョン最大数:
+
+DOTA_Tooltip_ability_phantom_lancer_juxtapose_proc_chance_pct: |-
+  %ヒーローからの分身確率:
+
+DOTA_Tooltip_ability_phantom_lancer_juxtapose_illusion_proc_chance_pct: |-
+  %イリュージョンからの分身確率:
+
+DOTA_Tooltip_ability_phantom_lancer_juxtapose_tooltip_illusion_damage: |-
+  %イリュージョン与ダメージ:
+
+DOTA_Tooltip_ability_phantom_lancer_juxtapose_tooltip_total_illusion_damage_in_pct: |-
+  %イリュージョン被ダメージ:
+
+DOTA_Tooltip_ability_phantom_lancer_juxtapose_new_target_radius: |-
+  探索範囲:
+
+DOTA_Tooltip_ability_phantom_lancer_illusory_armaments: |-
+  Illusory Armaments
+
+DOTA_Tooltip_ability_phantom_lancer_illusory_armaments_Description: |-
+  Phantom Lancerがイリュージョンを生成するたびに、%duration%秒間の間それが与える修正された割合ダメージの最小値が固定される。
+
+DOTA_Tooltip_ability_phantom_lancer_illusory_armaments_outgoing_floor: |-
+  %最小ダメージ:
+
+DOTA_Tooltip_ability_phantom_lancer_illusory_armaments_bonus_to_base: |-
+  %基礎ダメージボーナス:
+
+DOTA_Tooltip_ability_phantom_lancer_illusory_armaments_bonus_to_base_illusions: |-
+  %基礎ダメージボーナス(イリュージョン):
+
+DOTA_Tooltip_Facet_phantom_lancer_convergence: |-
+  Convergence
+
+DOTA_Tooltip_Facet_phantom_lancer_convergence_Description: |-
+  Phantom Lancerの現在の体力に応じて、Doppelgangerが追加のイリュージョンをスポーンさせる。
+
 DOTA_Tooltip_Facet_phantom_lancer_divergence: |-
   Divergence
 
+DOTA_Tooltip_Facet_phantom_lancer_divergence_Description: |-
+  Juxtaposeのイリュージョンは周囲のユニットの近くにスポーンし、多くダメージを与えるが、操作はできなくなる。
+
+DOTA_Tooltip_Facet_phantom_lancer_lancelot: |-
+  Lancelot
+
+DOTA_Tooltip_Facet_phantom_lancer_lancelot_Description: |-
+  Phantom Lancerのイリュージョンが出すSpirit Lanceのダメージは{s:bonus_illusion_lance_damage_pct}%となる。
+
 DOTA_Tooltip_modifier_phantom_lancer_spirit_lance_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している
+
+DOTA_Tooltip_modifier_phantom_lancer_phantom_edge_boost_Description: |-
+  敵に突撃している!
+
+DOTA_Tooltip_modifier_phantom_lancer_phantom_edge_agility: |-
+  Agilityブースト
 
 DOTA_Tooltip_modifier_phantom_lancer_juxtapose_invisibility: |-
   Doppelwalk
@@ -5567,17 +5884,53 @@ DOTA_Tooltip_modifier_phantom_lancer_juxtapose_invisibility: |-
 DOTA_Tooltip_modifier_phantom_lancer_juxtapose_invisibility_Description: |-
   透明になり、移動速度が増加する。
 
+DOTA_Tooltip_Facet_phantom_lancer_lancer: |-
+  Fractured
+
+DOTA_Tooltip_Facet_phantom_lancer_lancer_Description: |-
+  このファセットはまだ何もしない。Azwraithはモリで魚を獲っている...
+
 DOTA_Tooltip_ability_razor_plasma_field_Description: |-
   円状のプラズマの波を放ち、触れた敵ユニットにダメージを与え、移動速度を減少させる。ダメージと移動速度減少量はRazorから離れているほど増加する。Plasma Fieldは行きと帰りで1回ずつ、各ユニットに2回命中する。
 
 DOTA_Tooltip_ability_razor_plasma_field_slow_min: |-
   %最小 移動速度減少:
 
+DOTA_Tooltip_ability_razor_plasma_field_slow_max: |-
+  %最大スロー:
+
+DOTA_Tooltip_ability_razor_plasma_field_slow_duration: |-
+  速度減少効果時間:
+
+DOTA_Tooltip_ability_razor_static_link_Description: |-
+  Razorと対象の敵ヒーローを繋ぎとめ、対象の攻撃力を奪ってRazorに与える。繋ぎとめている間、その対象に攻撃し続ける。
+
+DOTA_Tooltip_ability_razor_static_link_shard_Description: |-
+  キャスト範囲が増加する。繋ぎとめている間、奪ったダメージの%move_speed_factor%倍のスローを与える。
+
+DOTA_Tooltip_ability_razor_static_link_Note0: |-
+  この繋ぎとめは、自身か対象のどちらかが死亡するか、自身と対象が%drain_range_buffer%ユニット以上離れた時に解除される。
+
+DOTA_Tooltip_ability_razor_static_link_drain_length: |-
+  LINK持続時間:
+
 DOTA_Tooltip_ability_razor_storm_surge: |-
   Storm Surge
 
+DOTA_Tooltip_ability_razor_storm_surge_Description: |-
+  攻撃されたときは割合で、対象指定スペルを受けたときは必ず、対象とその周囲の敵数体にダメージと移動速度減少を与える電撃を放つようになる。対象と同じタイプのユニットが優先される。
+
+DOTA_Tooltip_ability_razor_storm_surge_shard_description: |-
+  Eye of the Stormの発動中、電撃を放つ確率がx%eye_of_the_storm_chance_multiplier%倍になり、クールダウンは%strike_cd_reduction_during_storm%秒減り、Eye of the Stormの範囲内のすべての敵に対しても発射するようになる。1回の雷撃が同じ敵を同時に攻撃することはない。
+
 DOTA_Tooltip_ability_razor_storm_surge_strike_pct_chance: |-
   %発動確率:
+
+DOTA_Tooltip_ability_razor_storm_surge_strike_target_count: |-
+  ヒット数:
+
+DOTA_Tooltip_ability_razor_storm_surge_strike_damage: |-
+  ダメージ:
 
 DOTA_Tooltip_ability_razor_storm_surge_strike_move_slow_pct: |-
   %移動速度減少:
@@ -5591,14 +5944,77 @@ DOTA_Tooltip_ability_razor_storm_surge_strike_search_radius: |-
 DOTA_Tooltip_ability_razor_storm_surge_strike_internal_cd: |-
   クールダウン:
 
+DOTA_Tooltip_ability_razor_storm_surge_Note0: |-
+  このアビリティによるダメージは反射ダメージとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
+
+DOTA_Tooltip_ability_razor_eye_of_the_storm_Note1: |-
+  Eye of the Storm使用中にStatic Linkを使用すると繋ぎとめた敵ヒーローを優先して攻撃するようになる。
+
 DOTA_Tooltip_modifier_razor_static_link_buff: |-
   Static Link
 
 DOTA_Tooltip_modifier_razor_storm_surge_slow: |-
   Storm Surge
 
+DOTA_Tooltip_modifier_razor_storm_surge_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
 DOTA_Tooltip_modifier_razor_plasma_field_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少している。
+
+DOTA_Tooltip_Facet_razor_thunderhead: |-
+  Thunderhead
+
+DOTA_Tooltip_Facet_razor_thunderhead_Description: |-
+  Eye of the Stormの発動中、その範囲内の全てのユニットにStorm Surgeが発動するようになり、発動する頻度も多くなる。
+
+DOTA_Tooltip_Ability_razor_dynamo: |-
+  Dynamo
+
+DOTA_Tooltip_Ability_razor_dynamo_Description: |-
+  Razorは攻撃ダメージ%spell_amp_damage_divisor%毎に%spell_amp_mult%%%のスペル増幅を得る。
+
+DOTA_Tooltip_Ability_razor_unstable_current: |-
+  Unstable Current
+
+DOTA_Tooltip_Ability_razor_unstable_current_Description: |-
+  Razorの移動速度を増加させる。
+
+DOTA_Tooltip_Ability_razor_unstable_current_movespeed_pct: |-
+  %移動速度増加:
+
+DOTA_Tooltip_ability_storm_spirit_galvanized: |-
+  Galvanized
+
+DOTA_Tooltip_ability_storm_spirit_galvanized_Description: |-
+  Storm Spiritは1キルするか、%level_divisor%レベル上昇するごとにチャージを得る。チャージは%mp_per_kill%マナ自然回復をもたらす。死ぬと%charges_per_death%チャージ失う。チャージを得た時、これとは別の永続的な%perma_mp_per_kill%マナ自然回復も得る。
+
+DOTA_Tooltip_ability_storm_spirit_galvanized_Note0: |-
+  ブレイクするとキルによるスタックの獲得が無効化される。
+
+DOTA_Tooltip_ability_storm_spirit_galvanized_aoe: |-
+  範囲:
+
+DOTA_Tooltip_ability_storm_spirit_electric_rave_Description: |-
+  自身と効果範囲%radius%内の味方ヒーローに Overload を%charges%チャージ分付与する。%duration%秒経つかチャージを使い切るまで持続する。
+
+DOTA_Tooltip_ability_storm_spirit_static_remnant_Description: |-
+  %abilityduration%秒間持続し、爆発するStorm Spiritのエネルギーの虚像を作り出し、対象地点に歩かせる。虚像に敵が近づくと爆発して周囲の敵にダメージを与える。
+
+DOTA_Tooltip_ability_storm_spirit_static_remnant_Note3: |-
+  セルフキャストする事で自身の位置に出すことができる。
+
+DOTA_Tooltip_ability_storm_spirit_static_remnant_static_remnant_vision_radius_day: |-
+  視界範囲:
+
+DOTA_Tooltip_ability_storm_spirit_static_remnant_static_remnant_travel_speed: |-
+  REMNANT速度:
+
+DOTA_Tooltip_ability_storm_spirit_electric_vortex_facet_storm_spirit_shock_collar: |-
+  Electric Vortexは敵に%enemy_overload_duration%秒間持続するデバフを与え、その敵が攻撃した時に対象自身にダメージが入り、更にOverloadの爆発を発生させる。
+
+DOTA_Tooltip_ability_storm_spirit_electric_vortex_scepter_description: |-
+  Electric Voltexが範囲スキルになる。
 
 DOTA_Tooltip_ability_storm_spirit_electric_vortex_AbilityDuration: |-
   効果時間:
@@ -5645,8 +6061,38 @@ DOTA_Tooltip_modifier_storm_spirit_electric_rave: |-
 DOTA_Tooltip_modifier_storm_spirit_electric_rave_Description: |-
   %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%攻撃速度を得て、攻撃が電気エネルギーによって強化されている。
 
+DOTA_Tooltip_modifier_storm_spirit_enemy_overload: |-
+  Overloaded
+
+DOTA_Tooltip_modifier_storm_spirit_enemy_overload_Description: |-
+  Storm Spiritによって付与された、攻撃した時にOverloadの効果を発生させる状態。
+
+DOTA_Tooltip_modifier_storm_spirit_galvanized: |-
+  Galvanized
+
 DOTA_Tooltip_modifier_storm_spirit_galvanized_Description: |-
   マナ自然回復が%fMODIFIER_PROPERTY_MANA_REGEN_CONSTANT%増加している。
+
+DOTA_Tooltip_Facet_storm_spirit_static_slide: |-
+  Static Slide
+
+DOTA_Tooltip_Facet_storm_spirit_static_slide_Description: |-
+  Static RemnantsはStorm Spiritの場所にスポーンし、指定した地点に向かって移動する。
+
+DOTA_Tooltip_Facet_storm_spirit_shock_collar: |-
+  Shock Collar
+
+DOTA_Tooltip_Facet_storm_spirit_shock_collar_Description: |-
+  Electric Vortexは、敵が攻撃した時Overloadの爆発を発生させるデバフを付与する。
+
+DOTA_Tooltip_ability_crystal_maiden_crystal_nova: |-
+  Crystal Nova
+
+DOTA_Tooltip_ability_crystal_maiden_crystal_nova_Description: |-
+  指定した範囲に氷の爆発を起こしダメージを与え、移動速度を減少させる。
+
+DOTA_Tooltip_ability_crystal_maiden_crystal_nova_Facet_crystal_maiden_glacial_guard: |-
+  Crystal Novaの範囲は広くなり、味方に物理バリアを与えるようになる。Crystal Maidenへのバリアは多くなる。
 
 DOTA_Tooltip_ability_crystal_maiden_crystal_nova_Lore: |-
   Rylaiの周りの気温は直地に下がり、周囲にいる者は芯から凍り付く。
@@ -5654,20 +6100,59 @@ DOTA_Tooltip_ability_crystal_maiden_crystal_nova_Lore: |-
 DOTA_Tooltip_ability_crystal_maiden_crystal_nova_Note0: |-
   Crystal Novaは指定した範囲に一定時間視界を与える。
 
+DOTA_Tooltip_ability_crystal_maiden_crystal_nova_duration: |-
+  スロー効果時間:
+
 DOTA_Tooltip_ability_crystal_maiden_crystal_nova_movespeed_slow: |-
   %移動速度減少:
 
 DOTA_Tooltip_ability_crystal_maiden_crystal_nova_attackspeed_slow: |-
   攻撃速度減少:
 
+DOTA_Tooltip_ability_crystal_maiden_crystal_nova_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_crystal_maiden_crystal_nova_nova_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_crystal_maiden_crystal_nova_physical_barrier_amount: |-
+  物理バリア量:
+
+DOTA_Tooltip_ability_crystal_maiden_crystal_nova_physical_barrier_self_amount: |-
+  自身物理バリア量:
+
+DOTA_Tooltip_ability_crystal_maiden_crystal_nova_physical_barrier_duration: |-
+  バリア効果時間:
+
+DOTA_Tooltip_ability_crystal_maiden_frostbite: |-
+  Frostbite
+
+DOTA_Tooltip_ability_crystal_maiden_frostbite_Description: |-
+  対象の敵ユニット1体を氷漬けにする。凍りついている間、対象は攻撃と移動ができなくなり、ダメージを受け続ける。対象がエンシェントではないクリープだった場合、与えるダメージは%creep_multiplier%倍になる。
+
 DOTA_Tooltip_ability_crystal_maiden_frostbite_Lore: |-
   RylaiはBlueheart Glacierの風を呼び起こし、攻撃者を分厚い氷に閉じ込める。
+
+DOTA_Tooltip_ability_crystal_maiden_frostbite_Note0: |-
+  Frostbiteはルートとして扱われる。
+
+DOTA_Tooltip_ability_crystal_maiden_frostbite_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_crystal_maiden_brilliance_aura: |-
+  Arcane Aura
+
+DOTA_Tooltip_ability_crystal_maiden_brilliance_aura_Description: |-
+  マップ上にいる全ての味方ユニットにマナ自然回復を与える。また、Crystal Maidenの周囲%proximity_bonus_radius%以内にいる味方ユニットには更に多く与える。<br><br>更に常時、Crystal Maiden自身はマナ自然回復増幅も獲得する。
 
 DOTA_Tooltip_ability_crystal_maiden_brilliance_aura_Lore: |-
   凍えるような気温は魔力を増幅させ、Rylaiの存在により魔法を存分に使うことができる。
 
 DOTA_Tooltip_ability_crystal_maiden_brilliance_aura_base_mana_regen: |-
   マナ自然回復:
+
+DOTA_Tooltip_ability_crystal_maiden_brilliance_aura_proximity_mana_regen_tooltip: |-
+  周囲マナ自然回復:
 
 DOTA_Tooltip_ability_crystal_maiden_freezing_field_Lore: |-
   かつて彼女が追放された場所であるIcewrackは、Rylaiの厳寒の魔法を受けとめるアンカーとなった。
