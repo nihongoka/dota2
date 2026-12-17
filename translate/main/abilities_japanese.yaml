@@ -7763,6 +7763,9 @@ DOTA_Tooltip_ability_tiny_toss_toss_land_damage_pct: |-
 DOTA_Tooltip_ability_tiny_grow_Description: |-
   Tinyはごつごつとした塊を得て、攻撃速度が減少するが移動速度、攻撃ダメージ、アーマー、Tossの威力が増加する。
 
+DOTA_Tooltip_ability_tiny_grow_bonus_armor: |-
+  ボーナスアーマー:
+
 DOTA_Tooltip_ability_tiny_grow_bonus_damage: |-
   ボーナスダメージ:
 
@@ -7816,6 +7819,9 @@ DOTA_Tooltip_ability_tiny_tree_grab_Description: |-
 
 DOTA_Tooltip_ability_tiny_tree_grab_bonus_damage: |-
   ボーナス基本攻撃力:
+
+DOTA_Tooltip_ability_tiny_tree_grab_bonus_damage_buildings: |-
+  %ボーナス建造物ダメージ:
 
 DOTA_Tooltip_ability_tiny_tree_grab_splash_pct: |-
   %拡散ダメージ:
@@ -8195,6 +8201,9 @@ DOTA_Tooltip_modifier_dazzle_poison_touch_Description: |-
 DOTA_Tooltip_modifier_dazzle_shallow_grave: |-
   Shallow Grave
 
+DOTA_Tooltip_modifier_dazzle_shallow_grave_Description: |-
+  Voodooに守られている！効果中あなたは殺されない！
+
 DOTA_Tooltip_modifier_dazzle_innate_weave_armor_counter: |-
   Weave
 
@@ -8396,11 +8405,20 @@ DOTA_Tooltip_Facet_rattletrap_junk_mail_Description: |-
 DOTA_Tooltip_modifier_rattletrap_battery_assault: |-
   Battery Assault
 
+DOTA_Tooltip_modifier_rattletrap_battery_assault_Description: |-
+  近くのユニットに定期的にダメージを与える。
+
 DOTA_Tooltip_modifier_rattletrap_cog_push: |-
   Cog Push
 
+DOTA_Tooltip_modifier_rattletrap_cog_push_Description: |-
+  歯車に押されている。
+
 DOTA_Tooltip_modifier_rattletrap_hookshot: |-
   Hookshot
+
+DOTA_Tooltip_modifier_rattletrap_hookshot_Description: |-
+  Clockwerkのフックに引っ張られている。
 
 DOTA_Tooltip_modifier_rattletrap_hookshot_barrier: |-
   Hookup
@@ -8485,6 +8503,9 @@ DOTA_Tooltip_ability_lich_sinister_gaze_Description: |-
 DOTA_Tooltip_ability_lich_sinister_gaze_AbilityChannelTime: |-
   効果時間:
 
+DOTA_Tooltip_ability_lich_sinister_gaze_destination: |-
+  %移動距離:
+
 DOTA_Tooltip_ability_lich_sinister_gaze_mana_drain: |-
   %毎秒マナ吸収:
 
@@ -8518,6 +8539,21 @@ DOTA_Tooltip_ability_lich_frost_shield_Description: |-
 DOTA_Tooltip_ability_lich_frost_shield_Facet_lich_growing_cold: |-
   Frost Shieldはその影響化の敵が死ぬたびに、効果を延長させる。
 
+DOTA_Tooltip_ability_lich_frost_shield_damage_reduction: |-
+  %ダメージ減少:
+
+DOTA_Tooltip_ability_lich_frost_shield_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_lich_frost_shield_movement_slow: |-
+  %スロー:
+
+DOTA_Tooltip_ability_lich_frost_shield_slow_duration: |-
+  スロー効果時間:
+
+DOTA_Tooltip_ability_lich_frost_shield_duration: |-
+  バフ効果時間:
+
 DOTA_Tooltip_ability_lich_frost_shield_Note0: |-
   スペル無敵の敵はダメージとスローを受けない。
 
@@ -8544,6 +8580,18 @@ DOTA_Tooltip_ability_lich_chain_frost_Note2: |-
 
 DOTA_Tooltip_ability_lich_chain_frost_damage: |-
   跳弾毎ダメージ:
+
+DOTA_Tooltip_ability_lich_chain_frost_jump_range: |-
+  跳ねる範囲:
+
+DOTA_Tooltip_ability_lich_chain_frost_slow_movement_speed: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_lich_chain_frost_slow_attack_speed: |-
+  攻撃速度減少:
+
+DOTA_Tooltip_ability_lich_chain_frost_slow_duration: |-
+  スロー時間:
 
 DOTA_Tooltip_ability_lich_chain_frost_bonus_jump_damage: |-
   ダメージ増加量:
@@ -8626,8 +8674,14 @@ DOTA_Tooltip_ability_lich_death_charge_Note1: |-
 DOTA_Tooltip_modifier_lich_frostnova_slow: |-
   Frost Blastによるスロー
 
+DOTA_Tooltip_modifier_lich_frostnova_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し, 攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少
+
 DOTA_Tooltip_modifier_lich_chainfrost_slow: |-
   Chain Frostによるスロー
+
+DOTA_Tooltip_modifier_lich_chainfrost_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少し、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少
 
 DOTA_Tooltip_modifier_lich_frost_shield: |-
   Frost Shield
@@ -8637,6 +8691,9 @@ DOTA_Tooltip_modifier_lich_frost_shield_Description: |-
 
 DOTA_Tooltip_modifier_lich_frost_shield_slow: |-
   Frost Shield
+
+DOTA_Tooltip_modifier_lich_frost_shield_slow_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少。
 
 DOTA_Tooltip_modifier_lich_sinister_gaze: |-
   Sinister Gaze
@@ -8668,6 +8725,18 @@ DOTA_Tooltip_ability_tidehunter_gush: |-
 DOTA_Tooltip_ability_tidehunter_gush_Description: |-
   大量の水を召喚して敵ユニットにダメージを与え、移動速度とアーマーを減少させる。
 
+DOTA_Tooltip_ability_tidehunter_gush_movement_speed: |-
+  %スロー:
+
+DOTA_Tooltip_ability_tidehunter_gush_negative_armor: |-
+  アーマー減少:
+
+DOTA_Tooltip_ability_tidehunter_gush_gush_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_tidehunter_gush_abilityduration: |-
+  デバフ効果時間:
+
 DOTA_Tooltip_ability_tidehunter_gush_cast_range_scepter: |-
   範囲:
 
@@ -8697,6 +8766,9 @@ DOTA_Tooltip_ability_tidehunter_kraken_shell_damage_cleanse: |-
 DOTA_Tooltip_ability_tidehunter_kraken_shell_damage_reset_interval: |-
   ダメージリセット間隔:
 
+DOTA_Tooltip_ability_tidehunter_kraken_shell_damage_reduction: |-
+  ダメージブロック:
+
 DOTA_Tooltip_ability_tidehunter_kraken_shell_bonus_reduction_per_kill: |-
   キル毎のダメージブロック:
 
@@ -8714,6 +8786,18 @@ DOTA_Tooltip_ability_tidehunter_anchor_smash_Note0: |-
 
 DOTA_Tooltip_ability_tidehunter_anchor_smash_Note1: |-
   Kraken Shellの浄化から発動されたAnchor Smashのダメージは反射ダメージ扱いとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
+
+DOTA_Tooltip_ability_tidehunter_anchor_smash_attack_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_tidehunter_anchor_smash_damage_reduction: |-
+  %攻撃力減少:
+
+DOTA_Tooltip_ability_tidehunter_anchor_smash_reduction_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_tidehunter_anchor_smash_radius: |-
+  半径:
 
 DOTA_Tooltip_ability_tidehunter_ravage: |-
   Ravage
@@ -9208,6 +9292,9 @@ DOTA_Tooltip_ability_riki_blink_strike_Description: |-
 DOTA_Tooltip_ability_riki_blink_strike_Note2: |-
   Blink Strikeは味方にも使用でき、その時ダメージは与えない。
 
+DOTA_Tooltip_ability_riki_blink_strike_bonus_damage: |-
+  ボーナスダメージ:
+
 DOTA_Tooltip_ability_riki_blink_strike_slow: |-
   スロー効果時間:
 
@@ -9226,6 +9313,9 @@ DOTA_Tooltip_ability_riki_tricks_of_the_trade_Facet_riki_exterminator: |-
 DOTA_Tooltip_ability_riki_tricks_of_the_trade_scepter_description: |-
   キャスト範囲を%AbilityCastRange%に伸ばす。味方ユニットを対象として発動できるようになり、その味方の中に隠れる。味方に隠れている場合、その味方の移動速度は%scepter_movespeed%%%上昇し、Tricks of the Tradeの効果時間が%scepter_bonus_duration%秒長くなって攻撃回数が%scepter_bonus_attacks%増える。
 
+DOTA_Tooltip_ability_riki_tricks_of_the_trade_radius: |-
+  半径:
+
 DOTA_Tooltip_ability_riki_tricks_of_the_trade_attack_damage: |-
   攻撃ダメージ:
 
@@ -9234,6 +9324,9 @@ DOTA_Tooltip_ability_riki_tricks_of_the_trade_agility_pct: |-
 
 DOTA_Tooltip_ability_riki_tricks_of_the_trade_additional_targets_tooltip: |-
   攻撃対象数:
+
+DOTA_Tooltip_ability_riki_tricks_of_the_trade_abilitychanneltime: |-
+  効果時間:
 
 DOTA_Tooltip_ability_riki_tricks_of_the_trade_attack_count: |-
   攻撃間隔:
@@ -9262,6 +9355,9 @@ DOTA_Tooltip_ability_enigma_malefice: |-
 DOTA_Tooltip_ability_enigma_malefice_Description: |-
   Enigmaのパワーを対象に集中し、ダメージとスタンを何度も与える。攻撃は%tick_rate%秒ごとに発生する。
 
+DOTA_Tooltip_ability_enigma_malefice_stun_duration: |-
+  スタン時間:
+
 DOTA_Tooltip_ability_enigma_malefice_damage: |-
   間隔毎ダメージ:
 
@@ -9277,11 +9373,20 @@ DOTA_Tooltip_ability_enigma_demonic_conversion: |-
 DOTA_Tooltip_ability_enigma_demonic_conversion_Description: |-
   体力を消費して3体のEidolonを召喚する。  Eidolonの体力は召喚時のEnigmaの体力の%current_health_pct%%%分増加する。EidolonはEnigmaのコントロール下にあり、複数回の攻撃に成功すると増殖する。増殖するとき、Eidolonの体力は全回復する。
 
+DOTA_Tooltip_ability_enigma_demonic_conversion_split_attack_count: |-
+  増殖までの攻撃回数:
+
+DOTA_Tooltip_ability_enigma_demonic_conversion_spawn_count: |-
+  発生数:
+
 DOTA_Tooltip_ability_enigma_demonic_conversion_eidelon_max_health: |-
   Eidolon 体力:
 
 DOTA_Tooltip_ability_enigma_demonic_conversion_eidelon_base_damage: |-
   Eidolon ダメージ:
+
+DOTA_Tooltip_ability_enigma_demonic_conversion_abilityduration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_enigma_demonic_conversion_eidolon_magic_resist: |-
   %Eidolon 魔法耐性:
@@ -9301,6 +9406,9 @@ DOTA_Tooltip_ability_enigma_midnight_pulse_Note0: |-
 DOTA_Tooltip_ability_enigma_midnight_pulse_Note1: |-
   複数のMidnight Pulseは重複しない。
 
+DOTA_Tooltip_ability_enigma_midnight_pulse_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_enigma_midnight_pulse_damage_percent: |-
   %現在体力割合ダメージ:
 
@@ -9312,6 +9420,9 @@ DOTA_Tooltip_ability_enigma_black_hole_Description: |-
 
 DOTA_Tooltip_ability_enigma_black_hole_scepter_description: |-
   Black Holeはユニットの1秒毎に最大体力の%scepter_pct_damage%%%を追加ダメージとして与えるようになり、効果範囲%scepter_radius%内にいる敵ユニットを中心に向かって引き付けるようになる。引き付けは中断できず、速度は%scepter_drag_speed%。
+
+DOTA_Tooltip_ability_enigma_black_hole_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_enigma_gravity_well: |-
   Gravity Well
@@ -9717,6 +9828,12 @@ DOTA_Tooltip_ability_necrolyte_heartstopper_aura_Note0: |-
 DOTA_Tooltip_ability_necrolyte_heartstopper_aura_Note1: |-
   エンシェントクリープには影響が無い。
 
+DOTA_Tooltip_ability_necrolyte_heartstopper_aura_aura_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_necrolyte_heartstopper_aura_aura_damage: |-
+  %体力減少:
+
 DOTA_Tooltip_Facet_necrolyte_profane_potency: |-
   Profane Potency
 
@@ -9786,6 +9903,12 @@ DOTA_Tooltip_ability_necrolyte_reapers_scythe: |-
 DOTA_Tooltip_ability_necrolyte_reapers_scythe_Description: |-
   指定した敵ヒーローをスタンさせ、失われているHPに応じたダメージを与える。Necrophosがこのスキルで敵をキルした場合、永続的に体力とマナの自然回復が増加する。効果中のすべてのキルはNecrophosのものとして扱われる。
 
+DOTA_Tooltip_ability_necrolyte_reapers_scythe_damage_per_health: |-
+  失われたHP毎のダメージ:
+
+DOTA_Tooltip_ability_necrolyte_reapers_scythe_stun_duration: |-
+  スタン時間:
+
 DOTA_Tooltip_ability_necrolyte_reapers_scythe_hp_per_kill: |-
   体力自然回復:
 
@@ -9824,6 +9947,12 @@ DOTA_Tooltip_modifier_necrolyte_heartstopper_aura: |-
 
 DOTA_Tooltip_modifier_necrolyte_heartstopper_aura_effect: |-
   Heartstopperオーラ
+
+DOTA_Tooltip_modifier_necrolyte_heartstopper_aura_effect_Description: |-
+  Necrophosの近くにいる間、毎秒一定割合のHPを失う。
+
+DOTA_Tooltip_modifier_necrolyte_reapers_scythe_Description: |-
+  死神の前で凍りついた。
 
 DOTA_Tooltip_modifier_necrophos_death_seeker_ethereal: |-
   Death Seeker
@@ -9870,6 +9999,12 @@ DOTA_Tooltip_ability_slardar_sprint_Description: |-
 DOTA_Tooltip_ability_slardar_sprint_Facet_slardar_leg_day: |-
   Slardarはスロー耐性を持ち、Guardian Sprintの追加移動速度をさらに増やす。
 
+DOTA_Tooltip_ability_slardar_sprint_bonus_speed: |-
+  %ボーナス移動速度:
+
+DOTA_Tooltip_ability_slardar_sprint_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_slardar_slithereen_crush_Description: |-
   地面を叩きつけ、周囲に水たまりをつくり、近くの敵ユニットにダメージとスタンを与える。スタンの後、スローを与える。
 
@@ -9881,6 +10016,21 @@ DOTA_Tooltip_ability_slardar_slithereen_crush_shard_description: |-
 
 DOTA_Tooltip_ability_slardar_slithereen_crush_crush_damage: |-
   ダメージ:
+
+DOTA_Tooltip_ability_slardar_slithereen_crush_stun_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_slardar_slithereen_crush_crush_extra_slow: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_slardar_slithereen_crush_crush_attack_slow_tooltip: |-
+  攻撃速度減少:
+
+DOTA_Tooltip_ability_slardar_slithereen_crush_crush_extra_slow_duration: |-
+  スロー時間:
+
+DOTA_Tooltip_ability_slardar_slithereen_crush_crush_radius: |-
+  半径:
 
 DOTA_Tooltip_ability_slardar_slithereen_crush_puddle_duration: |-
   水たまり持続時間:
@@ -9894,14 +10044,29 @@ DOTA_Tooltip_ability_slardar_slithereen_crush_shard_amp_duration: |-
 DOTA_Tooltip_ability_slardar_bash_Description: |-
   %attack_count%回の攻撃後、次の攻撃はバッシュが発生する。
 
+DOTA_Tooltip_ability_slardar_bash_Note0: |-
+  Skull Basherとは重複しない。
+
 DOTA_Tooltip_ability_slardar_bash_abilitydraft_note: |-
   アビリティドラフト限定でSkull Basherと<b>重複する</b>。
+
+DOTA_Tooltip_ability_slardar_bash_bonus_damage: |-
+  ボーナスダメージ:
+
+DOTA_Tooltip_ability_slardar_bash_duration: |-
+  バッシュ効果時間:
 
 DOTA_Tooltip_ability_slardar_amplify_damage_Description: |-
   敵のアーマーを減少させ物理ダメージを増幅し、対象のTrue Sightを得て不可視を看破する。敵ユニットは背後に水の軌道を残す。
 
 DOTA_Tooltip_ability_slardar_amplify_damage_Facet_slardar_brineguard: |-
   Corrosive HazeはSlardarのアーマーを減少させた分の%armor_pct%%%増加させる。
+
+DOTA_Tooltip_ability_slardar_amplify_damage_armor_reduction: |-
+  アーマー減少:
+
+DOTA_Tooltip_ability_slardar_amplify_damage_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_slardar_amplify_damage_puddle_radius: |-
   軌道半径:
@@ -9914,6 +10079,9 @@ DOTA_Tooltip_modifier_slardar_seaborn_sentinel_river: |-
 
 DOTA_Tooltip_modifier_slardar_seaborn_sentinel_river_Description: |-
   追加の移動速度、体力自然回復、攻撃ダメージ、アーマーを得ている。更にAghanim's Scepterを持っているなら追加の異常耐性を得る。
+
+DOTA_Tooltip_modifier_slardar_sprint_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度増加。
 
 DOTA_Tooltip_modifier_slardar_amplify_damage: |-
   Corrosive Haze
@@ -9954,8 +10122,17 @@ DOTA_Tooltip_ability_beastmaster_wild_axes_shard_Description: |-
 DOTA_Tooltip_ability_beastmaster_wild_axes_Note0: |-
   このスキルは木を破壊する。
 
+DOTA_Tooltip_ability_beastmaster_wild_axes_range: |-
+  キャスト範囲:
+
+DOTA_Tooltip_ability_beastmaster_wild_axes_axe_damage: |-
+  斧のダメージ:
+
 DOTA_Tooltip_ability_beastmaster_wild_axes_duration: |-
   デバフ効果時間:
+
+DOTA_Tooltip_ability_beastmaster_wild_axes_damage_amp: |-
+  %スタックあたりダメージ増幅:
 
 DOTA_Tooltip_ability_beastmaster_summon_razorback: |-
   Summon Razorback
@@ -10047,6 +10224,12 @@ DOTA_Tooltip_ability_beastmaster_inner_beast_Facet_beastmaster_beast_mode: |-
 DOTA_Tooltip_ability_beastmaster_inner_beast_Note0: |-
   ブレイクするとパッシブの攻撃速度ボーナスが無効化される。
 
+DOTA_Tooltip_ability_beastmaster_inner_beast_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_beastmaster_inner_beast_bonus_attack_speed: |-
+  ボーナス攻撃速度:
+
 DOTA_Tooltip_ability_beastmaster_inner_beast_attack_speed_per_unit: |-
   ユニット毎ボーナス攻撃速度:
 
@@ -10062,11 +10245,38 @@ DOTA_Tooltip_ability_beastmaster_primal_roar: |-
 DOTA_Tooltip_ability_beastmaster_primal_roar_Description: |-
   Beastmasterは、耳をつんざくような轟音を放ちスタンさせ、対象までの道を切り開く。 轟音の進路にあるすべてのユニットにはダメージを与え、移動速度と攻撃速度が遅くする。 さらに、Beastmasterと支配下のユニットは、%movement_speed_duration%秒間%movement_speed%%%の移動速度を得る。
 
+DOTA_Tooltip_ability_beastmaster_primal_roar_duration: |-
+  スタン時間:
+
+DOTA_Tooltip_ability_beastmaster_primal_roar_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_beastmaster_primal_roar_slow_duration: |-
+  スロー時間:
+
+DOTA_Tooltip_ability_beastmaster_primal_roar_damage_radius: |-
+  シャウトの幅:
+
+DOTA_Tooltip_ability_beastmaster_primal_roar_slow_movement_speed_pct: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_beastmaster_primal_roar_slow_attack_speed_pct: |-
+  攻撃速度減少:
+
 DOTA_Tooltip_ability_beastmaster_boar_poison: |-
   Poison
 
 DOTA_Tooltip_ability_beastmaster_boar_poison_Description: |-
   攻撃速度と移動速度を遅くする毒を与える。
+
+DOTA_Tooltip_ability_beastmaster_boar_poison_attack_speed: |-
+  攻撃速度減少:
+
+DOTA_Tooltip_ability_beastmaster_boar_poison_movement_speed: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_beastmaster_boar_poison_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_beastmaster_greater_boar_poison: |-
   Poison
@@ -10074,11 +10284,26 @@ DOTA_Tooltip_ability_beastmaster_greater_boar_poison: |-
 DOTA_Tooltip_ability_beastmaster_greater_boar_poison_Description: |-
   攻撃速度と移動速度を遅くする毒を与える。
 
+DOTA_Tooltip_ability_beastmaster_greater_boar_poison_attack_speed: |-
+  攻撃速度減少:
+
+DOTA_Tooltip_ability_beastmaster_greater_boar_poison_movement_speed: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_beastmaster_greater_boar_poison_duration: |-
+  効果時間:
+
 DOTA_Tooltip_modifier_beastmaster_axe_stack_counter: |-
   Wild Axes Stacks
 
+DOTA_Tooltip_modifier_beastmaster_axe_stack_counter_description: |-
+  Beastmasterとその支配下のユニットから増幅されたダメージを受ける。
+
 DOTA_Tooltip_modifier_beastmaster_inner_beast: |-
   Inner Beast
+
+DOTA_Tooltip_modifier_beastmaster_inner_beast_Description: |-
+  %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%攻撃速度増加
 
 DOTA_Tooltip_modifier_beastmaster_inner_beast_berserk: |-
   Inner Beast
@@ -10086,8 +10311,20 @@ DOTA_Tooltip_modifier_beastmaster_inner_beast_berserk: |-
 DOTA_Tooltip_modifier_beastmaster_inner_beast_berserk_Description: |-
   攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%増加し、攻撃時にWild Axesのスタックを与えるようになっている。
 
+DOTA_Tooltip_modifier_beastmaster_primal_roar_slow: |-
+  Primal Roarスロー
+
+DOTA_Tooltip_modifier_beastmaster_primal_roar_slow_Description: |-
+  移動速度%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少、攻撃速度%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少。
+
 DOTA_Tooltip_modifier_beastmaster_boar_poison_effect: |-
   Boar Poison
+
+DOTA_Tooltip_modifier_beastmaster_boar_poison_effect_Description: |-
+  移動速度%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%減少、攻撃速度%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少。
+
+DOTA_Tooltip_modifier_beastmaster_primal_roar_speed_Description: |-
+  移動速度%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%増加。
 
 DOTA_Tooltip_modifier_beastmaster_summon_raptor: |-
   Hawk
@@ -10182,8 +10419,20 @@ DOTA_Tooltip_ability_venomancer_venomous_gale_Note0: |-
 DOTA_Tooltip_ability_venomancer_venomous_gale_Note1: |-
   継続ダメージは%tick_interval%秒ごとにダメージを与える。
 
+DOTA_Tooltip_ability_venomancer_venomous_gale_Note2: |-
+  移動速度減少は%movement_slow%%%から始まり、時間経過とともに薄れていく。
+
+DOTA_Tooltip_ability_venomancer_venomous_gale_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_venomancer_venomous_gale_strike_damage: |-
+  初期ダメージ:
+
 DOTA_Tooltip_ability_venomancer_venomous_gale_tick_damage: |-
   1回毎のダメージ:
+
+DOTA_Tooltip_ability_venomancer_venomous_gale_movement_slow: |-
+  %スロー:
 
 DOTA_Tooltip_ability_venomancer_venomous_gale_speed: |-
   弾速:
@@ -10200,8 +10449,14 @@ DOTA_Tooltip_ability_venomancer_poison_sting_movement_speed: |-
 DOTA_Tooltip_ability_venomancer_poison_sting_damage: |-
   秒間ダメージ
 
+DOTA_Tooltip_ability_venomancer_poison_sting_duration: |-
+  効果時間:
+
 DOTA_Tooltip_Ability_venomancer_poison_sting_Shard_description: |-
   Poison Stingが適用されるたび、その敵がVenomancerかその支配下のユニットから受けたデバフの数1つにつき攻撃者の基本ダメージの%debuff_dmg%%%のダメージも与えるようになる。
+
+DOTA_Tooltip_ability_venomancer_poison_sting_Note0: |-
+  Poison Stingのダメージでキルすることができる。
 
 DOTA_Tooltip_ability_venomancer_poison_sting_Note1: |-
   Poison Stingのダメージは回復アイテムを阻害せず、Blink Daggerをクールダウンにしない。
@@ -10226,6 +10481,9 @@ DOTA_Tooltip_ability_venomancer_plague_ward_Description: |-
 
 DOTA_Tooltip_ability_venomancer_plague_ward_Note0: |-
   Plague WardからのPoison StingもVenomancerによるものと同等のスタックを与える。
+
+DOTA_Tooltip_ability_venomancer_plague_ward_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_venomancer_plague_ward_ward_max_health: |-
   WARD体力:
@@ -10314,6 +10572,9 @@ DOTA_Tooltip_ability_venomancer_sepsis_Note0: |-
 DOTA_Tooltip_ability_venomancer_sepsis_bonus_dmg_per_debuff_pct: |-
   %デバフ毎基礎ダメージ:
 
+DOTA_Tooltip_modifier_venomancer_venomous_gale: |-
+  Venomous Gale
+
 DOTA_Tooltip_modifier_venomancer_venomous_gale_Description: |-
   スローを受け、毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージを受ける。
 
@@ -10386,6 +10647,12 @@ DOTA_Tooltip_ability_faceless_void_time_walk_scepter_description: |-
 DOTA_Tooltip_ability_faceless_void_time_walk_Note0: |-
   Time Walk中のFaceless Voidは無敵である。
 
+DOTA_Tooltip_ability_faceless_void_time_walk_range: |-
+  範囲:
+
+DOTA_Tooltip_ability_faceless_void_time_walk_backtrack_duration: |-
+  巻き戻し時間:
+
 DOTA_Tooltip_ability_faceless_void_time_walk_radius: |-
   TIME LOCK範囲:
 
@@ -10398,14 +10665,26 @@ DOTA_Tooltip_ability_faceless_void_time_dilation: |-
 DOTA_Tooltip_ability_faceless_void_time_dilation_shard_Description: |-
   スタックごとのスローを増加させる。Faceless Voidに攻撃速度と移動速度を増加させる別のスタックを与える。このスタックはTime Dilationの発動時に相手に与えた本来のスタックの数と同じだけ獲得する。また、このスタックの効果は徐々に弱くなっていく。
 
+DOTA_Tooltip_ability_faceless_void_time_dilation_Note0: |-
+  アイテムのクールダウンには影響しない。
+
 DOTA_Tooltip_ability_faceless_void_time_dilation_Note1: |-
   スタック数は効果中に変動する。効果を受けている敵がアビリティを発動してクールダウン状態にした場合スタック数が1増える。Time Dilation中にアビリティのクールダウンが終わった場合スタック数が1減る。
+
+DOTA_Tooltip_ability_faceless_void_time_dilation_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_faceless_void_time_dilation_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_faceless_void_time_dilation_slow: |-
   %スタックごと移動スロー:
 
 DOTA_Tooltip_ability_faceless_void_time_dilation_attack_slow: |-
   スタックごと攻撃スロー:
+
+DOTA_Tooltip_ability_faceless_void_time_dilation_cooldown_percentage: |-
+  %クールダウンの進行減少:
 
 DOTA_Tooltip_ability_faceless_void_time_dilation_damage_per_stack: |-
   スタックごとボーナス持続ダメージ:
@@ -10428,6 +10707,15 @@ DOTA_Tooltip_ability_faceless_void_time_lock_Note0: |-
 DOTA_Tooltip_ability_faceless_void_time_lock_abilitydraft_note: |-
   アビリティドラフト限定でSkull Basherと<b>重複する</b>。
 
+DOTA_Tooltip_ability_faceless_void_time_lock_chance_pct: |-
+  %チャンス:
+
+DOTA_Tooltip_ability_faceless_void_time_lock_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_faceless_void_time_lock_bonus_damage: |-
+  ボーナスダメージ:
+
 DOTA_Tooltip_ability_faceless_void_chronosphere: |-
   Chronosphere
 
@@ -10439,6 +10727,12 @@ DOTA_Tooltip_ability_faceless_void_chronosphere_Note0: |-
 
 DOTA_Tooltip_ability_faceless_void_chronosphere_Note1: |-
   Faceless Voidは誰のChronospheresからも影響を受けない。
+
+DOTA_Tooltip_ability_faceless_void_chronosphere_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_faceless_void_chronosphere_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_faceless_void_chronosphere_abilitydraft_note: |-
   Faceless VoidはChronosphereをドラフトしていなくても、Chronosphere内で自由に行動できる。
@@ -10497,11 +10791,17 @@ DOTA_Tooltip_modifier_faceless_void_time_walk_shardbuff: |-
 DOTA_Tooltip_modifier_faceless_void_time_walk_shardbuff_Description: |-
   Time Walkを反転することができる。
 
+DOTA_Tooltip_modifier_faceless_void_time_dilation_slow: |-
+  Time Dilationスロー
+
 DOTA_Tooltip_modifier_faceless_void_time_dilation_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
 
 DOTA_Tooltip_modifier_faceless_void_timelock_freeze: |-
   Time Lock
+
+DOTA_Tooltip_modifier_faceless_void_timelock_freeze_Description: |-
+  Faceless Voidに時間の中に閉じ込められている！
 
 DOTA_Tooltip_modifier_faceless_void_chronosphere_freeze: |-
   Chronosphere
@@ -10545,11 +10845,17 @@ DOTA_Tooltip_ability_death_prophet_carrion_swarm: |-
 DOTA_Tooltip_ability_death_prophet_carrion_swarm_Description: |-
   敵ユニットを攻撃するために、Death Prophetの前方へ翼のある獣の大群を送り込む。
 
+DOTA_Tooltip_ability_death_prophet_carrion_swarm_Note0: |-
+  距離1110までのユニットに命中させることができる。
+
 DOTA_Tooltip_ability_death_prophet_carrion_swarm_Note1: |-
   スペルブロックとスペル反射を誘発させない。
 
 DOTA_Tooltip_ability_death_prophet_carrion_swarm_damage: |-
   ダメージ:
+
+DOTA_Tooltip_ability_death_prophet_carrion_swarm_range: |-
+  キャスト範囲:
 
 DOTA_Tooltip_ability_death_prophet_carrion_swarm_AbilityChargeRestoreTime: |-
   基本チャージ時間:
@@ -10565,6 +10871,9 @@ DOTA_Tooltip_ability_death_prophet_silence_Facet_death_prophet_suppress: |-
 
 DOTA_Tooltip_ability_death_prophet_silence_Note0: |-
   アイテムの使用は妨げない。
+
+DOTA_Tooltip_ability_death_prophet_silence_radius: |-
+  半径:
 
 DOTA_Tooltip_ability_death_prophet_silence_abilityduration: |-
   効果時間:
@@ -10587,6 +10896,9 @@ DOTA_Tooltip_ability_death_prophet_spirit_siphon_Note1: |-
 DOTA_Tooltip_ability_death_prophet_spirit_siphon_damage: |-
   ダメージ/回復毎秒:
 
+DOTA_Tooltip_ability_death_prophet_spirit_siphon_haunt_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_death_prophet_exorcism_Description: |-
   悪霊を解き放ち、近くの敵ユニットや建造物の生命力を奪う。一度攻撃した悪霊は、一度自身の元に戻らないと再び攻撃できない。スペル終了時、自身は与えたダメージに比例して回復する。建造物に対しては50%%のダメージを与える。 %abilityduration%秒続く。
 
@@ -10596,6 +10908,21 @@ DOTA_Tooltip_ability_death_prophet_exorcism_Note0: |-
 DOTA_Tooltip_ability_death_prophet_exorcism_Note1: |-
   幽霊のダメージはダメージブロック系スキルで軽減されない。
 
+DOTA_Tooltip_ability_death_prophet_exorcism_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_death_prophet_exorcism_spirits: |-
+  幽霊数:
+
+DOTA_Tooltip_ability_death_prophet_exorcism_heal_percent: |-
+  %体力吸収:
+
+DOTA_Tooltip_ability_death_prophet_exorcism_average_damage: |-
+  幽霊ダメージ:
+
+DOTA_Tooltip_ability_death_prophet_exorcism_scepter_spirit_bonus_damage: |-
+  %幽霊ボーナスダメージ:
+
 DOTA_Tooltip_ability_death_prophet_exorcism_movement_bonus: |-
   %有効時移動速度ボーナス:
 
@@ -10604,6 +10931,9 @@ DOTA_Tooltip_ability_death_prophet_exorcism_hero_spirit_min_damage: |-
 
 DOTA_Tooltip_ability_death_prophet_exorcism_hero_spirit_max_damage: |-
   ヒーローSPIRIT最大ダメージ:
+
+DOTA_Tooltip_modifier_death_prophet_spirit_siphon_slow: |-
+  Spirit Siphonスロー
 
 DOTA_Tooltip_modifier_death_prophet_spirit_siphon_slow_Description: |2-
    
@@ -11258,6 +11588,15 @@ DOTA_Tooltip_ability_luna_moon_glaive_Note0: |-
 DOTA_Tooltip_ability_luna_moon_glaive_Lore: |-
   丁寧に研ぎ澄まされたブーメランのような武器で、敵を大きく切り裂く。
 
+DOTA_Tooltip_ability_luna_moon_glaive_range: |-
+  跳ねる半径:
+
+DOTA_Tooltip_ability_luna_moon_glaive_bounces: |-
+  跳ねる回数:
+
+DOTA_Tooltip_ability_luna_moon_glaive_damage_reduction_percent: |-
+  %跳ねる毎のダメージ減少:
+
 DOTA_Tooltip_ability_luna_moon_glaive_effectiveness_reduction_percent: |-
   %跳弾ごとアイテム効力減少量:
 
@@ -11327,6 +11666,9 @@ DOTA_Tooltip_ability_luna_eclipse_Description: |-
 DOTA_Tooltip_ability_luna_eclipse_scepter_description: |-
   Eclipseを範囲指定もしくは味方ユニット指定でキャストできるようになる。味方ユニットにキャストした場合、そのユニットにスキルが追従する。また、効果時間が減少する代わりに総ビーム数が増加し、1ユニットあたりの攻撃回数の制限がなくなり、ビームの出現速度が2倍になる。
 
+DOTA_Tooltip_ability_luna_eclipse_Note0: |-
+  EclipseはLucent Beamを取得していない場合機能しない。
+
 DOTA_Tooltip_ability_luna_eclipse_Note1: |-
   Lunaが死ぬと効果は止まる。
 
@@ -11378,6 +11720,9 @@ DOTA_Tooltip_ability_dragon_knight_breathe_fire: |-
 DOTA_Tooltip_ability_dragon_knight_breathe_fire_Description: |-
   Dragon Knightの前方に炎を放射し、敵を燃やして攻撃力を減少させる。
 
+DOTA_Tooltip_ability_dragon_knight_breathe_fire_reduction: |-
+  %攻撃力減少:
+
 DOTA_Tooltip_ability_dragon_knight_breathe_fire_duration: |-
   効果時間:
 
@@ -11401,6 +11746,9 @@ DOTA_Tooltip_ability_dragon_knight_dragon_tail: |-
 
 DOTA_Tooltip_ability_dragon_knight_dragon_tail_Description: |-
   Dragon Knightは敵ユニットをシールドで殴りつけ、その敵と周囲のユニットにダメージとスタンを与える。
+
+DOTA_Tooltip_ability_dragon_knight_dragon_tail_stun_duration: |-
+  スタン時間:
 
 DOTA_Tooltip_ability_dragon_knight_dragon_tail_damage: |-
   ダメージ:
@@ -11498,6 +11846,15 @@ DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_Description: |-
 DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_scepter_description: |-
   Dragon Formのレベルを1増やし、地形無視とボーナス魔法耐性と他のボーナスを強化するレベル4のBlack Dragonを追加する。
 
+DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_bonus_movement_speed: |-
+  ボーナス移動速度:
+
+DOTA_Tooltip_ability_dragon_knight_elder_dragon_form_bonus_attack_range: |-
+  ボーナス攻撃範囲:
+
 DOTA_Tooltip_ability_dragon_knight_elder_Dragon_form_bonus_ability_cast_range: |-
   ボーナスアビリティ射程:
 
@@ -11561,6 +11918,9 @@ DOTA_Tooltip_modifier_dragon_knight_corrosive_breath_dot: |-
 DOTA_Tooltip_modifier_dragon_knight_corrosive_breath_dot_Description: |-
   毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージを受けている。
 
+DOTA_Tooltip_modifier_dragon_knight_frost_breath_slow: |-
+  フロストブレススロー
+
 DOTA_Tooltip_modifier_dragon_knight_frost_breath_slow_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%と攻撃速度が%dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%減少している。
 
@@ -11572,6 +11932,9 @@ DOTA_Tooltip_modifier_dragon_knight_black_dragon_tooltip_Description: |-
 
 DOTA_Tooltip_modifier_dragonknight_breathefire_reduction: |-
   Breathe Fire
+
+DOTA_Tooltip_modifier_dragonknight_breathefire_reduction_Description: |-
+  攻撃力が%dMODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE%%%減少。
 
 DOTA_Tooltip_modifier_dragon_knight_fireball_burn: |-
   Fireball
@@ -11594,6 +11957,12 @@ DOTA_Tooltip_ability_dark_seer_vacuum_Note1: |-
 DOTA_Tooltip_ability_dark_seer_vacuum_Note2: |-
   Vacuumの中央付近の木は破壊される。
 
+DOTA_Tooltip_ability_dark_seer_vacuum_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_dark_seer_vacuum_damage: |-
+  ダメージ:
+
 DOTA_Tooltip_ability_dark_seer_ion_shell: |-
   Ion Shell
 
@@ -11612,6 +11981,9 @@ DOTA_Tooltip_ability_dark_seer_ion_shell_Note2: |-
 DOTA_Tooltip_ability_dark_seer_ion_shell_radius: |-
   範囲:
 
+DOTA_Tooltip_ability_dark_seer_ion_shell_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_dark_seer_ion_shell_damage_per_second: |-
   秒間ダメージ
 
@@ -11623,6 +11995,9 @@ DOTA_Tooltip_ability_dark_seer_surge_Description: |-
 
 DOTA_Tooltip_ability_dark_seer_surge_Note0: |-
   Surgeを受けたユニットは、Surge効果が削除されない限り、減速されない。
+
+DOTA_Tooltip_ability_dark_seer_surge_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_dark_seer_wall_of_replica: |-
   Wall of Replica
@@ -11636,8 +12011,23 @@ DOTA_Tooltip_ability_dark_seer_wall_of_replica_Note0: |-
 DOTA_Tooltip_ability_dark_seer_wall_of_replica_Note1: |-
   壁ごとに1つのヒーローのイリュージョンしか作成できず、複数作成できない。
 
+DOTA_Tooltip_ability_dark_seer_wall_of_replica_duration: |-
+  壁の効果時間:
+
+DOTA_Tooltip_ability_dark_seer_wall_of_replica_tooltip_outgoing: |-
+  %レプリカのダメージ:
+
+DOTA_Tooltip_ability_dark_seer_wall_of_replica_tooltip_replica_total_damage_incoming: |-
+  %レプリカが受けるダメージ:
+
 DOTA_Tooltip_ability_dark_seer_wall_of_replica_replica_effectiveness: |-
   %レプリカアイテム効力:
+
+DOTA_Tooltip_ability_dark_seer_wall_of_replica_movement_slow: |-
+  %移動速度減少:
+
+DOTA_Tooltip_ability_dark_seer_wall_of_replica_slow_duration: |-
+  スロー効果時間:
 
 DOTA_Tooltip_ability_dark_seer_wall_of_replica_wall_damage: |-
   ダメージ:
@@ -11666,14 +12056,26 @@ DOTA_Tooltip_ability_dark_seer_normal_punch_replica_effectiveness: |-
 DOTA_Tooltip_modifier_dark_seer_vacuum: |-
   Vacuum
 
+DOTA_Tooltip_modifier_dark_seer_vacuum_Description: |-
+  吸い込まれている
+
 DOTA_Tooltip_modifier_dark_seer_ion_shell: |-
   Ion Shell
+
+DOTA_Tooltip_modifier_dark_seer_ion_shell_Description: |-
+  近くの敵にダメージを与える
 
 DOTA_Tooltip_modifier_dark_seer_surge: |-
   Surge
 
 DOTA_Tooltip_modifier_dark_seer_surge_Description: |-
   移動速度が%dMODIFIER_PROPERTY_MOVESPEED_ABSOLUTE_MIN%に増加している。
+
+DOTA_Tooltip_modifier_darkseer_wallofreplica_illusion: |-
+  Wall of Replicaのイリュージョン
+
+DOTA_Tooltip_modifier_dark_seer_wall_slow: |-
+  Wall of Replicaスロー
 
 DOTA_Tooltip_modifier_darkseer_normal_punch_illusion: |-
   Normal Punchによるイリュージョン
@@ -12239,6 +12641,9 @@ DOTA_Tooltip_modifier_omniknight_degen_aura_effect_Description: |-
 DOTA_Tooltip_modifier_omninight_guardian_angel: |-
   Guardian Angel
 
+DOTA_Tooltip_modifier_omninight_guardian_angel_Description: |-
+  物理無敵。
+
 DOTA_Tooltip_modifier_omninight_guardian_angel_self_buff: |-
   Guardian Angelオーラ
 
@@ -12271,6 +12676,18 @@ DOTA_Tooltip_ability_huskar_inner_fire_Description: |-
 
 DOTA_Tooltip_ability_huskar_inner_fire_health_cost: |-
   体力コスト:
+
+DOTA_Tooltip_ability_huskar_inner_fire_damage: |-
+  ダメージ:
+
+DOTA_Tooltip_ability_huskar_inner_fire_disarm_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_huskar_inner_fire_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_huskar_inner_fire_knockback_distance: |-
+  この距離までノックバック:
 
 DOTA_Tooltip_ability_huskar_inner_fire_movement_slow_pct: |-
   %移動速度減少:
@@ -12337,6 +12754,12 @@ DOTA_Tooltip_ability_huskar_berserkers_blood_Facet_huskar_cauterize: |-
 DOTA_Tooltip_ability_huskar_berserkers_blood_Note0: |-
   ボーナスは直線的に増加し、最大体力ではボーナスはなく、%hp_threshold_max%%% HP未満で最大ボーナスとなる。
 
+DOTA_Tooltip_ability_huskar_berserkers_blood_maximum_attack_speed: |-
+  最大攻撃速度:
+
+DOTA_Tooltip_ability_huskar_berserkers_blood_maximum_health_regen: |-
+  %最大STR自然回復:
+
 DOTA_Tooltip_ability_huskar_berserkers_blood_maximum_magic_resist: |-
   %最大魔法耐性:
 
@@ -12378,6 +12801,18 @@ DOTA_Tooltip_ability_huskar_life_break_Note0: |-
 DOTA_Tooltip_ability_huskar_life_break_Note1: |-
   スローはスペル耐性ユニットも受ける。
 
+DOTA_Tooltip_ability_huskar_life_break_Note2: |-
+  Life Breakはdisjointできない。
+
+DOTA_Tooltip_ability_huskar_life_break_tooltip_health_damage: |-
+  %与えるダメージ:
+
+DOTA_Tooltip_ability_huskar_life_break_tooltip_health_cost_percent: |-
+  %受けるダメージ:
+
+DOTA_Tooltip_ability_huskar_life_break_movespeed: |-
+  %移動速度減少:
+
 DOTA_Tooltip_ability_huskar_life_break_attack_speed: |-
   攻撃速度減少:
 
@@ -12399,6 +12834,9 @@ DOTA_Tooltip_ability_huskar_life_break_life_break_heal_radius: |-
 DOTA_Tooltip_modifier_huskar_burning_spear_debuff: |-
   Burning Spear
 
+DOTA_Tooltip_modifier_huskar_burning_spear_debuff_Description: |-
+  燃えている！定期的にダメージを受けている。
+
 DOTA_Tooltip_modifier_huskar_berserkers_blood: |-
   Berserker's Blood
 
@@ -12416,6 +12854,9 @@ DOTA_Tooltip_modifier_huskar_inner_fire_disarm: |-
 
 DOTA_Tooltip_modifier_huskar_inner_fire_disarm_Description: |-
   HuskarのInner Fireによりサイレンスを受けている。
+
+DOTA_Tooltip_modifier_huskar_inner_fire_knockback: |-
+  ノックバック中
 
 DOTA_Tooltip_modifier_huskar_life_break_taunt: |-
   Life Break
@@ -13890,11 +14331,26 @@ DOTA_Tooltip_ability_spectre_desolate_bonus_damage: |-
 DOTA_Tooltip_ability_spectre_desolate_Facet_spectre_forsaken: |-
   Spectreはx%bonus_damage_multiplier_tooltip%倍のDesolateのダメージを与えるようになる。SpectreのイリュージョンはDesolateが発動しなくなる。
 
+DOTA_Tooltip_ability_spectre_desolate_Note0: |-
+  ダメージはSpectreの攻撃の前に与えられる。
+
+DOTA_Tooltip_ability_spectre_desolate_Note1: |-
+  SpectreのイリュージョンにDesolateを持つ。
+
 DOTA_Tooltip_ability_spectre_dispersion: |-
   Dispersion
 
 DOTA_Tooltip_ability_spectre_dispersion_Description: |-
   Spectreは受けたダメージを分散し、周囲のすべての敵に反射する。効果は距離に応じて減衰する。
+
+DOTA_Tooltip_ability_spectre_dispersion_Note0: |-
+  反射された分のダメージはSpectreには与えられない。
+
+DOTA_Tooltip_ability_spectre_dispersion_Note1: |-
+  イリュージョンはこのスキルを持たない。
+
+DOTA_Tooltip_ability_spectre_dispersion_Note2: |-
+  ダメージは軽減前に反射され、同じダメージタイプとして返っていく。
 
 DOTA_Tooltip_ability_spectre_dispersion_Note3: |-
   このアビリティによるダメージは反射ダメージとなる。反射ダメージはライフスティールを発生させず、再反射することもない。
@@ -13916,6 +14372,15 @@ DOTA_Tooltip_ability_spectre_haunt: |-
 
 DOTA_Tooltip_ability_spectre_haunt_Description: |-
   全ての敵ヒーローを攻撃するイリュージョンを作り出す。<br><br>Hauntのイリュージョンは操作不能で、追加のダメージを受け、Spectre自身より少ないダメージを与える。  更に、地形を無視する。<br><br>Realityサブアビリティでイリュージョンを破壊してその位置にテレポートすることができる。
+
+DOTA_Tooltip_ability_spectre_haunt_duration: |-
+  HAUNT効果時間:
+
+DOTA_Tooltip_ability_spectre_haunt_tooltip_outgoing: |-
+  %HAUNTダメージ:
+
+DOTA_Tooltip_ability_spectre_haunt_tooltip_illusion_total_damage_incoming: |-
+  %HAUNT受けるダメージ:
 
 DOTA_Tooltip_ability_spectre_haunt_illusion_effectiveness: |-
   %イリュージョンアイテム効力:
@@ -14085,11 +14550,17 @@ DOTA_Tooltip_ability_doom_bringer_scorched_earth_radius: |-
 DOTA_Tooltip_ability_doom_bringer_scorched_earth_bonus_movement_speed_pct: |-
   %ボーナス移動速度:
 
+DOTA_Tooltip_ability_doom_bringer_scorched_earth_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_doom_bringer_infernal_blade: |-
   Infernal Blade
 
 DOTA_Tooltip_ability_doom_bringer_infernal_blade_Description: |-
   Doomは煉獄の剣を振り回し、敵に火をつける。%ministun_duration%秒間スタンさせ、 %burn_duration%秒間燃やして基本ダメージに加えて対象の最大体力の割合に応じて毎秒ダメージを与える。
+
+DOTA_Tooltip_ability_doom_bringer_infernal_blade_Note0: |-
+  チャネリングスキルを妨害する。
 
 DOTA_Tooltip_ability_doom_bringer_infernal_blade_burn_damage: |-
   基本燃焼ダメージ:
@@ -14099,6 +14570,9 @@ DOTA_Tooltip_ability_doom_bringer_infernal_blade_burn_damage_pct: |-
 
 DOTA_Tooltip_ability_doom_bringer_infernal_blade_burn_duration: |-
   燃焼時間:
+
+DOTA_Tooltip_ability_doom_bringer_infernal_blade_ministun_duration: |-
+  スタン時間:
 
 DOTA_Tooltip_ability_doom_bringer_doom: |-
   Doom
@@ -14114,14 +14588,23 @@ DOTA_Tooltip_ability_doom_bringer_doom_Facet_doom_bringer_impending_doom: |-
 DOTA_Tooltip_ability_doom_bringer_doom_scepter_description: |-
   Doomが敵にブレイクも与えるようになる。Doomの対象の周囲%scepter_aura_radius%内にいる敵も効果を受けるようになる。また、自身にキャストすることで、Doomの周囲の敵に効果を与えることできるようになる。
 
+DOTA_Tooltip_ability_doom_bringer_doom_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_doom_bringer_doom_damage: |-
   秒間ダメージ
 
 DOTA_Tooltip_ability_doom_bringer_empty1: |-
   Devoured Ability
 
+DOTA_Tooltip_ability_doom_bringer_empty1_Description: |-
+  このスロットはDevourを使用して獲得したアビリティと入れ替わる。
+
 DOTA_Tooltip_ability_doom_bringer_empty2: |-
   Devoured Ability
+
+DOTA_Tooltip_ability_doom_bringer_empty2_Description: |-
+  このスロットはDevourを使用して獲得したアビリティと入れ替わる。
 
 DOTA_Tooltip_modifier_doom_bringer_devour: |-
   Devour
@@ -14137,6 +14620,9 @@ DOTA_Tooltip_modifier_doom_bringer_scorched_earth_effect_Description: |-
 
 DOTA_Tooltip_modifier_doom_bringer_infernal_blade_burn: |-
   Infernal Blade Burn
+
+DOTA_Tooltip_modifier_doom_bringer_infernal_blade_burn_Description: |-
+  毎秒%dMODIFIER_PROPERTY_TOOLTIP%ダメージを与える
 
 DOTA_Tooltip_modifier_doom_bringer_doom: |-
   Doom
@@ -14308,6 +14794,9 @@ DOTA_Tooltip_modifier_cold_feet_Description: |-
 
 DOTA_Tooltip_modifier_ancientapparition_coldfeet_freeze: |-
   Frozen
+
+DOTA_Tooltip_modifier_ancientapparition_coldfeet_freeze_Description: |-
+  Ancient Apparitionに凍らされた。
 
 DOTA_Tooltip_modifier_ice_vortex: |-
   Ice Vortex
@@ -14482,6 +14971,9 @@ DOTA_Tooltip_modifier_ursa_increase_damage_Description: |-
 DOTA_Tooltip_modifier_fountain_fury_swipes_damage_increase: |-
   泉ダメージ
 
+DOTA_Tooltip_modifier_fountain_fury_swipes_damage_increase_Description: |-
+  攻撃を受けるたびに泉からのダメージが増加する
+
 DOTA_Tooltip_ability_gyrocopter_chop_shop: |-
   Chop Shop
 
@@ -14530,8 +15022,20 @@ DOTA_Tooltip_ability_gyrocopter_rocket_barrage_Description: |-
 DOTA_Tooltip_ability_gyrocopter_rocket_barrage_facet_gyrocopter_afterburner: |-
   敵ヒーローにRocket Barrageのロケットが命中するたびにGyrocopterの移動速度が増加するようになる。
 
+DOTA_Tooltip_ability_gyrocopter_rocket_barrage_Note0: |-
+  Rocket BarrageはGyrocopterの視界外のユニットには当たらない。
+
 DOTA_Tooltip_ability_gyrocopter_rocket_barrage_Note1: |-
   Homing Missileから発射されたRocket BarrageはAfterburnerを発動させない。
+
+DOTA_Tooltip_ability_gyrocopter_rocket_barrage_rockets_per_second: |-
+  毎秒のロケット:
+
+DOTA_Tooltip_ability_gyrocopter_rocket_barrage_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_gyrocopter_rocket_barrage_rocket_damage: |-
+  ロケットダメージ:
 
 DOTA_Tooltip_ability_gyrocopter_rocket_barrage_bonus_movement_speed_per_hit: |-
   命中毎移動速度:
@@ -14551,8 +15055,17 @@ DOTA_Tooltip_ability_gyrocopter_homing_missile_shard_description: |-
 DOTA_Tooltip_ability_gyrocopter_homing_missile_Note0: |-
   クリープやイリュージョンはミサイルに対して25%のダメージを与える。
 
+DOTA_Tooltip_ability_gyrocopter_homing_missile_Note1: |-
+  照準エフェクトは味方だけに見える。
+
+DOTA_Tooltip_ability_gyrocopter_homing_missile_Note2: |-
+  ミサイルは不可視ユニットも追尾し、ヒットする。
+
 DOTA_Tooltip_ability_gyrocopter_homing_missile_hits_to_kill_tooltip: |-
   目盛り体力:
+
+DOTA_Tooltip_ability_gyrocopter_homing_missile_stun_duration: |-
+  スタン時間:
 
 DOTA_Tooltip_ability_gyrocopter_homing_missile_hit_damage: |-
   ダメージ:
@@ -14563,8 +15076,14 @@ DOTA_Tooltip_ability_gyrocopter_flak_cannon: |-
 DOTA_Tooltip_ability_gyrocopter_flak_cannon_Description: |-
   Gyrocopterの攻撃は、回数限定で周囲にいるすべての敵ユニット命中する。追加の攻撃はクリティカルとライフスティール以外のアタックモディファイアを発動させるが、効果は弱くなる。<br>%abilityduration%秒間経つか、攻撃を使い切るまで持続する。
 
+DOTA_Tooltip_ability_gyrocopter_flak_cannon_Note0: |-
+  通常攻撃の攻撃範囲は変わりません。
+
 DOTA_Tooltip_ability_gyrocopter_flak_cannon_radius: |-
   半径:
+
+DOTA_Tooltip_ability_gyrocopter_flak_cannon_max_attacks: |-
+  最大攻撃数:
 
 DOTA_Tooltip_ability_gyrocopter_flak_cannon_attack_effectiveness: |-
   %アイテム効力:
@@ -14590,6 +15109,9 @@ DOTA_Tooltip_ability_gyrocopter_call_down: |-
 DOTA_Tooltip_ability_gyrocopter_call_down_Description: |-
   対象範囲内の敵ユニットにダメージとスローを与える空中ミサイル攻撃を%total_strikes%発発射する。それぞれのミサイルは%strike_separation%の距離離れて発射される。
 
+DOTA_Tooltip_ability_gyrocopter_call_down_Note0: |-
+  インディケータは味方にだけ見える。
+
 DOTA_Tooltip_ability_gyrocopter_call_down_damage: |-
   ミサイルダメージ:
 
@@ -14599,6 +15121,9 @@ DOTA_Tooltip_ability_gyrocopter_call_down_slow: |-
 DOTA_Tooltip_ability_gyrocopter_call_down_slow_duration: |-
   スロー効果時間:
 
+DOTA_Tooltip_ability_gyrocopter_call_down_radius: |-
+  半径:
+
 DOTA_Tooltip_ability_gyrocopter_call_down_strike_delay: |-
   攻撃間隔:
 
@@ -14607,6 +15132,9 @@ DOTA_Tooltip_ability_gyrocopter_call_down_tracking_strike_radius: |-
 
 DOTA_Tooltip_modifier_gyrocopter_rocket_barrage: |-
   Rocket Barrage
+
+DOTA_Tooltip_modifier_gyrocopter_rocket_barrage_Description: |-
+  ロケットを一斉発射している。
 
 DOTA_Tooltip_modifier_gyrocopter_flak_cannon: |-
   Flak Cannon
@@ -14686,6 +15214,18 @@ DOTA_Tooltip_ability_spirit_breaker_charge_of_darkness_abilitydraft_note: |-
 DOTA_Tooltip_ability_spirit_breaker_bulldoze: |-
   Bulldoze
 
+DOTA_Tooltip_ability_spirit_breaker_bulldoze_Description: |-
+  Spirit Breakerは敵を突破するために移動速度と異常耐性を得る。Charge中も使用することができる。
+
+DOTA_Tooltip_ability_spirit_breaker_bulldoze_movement_speed: |-
+  %移動速度:
+
+DOTA_Tooltip_ability_spirit_breaker_bulldoze_status_resistance: |-
+  %異常耐性:
+
+DOTA_Tooltip_ability_spirit_breaker_bulldoze_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_spirit_breaker_greater_bash: |-
   Greater Bash
 
@@ -14695,14 +15235,29 @@ DOTA_Tooltip_ability_spirit_breaker_greater_bash_Description: |-
 DOTA_Tooltip_ability_spirit_breaker_greater_bash_Facet_spirit_breaker_bulls_hit: |-
   過去%bonus_chance_duration%秒以内に複数のヒーローに対してGreater Bashが発動すると、その確率が増加する。最初のヒーローから1人増える毎にGreater Bashの確率は%bonus_chance_pct%%%増加する。
 
+DOTA_Tooltip_ability_spirit_breaker_greater_bash_Note0: |-
+  Skull Basherとは重複しない。
+
 DOTA_Tooltip_ability_spirit_breaker_greater_bash_Note1: |-
   ブレイクは攻撃時のバッシュの発動を無効化する。ただし、Charge of DarknessやNether StrikeからのGreater Bashは無効化しない。
 
 DOTA_Tooltip_ability_spirit_breaker_greater_bash_abilitydraft_note: |-
   アビリティドラフト限定でSkull Basherと<b>重複する</b>。
 
+DOTA_Tooltip_ability_spirit_breaker_greater_bash_chance_pct: |-
+  %バッシュ確率:
+
+DOTA_Tooltip_ability_spirit_breaker_greater_bash_damage: |-
+  %移動速度ダメージ:
+
+DOTA_Tooltip_ability_spirit_breaker_greater_bash_knockback_duration: |-
+  ノックバック時間:
+
 DOTA_Tooltip_ability_spirit_breaker_greater_bash_knockback_distance: |-
   ノックバック距離:
+
+DOTA_Tooltip_ability_spirit_breaker_greater_bash_duration: |-
+  スタン時間:
 
 DOTA_Tooltip_ability_spirit_breaker_greater_bash_scepter_description: |-
   ノックバック距離を伸ばす。ノックバックした敵が他の敵と衝突すると、衝突された敵もバッシュを食らうようになり(クリープは%cascading_bashes_creep_penalty%%%ダメージ受ける)、元の対象はGreater Bashのダメージの%cascading_bashes_damage_multiplier%%%を再度食らう。
@@ -14710,11 +15265,17 @@ DOTA_Tooltip_ability_spirit_breaker_greater_bash_scepter_description: |-
 DOTA_Tooltip_ability_spirit_breaker_nether_strike: |-
   Nether Strike
 
+DOTA_Tooltip_ability_spirit_breaker_nether_strike_Description: |-
+  Spirit Breakerは冥界へと滑り込み、不幸な犠牲者の隣に現れる。現れる際に現在のレベルのGreater Bashが発生し、ボーナスダメージを与える。通常の2倍の距離でノックバックする。
+
 DOTA_Tooltip_ability_spirit_breaker_nether_strike_Facet_spirit_breaker_imbalanced: |-
   Nether Strikeを食らった敵は一定時間味方によるノックバック距離が増える。
 
 DOTA_Tooltip_ability_spirit_breaker_nether_strike_Note0: |-
   対象の背後に現れたSpirit Breakerがバッシュを与える。
+
+DOTA_Tooltip_ability_spirit_breaker_nether_strike_damage: |-
+  ボーナスダメージ:
 
 DOTA_Tooltip_ability_spirit_breaker_nether_strike_abilitydraft_note: |-
   Greater Bashをドラフトしてない場合、スタンさせない。  ただしGreater Bashなしでもボーナスダメージは発生する。
@@ -14787,6 +15348,9 @@ DOTA_Tooltip_modifier_spiritbreaker_greater_bash_knockback_Description: |-
 
 DOTA_Tooltip_modifier_spirit_breaker_bulldoze: |-
   Bulldoze
+
+DOTA_Tooltip_modifier_spirit_breaker_bulldoze_Description: |-
+  %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%移動速度と%dMODIFIER_PROPERTY_STATUS_RESISTANCE_STACKING%%%異常耐性を得ている。
 
 DOTA_Tooltip_modifier_spirit_breaker_planar_pocket_aura: |-
   Planar Pocket
@@ -15161,14 +15725,32 @@ DOTA_Tooltip_ability_invoker_invoke: |-
 DOTA_Tooltip_ability_invoker_invoke_Description: |-
   現在操作されているエレメントを組み合わせて、Invokerが使用する新しい呪文を作成する。Invokeのクールダウンは、全オーブのレベルごとに%cooldown_reduction_per_orb%秒ずつ減少する。  Invokerはレベルが%first_ability_level%か%second_ability_level%か%third_ability_level%になったとき、追加のエレメントのアビリティポイントを獲得する。<br><br>Invokerは高度な魔法の知識があるのでセプターやシャードを獲得した際に複数の選択肢から何を強化するか選択することができる。  これらは有効にする前に選択する必要があり、1度選択すると他の強化に変更することはできない。<br><br> ヘルプボタンをクリックすると、使用可能な呪文の一覧が表示される。
 
+DOTA_Tooltip_ability_invoker_invoke_Note0: |-
+  インスタンスの並びは重要ではない。
+
+DOTA_Tooltip_ability_invoker_invoke_Note1: |-
+  Invokeは既存の呪文の位置を入れ替えるだけの場合、マナを消費せず、クールダウンにもならない。
+
 DOTA_Tooltip_ability_invoker_invoke_Note2: |-
   Invokeは透明化を解除せず、チャネリングも妨害しない。
+
+DOTA_Tooltip_ability_invoker_invoke_max_invoked_spells: |-
+  最大スペル:
 
 DOTA_Tooltip_ability_invoker_cold_snap: |-
   Cold Snap
 
 DOTA_Tooltip_ability_invoker_cold_snap_Description: |-
   Invokerは敵から熱を放出させ、<font color='#7998b5'>Quas</font>のレベルに基づいた持続時間の間、敵を芯まで冷やす。敵はダメージを受け、一時的に凍結状態になる。この状態でさらにダメージを受けると、敵は再び凍結し、ボーナスダメージを与える。敵は一定の頻繁でしか凍結できないが、凍結のクールダウンは<font color='#7998b5'>Quas</font>のレベルに応じて減少する。
+
+DOTA_Tooltip_ability_invoker_cold_snap_Note0: |-
+  凍結スタンは軽減後で%damage_trigger%以上のダメージに対してのみ発動する。
+
+DOTA_Tooltip_ability_invoker_cold_snap_duration: |
+  COLD SNAP効果時間 (<font color='#7998b5'>QUAS</font>):
+
+DOTA_Tooltip_ability_invoker_cold_snap_freeze_duration: |-
+  凍結時間:
 
 DOTA_Tooltip_ability_invoker_cold_snap_freeze_damage: |-
   凍結によるダメージ (<font color='#7998b5'>QUAS</font>):
@@ -15181,6 +15763,15 @@ DOTA_Tooltip_ability_invoker_ghost_walk: |-
 
 DOTA_Tooltip_ability_invoker_ghost_walk_Description: |-
   Invokerは周りの氷と電気のエネルギーを操作して、透明になり、体力とマナの自然回復を増加させる。その結果として作成されたエレメントの不均衡は、<font color='#7998b5'>Quas</font>のレベルに基づいて近くの敵を遅くし、<font color='#d671a9'>Wex</font>のレベルに基づいて同様にInvokerを遅くする。
+
+DOTA_Tooltip_ability_invoker_ghost_walk_Note0: |-
+  スロー効果はスペル耐性の敵には機能しない。
+
+DOTA_Tooltip_ability_invoker_ghost_walk_self_slow: |
+  %自身の移動速度 (<font color='#d671a9'>WEX</font>):
+
+DOTA_Tooltip_ability_invoker_ghost_walk_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_invoker_ghost_walk_area_of_effect: |-
   スロー半径:
@@ -19725,8 +20316,14 @@ DOTA_Tooltip_modifier_keeper_of_the_light_radiant_bind_Description: |-
 DOTA_Tooltip_modifier_keeper_of_the_light_will_o_wisp: |-
   Hypnotized
 
+DOTA_Tooltip_modifier_keeper_of_the_light_will_o_wisp_Description: |-
+  行動できない。
+
 DOTA_Tooltip_modifier_keeper_of_the_light_will_o_wisp_aura: |-
   Hypnotizing オーラ
+
+DOTA_Tooltip_modifier_keeper_of_the_light_will_o_wisp_aura_Description: |-
+  範囲内の敵は、明滅する光に催眠術をかけられ、行動できなくなる。
 
 DOTA_Tooltip_modifier_keeper_of_the_light_recall_movespeed: |-
   Recall Movement Speed
@@ -19785,6 +20382,9 @@ DOTA_Tooltip_ability_wisp_tether_tether_heal_amp: |-
 DOTA_Tooltip_ability_wisp_tether_slow: |-
   %敵移動/攻撃速度減少:
 
+DOTA_Tooltip_ability_wisp_tether_break: |-
+  Break Tether
+
 DOTA_Tooltip_ability_wisp_tether_damage: |-
   秒間ダメージ
 
@@ -19815,8 +20415,20 @@ DOTA_Tooltip_ability_wisp_spirits_scepter_slow_duration: |-
 DOTA_Tooltip_ability_wisp_spirits_scepter_slow_pct: |-
   %移動速度減少:
 
+DOTA_Tooltip_ability_wisp_spirits_creep_damage: |-
+  クリープダメージ:
+
+DOTA_Tooltip_ability_wisp_spirits_hero_damage: |-
+  ヒーローダメージ:
+
+DOTA_Tooltip_ability_wisp_spirits_max_range: |-
+  発振半径:
+
 DOTA_Tooltip_ability_wisp_spirits_explode_radius: |-
   爆発範囲:
+
+DOTA_Tooltip_ability_wisp_spirits_spirit_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_wisp_spirits_in: |-
   Spirits In
@@ -19872,6 +20484,9 @@ DOTA_Tooltip_ability_wisp_relocate_Note3: |-
 DOTA_Tooltip_modifier_wisp_tether: |-
   Tetherで繋がれている
 
+DOTA_Tooltip_modifier_wisp_tether_Description: |-
+  移動速度が対象と同じ速度になり、自然回復を対象にも与える。
+
 DOTA_Tooltip_modifier_wisp_tether_haste: |-
   Tetherで繋がれている
 
@@ -19910,6 +20525,9 @@ DOTA_Tooltip_modifier_wisp_spirits_slow_Description: |-
 
 DOTA_Tooltip_modifier_wisp_relocate_return: |-
   Return
+
+DOTA_Tooltip_modifier_wisp_relocate_return_Description: |-
+  前の場所に戻ろうとしている。
 
 DOTA_Tooltip_ability_slark_dark_pact: |-
   Dark Pact
@@ -21061,6 +21679,9 @@ DOTA_Tooltip_modifier_shredder_chakram_debuff_Description: |-
 
 DOTA_Tooltip_modifier_shredder_chakram_disarm: |-
   Chakramディスアーム
+
+DOTA_Tooltip_modifier_shredder_chakram_disarm_Description: |-
+  Chakramが浮遊していた場合、通常攻撃ができない。
 
 DOTA_Tooltip_modifier_shredder_timber_chain: |-
   Timber Chain
@@ -22738,11 +23359,23 @@ DOTA_Tooltip_ability_abyssal_underlord_firestorm_Description: |-
 DOTA_Tooltip_ability_abyssal_underlord_firestorm_shard_description: |-
   Firestormは味方を指定することで、Firestormが対象のヒーローに追従するようになる。ウェーブ数が増加し、ウェーブと燃焼の間隔と効果時間が減少する。
 
+DOTA_Tooltip_ability_abyssal_underlord_firestorm_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_abyssal_underlord_firestorm_wave_count: |-
+  ウェーブ数:
+
+DOTA_Tooltip_ability_abyssal_underlord_firestorm_wave_damage: |-
+  ウェーブダメージ:
+
 DOTA_Tooltip_ability_abyssal_underlord_firestorm_wave_interval: |-
   ウェーブ間隔:
 
 DOTA_Tooltip_ability_abyssal_underlord_firestorm_burn_damage: |-
   %最大体力燃焼ダメージ:
+
+DOTA_Tooltip_ability_abyssal_underlord_firestorm_burn_duration: |-
+  燃焼時間:
 
 DOTA_Tooltip_ability_abyssal_underlord_firestorm_shard_wave_count_bonus: |-
   ウェーブ数ボーナス:
@@ -22759,11 +23392,17 @@ DOTA_Tooltip_ability_abyssal_underlord_pit_of_malice_Description: |-
 DOTA_Tooltip_ability_abyssal_underlord_pit_of_malice_radius: |-
   半径:
 
+DOTA_Tooltip_ability_abyssal_underlord_pit_of_malice_pit_duration: |-
+  落とし穴の持続時間:
+
 DOTA_Tooltip_ability_abyssal_underlord_pit_of_malice_pit_damage: |-
   罠ダメージ:
 
 DOTA_Tooltip_ability_abyssal_underlord_pit_of_malice_pit_interval: |-
   無効化間隔:
+
+DOTA_Tooltip_ability_abyssal_underlord_pit_of_malice_ensnare_duration: |-
+  無効化時間:
 
 DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura: |-
   Atrophy Aura
@@ -22776,6 +23415,21 @@ DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_Facet_abyssal_underlord_demo
 
 DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_Note0: |-
   ブレイクは攻撃ダメージ減少オーラを無効化し、Underlordが新たなボーナスダメージを得るのも無効にする。
+
+DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_radius: |-
+  半径:
+
+DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_damage_reduction_pct: |-
+  %ダメージ減少:
+
+DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_bonus_damage_from_creep: |-
+  ボーナスダメージ(クリープ):
+
+DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_bonus_damage_from_hero: |-
+  ボーナスダメージ(ヒーロー):
+
+DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_bonus_damage_duration: |-
+  効果時間:
 
 DOTA_Tooltip_ability_abyssal_underlord_atrophy_aura_cleave_damage_pct: |-
   %クリーブダメージ:
@@ -22845,6 +23499,9 @@ DOTA_Tooltip_modifier_abyssal_underlord_firestorm_burn_Description: |-
 
 DOTA_Tooltip_modifier_abyssal_underlord_pit_of_malice_ensare: |-
   Pit of Malice
+
+DOTA_Tooltip_modifier_abyssal_underlord_pit_of_malice_ensare_Description: |-
+  Pit of Maliceに捕らわれていて、移動やブリンクできない。
 
 DOTA_Tooltip_modifier_abyssal_underlord_atrophy_aura_effect: |-
   Atrophy Aura
@@ -25633,6 +26290,9 @@ DOTA_Tooltip_ability_snapfire_mortimer_kisses_burn_damage: |-
 
 DOTA_Tooltip_ability_snapfire_spit_creep_Description: |-
   Mortimerは口に含んだユニットを吐き出し、範囲ダメージとスタンを与える。火の玉は火の海を作り、現在のレベルのMortimer Kissesの持続ダメージと移動速度減少を与える。Spit Outには最小発射距離が無い。
+
+DOTA_Tooltip_ability_snapfire_spit_creep_stun_duration: |-
+  スタン時間:
 
 DOTA_Tooltip_ability_special_bonus_unique_snapfire_1: |-
   +{s:bonus_projectile_count} Mortimer Kisses発射回数
