@@ -18829,8 +18829,62 @@ DOTA_Tooltip_modifier_tusk_tag_team_slow_Description: |-
 DOTA_Tooltip_modifier_tusk_tag_team_aura_Description: |-
   敵の移動速度を減少させ、その敵が受ける物理ダメージを増加させる。
 
+DOTA_Tooltip_Facet_tusk_facet_tag_team: |-
+  Tag Team
+
+DOTA_Tooltip_Facet_tusk_facet_tag_team_description: |-
+  Tuskは<b color='white'>Tag Team</b>をキャストする事で、近くの敵を攻撃する際、ボーナスダメージを攻撃に与えられるようになる。
+
+DOTA_Tooltip_Facet_tusk_facet_fist_bump: |-
+  Drinking Buddies
+
+DOTA_Tooltip_Facet_tusk_facet_fist_bump_description: |-
+  Tuskは<b color='white'>Drinking Buddies</b>をキャストする事で、味方を引き寄せ、両方に移動速度と攻撃ダメージのボーナスを与えられるようになる。
+
+DOTA_Tooltip_Facet_skywrath_mage_shield: |-
+  Shield of the Scion
+
+DOTA_Tooltip_Facet_skywrath_mage_shield_Description: |-
+  Skywrath Mageはヒーローにダメージを与えるたびに魔法ダメージバリアを得るようになる。
+
+DOTA_Tooltip_Facet_skywrath_mage_staff: |-
+  Staff of the Scion
+
+DOTA_Tooltip_Facet_skywrath_mage_staff_Description: |-
+  Skywrath Mageが敵ヒーローにスペルダメージを与えるたびに、クールダウンを減少するようになる。
+
 DOTA_Tooltip_ability_skywrath_mage_shield_of_the_scion: |-
   Shield of the Scion
+
+DOTA_Tooltip_ability_skywrath_mage_shield_of_the_scion_Description: |-
+  Skywrath Mageがアビリティで敵ヒーローに魔法ダメージを与えるたびに、ボーナスIntelligenceと小さな魔法ダメージバリアを得るようになる。それぞれのバフは独立してスタックする。
+
+DOTA_Tooltip_ability_skywrath_mage_shield_of_the_scion_damage_barrier: |-
+  バリア:
+
+DOTA_Tooltip_ability_skywrath_mage_shield_of_the_scion_barrier_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_skywrath_mage_shield_of_the_scion_bonus_intelligence: |-
+  ボーナスINT:
+
+DOTA_Tooltip_ability_skywrath_mage_staff_of_the_scion: |-
+  Staff of the Scion
+
+DOTA_Tooltip_ability_skywrath_mage_staff_of_the_scion_Description: |-
+  Skywrath Mageが敵ヒーローに魔法ダメージを与えるたびに、自身の全てのアビリティのクールダウンを%cooldown_reduction%秒減少させる。
+
+DOTA_Tooltip_ability_skywrath_mage_ruin_and_restoration: |-
+  Ruin and Restoration
+
+DOTA_Tooltip_ability_skywrath_mage_ruin_and_restoration_Description: |-
+  Skywrath Mageは%spell_lifesteal%%%のスペルライフスティールを持っている。
+
+DOTA_Tooltip_ability_skywrath_mage_arcane_bolt_Description: |-
+  ゆっくりと飛んでいく魔法の稲妻を発射する。Skywrath MageのIntelligenceに応じたダメージを与える。
+
+DOTA_Tooltip_ability_skywrath_mage_arcane_bolt_shard_description: |-
+  Skywrath MageがArcane Boltをキャストした時、同時に%total_bolt_count%発発射されるようになり、1発は選択した対象に、残りは選択した対象の範囲%extra_bolt_search_radius%以内のランダムな敵に発射される。ヒーローが優先される。
 
 DOTA_Tooltip_ability_skywrath_mage_arcane_bolt_Note0: |-
   稲妻は、周囲325の範囲の視界を提供しながらとてもゆっくり飛んでいく (500 ms)。着弾時に対象の付近のエリアを3.34秒の視界を得る。
@@ -18838,14 +18892,156 @@ DOTA_Tooltip_ability_skywrath_mage_arcane_bolt_Note0: |-
 DOTA_Tooltip_ability_skywrath_mage_arcane_bolt_bolt_damage: |-
   基本ダメージ:
 
+DOTA_Tooltip_ability_skywrath_mage_concussive_shot_Description: |-
+  長距離射程の一撃を射程内の最も近いヒーローに放つ。着弾時に、その周辺にいるすべての敵にダメージとスローを与える。
+
+DOTA_Tooltip_ability_skywrath_mage_concussive_shot_Note0: |-
+  射程内に敵ヒーローがいない、または視界を得ていない場合、Concussive Shotは最も近い敵クリープに放たれる。
+
+DOTA_Tooltip_ability_skywrath_mage_concussive_shot_Note1: |-
+  着弾地点の周囲にいるクリープにもダメージを与える。
+
+DOTA_Tooltip_ability_skywrath_mage_concussive_shot_launch_radius: |-
+  射程:
+
+DOTA_Tooltip_ability_skywrath_mage_concussive_shot_slow_radius: |-
+  ダメージ範囲:
+
+DOTA_Tooltip_ability_skywrath_mage_concussive_shot_movement_speed_pct: |-
+  %スロー:
+
+DOTA_Tooltip_ability_skywrath_mage_ancient_seal_Description: |-
+  対象のユニットを古の刻印で封じ込める。サイレンス状態と、スペルによって受けるダメージを増幅させるデバフを付与する。
+
 DOTA_Tooltip_ability_skywrath_mage_ancient_seal_Note0: |-
   クリープに対しては魔法耐性減少の効果がない。
+
+DOTA_Tooltip_ability_skywrath_mage_ancient_seal_resist_debuff: |-
+  %魔法ダメージ増加:
+
+DOTA_Tooltip_ability_skywrath_mage_mystic_flare_Description: |-
+  究極の魔法能力を用いて精密で強力な超自然的フィールドを作り出し、敵を破壊する。フィールドの中にいる敵全員に大ダメージを与え続けるが、ダメージはフィールド内にいる敵全員に均等に分散される。
+
+DOTA_Tooltip_ability_skywrath_mage_mystic_flare_Note0: |-
+  Mystic Flareはヒーローにのみダメージを与える。Mystic Flareはクリープヒーローにもダメージを与えない。
+
+DOTA_Tooltip_ability_skywrath_mage_mystic_flare_Note1: |-
+  範囲内にヒーローがいない場合、Mystic Flareはクリープに発射される。
+
+DOTA_Tooltip_ability_skywrath_mage_mystic_flare_Note2: |-
+  Mystic Flareは即座にイリュージョンを破壊する。
+
+DOTA_Tooltip_ability_skywrath_mage_mystic_flare_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_skywrath_mage_mystic_flare_scepter_description: |-
+  Mystic Flare発動時に指定した地点の周囲%scepter_radius%以内のランダムな敵ユニット1体(ヒーローを優先)のいる場所に追加でMystic Flareが発動するようになる。
+
+DOTA_Tooltip_ability_skywrath_mage_concussive_shot_scepter_description: |-
+  Concussive Shot発動時に対象の周囲%scepter_radius%以内にいるランダムな敵ユニット1体(ヒーローを優先)に追加でConcussive Shotが発動するようになる。
+
+DOTA_Tooltip_ability_skywrath_mage_ancient_seal_scepter_description: |-
+  Ancient Seal発動時に指定した対象の周囲%scepter_radius%以内にいるランダムな敵ユニット1体(ヒーローを優先)に追加でAncient Sealが発動するようになる。
+
+DOTA_Tooltip_modifier_skywrath_mage_arcane_bolt: |-
+  Arcane Bolt
+
+DOTA_Tooltip_modifier_skywrath_mage_ancient_seal_Description: |-
+  サイレンス状態で、魔法から%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%の追加ダメージを受けている。
+
+DOTA_Tooltip_modifier_skywrath_mage_shield_barrier: |-
+  Shield of the Scion
+
+DOTA_Tooltip_modifier_skywrath_mage_shield_barrier_Description: |-
+  魔法ダメージを%dMODIFIER_PROPERTY_INCOMING_SPELL_DAMAGE_CONSTANT%吸収している。
+
+DOTA_Tooltip_modifier_skywrath_mage_shard_bonus_counter: |-
+  Shield Of the Scion
+
+DOTA_Tooltip_modifier_skywrath_mage_shard_bonus_counter_Description: |-
+  %dMODIFIER_PROPERTY_TOOLTIP%ボーナスIntelligenceを得ている。
+
+DOTA_Tooltip_ability_abaddon_death_coil_Description: |-
+  Abaddonの体力をコストに、霧の渦を放つ。味方なら回復して移動速度を上昇させる。敵ならダメージとスローも与える。<br><br>体力コストはダメージ/回復量の%self_damage_pct%%%となる。
+
+DOTA_Tooltip_ability_abaddon_death_coil_Note1: |-
+  Mist Coilの体力コストはAphotic Shieldや他のシールドで肩代わりすることができる。
+
+DOTA_Tooltip_ability_abaddon_death_coil_scepter_Description: |-
+  Mist Coilが対象の周囲%effect_radius%内のすべてのユニットに発動されるようになる。<br><br>さらに敵に命中したMist CoilがAbaddonの攻撃ダメージの%damage_percentage_on_perform_attack%%%を与え、攻撃モディファイアも%potency%%%のアイテム効力で与える。
+
+DOTA_Tooltip_ability_abaddon_death_coil_damage_heal: |-
+  ダメージ/回復:
+
+DOTA_Tooltip_ability_abaddon_death_coil_damage_amplification: |-
+  %ダメージ増幅:
+
+DOTA_Tooltip_ability_abaddon_death_coil_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_abaddon_death_coil_movement_speed_pct: |-
+  %移動速度:
+
+DOTA_Tooltip_ability_abaddon_aphotic_shield_Description: |-
+  味方ユニットにディスペルし、すべてのダメージを一定量吸収するバリアを展開する。バリアが破壊されたとき、それまで吸収したダメージと同等のダメージで付近の敵を攻撃する。
+
+  ディスペルタイプ:強化ディスペル
+
+DOTA_Tooltip_ability_abaddon_aphotic_shield_facet_abaddon_mephitic_shroud: |-
+  ダメージバリアの量が増えるが、爆発してダメージを与えることは無くなる。吸収したダメージの%absorb_to_damage%%%を周囲の敵に与える。クールダウンが増加する。
+
+DOTA_Tooltip_ability_abaddon_aphotic_shield_Shard_Description: |-
+  吸収したダメージの%absorb_to_damage%%%を敵に反射するようになる。
 
 DOTA_Tooltip_ability_abaddon_aphotic_shield_damage_absorb: |-
   ダメージバリア:
 
+DOTA_Tooltip_ability_abaddon_aphotic_shield_absorb_damage_aoe: |-
+  反射ダメージ範囲:
+
 DOTA_Tooltip_ability_abaddon_aphotic_shield_Note0: |-
   バリアがダメージ吸収もしくは時間切れで破壊された時は、必ず爆発のダメージが最大になる。
+
+DOTA_Tooltip_ability_abaddon_withering_mist: |-
+  Withering Mist
+
+DOTA_Tooltip_ability_abaddon_withering_mist_Description: |-
+  敵にダメージを与えると、%duration%秒間の回復阻害を適用する。敵の体力が少ないほどこの回復阻害の効果は強力になる。最大体力のとき%min_heal_reduction_pct%%%の最小効果を与え、体力がゼロに近づくほど最大効果となる。<br><br>アイテムからのダメージでは発動しない。
+
+DOTA_Tooltip_ability_abaddon_withering_mist_max_heal_reduction_pct: |-
+  %最大体力回復阻害:
+
+DOTA_Tooltip_ability_abaddon_frostmourne_curse_duration: |-
+  効果時間:
+
+DOTA_Tooltip_ability_abaddon_frostmourne_curse_slow: |-
+  %スロー:
+
+DOTA_Tooltip_ability_abaddon_frostmourne_curse_dps: |-
+  毎秒ダメージ:
+
+DOTA_Tooltip_ability_abaddon_frostmourne_curse_attack_speed: |-
+  攻撃速度:
+
+DOTA_Tooltip_ability_abaddon_borrowed_time_Description: |-
+  発動時、Abaddonに与えられる全てのダメージが回復となる。ほとんどのデバフが取り除かれる。このスキルがクールダウン中ではない場合、体力が%hp_threshold%を下回った時に自動的に発動する。
+
+  ディスペルタイプ:強化ディスペル
+
+DOTA_Tooltip_ability_abaddon_borrowed_time_hp_threshold: |-
+  発動する体力の閾値:
+
+DOTA_Tooltip_ability_abaddon_borrowed_time_Note2: |-
+  ブレイクすると、Borrowed Timeの自動発動が無効になる。
+
+DOTA_Tooltip_modifier_abaddon_mist_coil_effect: |-
+  Mist Coil
+
+DOTA_Tooltip_modifier_abaddon_mist_coil_effect_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%変動している。
+
+DOTA_Tooltip_modifier_abaddon_frostmourne_debuff_bonus_Description: |-
+  持続ダメージと%fMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%のスローを受けている。攻撃してきているユニットはボーナス攻撃速度を得ている。
 
 DOTA_Tooltip_modifier_abaddon_borrowed_time_immolate_damage: |-
   Avernal Immolation
@@ -18853,11 +19049,73 @@ DOTA_Tooltip_modifier_abaddon_borrowed_time_immolate_damage: |-
 DOTA_Tooltip_modifier_abaddon_borrowed_time_immolate_damage_Description: |-
   Borrowed Time効果中、持続ダメージを受け、また与える。
 
+DOTA_Tooltip_modifier_abaddon_withering_mist_debuff: |-
+  Withering Mist
+
+DOTA_Tooltip_modifier_abaddon_withering_mist_debuff_Description: |-
+  回復が%dMODIFIER_PROPERTY_RESTORATION_AMPLIFICATION%%%阻害されている。
+
+DOTA_Tooltip_facet_abaddon_mephitic_shroud: |-
+  Mephitic Shroud
+
+DOTA_Tooltip_facet_abaddon_mephitic_shroud_Description: |-
+  Aphotic Shieldはより多くのダメージを吸収するようになり、爆発しない代わりにダメージを受けるたびに反射するようになる。
+
+DOTA_Tooltip_facet_abaddon_mists_of_fate: |-
+  Malignant Mist
+
+DOTA_Tooltip_facet_abaddon_mists_of_fate_Description: |-
+  Mist Coilは{s:bonus_damage_percentage_on_perform_attack}%の攻撃ダメージとアイテムやアビリティのアタックモディファイアも与えるようになる。敵を対象としたときの自己ダメージも増加する。
+
 DOTA_Tooltip_ability_elder_titan_echo_stomp_abilitydraft_note: |-
   Echo Stompは、Astral Spiritが召喚されているかどうかに関わらず、物理ダメージと魔法ダメージの両方を与える。
 
 DOTA_Tooltip_ability_elder_titan_echo_stomp_AbilityCooldown: |-
   クールダウン:
+
+DOTA_Tooltip_ability_elder_titan_ancestral_spirit_Description: |-
+  前方へAstral Spiritを送り込み、通り道にいる敵ユニットにダメージを与える。Astral SpiritがElder Titanの元に戻った際、通過したユニット数に応じたボーナスダメージと移動速度を得る。
+
+  Astral Spiritは、Echo Stomp、Return Spirit、Natural Orderのスキルが使用可能。
+
+DOTA_Tooltip_ability_elder_titan_ancestral_spirit_scepter_description: |-
+  Astral Spiritが自身の元へ戻ってきたとき、Spiritが接触した敵ヒーローごとに%scepter_magic_immune_per_hero%秒間のデバフ無効と%immunity_resist%%%魔法耐性を得るようになる。
+
+DOTA_Tooltip_ability_elder_titan_ancestral_spirit_damage_creeps: |-
+  ボーナスダメージ(クリープ):
+
+DOTA_Tooltip_ability_elder_titan_tip_the_scales: |-
+  Tip the Scales
+
+DOTA_Tooltip_ability_elder_titan_tip_the_scales_Description: |-
+  Glyph of FortificationかRoshan's Bannerの効果を受けている全ての味方のクリープと建造物は%damage_bonus%%%のボーナスダメージを与える。
+
+DOTA_Tooltip_Facet_elder_titan_deconstruction: |-
+  Deconstruction
+
+DOTA_Tooltip_Facet_elder_titan_deconstruction_Description: |-
+  Natural Orderは魔法耐性とアーマーを時間経過で吸収するようになる。
+
+DOTA_Tooltip_ability_elder_titan_momentum: |-
+  Momentum
+
+DOTA_Tooltip_ability_elder_titan_momentum_Description: |-
+  Elder Titanはボーナス移動速度の割合と同じだけのアーマーを得る。
+
+DOTA_Tooltip_ability_elder_titan_momentum_Note0: |-
+  ボーナス移動速度とは基本移動速度から超過している移動速度を指す。
+
+DOTA_Tooltip_ability_elder_titan_momentum_Note1: |-
+  MomentumはElder Titanの移動速度がスローなどで基本移動速度を下回ってもアーマーを低下させない。
+
+DOTA_Tooltip_ability_elder_titan_momentum_armor_from_movespeed: |-
+  %アーマー化ボーナス移動速度:
+
+DOTA_Tooltip_modifier_elder_titan_momentum: |-
+  Momentum
+
+DOTA_Tooltip_modifier_elder_titan_momentum_Description: |-
+  アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%増加している。
 
 DOTA_Tooltip_ability_elder_titan_move_spirit: |-
   Move Astral Spirit
@@ -18867,6 +19125,9 @@ DOTA_Tooltip_ability_elder_titan_move_spirit_Description: |-
 
 DOTA_Tooltip_ability_elder_titan_natural_order_Description: |-
   全ての元素を基礎レベルまで退化させ、敵ユニットの基本アーマーと魔法耐性を減少させる。アーマー減少の効果は本体の周りに発生しており、魔法耐性減少の効果はAstral Spiritの周りに発生する。
+
+DOTA_Tooltip_ability_elder_titan_natural_order_Facet_elder_titan_deconstruction: |-
+  敵ヒーローがNatural Orderの効果を受けている間、%tick_rate%秒毎にアーマーが%armor_per_tick%、魔法耐性が%magic_resistance_per_tick%%%減少する。最大%max_stacks%までスタックする。
 
 DOTA_Tooltip_ability_elder_titan_natural_order_Note0: |-
   Astral Spiritがいない場合、アーマーと魔法耐性減少効果は両方Elder Titanの周りに発生する。
@@ -18880,6 +19141,9 @@ DOTA_Tooltip_ability_elder_titan_natural_order_magic_resistance_pct: |-
 DOTA_Tooltip_ability_elder_titan_natural_order_spirit_Note0: |-
   Astral Spiritがいない場合、アーマーと魔法耐性減少効果は両方Elder Titanの周りに発生する。
 
+DOTA_Tooltip_ability_elder_titan_natural_order_spirit_Note1: |-
+  ブレイクするとアーマー減少オーラを無効にする。
+
 DOTA_Tooltip_ability_elder_titan_natural_order_spirit_Description: |-
   全ての元素を基礎レベルまで退化させ、敵ユニットの基本アーマーと魔法耐性を減少させる。アーマー減少の効果は自身の周りに発生しており、魔法耐性減少の効果はAstral Spiritの周りに発生する。
 
@@ -18892,11 +19156,20 @@ DOTA_Tooltip_ability_elder_titan_natural_order_spirit_magic_resistance_pct: |-
 DOTA_Tooltip_ability_elder_titan_natural_order_abilitydraft_note: |-
   魔法耐性減少はAstral Spiritが歩いているときのみ適用される。
 
+DOTA_Tooltip_ability_elder_titan_earth_splitter_Description: |-
+  Elder Titanの前方にギザギザの裂け目を生じさせる。詠唱から3秒後、裂け目が破裂し、移動速度減少と、そのユニットの最大体力に応じたダメージを与える。与えるダメージの半分は魔法ダメージであり、残りの半分は物理ダメージである。
+
+DOTA_Tooltip_ability_elder_titan_earth_splitter_damage_pct: |-
+  %最大体力に対するダメージ:
+
 DOTA_Tooltip_ability_elder_titan_earth_splitter_slow_pct: |-
   %移動速度減少:
 
 DOTA_Tooltip_modifier_elder_titan_echo_stomp_magic_immune_description: |-
   デバフ無効を得ている
+
+DOTA_Tooltip_modifier_elder_titan_ancestral_spirit_buff_Description: |-
+  %dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE%のボーナスダメージを得ている。
 
 DOTA_Tooltip_modifier_elder_titan_natural_order_armor: |-
   Natural Orderによるアーマー減少
@@ -18910,20 +19183,151 @@ DOTA_Tooltip_modifier_elder_titan_natural_order_magic_resistance: |-
 DOTA_Tooltip_modifier_elder_titan_natural_order_magic_resistance_Description: |-
   魔法耐性を%dMODIFIER_PROPERTY_TOOLTIP%%%減少させている。
 
+DOTA_Tooltip_modifier_elder_titan_natural_order_armor_facet_elder_titan_deconstruction: |-
+  ベースアーマーが%dMODIFIER_PROPERTY_TOOLTIP%%%減少し、更にアーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%減少している。
+
+DOTA_Tooltip_modifier_elder_titan_natural_order_magic_resistance_facet_elder_titan_deconstruction: |-
+  基礎魔法耐性が%dMODIFIER_PROPERTY_TOOLTIP%%%減少し、更に魔法耐性が%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%減少している。
+
+DOTA_Tooltip_modifier_elder_titan_tip_the_scales_effect: |-
+  Tip the Scales
+
+DOTA_Tooltip_modifier_elder_titan_tip_the_scales_effect_Description: |-
+  Tip of Scales発動中。%dMODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE%%%多くダメージを与える。
+
 DOTA_Tooltip_modifier_elder_titan_earth_splitter_Description: |-
   %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%の移動速度減少を受けている。
+
+DOTA_Tooltip_modifier_elder_titan_fundamental_fury: |-
+  Fundamental Fury
+
+DOTA_Tooltip_modifier_elder_titan_fundamental_fury_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%と、アーマーが%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%増加している。
+
+DOTA_Tooltip_ability_legion_commander_overwhelming_odds_Description: |-
+  敵の数を逆手に取り、周囲のすべての敵に%movement_slow%%%のスローを%slow_duration%秒間と、ダメージを与える。ダメージは周囲にいる敵ユニットやヒーローの数に応じて増加し、Legion Commanderにボーナス攻撃速度も与える。
+
+DOTA_Tooltip_ability_legion_commander_overwhelming_odds_shard_description: |-
+  Overwhelming Oddsの効果範囲が広くなり、敵に与えたダメージに応じた全ダメージバリアも付与するようになる。
+
+DOTA_Tooltip_ability_legion_commander_overwhelming_odds_duel_radius_bonus: |-
+  デュエル中のボーナス範囲:
 
 DOTA_Tooltip_ability_legion_commander_overwhelming_odds_damage: |-
   基本ダメージ:
 
+DOTA_Tooltip_ability_legion_commander_overwhelming_odds_bonus_armor_creeps: |-
+  クリープ毎アーマー:
+
+DOTA_Tooltip_ability_legion_commander_overwhelming_odds_bonus_armor_heroes: |-
+  ヒーロー毎アーマー:
+
+DOTA_Tooltip_ability_legion_commander_overwhelming_odds_duration: |-
+  効果時間:
+
 DOTA_Tooltip_ability_legion_commander_overwhelming_odds_bonus_attack_speed: |-
   ボーナス攻撃速度:
+
+DOTA_Tooltip_ability_legion_commander_overwhelming_odds_shield_per_damage_pct: |-
+  %バリア化ダメージ:
+
+DOTA_Tooltip_ability_legion_commander_overwhelming_odds_shield_duration: |-
+  バリア効果時間:
+
+DOTA_Tooltip_ability_legion_commander_press_the_attack_Description: |-
+  対象とした味方ユニットのデバフと状態異常を取り除き、ボーナス移動速度と体力回復を短い時間付与する。
+
+  ディスペルタイプ:強化ディスペル
 
 DOTA_Tooltip_ability_legion_commander_press_the_attack_move_speed: |-
   %ボーナス移動速度:
 
+DOTA_Tooltip_ability_legion_commander_press_the_attack_hp_regen: |-
+  体力自然回復:
+
+DOTA_Tooltip_ability_legion_commander_press_the_attack_scepter_Description: |-
+  増加する移動速度を増やし、範囲%radius%の範囲アビリティにする。使用時にLegion Commander自身に対しては必ず発動する。
+
+DOTA_Tooltip_ability_legion_commander_moment_of_courage_Description: |-
+  一定回数攻撃を受けるたびに、Legion Commanderは攻撃中の対象にライフスティール付きのカウンター攻撃をする。
+
+DOTA_Tooltip_ability_legion_commander_moment_of_courage_Note0: |-
+  このライフスティールは攻撃を受けたときにだけ発生する。
+
+DOTA_Tooltip_ability_legion_commander_moment_of_courage_trigger_attacks: |-
+  発動攻撃数:
+
+DOTA_Tooltip_ability_legion_commander_moment_of_courage_hp_leech_percent: |-
+  %ライフスティール:
+
+DOTA_Tooltip_ability_legion_commander_moment_of_courage_crit_mult: |-
+  %クリティカルダメージ:
+
+DOTA_Tooltip_modifier_legion_commander_intimidate_slow: |-
+  Overwhelming Odds
+
+DOTA_Tooltip_modifier_legion_commander_intimidate_slow_Description: |-
+  移動速度が低下している。
+
+DOTA_Tooltip_modifier_legion_commander_moment_of_courage: |-
+  Moment of Courage
+
+DOTA_Tooltip_modifier_legion_commander_moment_of_courage_Description: |-
+  カウンター攻撃の準備をしている。
+
+DOTA_Tooltip_ability_legion_commander_duel_Description: |-
+  Legion Commanderと対象となった敵ヒーローは強制的に短い時間互いを攻撃しあう。 両者ともにアイテムを使用することはできず、敵ヒーローはアビリティも使用することもできない。どちらか一方がその効果時間中に死亡した場合、勝ったヒーローは永続的にボーナスダメージを得る。
+
+DOTA_Tooltip_ability_legion_commander_duel_assist_reward_damage: |-
+  アシストボーナスダメージ:
+
+DOTA_Tooltip_ability_legion_commander_duel_scepter_Description: |-
+  Legion CommanderがDuelに勝利したとき、Press the Attackが周囲に自動発動するようになる。
+
+DOTA_Tooltip_modifier_legion_commander_overwhelming_odds_Description: |-
+  %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%のボーナス攻撃速度を得ている。
+
+DOTA_Tooltip_modifier_legion_commander_press_the_attack_Description: |-
+  移動速度が%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%、体力自然回復が%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%増加している。
+
 DOTA_Tooltip_modifier_legion_commander_press_the_attack_immunity: |-
   Press the Attack
+
+DOTA_Tooltip_modifier_legion_commander_press_the_attack_immunity_Description: |-
+  デバフ無効。受ける魔法ダメージが減少している。反射ダメージを無効化している。
+
+DOTA_Tooltip_modifier_legion_commander_overwhelming_odds_shield: |-
+  Stonehall Plate
+
+DOTA_Tooltip_modifier_legion_commander_overwhelming_odds_shield_Description: |-
+  Overwhelming Oddsがもたらした全ダメージバリア。
+
+DOTA_Tooltip_modifier_legion_commander_outfight_them_buff: |-
+  Outfight Them!
+
+DOTA_Tooltip_modifier_legion_commander_outfight_them_buff_Description: |-
+  Legion Commanderの周囲でスペルを発動したので、%dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%ボーナスアーマーを得ている。
+
+DOTA_Tooltip_Facet_legion_commander_stonehall_plate: |-
+  Stonehall Plate
+
+DOTA_Tooltip_Facet_legion_commander_spoils_of_war: |-
+  Spoils of War
+
+DOTA_Tooltip_Facet_legion_commander_spoils_of_war_Description: |-
+  Duelに勝利した時、そのDuelの敗北者にダメージを与えたユニットは少量で永続的なダメージボーナスを得る。Legion CommanderがDuelに勝利した場合、アシストした味方に自動でPress the Attackを発動する。
+
+DOTA_Tooltip_Facet_legion_commander_stonehall_plate_Description: |-
+  Overwhelming Oddsは敵ヒーローに与えたダメージに応じて全ダメージを吸収するバリアをもたらすようになる。
+
+DOTA_Tooltip_ability_legion_commander_outfight_them: |-
+  Outfight Them!
+
+DOTA_Tooltip_ability_legion_commander_outfight_them_Description: |-
+  Legion Commanderか、その周囲%radius%以内の味方ヒーローがアビリティを発動するたびに、ボーナスアーマーを%duration%秒間獲得する。他の味方は%ally_factor%%%分の効果を得られる。  このボーナスは独立してスタックする。
+
+DOTA_Tooltip_ability_legion_commander_outfight_them_armor: |-
+  アーマー:
 
 DOTA_Tooltip_ability_ember_spirit_searing_chains_damage_per_second: |-
   秒間ダメージ:
@@ -18937,11 +19341,26 @@ DOTA_Tooltip_ability_ember_spirit_searing_chains_Note1: |-
 DOTA_Tooltip_ability_ember_spirit_sleight_of_fist_Description: |-
   猛烈なスピードで辺りを駆け回り範囲内の敵を攻撃する。攻撃後は元の場所に戻る。 ヒーローに対してはボーナスダメージを与える。
 
+DOTA_Tooltip_ability_ember_spirit_sleight_of_fist_Facet_ember_spirit_double_impact: |-
+  Sleight of Fistを%min_enemies_for_double_sleight%人以上の敵に対して発動すると、Ember Spiritに一番近い敵が2回攻撃を受ける。2回目の攻撃ダメージは%second_attack_damage_penalty%%%減少する。
+
+DOTA_Tooltip_ability_ember_spirit_sleight_of_fist_attack_interval: |-
+  攻撃間隔:
+
+DOTA_Tooltip_ability_ember_spirit_sleight_of_fist_attack_effectiveness: |-
+  %アイテム効力:
+
 DOTA_Tooltip_ability_ember_spirit_sleight_of_fist_Note0: |-
   スペルを詠唱した瞬間に対象が確定する。
 
 DOTA_Tooltip_ability_ember_spirit_sleight_of_fist_Note1: |-
   %attack_interval%秒ごとにそれぞれの対象に対して通常攻撃を行う。
+
+DOTA_Tooltip_ability_ember_spirit_flame_guard_Description: |-
+  自身を炎の輪で囲み、魔法ダメージを割合で軽減して消費する。更に、この効果が継続している間、周囲の敵に毎秒ダメージを与える。
+
+DOTA_Tooltip_ability_ember_spirit_flame_guard_radius: |-
+  範囲:
 
 DOTA_Tooltip_ability_ember_spirit_flame_guard_absorb_amount: |-
   魔法ダメージバリア:
@@ -18949,11 +19368,47 @@ DOTA_Tooltip_ability_ember_spirit_flame_guard_absorb_amount: |-
 DOTA_Tooltip_ability_ember_spirit_flame_guard_shield_pct_absorb: |-
   %吸収割合:
 
+DOTA_Tooltip_ability_ember_spirit_flame_guard_damage_per_second: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_ember_spirit_flame_guard_Note0: |-
+  魔法ダメージ吸収は、いかなる魔法ダメージ減少よりも先に計算される。
+
+DOTA_Tooltip_ability_ember_spirit_flame_guard_Note1: |-
+  持続ダメージは範囲外に出ても%linger_duration%秒残る。
+
+DOTA_Tooltip_ability_ember_spirit_immolation: |-
+  Immolation
+
+DOTA_Tooltip_ability_ember_spirit_immolation_Description: |-
+  Ember Spiritは常に燃え盛っており、周囲の全ての敵に毎秒ダメージを与え続ける。
+
+DOTA_Tooltip_ability_ember_spirit_immolation_Note0: |-
+  ブレイクしてもシャードによるFire RemnantからのImmolationを無効にしない。
+
+DOTA_Tooltip_ability_ember_spirit_immolation_shard_Description: |-
+  Fire Remnantから現在のレベルのImmolationが発動し、持続ダメージと範囲を増加させる。
+
+DOTA_Tooltip_ability_ember_spirit_immolation_radius: |-
+  範囲:
+
+DOTA_Tooltip_ability_ember_spirit_immolation_damage: |-
+  秒間ダメージ
+
+DOTA_Tooltip_ability_ember_spirit_activate_fire_remnant_Description: |-
+  移動する先のFire Remnantを選択する。
+
 DOTA_Tooltip_ability_ember_spirit_fire_remnant_Description: |-
   Fire Remnantを指定した地点に自身の%speed_multiplier%%%の速度で放つ。Activate Fire Remnantを使用することで、現在出現しているすべてのFire Remnantに飛び、破壊して範囲内にダメージを与え、その後最も近いRemnantに移動する。Ember Spiritは指定した地点に最も近いRemnantに着地する。
 
+DOTA_Tooltip_ability_ember_spirit_fire_remnant_shard_description: |-
+  Ember Spiritの近くで敵ヒーローが死んだ場合、Fire Remnantのチャージが回復するようになる。さらにEmber Spiritが死んだとき、その場所にFire Remnantを残すようになる。
+
 DOTA_Tooltip_ability_ember_spirit_fire_remnant_scepter_description: |-
   キャスト範囲、Remnantの初速度、最大チャージ数が増加する。
+
+DOTA_Tooltip_ability_ember_spirit_fire_remnant_duration: |-
+  持続時間:
 
 DOTA_Tooltip_ability_ember_spirit_fire_remnant_scepter_max_charges: |-
   最大チャージ数:
@@ -18964,8 +19419,47 @@ DOTA_Tooltip_ability_ember_spirit_fire_remnant_scepter_range: |-
 DOTA_Tooltip_ability_ember_spirit_fire_remnant_scepter_speed_multiplier: |-
   移動速度倍率:
 
+DOTA_Tooltip_ability_ember_spirit_fire_remnant_Note0: |-
+  チャージ数3からスタートする(最大数)。
+
 DOTA_Tooltip_ability_ember_spirit_fire_remnant_shard_charge_radius: |-
   チャージ範囲:
+
+DOTA_Tooltip_modifier_ember_spirit_flame_guard_Description: |-
+  範囲内の敵に魔法ダメージを与えている。
+
+DOTA_Tooltip_modifier_ember_spirit_flame_guard_debuff: |-
+  Flame Guard
+
+DOTA_Tooltip_modifier_ember_spirit_flame_guard_debuff_Description: |-
+  Flame Guardによって燃えている。
+
+DOTA_Tooltip_modifier_ember_spirit_immolation_debuff: |-
+  Immolation
+
+DOTA_Tooltip_modifier_ember_spirit_immolation_debuff_Description: |-
+  Ember Spiritの近くにいるので燃やされ続けている。
+
+DOTA_Tooltip_Facet_ember_spirit_double_impact: |-
+  Double Impact
+
+DOTA_Tooltip_Facet_ember_spirit_double_impact_Description: |-
+  Sleight of Fistは1体の敵に対して追加で1回多く攻撃する。
+
+DOTA_Tooltip_Facet_ember_spirit_chain_gang: |-
+  Chain Gang
+
+DOTA_Tooltip_Facet_ember_spirit_chain_gang_Description: |-
+  Searing Chainsが2体多くの敵に発動する。Searing Chainsがキャストされたとき、Fire Remnantも同時にキャストする。
+
+DOTA_Tooltip_ability_earth_spirit_boulder_smash_Description: |-
+  Earth Spiritが向いている方向に、味方もしくは敵を吹っ飛ばす。ある地点を指定していた場合、 範囲%remnant_smash_radius_tooltip%以内にいる一番近いユニット (Stone Remnantが優先される) を吹っ飛ばす。吹っ飛ばされている最中のユニットまたはRemnantは当たった敵にダメージを与える。 敵がStone Remnantに当たった場合、スロー効果を受ける。Stone Remnantは他のユニットよりも遠くに吹っ飛ぶ。
+
+DOTA_Tooltip_ability_earth_spirit_boulder_smash_abilitydraft_note: |-
+  MagnetizeでStone Remnantを使うにはStone Remnantもドラフトする必要がある。
+
+DOTA_Tooltip_ability_earth_spirit_rolling_boulder_Description: |-
+  自身を丸石化させ、%delay%秒の遅延の後指定した方向に転がっていく。当たった敵に(%damage% + %damage_str%%% x STR)ダメージとスタンを与える。敵ヒーローか自身がスタンを受けるとその場に止まる。転がっている最中、Stone Remnantを轢いた場合、より速く、より遠くに転がることができ、当たった敵をより長い時間スタンさせる。
 
 DOTA_Tooltip_ability_earth_spirit_rolling_boulder_rock_distance_multiplier: |-
   距離倍数 (Remnant):
