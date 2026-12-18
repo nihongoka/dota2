@@ -458,43 +458,43 @@ DOTA_DarkCarnival_RoundInfoIntroduction: |-
   イントロ
 
 DarkCarnival_RoundName_Stage1_1: |-
-  舞台1-1
+  演目1-1
 
 DarkCarnival_RoundName_Stage1_2: |-
-  舞台1-2
+  演目1-2
 
 DarkCarnival_RoundName_Stage1_3: |-
-  舞台1-3
+  演目1-3
 
 DarkCarnival_RoundName_Stage1_Finale: |-
-  舞台1: フィナーレ
+  演目1: フィナーレ
 
 DarkCarnival_RoundName_Sideshow1: |-
   サイドショー1
 
 DarkCarnival_RoundName_Stage2_1: |-
-  舞台2-1
+  演目2-1
 
 DarkCarnival_RoundName_Stage2_2: |-
-  舞台2-2
+  演目2-2
 
 DarkCarnival_RoundName_Stage2_3: |-
-  舞台2-3
+  演目2-3
 
 DarkCarnival_RoundName_Stage2_Finale: |-
-  舞台2: フィナーレ
+  演目2: フィナーレ
 
 DarkCarnival_RoundName_Sideshow2: |-
   サイドショー2
 
 DarkCarnival_RoundName_Stage3_1: |-
-  舞台3-1
+  演目3-1
 
 DarkCarnival_RoundName_Stage3_2: |-
-  舞台3-2
+  演目3-2
 
 DarkCarnival_RoundName_Stage3_3: |-
-  舞台3-3
+  演目3-3
 
 DarkCarnival_RoundName_GrandFinale: |-
   グランドフィナーレ
@@ -524,7 +524,7 @@ DOTA_DarkCarnival_BonusTotal: |-
   合計ボーナス
 
 DOTA_DarkCarnival_RoundTotalGold: |-
-  舞台合計
+  演目合計
 
 DOTA_DarkCarnival_CogsTooltip: |-
   Cogsを集めて次回以降のプレイに備えよう
@@ -837,3 +837,114 @@ DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_MANA_BONUS: 
 
 DarkCarnival_InventoryAugmentViewer_EldritchTotal_MODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE: |-
   最大マナ
+DarkCarnival_Ping_BackstageTimeLeft: '舞台裏の残り時間: {s:time_left}'
+"npc_dota_dark_carnival_funhouse_event_npc_funhouse_shopkeeper:n": Bristlebackオートマトン
+"DarkCarnival_EliteName_Gregori:n": Gregori
+"DarkCarnival_EliteName_Maudin:n": Maudin
+DarkCarnival_ItemRarity_Divine: ディバイン
+DarkCarnival_ItemRarity_Eldritch: エルドリッチ
+DarkCarnival_Tooltip_BuildsInto: 'クラフト先:'
+DarkCarnival_Tooltip_BuiltFrom: '素材:'
+DarkCarnival_Tooltip_Antique: アンティーク
+DarkCarnival_Tooltip_UnknownAntique: 出会ってないアンティークアイテム
+DarkCarnival_Tooltip_NewSouvenir: まだこのスーベニアを獲得したことがない
+DarkCarnival_AugmentDetails_EldritchRarityPrefix: <span class='EldritchRarityPrefix'>エルドリッチ</span>
+npc_dota_dark_carnival_rescue_prison: 檻
+"npc_dota_dark_carnival_defend_vip:n": Pogo
+"npc_dota_dark_carnival_escort_vip:n": Pogo
+DarkCarnival_EventRound_HowToScore: スコアの獲得方法
+DarkCarnival_EventRound_SharedGold: 獲得したゴールドは全員に分配される
+DarkCarnival_Scoreboard_Header_Lives: ライフ
+DarkCarnival_Scoreboard_Header_Souvenirs: スーベニア
+DarkCarnival_Scoreboard_RoundType_Normal: 戦闘演目
+DarkCarnival_Scoreboard_RoundType_Boss: ボス演目
+DarkCarnival_Scoreboard_RoundType_Side: サイドイベント
+DarkCarnival_Scoreboard_RoundType_FinalBoss: ラスボス
+DarkCarnival_EventRound_Item_Coin: コイン
+DarkCarnival_EventRound_Item_FirstPlace: 1位 (同点なら分配)
+DarkCarnival_EventRound_FirstPlaceBonus: 1位ボーナス
+DarkCarnival_Event_UnicycleRace_GoldCoins: コイン獲得数
+DarkCarnival_Event_UnicycleRace_LapsCompleted: 周回数
+DarkCarnival_Event_UnicycleRace_Item_Lap: 1周
+DarkCarnival_Event_UnicycleRace_Objective: 一輪車を乗りこなして周回し、コインも集めよう。バナナは避けて。
+DarkCarnival_Event_PlayerBattle_GoldClaimed: ゴールド獲得量
+DarkCarnival_Event_PlayerBattle_Objective: 時間切れまで戦え。
+DarkCarnival_Event_PlayerBattle_Item_Damage: 100ダメージ
+DarkCarnival_Event_TightRope_LivesLeftBonus: ライフ残り
+DarkCarnival_Event_TightRope_GoldCoins: コイン獲得数
+DarkCarnival_Event_TightRope_Objective: 落ちずにロープをわたりきれ。
+DarkCarnival_Event_TightRope_Item_Life: 残りライフ (合計3)
+DarkCarnival_Event_RollingGlobe_GoldCoins: コイン獲得数
+DarkCarnival_Event_RollingGlobe_Objective: コインは拾え、爆弾は避けろ、突風にも気をつけろ
+DarkCarnival_Event_HeroCannonball_NormalTargets: 的ヒット数
+DarkCarnival_Event_HeroCannonball_GoldenTargets: 金の的ヒット数
+DarkCarnival_Event_HeroCannonball_RedTargets: 赤い的ヒット数
+DarkCarnival_Event_HeroCannonball_Objective: 大砲から自分を発射して的をねらえ。赤いのは避けろ。
+DarkCarnival_Event_HeroCannonball_Item_Normal: 的
+DarkCarnival_Event_HeroCannonball_Item_Golden: 金の的
+DarkCarnival_Event_HeroCannonball_Item_Red: 赤い的
+DarkCarnival_Event_MysteryBox_GoldCoins: コイン獲得数
+"DarkCarnival_EliteName_Ironbray:n": Ironbray
+"DarkCarnival_EliteName_Halloway:n": Halloway
+"DarkCarnival_EliteSurname_Despicable:f": '{noun, gender, other{the Despicable}}'
+"DarkCarnival_EliteSurname_Haunted:f": '{noun, gender, other{the Haunted}}'
+"DarkCarnival_EliteSurname_Sinister:f": '{noun, gender, other{the Sinister}}'
+"DarkCarnival_EliteSurname_Vengeful:f": '{noun, gender, other{the Vengeful}}'
+"DarkCarnival_EliteSurname_Hateful:f": '{noun, gender, other{the Hateful}}'
+"DarkCarnival_EliteSurname_Conniving:f": '{noun, gender, other{the Conniving}}'
+"DarkCarnival_EliteSurname_Adamant:f": '{noun, gender, other{the Adamant}}'
+"DarkCarnival_EliteSurname_Passionate:f": '{noun, gender, other{the Passionate}}'
+"DarkCarnival_EliteSurname_Curious:f": '{noun, gender, other{the Curious}}'
+"DarkCarnival_EliteSurname_Doomed:f": '{noun, gender, other{the Doomed}}'
+"DarkCarnival_EliteSurname_Foul:f": '{noun, gender, other{the Foul}}'
+"DarkCarnival_EliteSurname_Evil:f": '{noun, gender, other{the Evil}}'
+"DarkCarnival_EliteSurname_Lost:f": '{noun, gender, other{the Lost}}'
+"DarkCarnival_EliteSurname_Bold:f": '{noun, gender, other{the Bold}}'
+"DarkCarnival_EliteSurname_Cruel:f": '{noun, gender, other{the Cruel}}'
+DarkCarnival_EliteTitle_ExtraStrong: Deadly
+DarkCarnival_EliteTitle_ExtraFast: Quick
+DarkCarnival_EliteTitle_Shock: Shock
+DarkCarnival_EliteTitle_Burning: Burning
+DarkCarnival_EliteTitle_Freezing: Freezing
+DarkCarnival_EliteTitle_Meteoric: Meteoric
+DarkCarnival_EliteTitle_Flicker: Flickering
+DarkCarnival_EliteTitle_Bulwark: Bulwark
+DarkCarnival_EliteTitle_Shell: Shell
+DarkCarnival_EliteTitle_Swarm: Swarm
+DarkCarnival_EliteTitle_Disable: Disabling
+DarkCarnival_EliteTitle_Frenzy: Frenzied
+DarkCarnival_EliteTitle_Revival: Reviving
+DarkCarnival_EliteTitle_Decay: Decaying
+DarkCarnival_EliteTitle_Glimmer: Glimmering
+DarkCarnival_EliteTitle_Clumsy: Clumsy
+DarkCarnival_EliteTitle_Explosive: Explosive
+DarkCarnival_EliteTitle_Drunk: Drunk
+DarkCarnival_EliteTitle_Stone: Petrifying
+DarkCarnival_EliteTitle_Unstable: Unstable
+"DarkCarnival_EliteName_Fenwick:n": Fenwick
+"DarkCarnival_EliteName_Marrowgast:n": Marrowgast
+"DarkCarnival_EliteName_Duskwither:n": Duskwither
+"DarkCarnival_EliteName_Ashgrove:n": Ashgrove
+"DarkCarnival_EliteName_Pallisander:n": Pallisander
+"DarkCarnival_EliteName_Crowmantle:n": Crowmantle
+"DarkCarnival_EliteName_Vossberg:n": Vossberg
+"DarkCarnival_EliteName_Grimaldi:n": Grimaldi
+"DarkCarnival_EliteName_Blackvale:n": Blackvale
+"DarkCarnival_EliteName_Thornwood:n": Thornwood
+"DarkCarnival_EliteName_Alaric:n": Alaric
+"DarkCarnival_EliteName_Lysander:n": Lysander
+"DarkCarnival_EliteName_Henrietta:n": Henrietta
+"DarkCarnival_EliteName_Aurelia:n": Aurelia
+"DarkCarnival_EliteName_Johann:n": Johann
+"DarkCarnival_EliteName_Calvin:n": Calvin
+"DarkCarnival_EliteName_Madeline:n": Madeline
+"DarkCarnival_EliteName_Enzo:n": Enzo
+"DarkCarnival_EliteName_Bartholomew:n": Bartholomew
+"DarkCarnival_EliteName_Alfonze:n": Alfonze
+DarkCarnival_Event_MysteryBox_Item_BigCoin: ビッグコイン
+DarkCarnival_Event_MysteryBox_Item_SmallCoin: スモールコイン
+DarkCarnival_Event_MysteryBox_Objective: シャッフルされる箱の中身を覚えた後、3つ開けて中身を手に入れよう。
+DarkCarnival_MysteryBox_BoxBusy: この箱は開けることができない。
+DarkCarnival_MysteryBox_NoTriesLeft: もう回数が残ってない。
+starting_room: 最初の部屋
+combat_1_melee_clowns: Comedy Clubbers
