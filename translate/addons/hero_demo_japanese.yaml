@@ -360,3 +360,5 @@ Refresh_Title: |-
 
 JoinPermissions_Title: |-
   参加権限
+GiveMadstone_Button: + Madstone
+GiveMadstone_Tooltip: Madstoneのセットをヒーローに与える
