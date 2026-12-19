@@ -948,3 +948,151 @@ DarkCarnival_MysteryBox_BoxBusy: この箱は開けることができない。
 DarkCarnival_MysteryBox_NoTriesLeft: もう回数が残ってない。
 starting_room: 最初の部屋
 combat_1_melee_clowns: Comedy Clubbers
+combat_1_bubble_frogs: There's Bubble Brewing
+combat_1_cosmic_horrors: From Beyond the Big Top
+combat_2_ranged_clowns: Comedy Roast
+combat_2_stun_frogs: Ribbited in Place
+combat_2_cosmic_siphon: Lost Souls
+combat_3_giant_clowns: Mass Hysteria
+combat_3_frog_shaman: Hocus Croakus
+combat_3_cosmic_impale: Painstaking Performance
+combat_3_cosmic_tentacle_valley: Garden of the Cosmos
+combat_4_tidehunter_automaton: Anchor Management
+combat_4_pugna_automaton: Save Your Soul
+combat_4_life_stealer_automaton: Devils Inside
+combat_6_acrobat: Monkey See, Monkey Deux
+combat_6_submerge: Jump Scares
+combat_6_splitting_horrors: Multiplying Madness
+combat_7_pie_catapults: Die à la Mode
+combat_7_broodmother: Silk And Destroy
+combat_7_cosmic_ogre_seals: The Flop House
+combat_8_cosmic_tusks: Roll the Bones
+combat_8_jester_archers: Bow-zos
+combat_8_frog_mystics: Dark Ribbituals
+combat_9_lich_automaton: Rimes with Death
+combat_9_sven_automaton: Clockwork Cleaver
+combat_9_morphling_automaton: Liquid Metal
+combat_11_undying: Grave Mistake
+combat_11_snail_trebuchets: Shell Shock
+combat_12_clown_confluence: Mass Clownfusion
+combat_11_giga_frog: Pondemonium
+combat_12_gaolers: Jailhouse Croak
+combat_12_cosmic_voids: Killing Time
+combat_12_smash_bashy: Smashy and Bashy
+combat_1_slime_launchers: Slime Launchers
+combat_2_exploding_bugs: Crawl Space
+combat_3_nyx_bugs: Painstaking Performance
+combat_6_bug: Bug Encounter 6
+combat_7_bug: Bug Encounter 7
+combat_8_bug: Bug Encounter 8
+combat_11_bug: Bug Encounter 11
+combat_12_sandstinger: Sting Operation
+combat_11_primal_beast: Pride and Predators
+combat_13_holdout_stadium: Midway Massacre
+combat_15_cogliacci: The Puppet King
+combat_16_cogliacci_transformed: The Encore
+bonus_chicken: Cluckles
+bonus_unicycle_race: Unicycle Derby
+bonus_player_battle: Big Top Brawl
+bonus_tight_rope: Balance Act
+bonus_rolling_globe: Globetrotting
+bonus_hero_cannonball: Hero Cannonball
+bonus_mystery_box: Mystery Shuffle
+npc_dota_clown_melee_creep: Punchliners
+npc_dota_clown_melee_creep_resistant: Sideshow Clown
+npc_dota_ranged_clown: Crowdworker
+npc_dota_clown_melee_creep_medium: Wisecracker
+npc_dota_cogliacci_box_clown: Jerk-in-the-box
+npc_dota_cogliacci_summon_box: Casket
+npc_dota_giant_melee_clown: Buffoon
+npc_dota_lich_automaton: Construct of Ethreain
+npc_dota_tidehunter_automaton: Maelrawn's Fabrication
+npc_dota_sven_automaton: Rogue Replica
+npc_dota_dark_carnival_sven_automaton_warcry_orbit_shield: Shields of Svengeance
+npc_dota_axe_automaton: Mogul Mechanism
+"npc_dota_life_stealer_automaton:n": Toothy Toothums Mk2
+DarkCarnival_BossName_TeethyTeethums: Teethy Teethums Mk1
+npc_dota_pugna_automaton: Mechanical Messiah
+npc_dota_morphling_automaton: Elemental Mimictron
+npc_dota_pie_catapult: Tartillery
+npc_dota_snail_trebuchet: Flingsnot
+npc_dota_jester_archer: Bow-zo
+npc_dota_jester_jack_in_the_box: Jack in the Box
+npc_dota_exploding_mech_donkey: Exploding Jackass
+npc_dota_exploding_mech_donkey_large: Big Exploding Jackass
+npc_dota_exploding_mech_donkey_giga: Huge Exploding Jackass
+npc_dota_exploding_swarm_beetle: Exploding Beetle
+"npc_dota_toothy_toothums:n": Toothy Toothums Mk2
+npc_dota_ranged_clown_flamethrower: Roastmaster
+npc_dota_dark_carnival_whoopie_clown: Gasbag
+npc_dota_dark_carnival_shrine: シュライン
+npc_dota_dark_carnival_retrieval_object: クリスタル
+"npc_dota_boss_cogliacci:n": Cogliacci, The Puppet King
+npc_dota_cogliacci_weak_man_tonic_vessel: Weak Man Tonic
+"npc_dota_boss_aghanim:n": Aghanim, The Apex Mage
+npc_dota_boss_aghanim_crystal: Spell Shard
+npc_dota_creature_aghanim_minion: Shard Golem
+npc_dota_giga_melee_clown: Gutbuster
+npc_dota_giga_melee_frog: Bullfrog
+"npc_dota_cosmic_roshan:n": R'shan the Eternal
+npc_dota_dark_carnival_gaoler: Gaoler
+npc_dota_dark_carnival_gaoler_lamp: Gaoler's Lantern
+npc_dota_dark_carnival_naga_siren: Siren
+npc_dota_dark_carnival_undying_clown: Festering Jester
+npc_dota_dark_carnival_undying_clown_zombie: Groaner
+npc_dota_dark_carnival_undying_clown_tombstone: Groan Room
+npc_dota_dark_carnival_monkey_king: Pierrot Primate
+npc_dota_slime_launcher: Slime Launcher
+npc_dota_sandstinger: Sandstinger
+npc_dota_creature_primal_beast: Mane Attraction
+npc_dota_frog_melee_creep: Hoplite
+npc_dota_frog_melee_creep_medium: Croaker
+npc_dota_bug_melee_creep: Carapace Crawler
+npc_dota_bug_melee_creep_giant: Hulking Crawler
+npc_dota_bug_swarm_creep: Skitterbug
+npc_dota_dark_carnival_bubble_frog: Amphibimage
+npc_dota_dark_carnival_stun_frog: Bullwhip
+npc_dota_dark_carnival_frog_shaman: Polymorph Polliwog
+npc_dota_dark_carnival_submerge_frog: Murklurk
+"npc_dota_dark_carnival_death_prophet:n": Soultergeist
+"npc_dota_dark_carnival_nyx_assassin:n": Skewer Scarab
+npc_dota_dark_carnival_zealot_scarab: Chitin Crawler
+npc_dota_dark_carnival_cosmic_horror: Cosmic Horror
+npc_dota_dark_carnival_zealot_mound: Pupa Pod
+npc_dota_dark_carnival_cosmic_jelly: Blob Lobber
+npc_dota_dark_carnival_tormentor: トーメンター
+npc_dota_dark_carnival_splitting_horror_large: Bloated Horror
+npc_dota_dark_carnival_splitting_horror_medium: Engorged Horror
+npc_dota_dark_carnival_tendril_of_beyond: Tendril of Beyond
+npc_dota_dark_carnival_undead_ogre_seal: Putriped
+"npc_dota_dark_carnival_undead_tusk:n": Rolling Revenant
+"npc_dota_dark_carnival_faceless_void:n": The Time Out of Space
+npc_dota_dark_carnival_broodmother: Silk Spinner
+npc_dota_dark_carnival_broodmother_egg: Silk Sac
+npc_dota_dark_carnival_frog_mystic: Amphibimancer
+npc_dota_dark_carnival_smashy: Smashy
+npc_dota_dark_carnival_bashy: Bashy
+npc_dota_hawk_dc: Raptor
+"npc_dota_creature_bonus_chicken:n": Prize Hen
+npc_dota_crate: 箱
+DarkCarnival_Tarot_the_fool: 愚者
+DarkCarnival_Tarot_the_magician: 魔術師
+DarkCarnival_Tarot_the_high_priestess: 女教皇
+DarkCarnival_Tarot_the_empress: 女帝
+DarkCarnival_Tarot_the_emperor: 皇帝
+DarkCarnival_Tarot_the_heirophant: 法王
+DarkCarnival_Tarot_the_lovers: 恋人
+DarkCarnival_Tarot_the_chariot: 戦車
+DarkCarnival_Tarot_strength: 力
+DarkCarnival_Tarot_the_hermit: 隠者
+DarkCarnival_Tarot_wheel_of_fortune: 運命の輪
+DarkCarnival_Tarot_justice: 正義
+DarkCarnival_Tarot_the_hanged_man: 吊るされた男
+DarkCarnival_Tarot_death: 死神
+DarkCarnival_Tarot_temperance: 節制
+DarkCarnival_Tarot_the_devil: 悪魔
+DarkCarnival_Tarot_the_tower: 塔
+DarkCarnival_Tarot_the_star: 星
+DarkCarnival_Tarot_the_moon: 月
+DarkCarnival_Tarot_the_sun: 太陽
+DarkCarnival_Tarot_judgement: 審判
