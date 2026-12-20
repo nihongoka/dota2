@@ -2802,3 +2802,17 @@ DOTA_Tooltip_ability_item_witch_blade_Description: |-
 
 npc_dota_dark_carnival_morphling_venomancer_plague_ward: |-
   Plague Ward
+addon_game_name: Dark Carnival
+DOTA_Tooltip_modifier_dark_carnival_cogliacci_spotlight_darkness: 暗闇
+DOTA_Tooltip_modifier_dark_carnival_cogliacci_spotlight_darkness_Description: 視界が縮小している。スポットライトの外にいると持続ダメージを受けてしまう。Cogliacciが変身すると、スポットライトの外での回復、自然回復、ライフスティールも%dMODIFIER_PROPERTY_TOOLTIP%%%阻害される。
+DOTA_Tooltip_modifier_dark_carnival_tiny_grow: Grown
+DOTA_Tooltip_modifier_dark_carnival_tiny_grow_Description: 最大体力が%dMODIFIER_PROPERTY_TOOLTIP%%%増加しているが、移動速度が%dMODIFIER_PROPERTY_TOOLTIP2%減少している。
+DOTA_Tooltip_modifier_dark_carnival_tiny_shrink_Description: 移動速度が%dMODIFIER_PROPERTY_TOOLTIP2%増加しているが、最大体力が%dMODIFIER_PROPERTY_TOOLTIP%%%減少している。
+DOTA_Tooltip_modifier_dark_carnival_tiny_shrink: Shrunk
+DOTA_Tooltip_Ability_item_dark_carnival_affix_event_npc_tiny_grow: Grow
+DOTA_Tooltip_ability_item_dark_carnival_affix_event_npc_tiny_grow_Description: <b>+{s:bonus_health_pct}%</b>最大体力{s:boost_icon}<br><b>-{s:movement_speed_penalty}</b>移動速度{s:boost_icon}
+DOTA_Tooltip_Ability_item_dark_carnival_affix_event_npc_tiny_shrink: Shrink
+DOTA_Tooltip_ability_item_dark_carnival_affix_event_npc_tiny_shrink_Description: <b>+{s:bonus_movement_speed}</b>移動速度{s:boost_icon}<br><b>-{s:health_pct_penalty}%</b>最大体力{s:boost_icon}
+DOTA_Tooltip_Ability_item_dark_carnival_fragile_egg: Fragile Egg
+DOTA_Tooltip_ability_item_dark_carnival_fragile_egg_Description: '<h1>パッシブ: Fragile</h1>受けるすべての回復が%heal_suppression_pct%%%阻害される。死亡するとこの卵は割れてなくなってしまう。<br><br>次のボス戦クリアまで卵を守りきり、Eggmundのところまで運べば報酬を獲得できる。'
+DOTA_Tooltip_ability_item_dark_carnival_fragile_egg_heal_suppression_pct: '%回復阻害:'
