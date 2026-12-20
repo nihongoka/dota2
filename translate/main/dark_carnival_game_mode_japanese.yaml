@@ -1273,3 +1273,49 @@ DOTA_DarkCarnivalGameMode_AscensionModifier_Infinite: 勝利するたびに次�
 DOTA_DarkCarnivalGameMode_Ascension_Infinite_PartyDifficulty: 'パーティーの最高難易度: {d:party_level}'
 DOTA_DarkCarnivalGameMode_Ascension_Infinite_PartyDifficulty_Tooltip: Insanity難易度ではパーティーメンバーの中で最も低い難易度が適用される。
 DOTA_DarkCarnivalGameMode_ShowTutorial: チュートリアルを表示
+DOTA_DarkCarnival_EventGame_PlayMenu_BlessingsPartyBonus: Cogs獲得量+{d:party_bonus}%増加中
+DOTA_DarkCarnival_EventGame_PlayMenu_BlessingsPartyBonus_Tooltip_Title: フレンドとプレイ
+DOTA_DarkCarnival_EventGame_PlayMenu_BlessingsPartyBonus_Tooltip: パーティーメンバー1人につき5%のボーナスCogsを獲得できる。
+DOTA_Dark_Carnival_Blessings_Category_2: リソース
+DOTA_Dark_Carnival_Blessings_Category_3: パワー
+DOTA_Dark_Carnival_Blessings_Category_4: 割引
+DOTA_Dark_Carnival_Blessings_Category_5: 運
+DOTA_Dark_Carnival_Blessings_Category_6: 生存
+DOTA_DarkCarnivalBlessings_Currency_Tooltip: <b>Cogs</b><br><br>Cogs<img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" />を消費することで新しいヒーローをアンロックしたり、アップグレードのポイントを増やしたりできる。Midway of MadnessをプレイしてCogsを稼ごう。
+DOTA_DarkCarnivalBlessings_CurrencyPostgame_Tooltip: 'Cogs<img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" />を消費することで新しいヒーローをアンロックしたり、アップグレードのポイントを増やしたりできる!<br><br><b>Cogsの獲得方法<img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" /></b><br>ステージでスターを獲得: +{d:cogs_per_star}<br>Cogliacci/呪われたCogliacciを倒す: +{d:cogs_cogliacci}/{d:cogs_cursed_cogliacci}'
+DOTA_DarkCarnivalBlessings_CurrencyPostgame_Tooltip_SecretBossName: The Apex Mage
+DOTA_DarkCarnivalBlessings_CurrencyPostgame_Tooltip_SecretBoss: 倒せば+{d:cogs_secret_boss}
+DOTA_DarkCarnivalBlessings_CurrencyPostgame_Tooltip_Footer: Clown以降難易度が上がるに連れ+{f:0:cogs_ascension_bonus_pct}%(最大100%)<br>初めてクリアする難易度で+{d:cogs_ascension_unlock}<br>パーティーメンバー1人につき+{d:cogs_party_bonus_pct}%
+DOTA_DarkCarnivalBlessings_CurrencyPoints_Tooltip: Cogs<img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" />を消費して最大アップグレードポイントを増やせる。
+DOTA_DarkCarnivalBlessings_CouponCost: '消費ポイント: {d:instance_cost}'
+DOTA_DarkCarnivalBlessings_PtsHeader: '{d:pts} PTS'
+DOTA_DarkCarnivalBlessings_UpgradesHelp: プレイする前にポイントを使ってアップグレードをアンロックしよう!
+DOTA_DarkCarnivalBlessings_HeroSelectActionsHelp: プレイする前にポイントを使ってアップグレードを獲得したり装備をカスタムできる
+DOTA_DarkCarnivalBlessings_PtsRemaining: / {d:blessing_level} 残りアップグレードポイント
+DOTA_DarkCarnivalBlessings_IncreaseMaxHelp: '最大アップグレードポイントを獲得:'
+DOTA_DarkCarnivalBlessings_CurrentMax: '{d:blessing_level}'
+DOTA_DarkCarnivalBlessings_NextMax: '{d:blessing_level_next}'
+DOTA_DarkCarnivalBlessings_IncreaseMax: 獲得
+DOTA_DarkCarnivalBlessings_IncreaseMaxCostValue: ×{d:next_level_cost}
+DOTA_DarkCarnivalBlessings_MaxLevelReached: '最大アップグレードポイントに到達済み: {d:blessing_level}'
+DOTA_DarkCarnivalBlessings_TicketsAvailable: ×{d:fragments_owned}所持
+DOTA_DarkCarnivalBlessings_Tickets: ×{d:fragments_owned}
+DOTA_DarkCarnivalBlessings_CogsAvailable: 所持Cogs
+DOTA_DarkCarnivalBlessings_Reset_Tooltip: いつでもアップグレードをリセットして振り直すことができる。
+DOTA_DarkCarnivalBlessings_Ascension: 難易度
+DOTA_DarkCarnival_AscensionTooltip_Title: 難易度
+DOTA_DarkCarnival_AscensionTooltip_Subtitle: 解放済みの最高難易度
+DOTA_DarkCarnival_AscensionTooltip_Text1: Midway of MadnessでCogliacciを倒すと次の難易度が解放される。
+DOTA_DarkCarnival_AscensionTooltip_Text2: 難易度5レベルでCogliacciを倒して最大の報酬を獲得しよう。
+DOTA_DarkCarnival_AscensionTooltip_Text3: 難易度が上がるに連れ、敵の強さとエルドリッチの数が増え、次の難易度に引き継がれるユニークなバフを持つようになる。
+DOTA_DarkCarnivalBlessings_NoLastMatch: 最近プレイされたMidway of Madnessはない
+DOTA_DarkCarnivalBlessings_ViewHistory: 履歴を表示
+DOTA_DarkCarnivalBlessings_HeroUnlockCost: ({d:unlock_cost})
+DOTA_DarkCarnivalBlessings_UnlockHeroConfirmTitle: <img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" />x{d:unlock_cost}を支払って{s:hero_name}を解放しますか?
+DOTA_DarkCarnivalBlessings_UnlockHeroGeneral: <img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" /><b>x{d:unlock_cost}</b>でヒーローを解放
+DOTA_DarkCarnivalBlessings_UnlockHeroConfirmBody: <img class="DarkCarnivalCogsIcon" src="file://{images}/events/dark_carnival/pve/icons/cogs_icon.png" />x{d:unlock_cost}Cogsを支払って{s:hero_name}をアンロックする?
+DOTA_DarkCarnivalBlessings_AchievementProgress: 進捗 {d:achievement_progress} / {d:achievement_target}
+DOTA_DarkCarnivalBlessings_AchievementSecretReward: <panel paneltype='DOTADarkCarnivalRuneText' runecount='12-20' vertical-align='center'>
+DOTA_DarkCarnivalBlessings_HideCompletedAchievements: 完了したものを隠す
+DOTA_DarkCarnivalBlessings_HeroRevealedIn: '{s:time_remaining}後に看破される'
+DOTA_DarkCarnivalBlessings_RewardCompletionistTrophy: Midway of Madness完全クリアトロフィー
