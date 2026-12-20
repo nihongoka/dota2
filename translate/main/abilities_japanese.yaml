@@ -17470,8 +17470,8 @@ DOTA_Tooltip_ability_invoker_forge_spirit_ad_Description: |-
 DOTA_Tooltip_ability_invoker_forge_spirit_ad_Note0: |-
   キャストすると元いたForged Spiritと置き換えられる。
 
-DOTA_Tooltip_ability_invoker_forge_spirit_ad_spirit_damage: |
-  攻撃する対象数:
+DOTA_Tooltip_ability_invoker_forge_spirit_ad_spirit_damage: |-
+  ダメージ:
 
 DOTA_Tooltip_ability_invoker_forge_spirit_ad_spirit_mana: |
   マナ
@@ -18500,7 +18500,7 @@ DOTA_Tooltip_ability_lone_druid_savage_roar_shard_movement_speed_pct: |-
   %ボーナス移動速度:
 
 DOTA_Tooltip_ability_lone_druid_savage_roar_shard_attack_speed: |-
-  ボーナス移動速度:
+  ボーナス攻撃速度:
 
 DOTA_Tooltip_ability_lone_druid_savage_roar_Note0: |-
   Entangling Clawsの効果を受けたヒーローは移動できない。
@@ -27419,7 +27419,7 @@ DOTA_Tooltip_ability_grimstroke_spirit_walk_movespeed_bonus_pct: |-
   %移動速度ボーナス:
 
 DOTA_Tooltip_ability_grimstroke_spirit_walk_radius: |-
-  蔓の攻撃範囲:
+  範囲:
 
 DOTA_Tooltip_ability_grimstroke_spirit_walk_max_damage: |-
   最大破裂ダメージ:
@@ -44161,7 +44161,7 @@ DOTA_Tooltip_Ability_item_ballista_Description: |-
 DOTA_Tooltip_Ability_item_ballista_attack_range_bonus: |-
   +$attack_range
 
-DOTA_Tooltip_Ability_item_woodland_striders_Description: |-
+DOTA_Tooltip_Ability_item_woodland_striders_Description: |2-
 
   <h1>アクティブ: Woodland Stride</h1> %active_duration%秒間、自身の通り道に木の列を作る。木は%tree_duration% 秒後に消える。
   <h1>パッシブ: Tree Walking</h1>移動速度の制限を外し、木々の間を通り抜けられるようになる。
