@@ -1963,9 +1963,6 @@ DOTA_Tooltip_ability_item_dark_carnival_relic_squirrel_scope_Description: |-
 DOTA_Tooltip_Ability_item_dark_carnival_relic_squirrel_scope_spell_amp_per_captain: |-
   %キャプテン1人あたりのスペル増幅：
 
-DOTA_Tooltip_Ability_item_dark_carnival_relic_squirrel_scope_max_spell_amp_per_round: |-
-  %1ステージあたりの最大スペル増幅：
-
 DOTA_Tooltip_modifier_item_dark_carnival_relic_squirrel_scope: |-
   リスのスコープ
 
