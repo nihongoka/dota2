@@ -112,6 +112,15 @@ assets:
         root: dota
 
 
+  dota_addons/dark_carnival:
+    resource/addon_$LANG$.txt:
+      key: dark_carnival_addon
+      translate:
+        path: addons/dark_carnival_$LANG$.yaml
+        format: lang-tokens
+        draft: true
+
+
 language:
   base: english
   targets: [japanese]
