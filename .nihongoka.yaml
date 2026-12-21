@@ -118,7 +118,6 @@ assets:
       translate:
         path: addons/dark_carnival_$LANG$.yaml
         format: lang-tokens
-        draft: true
 
 
 language:
