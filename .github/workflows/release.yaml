@@ -1,8 +1,8 @@
 name: Release Dota 2 Japanese localization
 
 on:
-  schedule:
-    - cron: '0 0 * * *' # 09:00 JST
+  push:
+    branches: [main, beta]
   workflow_dispatch:
 
 permissions:
@@ -11,21 +11,16 @@ permissions:
 jobs:
   release:
     if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/beta'
-    strategy:
-      fail-fast: false
-      matrix:
-        branch: ${{ fromJSON(github.event_name == 'schedule' && '["main","beta"]' || format('["{0}"]', github.ref_name)) }}
     concurrency:
-      group: release-japanese-${{ matrix.branch }}
+      group: release-japanese-${{ github.ref_name }}
       cancel-in-progress: false
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     env:
-      RELEASE_KEY: ${{ matrix.branch == 'beta' && 'DOTA2_BETA_LAST_RELEASE' || 'DOTA2_LAST_RELEASE' }}
+      RELEASE_KEY: ${{ github.ref_name == 'beta' && 'DOTA2_BETA_LAST_RELEASE' || 'DOTA2_LAST_RELEASE' }}
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: refs/heads/${{ matrix.branch }}
           fetch-depth: 0
           persist-credentials: false
 
@@ -40,7 +35,7 @@ jobs:
           install -m755 "$asset" kit
           ./kit diff --help > /dev/null
           stamp=$(TZ=Asia/Tokyo date +%Y-%m-%d-%H-%M-%S)
-          file="dota2-nihongoka${{ matrix.branch == 'beta' && '-beta' || '' }}-$stamp.zip"
+          file="dota2-nihongoka${{ github.ref_name == 'beta' && '-beta' || '' }}-$stamp.zip"
           ./kit --repo-path "$GITHUB_WORKSPACE" build -l japanese -o "$file"
           echo "FILE=$RUNNER_TEMP/$file" >> "$GITHUB_ENV"
 
@@ -99,11 +94,11 @@ jobs:
       - name: Upload ZIP and translation totals to Discord
         if: steps.compare.outputs.changed == 'true'
         env:
-          DISCORD_WEBHOOK: ${{ secrets[matrix.branch == 'beta' && 'DISCORD_UPLOAD_WEBHOOK_BETA' || 'DISCORD_UPLOAD_WEBHOOK'] }}
+          DISCORD_WEBHOOK: ${{ secrets[github.ref_name == 'beta' && 'DISCORD_UPLOAD_WEBHOOK_BETA' || 'DISCORD_UPLOAD_WEBHOOK'] }}
           SUMMARY: ${{ steps.compare.outputs.summary }}
         shell: bash
         run: |
-          : "${DISCORD_WEBHOOK:?Discord upload webhook is not configured for ${{ matrix.branch }}}"
+          : "${DISCORD_WEBHOOK:?Discord upload webhook is not configured for ${{ github.ref_name }}}"
           payload=$(jq -nc --arg summary "$SUMMARY" '{embeds:[{description:$summary}]}')
           curl -fsS --form-string "payload_json=$payload" -F "files[0]=@$FILE" \
             "${DISCORD_WEBHOOK}?wait=true" | jq -e '.id and (.attachments | length > 0)' > /dev/null
