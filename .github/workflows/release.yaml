@@ -8,19 +8,24 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: release-japanese
-  cancel-in-progress: false
-
 jobs:
   release:
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/beta'
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: ${{ fromJSON(github.event_name == 'schedule' && '["main","beta"]' || format('["{0}"]', github.ref_name)) }}
+    concurrency:
+      group: release-japanese-${{ matrix.branch }}
+      cancel-in-progress: false
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     env:
-      PREVIOUS: ${{ vars.DOTA2_LAST_RELEASE_SHA }}
+      RELEASE_KEY: ${{ matrix.branch == 'beta' && 'DOTA2_BETA_LAST_RELEASE' || 'DOTA2_LAST_RELEASE' }}
     steps:
       - uses: actions/checkout@v6
         with:
+          ref: refs/heads/${{ matrix.branch }}
           fetch-depth: 0
           persist-credentials: false
 
@@ -35,7 +40,7 @@ jobs:
           install -m755 "$asset" kit
           ./kit diff --help > /dev/null
           stamp=$(TZ=Asia/Tokyo date +%Y-%m-%d-%H-%M-%S)
-          file="dota2jp-$stamp.zip"
+          file="dota2-nihongoka${{ matrix.branch == 'beta' && '-beta' || '' }}-$stamp.zip"
           ./kit --repo-path "$GITHUB_WORKSPACE" build -l japanese -o "$file"
           echo "FILE=$RUNNER_TEMP/$file" >> "$GITHUB_ENV"
 
@@ -43,7 +48,8 @@ jobs:
         id: compare
         uses: actions/github-script@v8
         env:
-          PREVIOUS_HASH: ${{ vars.DOTA2_LAST_RELEASE_HASH }}
+          PREVIOUS: ${{ vars[format('{0}_SHA', env.RELEASE_KEY)] }}
+          PREVIOUS_HASH: ${{ vars[format('{0}_HASH', env.RELEASE_KEY)] }}
         with:
           script: |
             const { execFileSync } = require('node:child_process')
@@ -69,7 +75,7 @@ jobs:
 
             const args = ['diff', '--language', 'japanese', '--json']
             if (PREVIOUS) {
-              if (!/^[0-9a-f]{40}$/.test(PREVIOUS)) throw new Error('Invalid DOTA2_LAST_RELEASE_SHA')
+              if (!/^[0-9a-f]{40}$/.test(PREVIOUS)) throw new Error('Invalid previous release SHA')
               args.push('--base', PREVIOUS)
             }
             const { total } = JSON.parse(execFileSync(RUNNER_TEMP + '/kit', args, { encoding: 'utf8' }))
@@ -93,11 +99,11 @@ jobs:
       - name: Upload ZIP and translation totals to Discord
         if: steps.compare.outputs.changed == 'true'
         env:
-          DISCORD_WEBHOOK: ${{ secrets.DISCORD_UPLOAD_WEBHOOK }}
+          DISCORD_WEBHOOK: ${{ secrets[matrix.branch == 'beta' && 'DISCORD_UPLOAD_WEBHOOK_BETA' || 'DISCORD_UPLOAD_WEBHOOK'] }}
           SUMMARY: ${{ steps.compare.outputs.summary }}
         shell: bash
         run: |
-          : "${DISCORD_WEBHOOK:?DISCORD_UPLOAD_WEBHOOK is not configured}"
+          : "${DISCORD_WEBHOOK:?Discord upload webhook is not configured for ${{ matrix.branch }}}"
           payload=$(jq -nc --arg summary "$SUMMARY" '{embeds:[{description:$summary}]}')
           curl -fsS --form-string "payload_json=$payload" -F "files[0]=@$FILE" \
             "${DISCORD_WEBHOOK}?wait=true" | jq -e '.id and (.attachments | length > 0)' > /dev/null
@@ -108,5 +114,5 @@ jobs:
           GH_TOKEN: ${{ steps.bot.outputs.token }}
           CONTENT_HASH: ${{ steps.compare.outputs.content_hash }}
         run: |
-          gh variable set DOTA2_LAST_RELEASE_SHA --repo "$GITHUB_REPOSITORY" --body "$GITHUB_SHA"
-          gh variable set DOTA2_LAST_RELEASE_HASH --repo "$GITHUB_REPOSITORY" --body "$CONTENT_HASH"
+          gh variable set "${RELEASE_KEY}_SHA" --repo "$GITHUB_REPOSITORY" --body "$(git rev-parse HEAD)"
+          gh variable set "${RELEASE_KEY}_HASH" --repo "$GITHUB_REPOSITORY" --body "$CONTENT_HASH"
