@@ -8,8 +8,11 @@ on:
 permissions:
   contents: read
 
+env:
+  TARGET_REF: ${{ github.event_name == 'schedule' && 'refs/heads/beta' || github.ref }}
+
 concurrency:
-  group: fetch-${{ github.ref }}
+  group: fetch-${{ github.event_name == 'schedule' && 'refs/heads/beta' || github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -46,6 +49,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
+          ref: ${{ env.TARGET_REF }}
           persist-credentials: false
           sparse-checkout: .nihongoka.yaml
           sparse-checkout-cone-mode: false
@@ -89,6 +93,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
+          ref: ${{ env.TARGET_REF }}
           persist-credentials: false
 
       - uses: actions/download-artifact@v4
@@ -119,7 +124,7 @@ jobs:
           client-id: ${{ vars.BOT_APP_CLIENT_ID }}
           private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
 
-      - name: Commit and push to the current branch
+      - name: Commit and push to the target branch
         if: steps.changes.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ steps.bot.outputs.token }}
@@ -132,10 +137,10 @@ jobs:
           git config user.email "$id+$bot@users.noreply.github.com"
           git commit -m "Client version: $VERSION"
           gh auth setup-git
-          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          git push origin "HEAD:$TARGET_REF"
 
-      - name: Save fetched client version
-        if: steps.changes.outputs.version != vars.DOTA2_CLIENT_VERSION
+      - name: Save beta client version for scheduled checks
+        if: env.TARGET_REF == 'refs/heads/beta' && steps.changes.outputs.version != vars.DOTA2_CLIENT_VERSION
         env:
           GH_TOKEN: ${{ steps.bot.outputs.token }}
           VERSION: ${{ steps.changes.outputs.version }}
