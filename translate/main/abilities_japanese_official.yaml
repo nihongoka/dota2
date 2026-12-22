@@ -25850,7 +25850,7 @@ DOTA_Tooltip_ability_legion_commander_moment_of_courage: |-
   刹那の剛勇
 
 DOTA_Tooltip_ability_legion_commander_moment_of_courage_Description: |-
-  一定回数攻撃されると、対象にライフ吸収ボーナスのあるカウンター攻撃を行う。
+  一定回数攻撃されると、対象にライフスティールボーナスのあるカウンター攻撃を行う。
 
 DOTA_Tooltip_ability_legion_commander_moment_of_courage_Lore: |-
   敵が最大の隙を見せるのは激しい攻撃の後だと、トレスディンは知っている。
@@ -46697,7 +46697,7 @@ DOTA_Tooltip_Ability_item_ballista_Lore: |-
 DOTA_Tooltip_Ability_item_ballista_attack_range_bonus: |-
   +$attack_range
 
-DOTA_Tooltip_Ability_item_woodland_striders_Description: |-
+DOTA_Tooltip_Ability_item_woodland_striders_Description: |2-
 
   <h1>アクティブ</h1>ウッドランドストライド：%active_duration%秒間、自身の後ろに木の道を作る。木々は、最大%tree_duration%秒間持続する。
   <h1>パッシブ：ツリーウォーク</h1>移動速度の制限を解除し、木々を自由に通り抜けるようになる。
