@@ -2961,3 +2961,19 @@ DOTA_Tooltip_ability_unicycle_race_speed_boost_Description: '%duration%秒間ペ
 DOTA_Tooltip_ability_unicycle_race_slow_down: スローダウン
 DOTA_Tooltip_ability_unicycle_race_slow_down_Description: '%duration%秒間、ブレーキをかけてカーブを曲がりやすくする。'
 DOTA_Tooltip_ability_unicycle_race_bananas: バナナ
+DOTA_Tooltip_ability_frog_emerge: Emerge
+DOTA_Tooltip_ability_frog_submerge: Submerge
+DOTA_Tooltip_ability_dark_carnival_bonus_chicken: Golden Goose
+DOTA_Tooltip_ability_dark_carnival_bonus_chicken_Description: Clucklesが%damage_per_drop%ダメージ受けるたびに、%bags_per_drop%ゴールドが入った袋を%bags_per_drop%個落とし、最大は合計で%total_gold%ゴールドとなる。Clucklesが袋を落とすたびに移動速度は上がり、倒すことはできない。
+DOTA_Tooltip_ability_legion_commander_overwhelming_odds_dc_shard_barrier_per_unit: <span class='DarkCarnivalChange'>ユニット毎バリア:</span>
+DOTA_Tooltip_ability_legion_commander_overwhelming_odds_dc_shard_barrier_per_captain: <span class='DarkCarnivalChange'>キャプテン毎バリア:</span>
+DOTA_Tooltip_ability_legion_commander_moment_of_courage_dc_Description: 一定回数攻撃されると、対象にライフスティールボーナスのあるカウンター攻撃を行う。<span class='DarkCarnivalChange'>Legion Commanderが攻撃したときも攻撃されたときのカウントが増える。</span>
+DOTA_Tooltip_ability_largo_dc_catchy_lick_Description: |-
+  Largoは対象ユニットを舌で舐め取ることで、短い距離だけ自身の方向に引き寄せ、基本ディスペルも与え、敵ならダメージも与える。<span class='DarkCarnivalChange'>また引き寄せに巻き込まれた敵にもダメージの一部を与えて引っ張る。</span>
+
+  対象をキルかディスペルした場合、Largoは一時的な体力自然回復も得る。
+
+  ディスペルタイプ: 基本ディスペル
+DOTA_Tooltip_ability_largo_dc_catchy_lick_pull_collateral_damage_pct: '%巻き込みダメージ:'
+DOTA_Tooltip_ability_largo_dc_catchy_lick_pull_collateral_distance: '巻き込み範囲:'
+DOTA_Tooltip_ability_special_bonus_unique_largo_croak_of_genius_damage: +{s:bonus_damage_portion_pct}% Croak of Genius反響ダメージ
