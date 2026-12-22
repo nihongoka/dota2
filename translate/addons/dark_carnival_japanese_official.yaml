@@ -1957,9 +1957,6 @@ DOTA_Tooltip_Ability_item_dark_carnival_relic_conifer_caltrops_acorn_range: |-
 DOTA_Tooltip_Ability_item_dark_carnival_relic_squirrel_scope: |-
   リスのスコープ
 
-DOTA_Tooltip_ability_item_dark_carnival_relic_squirrel_scope_Description: |-
-  シャープシューターをレベル1から習得できるようになり、最大レベルが+1される。<br><br>シャープシューターで敵のキャプテンを倒すと、シャープシューターのクールダウンがリセットされ、スペル増幅が%spell_amp_per_captain%%%、1ステージにつき最大%max_spell_amp_per_round%%%まで永続的に増加する。
-
 DOTA_Tooltip_Ability_item_dark_carnival_relic_squirrel_scope_spell_amp_per_captain: |-
   %キャプテン1人あたりのスペル増幅：
 
@@ -2085,9 +2082,6 @@ DOTA_Tooltip_Ability_item_dark_carnival_relic_frosty_locket_nova_damage_pct: |-
 
 DOTA_Tooltip_Ability_item_dark_carnival_relic_miniature_igloo: |-
   ミニチュアイグルー
-
-DOTA_Tooltip_ability_item_dark_carnival_relic_miniature_igloo_Description: |-
-  フロストバイトの持続時間が%bonus_duration%秒延長され、クリスタルメイデン自身や味方もターゲットにできるようになる。味方にフロストバイトを使用した場合、ルートは付与されず、通常のダメージ量の%heal_pct%%%に相当するHPを回復する。さらに、そのターゲットを攻撃した敵には、通常の持続時間の%counter_duration_pct%%%の間、フロストバイトが付与される。
 
 DOTA_Tooltip_Ability_item_dark_carnival_relic_miniature_igloo_bonus_duration: |-
   ボーナス持続時間：
@@ -2488,9 +2482,6 @@ DOTA_Tooltip_Ability_item_dark_carnival_relic_chaotic_sacrifice_golem_dmg: |-
 DOTA_Tooltip_Ability_item_dark_carnival_relic_wild_raptors: |-
   スロム・ホイッスル
 
-DOTA_Tooltip_ability_item_dark_carnival_relic_wild_raptors_Description: |-
-  自身の周囲を旋回するラプターを%hawk_count%体獲得する。ラプターは周囲の敵に急降下攻撃を仕掛け、%dive_damage% + 自身のストレングスの%dive_damage_strength_pct%%%に相当するダメージを与え、%dive_root_duration%秒間ルート状態にする。
-
 DOTA_Tooltip_Ability_item_dark_carnival_relic_wild_raptors_hawk_count: |-
   ラプター数：
 
@@ -2872,9 +2863,6 @@ DOTA_Tooltip_Ability_item_dark_carnival_relic_revenant_charm_base_attack_time: |
 DOTA_Tooltip_Ability_item_dark_carnival_relic_deadeye_flintlocks: |-
   百発百中のフリントロック
 
-DOTA_Tooltip_ability_item_dark_carnival_relic_deadeye_flintlocks_Description: |-
-  ガンスリンガーがPROC発動すると、ヒットした対象がダメージ%bounce_strength_pct%%%のデッドショットを放つ。
-
 DOTA_Tooltip_Ability_item_dark_carnival_relic_deadeye_flintlocks_bounce_strength_pct: |-
   %バウンスストレングス：
 
@@ -2983,9 +2971,6 @@ DOTA_Tooltip_modifier_item_dark_carnival_relic_drum_magazine_buff_Description: |
 DOTA_Tooltip_Ability_item_dark_carnival_relic_sawed_off_barrel: |-
   ソードオフバレル
 
-DOTA_Tooltip_ability_item_dark_carnival_relic_sawed_off_barrel_Description: |-
-  ヘッドショットをキャストすると、前方の扇状%distance%内にいるすべての敵にスナイパーの攻撃を放つ。ヒットした敵は確定ヘッドショットを受け、%headshot_multiplier%倍の減速と、同倍率の%knockback_pct%%%のノックバックを受ける。<br><br>クールダウン：%cooldown%秒。消費マナ：%mana_cost%
-
 DOTA_Tooltip_Ability_item_dark_carnival_relic_sawed_off_barrel_distance: |-
   射程：
 
@@ -3051,9 +3036,6 @@ DOTA_Tooltip_Ability_item_dark_carnival_relic_spread_shooter_extra_targets: |-
 
 DOTA_Tooltip_Ability_item_dark_carnival_relic_sugarsnaps: |-
   シュガースナップ
-
-DOTA_Tooltip_ability_item_dark_carnival_relic_sugarsnaps_Description: |-
-  ファイアスナップクッキーが、命中時のダメージ分、対象を回復する。着地後、対象は%duration%秒間、%bonus_movement_speed%%%の移動速度を得る。
 
 DOTA_Tooltip_Ability_item_dark_carnival_relic_sugarsnaps_bonus_movement_speed: |-
   %移動速度：
@@ -3375,12 +3357,6 @@ DOTA_Tooltip_Ability_item_dark_carnival_relic_trick_hatchets_axe_count: |-
 
 DOTA_Tooltip_Ability_item_dark_carnival_relic_berserkers_kit: |-
   バーサーカーキット
-
-DOTA_Tooltip_ability_item_dark_carnival_relic_berserkers_kit_Description: |-
-  ワーリングアックスが常にバーサーカーレイジの効果を付与する。ワーリングアックス（遠距離）は常にマイムを、ワーリングアックス（近接）は常にエンスネアを、通常のダメージと持続時間の%rage_effect_pct%%%で付与する。
-
-DOTA_Tooltip_Ability_item_dark_carnival_relic_berserkers_kit_rage_effect_pct: |-
-  %マイム/エンスネアの効果：
 
 DOTA_Tooltip_Ability_item_dark_carnival_relic_rage_band: |-
   レイジバンド
@@ -4156,17 +4132,11 @@ DOTA_Tooltip_Ability_item_dark_carnival_relic_imperators_regalia_clone_duration:
 DOTA_Tooltip_Ability_item_dark_carnival_relic_heavy_dice: |-
   ヘビーダイス
 
-DOTA_Tooltip_ability_item_dark_carnival_relic_heavy_dice_Description: |-
-  グレーターバッシュが終了すると、グレーターバッシュのバッシュ確率の%rebash_chance_pct%%%に相当する確率で、同じユニットにバッシュを実行する。連鎖回数上限なし。
-
 DOTA_Tooltip_Ability_item_dark_carnival_relic_heavy_dice_rebash_chance_pct: |-
   %再バッシュのバッシュ確率：
 
 DOTA_Tooltip_Ability_item_dark_carnival_relic_planeshifting_gauntlets: |-
   プレーンシフトのガントレット
-
-DOTA_Tooltip_ability_item_dark_carnival_relic_planeshifting_gauntlets_Description: |-
-  ネザーストライクをレベル1で習得でき、最大レベルが+1される。<br><br>ネザーストライクのキャスト後、スピリットブレイカーは%ethereal_duration%秒間エーテル状態になり、攻撃速度を%bonus_attack_speed%得る。エーテル状態中も攻撃可能。
 
 DOTA_Tooltip_Ability_item_dark_carnival_relic_planeshifting_gauntlets_ethereal_duration: |-
   エーテル状態持続時間：
@@ -8098,9 +8068,6 @@ DOTA_Tooltip_modifier_mars_gods_rebuke_slow_dc_Description: |-
 DOTA_Tooltip_ability_mars_bulwark_dc: |-
   ブルワーク
 
-DOTA_Tooltip_ability_mars_bulwark_dc_Description: |-
-  大型のシールドを構え、前面から物理攻撃を受ける際にその一部をブロックする。<br><br>モードを切り替えるとフェイズ動作が付与され、マルスは攻撃能力を失って現在向いている方向に固定される。発動時は移動速度が低下し、味方に向けられた発射体を%redirect_chance%%%の確率で自分に向かわせる。
-
 DOTA_Tooltip_ability_mars_bulwark_dc_scepter_description: |-
   ブルワーク発動中は両脇に無敵状態の兵士を%soldier_count%体出現させる。兵士はマルスに合わせて移動し、攻撃にボーナスダメージを加え、接近する敵にノックバックと減速を付与する。兵士は1体ずつしか敵に攻撃できない。
 
@@ -8496,9 +8463,6 @@ DOTA_Tooltip_Ability_item_dark_carnival_relic_fertile_wraps_spawn_chance: |-
 
 DOTA_Tooltip_Ability_item_dark_carnival_relic_curse_whistle: |-
   カースホイッスル
-
-DOTA_Tooltip_ability_item_dark_carnival_relic_curse_whistle_Description: |-
-  シュリークがヒットした味方はシュリークのダメージ分回復し、%buff_duration%秒間、物理と魔法のライフ吸収%lifesteal_pct%%%を得る。ベックスはシュリークの発動中、ライフ吸収のバフを得る。
 
 DOTA_Tooltip_Ability_item_dark_carnival_relic_curse_whistle_lifesteal_pct: |-
   %物理と魔法のライフ吸収：
