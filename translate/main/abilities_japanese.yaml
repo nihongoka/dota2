@@ -30654,7 +30654,7 @@ DOTA_Tooltip_ability_largo_croak_of_genius_Note1: |-
   発動者と対象の距離が%max_distance%以内にいる必要がある。
 
 DOTA_Tooltip_ability_largo_croak_of_genius_damage_portion_pct: |-
-  %ダメージ反響:
+  %反響ダメージ:
 
 DOTA_Tooltip_ability_largo_croak_of_genius_damage_per_second: |-
   毎秒基本ダメージ:
@@ -30683,7 +30683,7 @@ DOTA_Tooltip_ability_largo_catchy_lick: |-
 DOTA_Tooltip_ability_largo_catchy_lick_Description: |-
   Largoは対象ユニットを舌で舐め取ることで、短い距離だけ自身の方向に引き寄せ、基本ディスペルも与え、敵ならダメージも与える。
 
-  キルかディスペルした場合、Largoは一時的な体力自然回復も得る。
+  対象をキルかディスペルした場合、Largoは一時的な体力自然回復も得る。
 
   ディスペルタイプ: 基本ディスペル
 
