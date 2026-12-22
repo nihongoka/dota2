@@ -41,13 +41,13 @@ DarkCarnival_MysteryBoxLandmine: |-
   地雷
 
 DarkCarnival_ReceivedSouvenir: |-
-  {s:player_name}は<font color='#FF8040'>{s:locstring_value}</font>のおみやげを受け取った!
+  {s:player_name}は<font color='#FF8040'>{s:locstring_value}</font>のスーベニアを受け取った!
 
 DarkCarnival_ChoseTarot: |-
   {s:player_name} は {s:locstring_value} を選択した
 
 DarkCarnival_ReceivedRandomAffix: |-
-  {s:player_name}はランダムなaugmentを受け取った!
+  {s:player_name}はランダムなオーグメントを受け取った!
 
 DarkCarnival_RubickTrade: |-
   {s:player_name}は{s:ability_name}をRubickと交換して{s:locstring_value}を受け取った!
@@ -176,7 +176,7 @@ DOTA_Hud_EventAugmentTuner_Ability: |-
   Smittyは{s:player_name}のオーグメントをスキルオーグメントに変換した!
 
 DOTA_Hud_EventAugmentTuner_Souvenir: |-
-  Smittyは{s:player_name}のオーグメントをSouvenirオーグメントに変換した!
+  Smittyは{s:player_name}のオーグメントをスーベニアオーグメントに変換した!
 
 DOTA_Hud_EventAugmentTuner_Item: |-
   Smittyは{s:player_name}のオーグメントをアイテムオーグメントに変換した!
